@@ -1,0 +1,89 @@
+{
+  "content_versions": [
+    {
+      "date": "2018-03-19",
+      "amendment_date": "2018-03-19",
+      "issue_date": "2018-03-19",
+      "identifier": "1229.1",
+      "name": "\u00a7 1229.1   Scope.",
+      "part": "1229",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2018-03-19",
+      "amendment_date": "2018-03-19",
+      "issue_date": "2018-03-19",
+      "identifier": "1229.2",
+      "name": "\u00a7 1229.2   Requirements for infant bouncer seats.",
+      "part": "1229",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2019-09-06",
+      "amendment_date": "2019-09-06",
+      "issue_date": "2019-09-06",
+      "identifier": "1229.2",
+      "name": "\u00a7 1229.2   Requirements for infant bouncer seats.",
+      "part": "1229",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2019-12-16",
+      "amendment_date": "2019-12-16",
+      "issue_date": "2019-12-16",
+      "identifier": "1229.2",
+      "name": "\u00a7 1229.2   Requirements for infant bouncer seats.",
+      "part": "1229",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2022-09-06",
+      "amendment_date": "2022-09-06",
+      "issue_date": "2022-09-06",
+      "identifier": "1229.2",
+      "name": "\u00a7 1229.2   Requirements for infant bouncer seats.",
+      "part": "1229",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2022-12-19",
+      "amendment_date": "2022-12-19",
+      "issue_date": "2022-12-19",
+      "identifier": "1229.2",
+      "name": "\u00a7 1229.2   Requirements for infant bouncer seats.",
+      "part": "1229",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "16",
+    "part": "1229",
+    "result_count": "6",
+    "latest_amendment_date": "2022-12-19",
+    "latest_issue_date": "2022-12-19"
+  }
+}

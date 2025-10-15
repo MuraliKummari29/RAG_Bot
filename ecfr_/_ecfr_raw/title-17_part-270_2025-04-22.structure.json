@@ -1,0 +1,2558 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17293379,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10990110,
+      "children": [
+        {
+          "identifier": "270",
+          "label": "Part 270\u2014Rules and Regulations, Investment Company Act of 1940",
+          "label_level": "Part 270",
+          "label_description": "Rules and Regulations, Investment Company Act of 1940",
+          "reserved": false,
+          "type": "part",
+          "volumes": [],
+          "size": 785572,
+          "children": [
+            {
+              "identifier": "270.0-1",
+              "label": "\u00a7 270.0-1 Definition of terms used in this part.",
+              "label_level": "\u00a7 270.0-1",
+              "label_description": "Definition of terms used in this part.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 8470
+            },
+            {
+              "identifier": "270.0-2",
+              "label": "\u00a7 270.0-2 General requirements of papers and applications.",
+              "label_level": "\u00a7 270.0-2",
+              "label_description": "General requirements of papers and applications.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2022-08-30T21:50:21-0400",
+              "size": 6033
+            },
+            {
+              "identifier": "270.0-3",
+              "label": "\u00a7 270.0-3 Amendments to registration statements and reports.",
+              "label_level": "\u00a7 270.0-3",
+              "label_description": "Amendments to registration statements and reports.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2022-05-31T22:00:07-0400",
+              "size": 2279
+            },
+            {
+              "identifier": "270.0-4",
+              "label": "\u00a7 270.0-4 Incorporation by reference.",
+              "label_level": "\u00a7 270.0-4",
+              "label_description": "Incorporation by reference.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2019-05-03T19:30:04-0400",
+              "size": 3337
+            },
+            {
+              "identifier": "270.0-5",
+              "label": "\u00a7 270.0-5 Procedure with respect to applications and other matters.",
+              "label_level": "\u00a7 270.0-5",
+              "label_description": "Procedure with respect to applications and other matters.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2021-06-15T21:50:08-0400",
+              "size": 5678
+            },
+            {
+              "identifier": "270.0-8",
+              "label": "\u00a7 270.0-8 Payment of filing fees.",
+              "label_level": "\u00a7 270.0-8",
+              "label_description": "Payment of filing fees.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2022-06-01T22:00:06-0400",
+              "size": 560
+            },
+            {
+              "identifier": "270.0-9",
+              "label": "\u00a7 270.0-9 [Reserved]",
+              "label_level": "\u00a7 270.0-9",
+              "label_description": "\u00a7 270.0-9 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 224
+            },
+            {
+              "identifier": "270.0-10",
+              "label": "\u00a7 270.0-10 Small entities under the Investment Company Act for purposes of the Regulatory Flexibility Act.",
+              "label_level": "\u00a7 270.0-10",
+              "label_description": "Small entities under the Investment Company Act for purposes of the Regulatory Flexibility Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2298
+            },
+            {
+              "identifier": "270.0-11",
+              "label": "\u00a7 270.0-11 Customer identification programs.",
+              "label_level": "\u00a7 270.0-11",
+              "label_description": "Customer identification programs.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1079
+            },
+            {
+              "identifier": "270.2a-1",
+              "label": "\u00a7 270.2a-1 Valuation of portfolio securities in special cases.",
+              "label_level": "\u00a7 270.2a-1",
+              "label_description": "Valuation of portfolio securities in special cases.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3277
+            },
+            {
+              "identifier": "270.2a-2",
+              "label": "\u00a7 270.2a-2 Effect of eliminations upon valuation of portfolio securities.",
+              "label_level": "\u00a7 270.2a-2",
+              "label_description": "Effect of eliminations upon valuation of portfolio securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 1125
+            },
+            {
+              "identifier": "270.2a3-1",
+              "label": "\u00a7 270.2a3-1 Investment company limited partners not deemed affiliated persons.",
+              "label_level": "\u00a7 270.2a3-1",
+              "label_description": "Investment company limited partners not deemed affiliated persons.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1177
+            },
+            {
+              "identifier": "270.2a-4",
+              "label": "\u00a7 270.2a-4 Definition of \u201ccurrent net asset value\u201d for use in computing periodically the current price of redeemable security.",
+              "label_level": "\u00a7 270.2a-4",
+              "label_description": "Definition of \u201ccurrent net asset value\u201d for use in computing periodically the current price of redeemable security.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3143
+            },
+            {
+              "identifier": "270.2a-5",
+              "label": "\u00a7 270.2a-5 Fair value determination and readily available market quotations.",
+              "label_level": "\u00a7 270.2a-5",
+              "label_description": "Fair value determination and readily available market quotations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2021-03-09T21:00:08-0500",
+              "size": 7538
+            },
+            {
+              "identifier": "270.2a-6",
+              "label": "\u00a7 270.2a-6 Certain transactions not deemed assignments.",
+              "label_level": "\u00a7 270.2a-6",
+              "label_description": "Certain transactions not deemed assignments.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 667
+            },
+            {
+              "identifier": "270.2a-7",
+              "label": "\u00a7 270.2a-7 Money market funds.",
+              "label_level": "\u00a7 270.2a-7",
+              "label_description": "Money market funds.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2024-01-22T18:50:07-0500",
+              "size": 65364
+            },
+            {
+              "identifier": "270.2a19-2",
+              "label": "\u00a7 270.2a19-2 Investment company general partners not deemed interested persons.",
+              "label_level": "\u00a7 270.2a19-2",
+              "label_description": "Investment company general partners not deemed interested persons.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3953
+            },
+            {
+              "identifier": "270.2a19-3",
+              "label": "\u00a7 270.2a19-3 Certain investment company directors not considered interested persons because of ownership of index fund securities.",
+              "label_level": "\u00a7 270.2a19-3",
+              "label_description": "Certain investment company directors not considered interested persons because of ownership of index fund securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 946
+            },
+            {
+              "identifier": "270.2a41-1",
+              "label": "\u00a7 270.2a41-1 Valuation of standby commitments by registered investment companies.",
+              "label_level": "\u00a7 270.2a41-1",
+              "label_description": "Valuation of standby commitments by registered investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1532
+            },
+            {
+              "identifier": "270.2a-46",
+              "label": "\u00a7 270.2a-46 Certain issuers as eligible portfolio companies.",
+              "label_level": "\u00a7 270.2a-46",
+              "label_description": "Certain issuers as eligible portfolio companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1348
+            },
+            {
+              "identifier": "270.2a51-1",
+              "label": "\u00a7 270.2a51-1 Definition of investments for purposes of section 2(a)(51) (definition of \u201cqualified purchaser\u201d); certain calculations.",
+              "label_level": "\u00a7 270.2a51-1",
+              "label_description": "Definition of investments for purposes of section 2(a)(51) (definition of \u201cqualified purchaser\u201d); certain calculations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 11117
+            },
+            {
+              "identifier": "270.2a51-2",
+              "label": "\u00a7 270.2a51-2 Definitions of beneficial owner for certain purposes under sections 2(a)(51) and 3(c)(7) and determining indirect ownership interests.",
+              "label_level": "\u00a7 270.2a51-2",
+              "label_description": "Definitions of beneficial owner for certain purposes under sections 2(a)(51) and 3(c)(7) and determining indirect ownership interests.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 5741
+            },
+            {
+              "identifier": "270.2a51-3",
+              "label": "\u00a7 270.2a51-3 Certain companies as qualified purchasers.",
+              "label_level": "\u00a7 270.2a51-3",
+              "label_description": "Certain companies as qualified purchasers.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 983
+            },
+            {
+              "identifier": "270.3a-1",
+              "label": "\u00a7 270.3a-1 Certain prima facie investment companies.",
+              "label_level": "\u00a7 270.3a-1",
+              "label_description": "Certain prima facie investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1964
+            },
+            {
+              "identifier": "270.3a-2",
+              "label": "\u00a7 270.3a-2 Transient investment companies.",
+              "label_level": "\u00a7 270.3a-2",
+              "label_description": "Transient investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2013
+            },
+            {
+              "identifier": "270.3a-3",
+              "label": "\u00a7 270.3a-3 Certain investment companies owned by companies which are not investment companies.",
+              "label_level": "\u00a7 270.3a-3",
+              "label_description": "Certain investment companies owned by companies which are not investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1386
+            },
+            {
+              "identifier": "270.3a-4",
+              "label": "\u00a7 270.3a-4 Status of investment advisory programs.",
+              "label_level": "\u00a7 270.3a-4",
+              "label_description": "Status of investment advisory programs.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4914
+            },
+            {
+              "identifier": "270.3a-5",
+              "label": "\u00a7 270.3a-5 Exemption for subsidiaries organized to finance the operations of domestic or foreign companies.",
+              "label_level": "\u00a7 270.3a-5",
+              "label_description": "Exemption for subsidiaries organized to finance the operations of domestic or foreign companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 6963
+            },
+            {
+              "identifier": "270.3a-6",
+              "label": "\u00a7 270.3a-6 Foreign banks and foreign insurance companies.",
+              "label_level": "\u00a7 270.3a-6",
+              "label_description": "Foreign banks and foreign insurance companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4053
+            },
+            {
+              "identifier": "270.3a-7",
+              "label": "\u00a7 270.3a-7 Issuers of asset-backed securities.",
+              "label_level": "\u00a7 270.3a-7",
+              "label_description": "Issuers of asset-backed securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 5599
+            },
+            {
+              "identifier": "270.3a-8",
+              "label": "\u00a7 270.3a-8 Certain research and development companies.",
+              "label_level": "\u00a7 270.3a-8",
+              "label_description": "Certain research and development companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4770
+            },
+            {
+              "identifier": "270.3a-9",
+              "label": "\u00a7 270.3a-9 Crowdfunding vehicle.",
+              "label_level": "\u00a7 270.3a-9",
+              "label_description": "Crowdfunding vehicle.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2021-03-16T22:00:06-0400",
+              "size": 3613
+            },
+            {
+              "identifier": "270.3c-1",
+              "label": "\u00a7 270.3c-1 Definition of beneficial ownership for certain 3(c)(1) funds.",
+              "label_level": "\u00a7 270.3c-1",
+              "label_description": "Definition of beneficial ownership for certain 3(c)(1) funds.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1961
+            },
+            {
+              "identifier": "270.3c-2",
+              "label": "\u00a7 270.3c-2 Definition of beneficial ownership in small business investment companies.",
+              "label_level": "\u00a7 270.3c-2",
+              "label_description": "Definition of beneficial ownership in small business investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1650
+            },
+            {
+              "identifier": "270.3c-3",
+              "label": "\u00a7 270.3c-3 Definition of certain terms used in section 3(c)(1) of the Act with respect to certain debt securities offered by small business investment companies.",
+              "label_level": "\u00a7 270.3c-3",
+              "label_description": "Definition of certain terms used in section 3(c)(1) of the Act with respect to certain debt securities offered by small business investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1105
+            },
+            {
+              "identifier": "270.3c-4",
+              "label": "\u00a7 270.3c-4 Definition of \u201ccommon trust fund\u201d as used in section 3(c)(3) of the Act.",
+              "label_level": "\u00a7 270.3c-4",
+              "label_description": "Definition of \u201ccommon trust fund\u201d as used in section 3(c)(3) of the Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1433
+            },
+            {
+              "identifier": "270.3c-5",
+              "label": "\u00a7 270.3c-5 Beneficial ownership by knowledgeable employees and certain other persons.",
+              "label_level": "\u00a7 270.3c-5",
+              "label_description": "Beneficial ownership by knowledgeable employees and certain other persons.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3443
+            },
+            {
+              "identifier": "270.3c-6",
+              "label": "\u00a7 270.3c-6 Certain transfers of interests in section 3(c)(1) and section 3(c)(7) funds.",
+              "label_level": "\u00a7 270.3c-6",
+              "label_description": "Certain transfers of interests in section 3(c)(1) and section 3(c)(7) funds.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2372
+            },
+            {
+              "identifier": "270.3c-7",
+              "label": "\u00a7 270.3c-7 Inflation-adjusted definition of qualifying venture capital fund.",
+              "label_level": "\u00a7 270.3c-7",
+              "label_description": "Inflation-adjusted definition of qualifying venture capital fund.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2024-10-01T18:40:35-0400",
+              "size": 1860
+            },
+            {
+              "identifier": "270.5b-1",
+              "label": "\u00a7 270.5b-1 Definition of \u201ctotal assets.\u201d",
+              "label_level": "\u00a7 270.5b-1",
+              "label_description": "Definition of \u201ctotal assets.\u201d",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 753
+            },
+            {
+              "identifier": "270.5b-2",
+              "label": "\u00a7 270.5b-2 Exclusion of certain guarantees as securities of the guarantor.",
+              "label_level": "\u00a7 270.5b-2",
+              "label_description": "Exclusion of certain guarantees as securities of the guarantor.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1545
+            },
+            {
+              "identifier": "270.5b-3",
+              "label": "\u00a7 270.5b-3 Acquisition of repurchase agreement or refunded security treated as acquisition of underlying securities.",
+              "label_level": "\u00a7 270.5b-3",
+              "label_description": "Acquisition of repurchase agreement or refunded security treated as acquisition of underlying securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 5917
+            },
+            {
+              "identifier": "270.6a-5",
+              "label": "\u00a7 270.6a-5 Purchase of certain debt securities by companies relying on section 6(a)(5) of the Act.",
+              "label_level": "\u00a7 270.6a-5",
+              "label_description": "Purchase of certain debt securities by companies relying on section 6(a)(5) of the Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1042
+            },
+            {
+              "identifier": "270.6b-1",
+              "label": "\u00a7 270.6b-1 Exemption of employees' securities company pending determination of application.",
+              "label_level": "\u00a7 270.6b-1",
+              "label_description": "Exemption of employees' securities company pending determination of application.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 675
+            },
+            {
+              "identifier": "270.6c-3",
+              "label": "\u00a7 270.6c-3 Exemptions for certain registered variable life insurance separate accounts.",
+              "label_level": "\u00a7 270.6c-3",
+              "label_description": "Exemptions for certain registered variable life insurance separate accounts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1047
+            },
+            {
+              "identifier": "270.6c-6",
+              "label": "\u00a7 270.6c-6 Exemption for certain registered separate accounts and other persons.",
+              "label_level": "\u00a7 270.6c-6",
+              "label_description": "Exemption for certain registered separate accounts and other persons.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 15103
+            },
+            {
+              "identifier": "270.6c-7",
+              "label": "\u00a7 270.6c-7 Exemptions from certain provisions of sections 22(e) and 27 for registered separate accounts offering variable annuity contracts to participants in the Texas Optional Retirement Program.",
+              "label_level": "\u00a7 270.6c-7",
+              "label_description": "Exemptions from certain provisions of sections 22(e) and 27 for registered separate accounts offering variable annuity contracts to participants in the Texas Optional Retirement Program.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-07-02T22:30:07-0400",
+              "size": 2174
+            },
+            {
+              "identifier": "270.6c-8",
+              "label": "\u00a7 270.6c-8 Exemptions for registered separate accounts to impose a deferred sales load and to deduct certain administrative charges.",
+              "label_level": "\u00a7 270.6c-8",
+              "label_description": "Exemptions for registered separate accounts to impose a deferred sales load and to deduct certain administrative charges.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-07-02T22:30:07-0400",
+              "size": 1862
+            },
+            {
+              "identifier": "270.6c-10",
+              "label": "\u00a7 270.6c-10 Exemption for certain open-end management investment companies to impose deferred sales loads.",
+              "label_level": "\u00a7 270.6c-10",
+              "label_description": "Exemption for certain open-end management investment companies to impose deferred sales loads.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2106
+            },
+            {
+              "identifier": "270.6c-11",
+              "label": "\u00a7 270.6c-11 Exchange-traded funds.",
+              "label_level": "\u00a7 270.6c-11",
+              "label_description": "Exchange-traded funds.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2021-02-22T21:00:16-0500",
+              "size": 10736
+            },
+            {
+              "identifier": "270.6d-1",
+              "label": "\u00a7 270.6d-1 Exemption for certain closed-end investment companies.",
+              "label_level": "\u00a7 270.6d-1",
+              "label_description": "Exemption for certain closed-end investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1867
+            },
+            {
+              "identifier": "270.6e-2",
+              "label": "\u00a7 270.6e-2 Exemptions for certain variable life insurance separate accounts.",
+              "label_level": "\u00a7 270.6e-2",
+              "label_description": "Exemptions for certain variable life insurance separate accounts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-07-02T22:30:07-0400",
+              "size": 26352
+            },
+            {
+              "identifier": "270.6e-3",
+              "label": "\u00a7 270.6e-3 Exemptions for flexible premium variable life insurance separate accounts.",
+              "label_level": "\u00a7 270.6e-3",
+              "label_description": "Exemptions for flexible premium variable life insurance separate accounts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-07-14T20:00:08-0400",
+              "size": 28304
+            },
+            {
+              "identifier": "270.7d-1",
+              "label": "\u00a7 270.7d-1 Specification of conditions and arrangements for Canadian management investment companies requesting order permitting registration.",
+              "label_level": "\u00a7 270.7d-1",
+              "label_description": "Specification of conditions and arrangements for Canadian management investment companies requesting order permitting registration.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 14437
+            },
+            {
+              "identifier": "270.7d-2",
+              "label": "\u00a7 270.7d-2 Definition of \u201cpublic offering\u201d as used in section 7(d) of the Act with respect to certain Canadian tax-deferred retirement savings accounts.",
+              "label_level": "\u00a7 270.7d-2",
+              "label_description": "Definition of \u201cpublic offering\u201d as used in section 7(d) of the Act with respect to certain Canadian tax-deferred retirement savings accounts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4156
+            },
+            {
+              "identifier": "270.8b-1",
+              "label": "\u00a7 270.8b-1 Scope of \u00a7\u00a7 270.8b-1 through 270.8b-31.",
+              "label_level": "\u00a7 270.8b-1",
+              "label_description": "Scope of \u00a7\u00a7 270.8b-1 through 270.8b-31.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-07-02T22:30:07-0400",
+              "size": 827
+            },
+            {
+              "identifier": "270.8b-2",
+              "label": "\u00a7 270.8b-2 Definitions.",
+              "label_level": "\u00a7 270.8b-2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 6638
+            },
+            {
+              "identifier": "270.8b-3",
+              "label": "\u00a7 270.8b-3 Title of securities.",
+              "label_level": "\u00a7 270.8b-3",
+              "label_description": "Title of securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1235
+            },
+            {
+              "identifier": "270.8b-4",
+              "label": "\u00a7 270.8b-4 Interpretation of requirements.",
+              "label_level": "\u00a7 270.8b-4",
+              "label_description": "Interpretation of requirements.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 884
+            },
+            {
+              "identifier": "270.8b-5",
+              "label": "\u00a7 270.8b-5 Time of filing original registration statement.",
+              "label_level": "\u00a7 270.8b-5",
+              "label_description": "Time of filing original registration statement.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 704
+            },
+            {
+              "identifier": "270.8b-6",
+              "label": "\u00a7 270.8b-6 [Reserved]",
+              "label_level": "\u00a7 270.8b-6",
+              "label_description": "\u00a7 270.8b-6 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 228
+            },
+            {
+              "identifier": "270.8b-10",
+              "label": "\u00a7 270.8b-10 Requirements as to proper form.",
+              "label_level": "\u00a7 270.8b-10",
+              "label_description": "Requirements as to proper form.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 647
+            },
+            {
+              "identifier": "270.8b-11",
+              "label": "\u00a7 270.8b-11 Number of copies; signatures; binding.",
+              "label_level": "\u00a7 270.8b-11",
+              "label_description": "Number of copies; signatures; binding.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-12-07T21:00:07-0500",
+              "size": 2924
+            },
+            {
+              "identifier": "270.8b-12",
+              "label": "\u00a7 270.8b-12 Requirements as to paper, printing and language.",
+              "label_level": "\u00a7 270.8b-12",
+              "label_description": "Requirements as to paper, printing and language.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3336
+            },
+            {
+              "identifier": "270.8b-13",
+              "label": "\u00a7 270.8b-13 Preparation of registration statement or report.",
+              "label_level": "\u00a7 270.8b-13",
+              "label_description": "Preparation of registration statement or report.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1130
+            },
+            {
+              "identifier": "270.8b-14",
+              "label": "\u00a7 270.8b-14 Riders; inserts.",
+              "label_level": "\u00a7 270.8b-14",
+              "label_description": "Riders; inserts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 604
+            },
+            {
+              "identifier": "270.8b-15",
+              "label": "\u00a7 270.8b-15 Amendments.",
+              "label_level": "\u00a7 270.8b-15",
+              "label_description": "Amendments.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1367
+            },
+            {
+              "identifier": "270.8b-16",
+              "label": "\u00a7 270.8b-16 Amendments to registration statement.",
+              "label_level": "\u00a7 270.8b-16",
+              "label_description": "Amendments to registration statement.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-08-04T20:00:13-0400",
+              "size": 3762
+            },
+            {
+              "identifier": "270.8b-20",
+              "label": "\u00a7 270.8b-20 Additional information.",
+              "label_level": "\u00a7 270.8b-20",
+              "label_description": "Additional information.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 601
+            },
+            {
+              "identifier": "270.8b-21",
+              "label": "\u00a7 270.8b-21 Information unknown or not available.",
+              "label_level": "\u00a7 270.8b-21",
+              "label_description": "Information unknown or not available.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1246
+            },
+            {
+              "identifier": "270.8b-22",
+              "label": "\u00a7 270.8b-22 Disclaimer of control.",
+              "label_level": "\u00a7 270.8b-22",
+              "label_description": "Disclaimer of control.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 572
+            },
+            {
+              "identifier": "270.8b-23 - 270.8b-24",
+              "label": "\u00a7\u00a7 270.8b-23-270.8b-24 [Reserved]",
+              "label_level": "\u00a7\u00a7 270.8b-23-270.8b-24",
+              "label_description": "\u00a7\u00a7 270.8b-23-270.8b-24 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2019-05-03T19:30:04-0400",
+              "size": 293
+            },
+            {
+              "identifier": "270.8b-25",
+              "label": "\u00a7 270.8b-25 Extension of time for furnishing information.",
+              "label_level": "\u00a7 270.8b-25",
+              "label_description": "Extension of time for furnishing information.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1758
+            },
+            {
+              "identifier": "270.8b-30",
+              "label": "\u00a7 270.8b-30 Additional exhibits.",
+              "label_level": "\u00a7 270.8b-30",
+              "label_description": "Additional exhibits.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 503
+            },
+            {
+              "identifier": "270.8b-31",
+              "label": "\u00a7 270.8b-31 Omission of substantially identical documents.",
+              "label_level": "\u00a7 270.8b-31",
+              "label_description": "Omission of substantially identical documents.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 883
+            },
+            {
+              "identifier": "270.8b-32",
+              "label": "\u00a7 270.8b-32 [Reserved]",
+              "label_level": "\u00a7 270.8b-32",
+              "label_description": "\u00a7 270.8b-32 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2019-05-03T19:30:04-0400",
+              "size": 232
+            },
+            {
+              "identifier": "270.8f-1",
+              "label": "\u00a7 270.8f-1 Deregistration of certain registered investment companies.",
+              "label_level": "\u00a7 270.8f-1",
+              "label_description": "Deregistration of certain registered investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1361
+            },
+            {
+              "identifier": "270.10b-1",
+              "label": "\u00a7 270.10b-1 Definition of regular broker or dealer.",
+              "label_level": "\u00a7 270.10b-1",
+              "label_description": "Definition of regular broker or dealer.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1009
+            },
+            {
+              "identifier": "270.10e-1",
+              "label": "\u00a7 270.10e-1 Death, disqualification, or bona fide resignation of directors.",
+              "label_level": "\u00a7 270.10e-1",
+              "label_description": "Death, disqualification, or bona fide resignation of directors.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 889
+            },
+            {
+              "identifier": "270.10f-1",
+              "label": "\u00a7 270.10f-1 Conditional exemption of certain underwriting transactions.",
+              "label_level": "\u00a7 270.10f-1",
+              "label_description": "Conditional exemption of certain underwriting transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2818
+            },
+            {
+              "identifier": "270.10f-2",
+              "label": "\u00a7 270.10f-2 Exercise of warrants or rights received on portfolio securities.",
+              "label_level": "\u00a7 270.10f-2",
+              "label_description": "Exercise of warrants or rights received on portfolio securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 985
+            },
+            {
+              "identifier": "270.10f-3",
+              "label": "\u00a7 270.10f-3 Exemption for the acquisition of securities during the existence of an underwriting or selling syndicate.",
+              "label_level": "\u00a7 270.10f-3",
+              "label_description": "Exemption for the acquisition of securities during the existence of an underwriting or selling syndicate.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 12916
+            },
+            {
+              "identifier": "270.11a-1",
+              "label": "\u00a7 270.11a-1 Definition of \u201cexchange\u201d for purposes of section 11 of the Act.",
+              "label_level": "\u00a7 270.11a-1",
+              "label_description": "Definition of \u201cexchange\u201d for purposes of section 11 of the Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 2887
+            },
+            {
+              "identifier": "270.11a-2",
+              "label": "\u00a7 270.11a-2 Offers of exchange by certain registered separate accounts or others the terms of which do not require prior Commission approval.",
+              "label_level": "\u00a7 270.11a-2",
+              "label_description": "Offers of exchange by certain registered separate accounts or others the terms of which do not require prior Commission approval.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-07-02T22:30:07-0400",
+              "size": 5274
+            },
+            {
+              "identifier": "270.11a-3",
+              "label": "\u00a7 270.11a-3 Offers of exchange by open-end investment companies other than separate accounts.",
+              "label_level": "\u00a7 270.11a-3",
+              "label_description": "Offers of exchange by open-end investment companies other than separate accounts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 10631
+            },
+            {
+              "identifier": "270.12b-1",
+              "label": "\u00a7 270.12b-1 Distribution of shares by registered open-end management investment company.",
+              "label_level": "\u00a7 270.12b-1",
+              "label_description": "Distribution of shares by registered open-end management investment company.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 9384
+            },
+            {
+              "identifier": "270.12d1-1",
+              "label": "\u00a7 270.12d1-1 Exemptions for investments in money market funds.",
+              "label_level": "\u00a7 270.12d1-1",
+              "label_description": "Exemptions for investments in money market funds.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-06-13T19:50:10-0400",
+              "size": 4858
+            },
+            {
+              "identifier": "270.12d1-2",
+              "label": "\u00a7 270.12d1-2 [Reserved]",
+              "label_level": "\u00a7 270.12d1-2",
+              "label_description": "\u00a7 270.12d1-2 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2021-01-23T01:00:08-0500",
+              "size": 236
+            },
+            {
+              "identifier": "270.12d1-3",
+              "label": "\u00a7 270.12d1-3 Exemptions for investment companies relying on section 12(d)(1)(F) of the Act.",
+              "label_level": "\u00a7 270.12d1-3",
+              "label_description": "Exemptions for investment companies relying on section 12(d)(1)(F) of the Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-06-13T19:50:10-0400",
+              "size": 1191
+            },
+            {
+              "identifier": "270.12d1-4",
+              "label": "\u00a7 270.12d1-4 Exemptions for investments in certain investment companies.",
+              "label_level": "\u00a7 270.12d1-4",
+              "label_description": "Exemptions for investments in certain investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 11077
+            },
+            {
+              "identifier": "270.12d2-1",
+              "label": "\u00a7 270.12d2-1 Definition of insurance company for purposes of sections 12(d)(2) and 12(g) of the Act.",
+              "label_level": "\u00a7 270.12d2-1",
+              "label_description": "Definition of insurance company for purposes of sections 12(d)(2) and 12(g) of the Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 600
+            },
+            {
+              "identifier": "270.12d3-1",
+              "label": "\u00a7 270.12d3-1 Exemption of acquisitions of securities issued by persons engaged in securities related businesses.",
+              "label_level": "\u00a7 270.12d3-1",
+              "label_description": "Exemption of acquisitions of securities issued by persons engaged in securities related businesses.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 6688
+            },
+            {
+              "identifier": "270.13a-1",
+              "label": "\u00a7 270.13a-1 Exemption for change of status by temporarily diversified company.",
+              "label_level": "\u00a7 270.13a-1",
+              "label_description": "Exemption for change of status by temporarily diversified company.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1284
+            },
+            {
+              "identifier": "270.14a-1",
+              "label": "\u00a7 270.14a-1 Use of notification pursuant to regulation E under the Securities Act of 1933.",
+              "label_level": "\u00a7 270.14a-1",
+              "label_description": "Use of notification pursuant to regulation E under the Securities Act of 1933.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1744
+            },
+            {
+              "identifier": "270.14a-2",
+              "label": "\u00a7 270.14a-2 Exemption from section 14(a) of the Act for certain registered separate accounts and their principal underwriters.",
+              "label_level": "\u00a7 270.14a-2",
+              "label_description": "Exemption from section 14(a) of the Act for certain registered separate accounts and their principal underwriters.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-07-02T22:30:07-0400",
+              "size": 1666
+            },
+            {
+              "identifier": "270.14a-3",
+              "label": "\u00a7 270.14a-3 Exemption from section 14(a) of the Act for certain registered unit investment trusts and their principal underwriters.",
+              "label_level": "\u00a7 270.14a-3",
+              "label_description": "Exemption from section 14(a) of the Act for certain registered unit investment trusts and their principal underwriters.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 4659
+            },
+            {
+              "identifier": "270.15a-1",
+              "label": "\u00a7 270.15a-1 Exemption from stockholders' approval of certain small investment advisory contracts.",
+              "label_level": "\u00a7 270.15a-1",
+              "label_description": "Exemption from stockholders' approval of certain small investment advisory contracts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1625
+            },
+            {
+              "identifier": "270.15a-2",
+              "label": "\u00a7 270.15a-2 Annual continuance of contracts.",
+              "label_level": "\u00a7 270.15a-2",
+              "label_description": "Annual continuance of contracts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2221
+            },
+            {
+              "identifier": "270.15a-3",
+              "label": "\u00a7 270.15a-3 Exemption for initial period of investment adviser of certain registered separate accounts from requirement of security holder approval of investment advisory contract.",
+              "label_level": "\u00a7 270.15a-3",
+              "label_description": "Exemption for initial period of investment adviser of certain registered separate accounts from requirement of security holder approval of investment advisory contract.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1641
+            },
+            {
+              "identifier": "270.15a-4",
+              "label": "\u00a7 270.15a-4 Temporary exemption for certain investment advisers.",
+              "label_level": "\u00a7 270.15a-4",
+              "label_description": "Temporary exemption for certain investment advisers.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4987
+            },
+            {
+              "identifier": "270.16a-1",
+              "label": "\u00a7 270.16a-1 Exemption for initial period of directors of certain registered accounts from requirements of election by security holders.",
+              "label_level": "\u00a7 270.16a-1",
+              "label_description": "Exemption for initial period of directors of certain registered accounts from requirements of election by security holders.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1718
+            },
+            {
+              "identifier": "270.17a-1",
+              "label": "\u00a7 270.17a-1 Exemption of certain underwriting transactions exempted by \u00a7 270.10f-1.",
+              "label_level": "\u00a7 270.17a-1",
+              "label_description": "Exemption of certain underwriting transactions exempted by \u00a7 270.10f-1.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 516
+            },
+            {
+              "identifier": "270.17a-2",
+              "label": "\u00a7 270.17a-2 Exemption of certain purchase, sale, or borrowing transactions.",
+              "label_level": "\u00a7 270.17a-2",
+              "label_description": "Exemption of certain purchase, sale, or borrowing transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 883
+            },
+            {
+              "identifier": "270.17a-3",
+              "label": "\u00a7 270.17a-3 Exemption of transactions with fully owned subsidiaries.",
+              "label_level": "\u00a7 270.17a-3",
+              "label_description": "Exemption of transactions with fully owned subsidiaries.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1558
+            },
+            {
+              "identifier": "270.17a-4",
+              "label": "\u00a7 270.17a-4 Exemption of transactions pursuant to certain contracts.",
+              "label_level": "\u00a7 270.17a-4",
+              "label_description": "Exemption of transactions pursuant to certain contracts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 705
+            },
+            {
+              "identifier": "270.17a-5",
+              "label": "\u00a7 270.17a-5 Pro rata distribution neither \u201csale\u201d nor \u201cpurchase.\u201d",
+              "label_level": "\u00a7 270.17a-5",
+              "label_description": "Pro rata distribution neither \u201csale\u201d nor \u201cpurchase.\u201d",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 702
+            },
+            {
+              "identifier": "270.17a-6",
+              "label": "\u00a7 270.17a-6 Exemption for transactions with portfolio affiliates.",
+              "label_level": "\u00a7 270.17a-6",
+              "label_description": "Exemption for transactions with portfolio affiliates.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 3899
+            },
+            {
+              "identifier": "270.17a-7",
+              "label": "\u00a7 270.17a-7 Exemption of certain purchase or sale transactions between an investment company and certain affiliated persons thereof.",
+              "label_level": "\u00a7 270.17a-7",
+              "label_description": "Exemption of certain purchase or sale transactions between an investment company and certain affiliated persons thereof.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4703
+            },
+            {
+              "identifier": "270.17a-8",
+              "label": "\u00a7 270.17a-8 Mergers of affiliated companies.",
+              "label_level": "\u00a7 270.17a-8",
+              "label_description": "Mergers of affiliated companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 5651
+            },
+            {
+              "identifier": "270.17a-9",
+              "label": "\u00a7 270.17a-9 Purchase of certain securities from a money market fund by an affiliate, or an affiliate of an affiliate.",
+              "label_level": "\u00a7 270.17a-9",
+              "label_description": "Purchase of certain securities from a money market fund by an affiliate, or an affiliate of an affiliate.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1600
+            },
+            {
+              "identifier": "270.17a-10",
+              "label": "\u00a7 270.17a-10 Exemption for transactions with certain subadvisory affiliates.",
+              "label_level": "\u00a7 270.17a-10",
+              "label_description": "Exemption for transactions with certain subadvisory affiliates.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1920
+            },
+            {
+              "identifier": "270.17d-1",
+              "label": "\u00a7 270.17d-1 Applications regarding joint enterprises or arrangements and certain profit-sharing plans.",
+              "label_level": "\u00a7 270.17d-1",
+              "label_description": "Applications regarding joint enterprises or arrangements and certain profit-sharing plans.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 11052
+            },
+            {
+              "identifier": "270.17d-2",
+              "label": "\u00a7 270.17d-2 Form for report by small business investment company and affiliated bank.",
+              "label_level": "\u00a7 270.17d-2",
+              "label_description": "Form for report by small business investment company and affiliated bank.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 458
+            },
+            {
+              "identifier": "270.17d-3",
+              "label": "\u00a7 270.17d-3 Exemption relating to certain joint enterprises or arrangements concerning payment for distribution of shares of a registered open-end management investment company.",
+              "label_level": "\u00a7 270.17d-3",
+              "label_description": "Exemption relating to certain joint enterprises or arrangements concerning payment for distribution of shares of a registered open-end management investment company.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1247
+            },
+            {
+              "identifier": "270.17e-1",
+              "label": "\u00a7 270.17e-1 Brokerage transactions on a securities exchange.",
+              "label_level": "\u00a7 270.17e-1",
+              "label_description": "Brokerage transactions on a securities exchange.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2801
+            },
+            {
+              "identifier": "270.17f-1",
+              "label": "\u00a7 270.17f-1 Custody of securities with members of national securities exchanges.",
+              "label_level": "\u00a7 270.17f-1",
+              "label_description": "Custody of securities with members of national securities exchanges.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4034
+            },
+            {
+              "identifier": "270.17f-2",
+              "label": "\u00a7 270.17f-2 Custody of investments by registered management investment company.",
+              "label_level": "\u00a7 270.17f-2",
+              "label_description": "Custody of investments by registered management investment company.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 5200
+            },
+            {
+              "identifier": "270.17f-3",
+              "label": "\u00a7 270.17f-3 Free cash accounts for investment companies with bank custodians.",
+              "label_level": "\u00a7 270.17f-3",
+              "label_description": "Free cash accounts for investment companies with bank custodians.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 946
+            },
+            {
+              "identifier": "270.17f-4",
+              "label": "\u00a7 270.17f-4 Custody of investment company assets with a securities depository.",
+              "label_level": "\u00a7 270.17f-4",
+              "label_description": "Custody of investment company assets with a securities depository.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 5458
+            },
+            {
+              "identifier": "270.17f-5",
+              "label": "\u00a7 270.17f-5 Custody of investment company assets outside the United States.",
+              "label_level": "\u00a7 270.17f-5",
+              "label_description": "Custody of investment company assets outside the United States.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 8894
+            },
+            {
+              "identifier": "270.17f-6",
+              "label": "\u00a7 270.17f-6 Custody of investment company assets with Futures Commission Merchants and Commodity Clearing Organizations.",
+              "label_level": "\u00a7 270.17f-6",
+              "label_description": "Custody of investment company assets with Futures Commission Merchants and Commodity Clearing Organizations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3907
+            },
+            {
+              "identifier": "270.17f-7",
+              "label": "\u00a7 270.17f-7 Custody of investment company assets with a foreign securities depository.",
+              "label_level": "\u00a7 270.17f-7",
+              "label_description": "Custody of investment company assets with a foreign securities depository.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4037
+            },
+            {
+              "identifier": "270.17g-1",
+              "label": "\u00a7 270.17g-1 Bonding of officers and employees of registered management investment companies.",
+              "label_level": "\u00a7 270.17g-1",
+              "label_description": "Bonding of officers and employees of registered management investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2024-06-04T18:40:25-0400",
+              "size": 13992
+            },
+            {
+              "identifier": "270.17j-1",
+              "label": "\u00a7 270.17j-1 Personal investment activities of investment company personnel.",
+              "label_level": "\u00a7 270.17j-1",
+              "label_description": "Personal investment activities of investment company personnel.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 19046
+            },
+            {
+              "identifier": "270.18c-1",
+              "label": "\u00a7 270.18c-1 Exemption of privately held indebtedness.",
+              "label_level": "\u00a7 270.18c-1",
+              "label_description": "Exemption of privately held indebtedness.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 977
+            },
+            {
+              "identifier": "270.18c-2",
+              "label": "\u00a7 270.18c-2 Exemptions of certain debentures issued by small business investment companies.",
+              "label_level": "\u00a7 270.18c-2",
+              "label_description": "Exemptions of certain debentures issued by small business investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2285
+            },
+            {
+              "identifier": "270.18f-1",
+              "label": "\u00a7 270.18f-1 Exemption from certain requirements of section 18(f)(1) (of the Act) for registered open-end investment companies which have the right to redeem in kind.",
+              "label_level": "\u00a7 270.18f-1",
+              "label_description": "Exemption from certain requirements of section 18(f)(1) (of the Act) for registered open-end investment companies which have the right to redeem in kind.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1998
+            },
+            {
+              "identifier": "270.18f-2",
+              "label": "\u00a7 270.18f-2 Fair and equitable treatment for holders of each class or series of stock of series investment companies.",
+              "label_level": "\u00a7 270.18f-2",
+              "label_description": "Fair and equitable treatment for holders of each class or series of stock of series investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 5752
+            },
+            {
+              "identifier": "270.18f-3",
+              "label": "\u00a7 270.18f-3 Multiple class companies.",
+              "label_level": "\u00a7 270.18f-3",
+              "label_description": "Multiple class companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 8333
+            },
+            {
+              "identifier": "270.18f-4",
+              "label": "\u00a7 270.18f-4 Exemption from the requirements of section 18 and section 61 for certain senior securities transactions.",
+              "label_level": "\u00a7 270.18f-4",
+              "label_description": "Exemption from the requirements of section 18 and section 61 for certain senior securities transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 25805
+            },
+            {
+              "identifier": "270.19a-1",
+              "label": "\u00a7 270.19a-1 Written statement to accompany dividend payments by management companies.",
+              "label_level": "\u00a7 270.19a-1",
+              "label_description": "Written statement to accompany dividend payments by management companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 5259
+            },
+            {
+              "identifier": "270.19b-1",
+              "label": "\u00a7 270.19b-1 Frequency of distribution of capital gains.",
+              "label_level": "\u00a7 270.19b-1",
+              "label_description": "Frequency of distribution of capital gains.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 4741
+            },
+            {
+              "identifier": "270.20a-1",
+              "label": "\u00a7 270.20a-1 Solicitation of proxies, consents and authorizations.",
+              "label_level": "\u00a7 270.20a-1",
+              "label_description": "Solicitation of proxies, consents and authorizations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2022-04-18T21:50:06-0400",
+              "size": 2657
+            },
+            {
+              "identifier": "270.20a-2 - 270.20a-4",
+              "label": "\u00a7\u00a7 270.20a-2-270.20a-4 [Reserved]",
+              "label_level": "\u00a7\u00a7 270.20a-2-270.20a-4",
+              "label_description": "\u00a7\u00a7 270.20a-2-270.20a-4 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 293
+            },
+            {
+              "identifier": "270.22c-1",
+              "label": "\u00a7 270.22c-1 Pricing of redeemable securities for distribution, redemption and repurchase.",
+              "label_level": "\u00a7 270.22c-1",
+              "label_description": "Pricing of redeemable securities for distribution, redemption and repurchase.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 12961
+            },
+            {
+              "identifier": "270.22c-2",
+              "label": "\u00a7 270.22c-2 Redemption fees for redeemable securities.",
+              "label_level": "\u00a7 270.22c-2",
+              "label_description": "Redemption fees for redeemable securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 6687
+            },
+            {
+              "identifier": "270.22d-1",
+              "label": "\u00a7 270.22d-1 Exemption from section 22(d) to permit sales of redeemable securities at prices which reflect sales loads set pursuant to a schedule.",
+              "label_level": "\u00a7 270.22d-1",
+              "label_description": "Exemption from section 22(d) to permit sales of redeemable securities at prices which reflect sales loads set pursuant to a schedule.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1792
+            },
+            {
+              "identifier": "270.22d-2",
+              "label": "\u00a7 270.22d-2 Exemption from section 22(d) for certain registered separate accounts.",
+              "label_level": "\u00a7 270.22d-2",
+              "label_description": "Exemption from section 22(d) for certain registered separate accounts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1511
+            },
+            {
+              "identifier": "270.22e-1",
+              "label": "\u00a7 270.22e-1 Exemption from section 22(e) of the Act during annuity payment period of variable annuity contracts participating in certain registered separate accounts.",
+              "label_level": "\u00a7 270.22e-1",
+              "label_description": "Exemption from section 22(e) of the Act during annuity payment period of variable annuity contracts participating in certain registered separate accounts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 948
+            },
+            {
+              "identifier": "270.22e-2",
+              "label": "\u00a7 270.22e-2 Pricing of redemption requests in accordance with Rule 22c-1.",
+              "label_level": "\u00a7 270.22e-2",
+              "label_description": "Pricing of redemption requests in accordance with Rule 22c-1.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 592
+            },
+            {
+              "identifier": "270.22e-3",
+              "label": "\u00a7 270.22e-3 Exemption for liquidation of money market funds.",
+              "label_level": "\u00a7 270.22e-3",
+              "label_description": "Exemption for liquidation of money market funds.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2022-04-18T21:50:06-0400",
+              "size": 2927
+            },
+            {
+              "identifier": "270.22e-4",
+              "label": "\u00a7 270.22e-4 Liquidity risk management programs.",
+              "label_level": "\u00a7 270.22e-4",
+              "label_description": "Liquidity risk management programs.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2022-11-03T22:00:11-0400",
+              "size": 15688
+            },
+            {
+              "identifier": "270.23c-1",
+              "label": "\u00a7 270.23c-1 Repurchase of securities by closed-end companies.",
+              "label_level": "\u00a7 270.23c-1",
+              "label_description": "Repurchase of securities by closed-end companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4324
+            },
+            {
+              "identifier": "270.23c-2",
+              "label": "\u00a7 270.23c-2 Call and redemption of securities issued by registered closed-end companies.",
+              "label_level": "\u00a7 270.23c-2",
+              "label_description": "Call and redemption of securities issued by registered closed-end companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2035
+            },
+            {
+              "identifier": "270.23c-3",
+              "label": "\u00a7 270.23c-3 Repurchase offers by closed-end companies.",
+              "label_level": "\u00a7 270.23c-3",
+              "label_description": "Repurchase offers by closed-end companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2021-08-02T21:50:05-0400",
+              "size": 17937
+            },
+            {
+              "identifier": "270.24b-1",
+              "label": "\u00a7 270.24b-1 Definitions.",
+              "label_level": "\u00a7 270.24b-1",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1331
+            },
+            {
+              "identifier": "270.24b-2",
+              "label": "\u00a7 270.24b-2 Filing copies of sales literature.",
+              "label_level": "\u00a7 270.24b-2",
+              "label_description": "Filing copies of sales literature.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 622
+            },
+            {
+              "identifier": "270.24b-3",
+              "label": "\u00a7 270.24b-3 Sales literature deemed filed.",
+              "label_level": "\u00a7 270.24b-3",
+              "label_description": "Sales literature deemed filed.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 883
+            },
+            {
+              "identifier": "270.24b-4",
+              "label": "\u00a7 270.24b-4 Filing copies of covered investment fund research reports.",
+              "label_level": "\u00a7 270.24b-4",
+              "label_description": "Filing copies of covered investment fund research reports.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2019-02-14T11:00:18-0500",
+              "size": 1074
+            },
+            {
+              "identifier": "270.24e-1",
+              "label": "\u00a7 270.24e-1 Filing of certain prospectuses as post-effective amendments to registration statements under the Securities Act of 1933.",
+              "label_level": "\u00a7 270.24e-1",
+              "label_description": "Filing of certain prospectuses as post-effective amendments to registration statements under the Securities Act of 1933.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1289
+            },
+            {
+              "identifier": "270.24f-2",
+              "label": "\u00a7 270.24f-2 Registration under the Securities Act of 1933 of certain investment company securities.",
+              "label_level": "\u00a7 270.24f-2",
+              "label_description": "Registration under the Securities Act of 1933 of certain investment company securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2021-08-02T21:50:05-0400",
+              "size": 3710
+            },
+            {
+              "identifier": "270.26a-1",
+              "label": "\u00a7 270.26a-1 Payment of administrative fees to the depositor or principal underwriter of a unit investment trust; exemptive relief for separate accounts.",
+              "label_level": "\u00a7 270.26a-1",
+              "label_description": "Payment of administrative fees to the depositor or principal underwriter of a unit investment trust; exemptive relief for separate accounts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-07-02T22:30:07-0400",
+              "size": 1166
+            },
+            {
+              "identifier": "270.27c-1",
+              "label": "\u00a7 270.27c-1 [Reserved]",
+              "label_level": "\u00a7 270.27c-1",
+              "label_description": "\u00a7 270.27c-1 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-07-02T22:30:07-0400",
+              "size": 232
+            },
+            {
+              "identifier": "270.27d-1",
+              "label": "\u00a7 270.27d-1 Reserve requirements for principal underwriters and depositors to carry out the obligations to refund charges required by section 27(d) and section 27(f) of the Act.",
+              "label_level": "\u00a7 270.27d-1",
+              "label_description": "Reserve requirements for principal underwriters and depositors to carry out the obligations to refund charges required by section 27(d) and section 27(f) of the Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-07-02T22:30:07-0400",
+              "size": 7396
+            },
+            {
+              "identifier": "270.27d-2",
+              "label": "\u00a7 270.27d-2 [Reserved]",
+              "label_level": "\u00a7 270.27d-2",
+              "label_description": "\u00a7 270.27d-2 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-07-02T22:30:07-0400",
+              "size": 232
+            },
+            {
+              "identifier": "270.27e-1",
+              "label": "\u00a7 270.27e-1 [Reserved]",
+              "label_level": "\u00a7 270.27e-1",
+              "label_description": "\u00a7 270.27e-1 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-07-02T22:30:07-0400",
+              "size": 232
+            },
+            {
+              "identifier": "270.27f-1",
+              "label": "\u00a7 270.27f-1 [Reserved]",
+              "label_level": "\u00a7 270.27f-1",
+              "label_description": "\u00a7 270.27f-1 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-07-02T22:30:07-0400",
+              "size": 232
+            },
+            {
+              "identifier": "270.27g-1",
+              "label": "\u00a7 270.27g-1 [Reserved]",
+              "label_level": "\u00a7 270.27g-1",
+              "label_description": "\u00a7 270.27g-1 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-07-02T22:30:07-0400",
+              "size": 232
+            },
+            {
+              "identifier": "270.27h-1",
+              "label": "\u00a7 270.27h-1 [Reserved]",
+              "label_level": "\u00a7 270.27h-1",
+              "label_description": "\u00a7 270.27h-1 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-07-02T22:30:07-0400",
+              "size": 232
+            },
+            {
+              "identifier": "270.27i-1",
+              "label": "\u00a7 270.27i-1 Exemption from Section 27(i)(2)(A) of the Act during annuity payment period of variable annuity contracts participating in certain registered separate accounts.",
+              "label_level": "\u00a7 270.27i-1",
+              "label_description": "Exemption from Section 27(i)(2)(A) of the Act during annuity payment period of variable annuity contracts participating in certain registered separate accounts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-06-13T19:50:10-0400",
+              "size": 914
+            },
+            {
+              "identifier": "270.28b-1",
+              "label": "\u00a7 270.28b-1 Investment in loans partially or wholly guaranteed under the Servicemen's Readjustment Act of 1944, as amended.",
+              "label_level": "\u00a7 270.28b-1",
+              "label_description": "Investment in loans partially or wholly guaranteed under the Servicemen's Readjustment Act of 1944, as amended.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1972
+            },
+            {
+              "identifier": "270.30a-1",
+              "label": "\u00a7 270.30a-1 Annual report for registered investment companies.",
+              "label_level": "\u00a7 270.30a-1",
+              "label_description": "Annual report for registered investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2018-06-05T01:00:00-0400",
+              "size": 1117
+            },
+            {
+              "identifier": "270.30a-2",
+              "label": "\u00a7 270.30a-2 Certification of Form N-CSR.",
+              "label_level": "\u00a7 270.30a-2",
+              "label_description": "Certification of Form N-CSR.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-01-30T21:00:11-0500",
+              "size": 1528
+            },
+            {
+              "identifier": "270.30a-3",
+              "label": "\u00a7 270.30a-3 Controls and procedures.",
+              "label_level": "\u00a7 270.30a-3",
+              "label_description": "Controls and procedures.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-05-05T20:30:04-0400",
+              "size": 3454
+            },
+            {
+              "identifier": "270.30a-4",
+              "label": "\u00a7 270.30a-4 Annual report for wholly-owned registered management investment company subsidiary of registered management investment company.",
+              "label_level": "\u00a7 270.30a-4",
+              "label_description": "Annual report for wholly-owned registered management investment company subsidiary of registered management investment company.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2018-06-05T01:00:00-0400",
+              "size": 738
+            },
+            {
+              "identifier": "270.30b1-1 - 270.b1-3",
+              "label": "\u00a7\u00a7 270.30b1-1-270.b1-3 [Reserved]",
+              "label_level": "\u00a7\u00a7 270.30b1-1-270.b1-3",
+              "label_description": "\u00a7\u00a7 270.30b1-1-270.b1-3 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2018-08-28T01:00:00-0400",
+              "size": 293
+            },
+            {
+              "identifier": "270.30b1-4",
+              "label": "\u00a7 270.30b1-4 Report of proxy voting record.",
+              "label_level": "\u00a7 270.30b1-4",
+              "label_description": "Report of proxy voting record.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2024-07-02T19:30:30-0400",
+              "size": 740
+            },
+            {
+              "identifier": "270.30b1-5",
+              "label": "\u00a7 270.30b1-5 [Reserved]",
+              "label_level": "\u00a7 270.30b1-5",
+              "label_description": "\u00a7 270.30b1-5 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-05-05T20:30:04-0400",
+              "size": 236
+            },
+            {
+              "identifier": "270.30b1-7",
+              "label": "\u00a7 270.30b1-7 Monthly report for money market funds.",
+              "label_level": "\u00a7 270.30b1-7",
+              "label_description": "Monthly report for money market funds.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 714
+            },
+            {
+              "identifier": "270.30b1-8",
+              "label": "\u00a7 270.30b1-8 Current report for money market funds.",
+              "label_level": "\u00a7 270.30b1-8",
+              "label_description": "Current report for money market funds.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 646
+            },
+            {
+              "identifier": "270.30b1-9",
+              "label": "\u00a7 270.30b1-9 Monthly report.",
+              "label_level": "\u00a7 270.30b1-9",
+              "label_description": "Monthly report.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2025-04-24T17:40:11-0400",
+              "size": 2143
+            },
+            {
+              "identifier": "270.30b1-9(T)",
+              "label": "\u00a7 270.30b1-9(T) Temporary rule regarding monthly report.",
+              "label_level": "\u00a7 270.30b1-9(T)",
+              "label_description": "Temporary rule regarding monthly report.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2018-03-14T01:00:00-0400",
+              "size": 1204
+            },
+            {
+              "identifier": "270.30b1-10",
+              "label": "\u00a7 270.30b1-10 Current report for open-end and closed-end management investment companies.",
+              "label_level": "\u00a7 270.30b1-10",
+              "label_description": "Current report for open-end and closed-end management investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2021-02-22T21:00:16-0500",
+              "size": 764
+            },
+            {
+              "identifier": "270.30b2-1",
+              "label": "\u00a7 270.30b2-1 Filing of reports to stockholders.",
+              "label_level": "\u00a7 270.30b2-1",
+              "label_description": "Filing of reports to stockholders.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1074
+            },
+            {
+              "identifier": "270.30d-1",
+              "label": "\u00a7 270.30d-1 Filing of copies of reports to shareholders.",
+              "label_level": "\u00a7 270.30d-1",
+              "label_description": "Filing of copies of reports to shareholders.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-07-02T22:30:07-0400",
+              "size": 1301
+            },
+            {
+              "identifier": "270.30e-1",
+              "label": "\u00a7 270.30e-1 Reports to stockholders of management companies.",
+              "label_level": "\u00a7 270.30e-1",
+              "label_description": "Reports to stockholders of management companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-01-25T21:00:13-0500",
+              "size": 12541
+            },
+            {
+              "identifier": "270.30e-2",
+              "label": "\u00a7 270.30e-2 Reports to shareholders of unit investment trusts.",
+              "label_level": "\u00a7 270.30e-2",
+              "label_description": "Reports to shareholders of unit investment trusts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1229
+            },
+            {
+              "identifier": "270.30e-3",
+              "label": "\u00a7 270.30e-3 Internet availability of reports to shareholders.",
+              "label_level": "\u00a7 270.30e-3",
+              "label_description": "Internet availability of reports to shareholders.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 11929
+            },
+            {
+              "identifier": "270.30h-1",
+              "label": "\u00a7 270.30h-1 Applicability of section 16 of the Exchange Act to section 30(h).",
+              "label_level": "\u00a7 270.30h-1",
+              "label_description": "Applicability of section 16 of the Exchange Act to section 30(h).",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1123
+            },
+            {
+              "identifier": "270.31a-1",
+              "label": "\u00a7 270.31a-1 Records to be maintained by registered investment companies, certain majority-owned subsidiaries thereof, and other persons having transactions with registered investment companies.",
+              "label_level": "\u00a7 270.31a-1",
+              "label_description": "Records to be maintained by registered investment companies, certain majority-owned subsidiaries thereof, and other persons having transactions with registered investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2024-08-05T18:50:28-0400",
+              "size": 13380
+            },
+            {
+              "identifier": "270.31a-2",
+              "label": "\u00a7 270.31a-2 Records to be preserved by registered investment companies, certain majority-owned subsidiaries thereof, and other persons having transactions with registered investment companies.",
+              "label_level": "\u00a7 270.31a-2",
+              "label_description": "Records to be preserved by registered investment companies, certain majority-owned subsidiaries thereof, and other persons having transactions with registered investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2024-08-05T18:50:28-0400",
+              "size": 8244
+            },
+            {
+              "identifier": "270.31a-3",
+              "label": "\u00a7 270.31a-3 Records prepared or maintained by other than person required to maintain and preserve them.",
+              "label_level": "\u00a7 270.31a-3",
+              "label_description": "Records prepared or maintained by other than person required to maintain and preserve them.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1394
+            },
+            {
+              "identifier": "270.31a-4",
+              "label": "\u00a7 270.31a-4 Records to be maintained and preserved by registered investment companies relating to fair value determinations.",
+              "label_level": "\u00a7 270.31a-4",
+              "label_description": "Records to be maintained and preserved by registered investment companies relating to fair value determinations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2021-03-09T21:00:08-0500",
+              "size": 2032
+            },
+            {
+              "identifier": "270.32a-1",
+              "label": "\u00a7 270.32a-1 Exemption of certain companies from affiliation provisions of section 32(a).",
+              "label_level": "\u00a7 270.32a-1",
+              "label_description": "Exemption of certain companies from affiliation provisions of section 32(a).",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2022-04-18T21:50:06-0400",
+              "size": 971
+            },
+            {
+              "identifier": "270.32a-2",
+              "label": "\u00a7 270.32a-2 Exemption for initial period from vote of security holders on independent public accountant for certain registered separate accounts.",
+              "label_level": "\u00a7 270.32a-2",
+              "label_description": "Exemption for initial period from vote of security holders on independent public accountant for certain registered separate accounts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1563
+            },
+            {
+              "identifier": "270.32a-3",
+              "label": "\u00a7 270.32a-3 Exemption from provision of section 32(a)(1) regarding the time period during which a registered management investment company must select an independent public accountant.",
+              "label_level": "\u00a7 270.32a-3",
+              "label_description": "Exemption from provision of section 32(a)(1) regarding the time period during which a registered management investment company must select an independent public accountant.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2266
+            },
+            {
+              "identifier": "270.32a-4",
+              "label": "\u00a7 270.32a-4 Independent audit committees.",
+              "label_level": "\u00a7 270.32a-4",
+              "label_description": "Independent audit committees.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1317
+            },
+            {
+              "identifier": "270.34b-1",
+              "label": "\u00a7 270.34b-1 Sales literature deemed to be misleading.",
+              "label_level": "\u00a7 270.34b-1",
+              "label_description": "Sales literature deemed to be misleading.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2024-01-22T18:50:07-0500",
+              "size": 7486
+            },
+            {
+              "identifier": "270.35d-1",
+              "label": "\u00a7 270.35d-1 Investment company names.",
+              "label_level": "\u00a7 270.35d-1",
+              "label_description": "Investment company names.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-12-12T19:00:11-0500",
+              "size": 13502
+            },
+            {
+              "identifier": "270.38a-1",
+              "label": "\u00a7 270.38a-1 Compliance procedures and practices of certain investment companies.",
+              "label_level": "\u00a7 270.38a-1",
+              "label_description": "Compliance procedures and practices of certain investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 6215
+            },
+            {
+              "identifier": "270.45a-1",
+              "label": "\u00a7 270.45a-1 Confidential treatment of names and addresses of dealers of registered investment company securities.",
+              "label_level": "\u00a7 270.45a-1",
+              "label_description": "Confidential treatment of names and addresses of dealers of registered investment company securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1767
+            },
+            {
+              "identifier": "270.55a-1",
+              "label": "\u00a7 270.55a-1 Investment activities of business development companies.",
+              "label_level": "\u00a7 270.55a-1",
+              "label_description": "Investment activities of business development companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 985
+            },
+            {
+              "identifier": "270.57b-1",
+              "label": "\u00a7 270.57b-1 Exemption for downstream affiliates of business development companies.",
+              "label_level": "\u00a7 270.57b-1",
+              "label_description": "Exemption for downstream affiliates of business development companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 793
+            },
+            {
+              "identifier": "270.60a-1",
+              "label": "\u00a7 270.60a-1 Exemption for certain business development companies.",
+              "label_level": "\u00a7 270.60a-1",
+              "label_description": "Exemption for certain business development companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 656
+            }
+          ],
+          "descendant_range": "270.0-1 \u2013 270.60a-1"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

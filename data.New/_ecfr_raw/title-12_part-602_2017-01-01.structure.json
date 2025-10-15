@@ -1,0 +1,450 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941318,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Administrative Provisions",
+          "label_level": "Subchapter A",
+          "label_description": "Administrative Provisions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 193761,
+          "children": [
+            {
+              "identifier": "602",
+              "label": "Part 602 - Releasing Information",
+              "label_level": "Part 602",
+              "label_description": "Releasing Information",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 35516,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Information and Records Generally",
+                  "label_level": "Subpart A",
+                  "label_description": "Information and Records Generally",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 3195,
+                  "children": [
+                    {
+                      "identifier": "602.1",
+                      "label": "\u00a7 602.1 Purpose and scope.",
+                      "label_level": "\u00a7 602.1",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 663
+                    },
+                    {
+                      "identifier": "602.2",
+                      "label": "\u00a7 602.2 Disclosing reports of examination and other non-public information.",
+                      "label_level": "\u00a7 602.2",
+                      "label_description": "Disclosing reports of examination and other non-public information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2532
+                    }
+                  ],
+                  "descendant_range": "602.1 \u2013 602.2"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Availability of Records of the Farm Credit Administration",
+                  "label_level": "Subpart B",
+                  "label_description": "Availability of Records of the Farm Credit Administration",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 10657,
+                  "children": [
+                    {
+                      "identifier": "602.3",
+                      "label": "\u00a7 602.3 Definitions.",
+                      "label_level": "\u00a7 602.3",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 992
+                    },
+                    {
+                      "identifier": "602.4",
+                      "label": "\u00a7 602.4 How to make a request.",
+                      "label_level": "\u00a7 602.4",
+                      "label_description": "How to make a request.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2288
+                    },
+                    {
+                      "identifier": "602.5",
+                      "label": "\u00a7 602.5 FCA response to requests for records.",
+                      "label_level": "\u00a7 602.5",
+                      "label_description": "FCA response to requests for records.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1530
+                    },
+                    {
+                      "identifier": "602.6",
+                      "label": "\u00a7 602.6 FOIA exemptions.",
+                      "label_level": "\u00a7 602.6",
+                      "label_description": "FOIA exemptions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 595
+                    },
+                    {
+                      "identifier": "602.7",
+                      "label": "\u00a7 602.7 Confidential business information.",
+                      "label_level": "\u00a7 602.7",
+                      "label_description": "Confidential business information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2459
+                    },
+                    {
+                      "identifier": "602.8",
+                      "label": "\u00a7 602.8 Appeals.",
+                      "label_level": "\u00a7 602.8",
+                      "label_description": "Appeals.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2293
+                    },
+                    {
+                      "identifier": "602.9",
+                      "label": "\u00a7 602.9 Current FOIA index.",
+                      "label_level": "\u00a7 602.9",
+                      "label_description": "Current FOIA index.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 500
+                    }
+                  ],
+                  "descendant_range": "602.3 \u2013 602.9"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - FOIA Fees",
+                  "label_level": "Subpart C",
+                  "label_description": "FOIA Fees",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 12125,
+                  "children": [
+                    {
+                      "identifier": "602.10",
+                      "label": "\u00a7 602.10 Definitions.",
+                      "label_level": "\u00a7 602.10",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2169
+                    },
+                    {
+                      "identifier": "602.11",
+                      "label": "\u00a7 602.11 Fees by type of requester.",
+                      "label_level": "\u00a7 602.11",
+                      "label_description": "Fees by type of requester.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3656
+                    },
+                    {
+                      "identifier": "602.12",
+                      "label": "\u00a7 602.12 Fees.",
+                      "label_level": "\u00a7 602.12",
+                      "label_description": "Fees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3561
+                    },
+                    {
+                      "identifier": "602.13",
+                      "label": "\u00a7 602.13 Fee waiver.",
+                      "label_level": "\u00a7 602.13",
+                      "label_description": "Fee waiver.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 451
+                    },
+                    {
+                      "identifier": "602.14",
+                      "label": "\u00a7 602.14 Advance payments - notice.",
+                      "label_level": "\u00a7 602.14",
+                      "label_description": "Advance payments - notice.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1277
+                    },
+                    {
+                      "identifier": "602.15",
+                      "label": "\u00a7 602.15 Interest on unpaid fees.",
+                      "label_level": "\u00a7 602.15",
+                      "label_description": "Interest on unpaid fees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 461
+                    },
+                    {
+                      "identifier": "602.16",
+                      "label": "\u00a7 602.16 Combining requests.",
+                      "label_level": "\u00a7 602.16",
+                      "label_description": "Combining requests.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 550
+                    }
+                  ],
+                  "descendant_range": "602.10 \u2013 602.16"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D - Testimony and Production of Documents in Legal Proceedings in Which FCA is Not a Named Party",
+                  "label_level": "Subpart D",
+                  "label_description": "Testimony and Production of Documents in Legal Proceedings in Which FCA is Not a Named Party",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 8860,
+                  "children": [
+                    {
+                      "identifier": "602.17",
+                      "label": "\u00a7 602.17 Policy.",
+                      "label_level": "\u00a7 602.17",
+                      "label_description": "Policy.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1121
+                    },
+                    {
+                      "identifier": "602.18",
+                      "label": "\u00a7 602.18 Definitions.",
+                      "label_level": "\u00a7 602.18",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1694
+                    },
+                    {
+                      "identifier": "602.19",
+                      "label": "\u00a7 602.19 Request for testimony or production of documents.",
+                      "label_level": "\u00a7 602.19",
+                      "label_description": "Request for testimony or production of documents.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1309
+                    },
+                    {
+                      "identifier": "602.20",
+                      "label": "\u00a7 602.20 Testimony of FCA employees.",
+                      "label_level": "\u00a7 602.20",
+                      "label_description": "Testimony of FCA employees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1068
+                    },
+                    {
+                      "identifier": "602.21",
+                      "label": "\u00a7 602.21 Production of FCA documents.",
+                      "label_level": "\u00a7 602.21",
+                      "label_description": "Production of FCA documents.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 634
+                    },
+                    {
+                      "identifier": "602.22",
+                      "label": "\u00a7 602.22 Fees.",
+                      "label_level": "\u00a7 602.22",
+                      "label_description": "Fees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 930
+                    },
+                    {
+                      "identifier": "602.23",
+                      "label": "\u00a7 602.23 Responses to demands served on FCA employees.",
+                      "label_level": "\u00a7 602.23",
+                      "label_description": "Responses to demands served on FCA employees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1189
+                    },
+                    {
+                      "identifier": "602.24",
+                      "label": "\u00a7 602.24 Responses to demands served on non-FCA employees or entities.",
+                      "label_level": "\u00a7 602.24",
+                      "label_description": "Responses to demands served on non-FCA employees or entities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 915
+                    }
+                  ],
+                  "descendant_range": "602.17 \u2013 602.24"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E - Release of Records in Public Rulemaking Files",
+                  "label_level": "Subpart E",
+                  "label_description": "Release of Records in Public Rulemaking Files",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 679,
+                  "children": [
+                    {
+                      "identifier": "602.25",
+                      "label": "\u00a7 602.25 General.",
+                      "label_level": "\u00a7 602.25",
+                      "label_description": "General.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 679
+                    }
+                  ],
+                  "descendant_range": "602.25"
+                }
+              ],
+              "descendant_range": "602.1 \u2013 602.25"
+            }
+          ],
+          "descendant_range": "600 \u2013 608"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

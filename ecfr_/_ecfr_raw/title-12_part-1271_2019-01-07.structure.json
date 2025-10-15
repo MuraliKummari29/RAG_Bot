@@ -1,0 +1,489 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 35865743,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII - Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1885693,
+      "children": [
+        {
+          "identifier": "D",
+          "label": "Subchapter D - Federal Home Loan Banks",
+          "label_level": "Subchapter D",
+          "label_description": "Federal Home Loan Banks",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 419008,
+          "children": [
+            {
+              "identifier": "1271",
+              "label": "Part 1271 - Miscellaneous Federal Home Loan Bank Operations and Authorities",
+              "label_level": "Part 1271",
+              "label_description": "Miscellaneous Federal Home Loan Bank Operations and Authorities",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 30944,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Collection, Settlement, and Processing of Payment Instruments",
+                  "label_level": "Subpart A",
+                  "label_description": "Collection, Settlement, and Processing of Payment Instruments",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 8280,
+                  "children": [
+                    {
+                      "identifier": "1271.1",
+                      "label": "\u00a7 1271.1 Definitions.",
+                      "label_level": "\u00a7 1271.1",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3316
+                    },
+                    {
+                      "identifier": "1271.2",
+                      "label": "\u00a7 1271.2 Authority and scope.",
+                      "label_level": "\u00a7 1271.2",
+                      "label_description": "Authority and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 891
+                    },
+                    {
+                      "identifier": "1271.3",
+                      "label": "\u00a7 1271.3 General provisions.",
+                      "label_level": "\u00a7 1271.3",
+                      "label_description": "General provisions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 698
+                    },
+                    {
+                      "identifier": "1271.4",
+                      "label": "\u00a7 1271.4 Incidental powers.",
+                      "label_level": "\u00a7 1271.4",
+                      "label_description": "Incidental powers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 625
+                    },
+                    {
+                      "identifier": "1271.5",
+                      "label": "\u00a7 1271.5 Operations.",
+                      "label_level": "\u00a7 1271.5",
+                      "label_description": "Operations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 464
+                    },
+                    {
+                      "identifier": "1271.6",
+                      "label": "\u00a7 1271.6 Pricing of services.",
+                      "label_level": "\u00a7 1271.6",
+                      "label_description": "Pricing of services.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1596
+                    },
+                    {
+                      "identifier": "1271.7",
+                      "label": "\u00a7 1271.7 Rights, powers, responsibilities, duties, and liabilities.",
+                      "label_level": "\u00a7 1271.7",
+                      "label_description": "Rights, powers, responsibilities, duties, and liabilities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 690
+                    }
+                  ],
+                  "descendant_range": "1271.1 \u2013 1271.7"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Miscellaneous Bank Authorities",
+                  "label_level": "Subpart B",
+                  "label_description": "Miscellaneous Bank Authorities",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 1078,
+                  "children": [
+                    {
+                      "identifier": "1271.10",
+                      "label": "\u00a7 1271.10 Transfer of funds between Banks.",
+                      "label_level": "\u00a7 1271.10",
+                      "label_description": "Transfer of funds between Banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 362
+                    },
+                    {
+                      "identifier": "1271.11",
+                      "label": "\u00a7 1271.11 Trustee powers.",
+                      "label_level": "\u00a7 1271.11",
+                      "label_description": "Trustee powers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 716
+                    }
+                  ],
+                  "descendant_range": "1271.10 \u2013 1271.11"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Bank Requests for Information",
+                  "label_level": "Subpart C",
+                  "label_description": "Bank Requests for Information",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 8085,
+                  "children": [
+                    {
+                      "identifier": "1271.15",
+                      "label": "\u00a7 1271.15 Definitions.",
+                      "label_level": "\u00a7 1271.15",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1384
+                    },
+                    {
+                      "identifier": "1271.16",
+                      "label": "\u00a7 1271.16 Scope.",
+                      "label_level": "\u00a7 1271.16",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 396
+                    },
+                    {
+                      "identifier": "1271.17",
+                      "label": "\u00a7 1271.17 Request for confidential regulatory information.",
+                      "label_level": "\u00a7 1271.17",
+                      "label_description": "Request for confidential regulatory information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 756
+                    },
+                    {
+                      "identifier": "1271.18",
+                      "label": "\u00a7 1271.18 Form of request.",
+                      "label_level": "\u00a7 1271.18",
+                      "label_description": "Form of request.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 780
+                    },
+                    {
+                      "identifier": "1271.19",
+                      "label": "\u00a7 1271.19 Storage of confidential regulatory information.",
+                      "label_level": "\u00a7 1271.19",
+                      "label_description": "Storage of confidential regulatory information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 941
+                    },
+                    {
+                      "identifier": "1271.20",
+                      "label": "\u00a7 1271.20 Access to confidential regulatory information.",
+                      "label_level": "\u00a7 1271.20",
+                      "label_description": "Access to confidential regulatory information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 663
+                    },
+                    {
+                      "identifier": "1271.21",
+                      "label": "\u00a7 1271.21 Third party requests for confidential regulatory information.",
+                      "label_level": "\u00a7 1271.21",
+                      "label_description": "Third party requests for confidential regulatory information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2447
+                    },
+                    {
+                      "identifier": "1271.22",
+                      "label": "\u00a7 1271.22 Computer data.",
+                      "label_level": "\u00a7 1271.22",
+                      "label_description": "Computer data.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 718
+                    }
+                  ],
+                  "descendant_range": "1271.15 \u2013 1271.22"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D - Financing Corporation Operations",
+                  "label_level": "Subpart D",
+                  "label_description": "Financing Corporation Operations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 12811,
+                  "children": [
+                    {
+                      "identifier": "1271.30",
+                      "label": "\u00a7 1271.30 Definitions.",
+                      "label_level": "\u00a7 1271.30",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2683
+                    },
+                    {
+                      "identifier": "1271.31",
+                      "label": "\u00a7 1271.31 General authority.",
+                      "label_level": "\u00a7 1271.31",
+                      "label_description": "General authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 595
+                    },
+                    {
+                      "identifier": "1271.32",
+                      "label": "\u00a7 1271.32 Authority to establish investment policies and procedures.",
+                      "label_level": "\u00a7 1271.32",
+                      "label_description": "Authority to establish investment policies and procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 664
+                    },
+                    {
+                      "identifier": "1271.33",
+                      "label": "\u00a7 1271.33 Book-entry procedure for Financing Corporation obligations.",
+                      "label_level": "\u00a7 1271.33",
+                      "label_description": "Book-entry procedure for Financing Corporation obligations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1019
+                    },
+                    {
+                      "identifier": "1271.34",
+                      "label": "\u00a7 1271.34 Bank and Office of Finance employees.",
+                      "label_level": "\u00a7 1271.34",
+                      "label_description": "Bank and Office of Finance employees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 485
+                    },
+                    {
+                      "identifier": "1271.35",
+                      "label": "\u00a7 1271.35 Budget and expenses.",
+                      "label_level": "\u00a7 1271.35",
+                      "label_description": "Budget and expenses.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1447
+                    },
+                    {
+                      "identifier": "1271.36",
+                      "label": "\u00a7 1271.36 Administrative expenses.",
+                      "label_level": "\u00a7 1271.36",
+                      "label_description": "Administrative expenses.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1012
+                    },
+                    {
+                      "identifier": "1271.37",
+                      "label": "\u00a7 1271.37 Non-administrative expenses; assessments.",
+                      "label_level": "\u00a7 1271.37",
+                      "label_description": "Non-administrative expenses; assessments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-12T09:10:05-0500",
+                      "size": 4109
+                    },
+                    {
+                      "identifier": "1271.38",
+                      "label": "\u00a7 1271.38 Reports to FHFA.",
+                      "label_level": "\u00a7 1271.38",
+                      "label_description": "Reports to FHFA.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 309
+                    },
+                    {
+                      "identifier": "1271.39",
+                      "label": "\u00a7 1271.39 Review of books and records.",
+                      "label_level": "\u00a7 1271.39",
+                      "label_description": "Review of books and records.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 488
+                    }
+                  ],
+                  "descendant_range": "1271.30 \u2013 1271.39"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E - Authority for Bank Assistance of the Resolution Funding Corporation",
+                  "label_level": "Subpart E",
+                  "label_description": "Authority for Bank Assistance of the Resolution Funding Corporation",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 690,
+                  "children": [
+                    {
+                      "identifier": "1271.41",
+                      "label": "\u00a7 1271.41 Bank employees.",
+                      "label_level": "\u00a7 1271.41",
+                      "label_description": "Bank employees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 690
+                    }
+                  ],
+                  "descendant_range": "1271.41"
+                }
+              ],
+              "descendant_range": "1271.1 \u2013 1271.41"
+            }
+          ],
+          "descendant_range": "1260 \u2013 1278"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

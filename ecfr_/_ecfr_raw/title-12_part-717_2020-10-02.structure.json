@@ -1,0 +1,208 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37403384,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2750476,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2497994,
+          "children": [
+            {
+              "identifier": "717",
+              "label": "Part 717 - Fair Credit Reporting",
+              "label_level": "Part 717",
+              "label_description": "Fair Credit Reporting",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 40997,
+              "children": [
+                {
+                  "identifier": "A-H",
+                  "label": "Subparts A-H [Reserved]",
+                  "label_level": "Subparts A-H",
+                  "label_description": "Subparts A-H [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "I",
+                  "label": "Subpart I - Duties of Users of Consumer Reports Regarding Address Discrepancies and Records Disposal",
+                  "label_level": "Subpart I",
+                  "label_description": "Duties of Users of Consumer Reports Regarding Address Discrepancies and Records Disposal",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 7532,
+                  "children": [
+                    {
+                      "identifier": "717.80-717.81",
+                      "label": "\u00a7\u00a7 717.80-717.81 [Reserved]",
+                      "label_level": "\u00a7\u00a7 717.80-717.81",
+                      "label_description": "\u00a7\u00a7 717.80-717.81 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 250
+                    },
+                    {
+                      "identifier": "717.82",
+                      "label": "\u00a7 717.82 Duties of users regarding address discrepancies.",
+                      "label_level": "\u00a7 717.82",
+                      "label_description": "Duties of users regarding address discrepancies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2020-10-05T22:00:08-0400",
+                      "size": 3781
+                    },
+                    {
+                      "identifier": "717.83",
+                      "label": "\u00a7 717.83 Disposal of consumer information.",
+                      "label_level": "\u00a7 717.83",
+                      "label_description": "Disposal of consumer information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3501
+                    }
+                  ],
+                  "descendant_range": "717.80 \u2013 717.83"
+                },
+                {
+                  "identifier": "J",
+                  "label": "Subpart J - Identity Theft Red Flags",
+                  "label_level": "Subpart J",
+                  "label_description": "Identity Theft Red Flags",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 7635,
+                  "children": [
+                    {
+                      "identifier": "717.90",
+                      "label": "\u00a7 717.90 Duties regarding the detection, prevention, and mitigation of identity theft.",
+                      "label_level": "\u00a7 717.90",
+                      "label_description": "Duties regarding the detection, prevention, and mitigation of identity theft.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5105
+                    },
+                    {
+                      "identifier": "717.91",
+                      "label": "\u00a7 717.91 Duties of card issuers regarding changes of address.",
+                      "label_level": "\u00a7 717.91",
+                      "label_description": "Duties of card issuers regarding changes of address.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2530
+                    }
+                  ],
+                  "descendant_range": "717.90 \u2013 717.91"
+                },
+                {
+                  "identifier": "Appendixes A-D to Part 717",
+                  "label": "Appendixes A-D to Part 717 [Reserved]\n",
+                  "label_level": "Appendixes A-D to Part 717",
+                  "label_description": "Appendixes A-D to Part 717 [Reserved]\n",
+                  "reserved": true,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-02-27T21:00:07-0500",
+                  "size": 312
+                },
+                {
+                  "identifier": "Appendix E to Part 717",
+                  "label": "Appendix E to Part 717 - Interagency Guidelines Concerning the Accuracy and Integrity of Information Furnished to Consumer Reporting Agencies\n",
+                  "label_level": "Appendix E to Part 717",
+                  "label_description": "Interagency Guidelines Concerning the Accuracy and Integrity of Information Furnished to Consumer Reporting Agencies\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 9249
+                },
+                {
+                  "identifier": "Appendixes F-I to Part 717",
+                  "label": "Appendixes F-I to Part 717 [Reserved]\n",
+                  "label_level": "Appendixes F-I to Part 717",
+                  "label_description": "Appendixes F-I to Part 717 [Reserved]\n",
+                  "reserved": true,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 312
+                },
+                {
+                  "identifier": "Appendix J to Part 717",
+                  "label": "Appendix J to Part 717 - Interagency Guidelines on Identity Theft Detection, Prevention, and Mitigation\n",
+                  "label_level": "Appendix J to Part 717",
+                  "label_description": "Interagency Guidelines on Identity Theft Detection, Prevention, and Mitigation\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 15957
+                }
+              ],
+              "descendant_range": "717.80 \u2013 717.91"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

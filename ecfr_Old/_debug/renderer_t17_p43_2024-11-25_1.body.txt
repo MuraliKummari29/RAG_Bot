@@ -1,0 +1,161 @@
+
+<div class="part" id="part-43"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-11-25/title-17/part-43&quot;,&quot;citation&quot;:&quot;17 CFR Part 43&quot;}">PART 43—REAL-TIME PUBLIC REPORTING
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/7/2" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 2(a)</a>, <a href="https://www.govinfo.gov/link/uscode/7/12a" class="usc external" target="_blank" rel="noopener noreferrer">12a(5)</a> and <a href="https://www.govinfo.gov/link/uscode/7/24a" class="usc external" target="_blank" rel="noopener noreferrer">24a</a>, as amended by <a href="https://www.govinfo.gov/link/plaw/111/public/203" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 111-203</a>, 124 Stat. 1376 (2010).
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/76-FR-1243" class="fr-reference" data-reference="76 FR 1243">76 FR 1243</a>, Jan. 9, 2012, unless otherwise noted.
+</p></div>
+<div class="section" id="43.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-11-25/title-17/section-43.1","citation":"17 CFR 43.1"}'>§ 43.1 Purpose, scope, and rules of construction.</h4>
+<div id="p-43.1(a)">
+<p class="indent-1" data-title="43.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Purpose.</em>  This part implements rules relating to the reporting and public dissemination of certain swap transaction and pricing data to enhance transparency and price discovery pursuant to the Dodd-Frank Wall Street Reform and Consumer Protection Act of 2010, <a href="https://www.govinfo.gov/link/plaw/111/public/203" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 111-203</a>, 124 Stat. 1376 (2010).</p>
+</div>
+<div id="p-43.1(b)"><p class="indent-1" data-title="43.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Rules of construction.</em>  The examples in this part are not exclusive. Compliance with a particular example or application of a sample clause, to the extent applicable, shall constitute compliance with the particular portion of the rule to which the example relates.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/76-FR-1243" class="fr-reference" data-reference="76 FR 1243">76 FR 1243</a>, Jan. 9, 2012, as amended at <a href="https://www.federalregister.gov/citation/85-FR-75476" class="fr-reference" data-reference="85 FR 75476">85 FR 75476</a>, Nov. 25, 2020]
+</p>
+</div>
+
+<div class="section" id="43.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-11-25/title-17/section-43.2","citation":"17 CFR 43.2"}'>§ 43.2 Definitions.</h4>
+<div id="p-43.2(a)">
+<p class="indent-1" data-title="43.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Definitions.</em>  As used in this part:</p>
+<div id="p-43.2(a)(Appropriate%20minimum%20block%20size)">
+<p class="indent-2" data-title="43.2(a) “Appropriate minimum block size”" data-term="true"><em class="paragraph-hierarchy">Appropriate minimum block size</em>   means the minimum notional or principal amount for a category of swaps that qualifies a swap within such category as a block trade or large notional off-facility swap.</p>
+</div>
+<div id="p-43.2(a)(As%20soon%20as%20technologically%20practicable)">
+<p class="indent-2" data-title="43.2(a) “As soon as technologically practicable”" data-term="true"><em class="paragraph-hierarchy">As soon as technologically practicable</em>   means as soon as possible, taking into consideration the prevalence, implementation, and use of technology by comparable market participants.</p>
+</div>
+<div id="p-43.2(a)(Asset%20class)">
+<p class="indent-2" data-title="43.2(a) “Asset class”" data-term="true"><em class="paragraph-hierarchy">Asset class</em>   means a broad category of commodities including, without limitation, any “excluded commodity” as defined in section 1a(19) of the Act, with common characteristics underlying a swap. The asset classes include interest rate, foreign exchange, credit, equity, other commodity, and such other asset classes as may be determined by the Commission.</p>
+</div>
+<div id="p-43.2(a)(Block%20trade)">
+<p class="indent-2" data-title="43.2(a) “Block trade”" data-term="true"><em class="paragraph-hierarchy">Block trade</em>   means a publicly reportable swap transaction that:</p>
+<div id="p-43.2(a)(Block%20trade)(1)">
+<p class="indent-3" data-title="43.2(a) “Block trade” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Involves a swap that is listed on a swap execution facility or designated contract market;</p>
+</div>
+<div id="p-43.2(a)(Block%20trade)(2)">
+<p class="indent-3" data-title="43.2(a) “Block trade” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Is executed on a swap execution facility's trading system or platform that is not an order book as defined in <a href="/on/2024-11-25/title-17/section-37.3#p-37.3(a)(3)" class="cfr external">§ 37.3(a)(3) of this chapter</a>, or occurs away from the swap execution facility's or designated contract market's trading system or platform and is executed pursuant to the swap execution facility's or designated contract market's rules and procedures;</p>
+</div>
+<div id="p-43.2(a)(Block%20trade)(3)">
+<p class="indent-3" data-title="43.2(a) “Block trade” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Has a notional or principal amount at or above the appropriate minimum block size applicable to such swap; and</p>
+</div>
+<div id="p-43.2(a)(Block%20trade)(4)">
+<p class="indent-3" data-title="43.2(a) “Block trade” (4)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Is reported subject to the rules and procedures of the swap execution facility or designated contract market and the rules described in this part, including the appropriate time delay requirements set forth in <a href="/on/2024-11-25/title-17/section-43.5" class="cfr external">§ 43.5</a>.</p>
+</div>
+</div>
+<div id="p-43.2(a)(Business%20day)">
+<p class="indent-2" data-title="43.2(a) “Business day”" data-term="true"><em class="paragraph-hierarchy">Business day</em>   means the twenty-four hour day, on all days except Saturdays, Sundays and legal holidays, in the location of the reporting party or registered entity reporting data for the swap.</p>
+</div>
+<div id="p-43.2(a)(Business%20hours)">
+<p class="indent-2" data-title="43.2(a) “Business hours”" data-term="true"><em class="paragraph-hierarchy">Business hours</em>   means the consecutive hours of one or more consecutive business days.</p>
+</div>
+<div id="p-43.2(a)(Cap%20size)">
+<p class="indent-2" data-title="43.2(a) “Cap size”" data-term="true"><em class="paragraph-hierarchy">Cap size</em>   means, for each swap category, the maximum notional or principal amount of a publicly reportable swap transaction that is publicly disseminated.</p>
+</div>
+<div id="p-43.2(a)(Economically%20related)">
+<p class="indent-2" data-title="43.2(a) “Economically related”" data-term="true"><em class="paragraph-hierarchy">Economically related</em>   means a direct or indirect reference to the same commodity at the same delivery location or locations, or with the same or a substantially similar cash market price series.</p>
+</div>
+<div id="p-43.2(a)(Embedded%20option)">
+<p class="indent-2" data-title="43.2(a) “Embedded option”" data-term="true"><em class="paragraph-hierarchy">Embedded option</em>   means any right, but not an obligation, provided to one party of a swap by the other party to the swap that provides the party holding the option with the ability to change any one or more of the economic terms of the swap.</p>
+</div>
+<div id="p-43.2(a)(Execution)">
+<p class="indent-2" data-title="43.2(a) “Execution”" data-term="true"><em class="paragraph-hierarchy">Execution</em>   means an agreement by the parties, by any method, to the terms of a swap that legally binds the parties to such swap terms under applicable law.</p>
+</div>
+<div id="p-43.2(a)(Execution%20date)">
+<p class="indent-2" data-title="43.2(a) “Execution date”" data-term="true"><em class="paragraph-hierarchy">Execution date</em>   means the date of execution of a particular swap.</p>
+</div>
+<div id="p-43.2(a)(Futures-related%20swap)">
+<p class="indent-2" data-title="43.2(a) “Futures-related swap”" data-term="true"><em class="paragraph-hierarchy">Futures-related swap</em>   means a swap (as defined in section 1a(47) of the Act and as further defined by the Commission in implementing regulations) that is economically related to a futures contract.</p>
+</div>
+<div id="p-43.2(a)(Large%20notional%20off-facility%20swap)">
+<p class="indent-2" data-title="43.2(a) “Large notional off-facility swap”" data-term="true"><em class="paragraph-hierarchy">Large notional off-facility swap</em>   means an off-facility swap that has a notional or principal amount at or above the appropriate minimum block size applicable to such publicly reportable swap transaction and is not a block trade as defined in <a href="/on/2024-11-25/title-17/section-43.2" class="cfr external">§ 43.2</a>.</p>
+</div>
+<div id="p-43.2(a)(Major%20currencies)">
+<p class="indent-2" data-title="43.2(a) “Major currencies”" data-term="true"><em class="paragraph-hierarchy">Major currencies</em>   means the currencies, and the cross-rates between the currencies, of Australia, Canada, Denmark, New Zealand, Norway, South Africa, South Korea, Sweden, and Switzerland.</p>
+</div>
+<div id="p-43.2(a)(Mirror%20swap)">
+<p class="indent-2" data-title="43.2(a) “Mirror swap”" data-term="true"><em class="paragraph-hierarchy">Mirror swap</em>   means a swap:</p>
+<div id="p-43.2(a)(Mirror%20swap)(1)">
+<p class="indent-3" data-title="43.2(a) “Mirror swap” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> To which—</p>
+<div id="p-43.2(a)(Mirror%20swap)(1)(i)">
+<p class="indent-4" data-title="43.2(a) “Mirror swap” (1)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> A prime broker is a counterparty; or</p>
+</div>
+<div id="p-43.2(a)(Mirror%20swap)(1)(ii)">
+<p class="indent-4" data-title="43.2(a) “Mirror swap” (1)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Both counterparties are prime brokers;</p>
+</div>
+</div>
+<div id="p-43.2(a)(Mirror%20swap)(2)">
+<p class="indent-3" data-title="43.2(a) “Mirror swap” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> That is executed contemporaneously with a corresponding trigger swap;</p>
+</div>
+<div id="p-43.2(a)(Mirror%20swap)(3)">
+<p class="indent-3" data-title="43.2(a) “Mirror swap” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> That has identical terms and pricing as the contemporaneously executed trigger swap, except:</p>
+<div id="p-43.2(a)(Mirror%20swap)(3)(i)">
+<p class="indent-4" data-title="43.2(a) “Mirror swap” (3)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> That a mirror swap, but not the corresponding trigger swap, may include any associated prime brokerage service fees agreed to by the parties; and</p>
+</div>
+<div id="p-43.2(a)(Mirror%20swap)(3)(ii)">
+<p class="indent-4" data-title="43.2(a) “Mirror swap” (3)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> As provided in paragraph (5) of this “mirror swap” definition;</p>
+</div>
+</div>
+<div id="p-43.2(a)(Mirror%20swap)(4)">
+<p class="indent-3" data-title="43.2(a) “Mirror swap” (4)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> With respect to which the sole price forming event is the occurrence of the contemporaneously executed trigger swap; and</p>
+</div>
+<div id="p-43.2(a)(Mirror%20swap)(5)">
+<p class="indent-3" data-title="43.2(a) “Mirror swap” (5)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> The execution of which is contingent on, or is triggered by, the execution of the contemporaneously executed trigger swap. The contractually agreed payments and delivery amounts under a mirror swap may differ from those amounts of the corresponding trigger swap if:</p>
+<div id="p-43.2(a)(Mirror%20swap)(5)(i)">
+<p class="indent-4" data-title="43.2(a) “Mirror swap” (5)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Under all such mirror swaps to which the prime broker that is a counterparty to the trigger swap is also a counterparty, the aggregate contractually agreed payments and delivery amounts shall be equal to the aggregate of the contractually agreed payments and delivery amounts under the corresponding trigger swap; and</p>
+</div>
+<div id="p-43.2(a)(Mirror%20swap)(5)(ii)">
+<p class="indent-4" data-title="43.2(a) “Mirror swap” (5)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> The market risk and contractually agreed payments and delivery amounts of all such mirror swaps to which a prime broker that is not a counterparty to the corresponding trigger swap is a party will offset each other, resulting in such prime broker having a flat market risk position at the execution of such mirror swaps.</p>
+</div>
+</div>
+</div>
+<div id="p-43.2(a)(Non-major%20currencies)">
+<p class="indent-2" data-title="43.2(a) “Non-major currencies”" data-term="true"><em class="paragraph-hierarchy">Non-major currencies</em>   means all other currencies that are not super-major currencies or major currencies.</p>
+</div>
+<div id="p-43.2(a)(Novation)">
+<p class="indent-2" data-title="43.2(a) “Novation”" data-term="true"><em class="paragraph-hierarchy">Novation</em>   means the process by which a party to a swap legally transfers all or part of its rights, liabilities, duties, and obligations under the swap to a new legal party other than the counterparty to the swap under applicable law.</p>
+</div>
+<div id="p-43.2(a)(Off-facility%20swap)">
+<p class="indent-2" data-title="43.2(a) “Off-facility swap”" data-term="true"><em class="paragraph-hierarchy">Off-facility swap</em>   means any swap transaction that is not executed on or pursuant to the rules of a swap execution facility or designated contract market.</p>
+</div>
+<div id="p-43.2(a)(Other%20commodity)">
+<p class="indent-2" data-title="43.2(a) “Other commodity”" data-term="true"><em class="paragraph-hierarchy">Other commodity</em>   means any commodity that is not categorized in the interest rate, credit, foreign exchange, equity, or other asset classes as may be determined by the Commission.</p>
+</div>
+<div id="p-43.2(a)(Physical%20commodity%20swap)">
+<p class="indent-2" data-title="43.2(a) “Physical commodity swap”" data-term="true"><em class="paragraph-hierarchy">Physical commodity swap</em>   means a swap in the other commodity asset class that is based on a tangible commodity.</p>
+</div>
+<div id="p-43.2(a)(Post-priced%20swap)">
+<p class="indent-2" data-title="43.2(a) “Post-priced swap”" data-term="true"><em class="paragraph-hierarchy">Post-priced swap</em>   means an off-facility swap for which the price is not determined as of the time of execution.</p>
+</div>
+<div id="p-43.2(a)(Pricing%20event)">
+<p class="indent-2" data-title="43.2(a) “Pricing event”" data-term="true"><em class="paragraph-hierarchy">Pricing event</em>   means the completion of the negotiation of the material economic terms and pricing of a trigger swap.</p>
+</div>
+<div id="p-43.2(a)(Prime%20broker)">
+<p class="indent-2" data-title="43.2(a) “Prime broker”" data-term="true"><em class="paragraph-hierarchy">Prime broker</em>   means, with respect to a mirror swap and its related trigger swap, a swap dealer acting in the capacity of a prime broker with respect to such swaps.</p>
+</div>
+<div id="p-43.2(a)(Prime%20broker%20swap)">
+<p class="indent-2" data-title="43.2(a) “Prime broker swap”" data-term="true"><em class="paragraph-hierarchy">Prime broker swap</em>   means any swap to which a swap dealer acting in the capacity as prime broker is a party.</p>
+</div>
+<div id="p-43.2(a)(Prime%20brokerage%20agency%20arrangement)">
+<p class="indent-2" data-title="43.2(a) “Prime brokerage agency arrangement”" data-term="true"><em class="paragraph-hierarchy">Prime brokerage agency arrangement</em>   means an arrangement pursuant to which a prime broker authorizes one of its clients, acting as agent for such prime broker, to cause the execution of a prime broker swap.</p>
+</div>
+<div id="p-43.2(a)(Prime%20brokerage%20agent)">
+<p class="indent-2" data-title="43.2(a) “Prime brokerage agent”" data-term="true"><em class="paragraph-hierarchy">Prime brokerage agent</em>   means a client of a prime broker who causes the execution of one or more prime broker swap(s) acting pursuant to a prime brokerage agency arrangement.</p>
+</div>
+<div id="p-43.2(a)(Public%20dissemination%20and%20publicly%20disseminate)">
+<p class="indent-2" data-title="43.2(a) “Public dissemination and publicly disseminate”" data-term="true"><em class="paragraph-hierarchy">Public dissemination and publicly disseminate</em>   means to make freely available and readily accessible to the public swap transaction and pricing data in a non-discriminatory manner, through the internet or other electronic data feed that is widely published. Such public dissemination shall be made in a consistent, usable, and machine-readable electronic format that allows the data to be downloaded, saved, and analyzed.</p>
+</div>
+<div id="p-43.2(a)(Publicly%20reportable%20swap%20transaction)">
+<p class="indent-2" data-title="43.2(a) “Publicly reportable swap transaction”" data-term="true"><em class="paragraph-hierarchy">Publicly reportable swap transaction</em>   means:</p>
+<div id="p-43.2(a)(Publicly%20reportable%20swap%20transaction)(1)">
+<p class="indent-3" data-title="43.2(a) “Publicly reportable swap transaction” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Unless otherwise provided in this part—</p>
+<div id="p-43.2(a)(Publicly%20reportable%20swap%20transaction)(1)(i)">
+<p class="indent-4" data-title="43.2(a) “Publicly reportable swap transaction” (1)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Any executed swap that is an arm's-length transaction between two parties that results in a corresponding change in the market risk position between the two parties; or</p>
+</div>
+<div id="p-43.2(a)(Publicly%20reportable%20swap%20transaction)(1)(ii)">
+<p class="indent-4" data-title="43.2(a) “Publicly reportable swap transaction” (1)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Any termination, assignment, novation, exchange, transfer, amendment, conveyance, or extinguishing of rights or obligations of a swap that changes the pricing of the swap.</p>
+</div>
+</div>
+<div id="p-43.2(a)(Publicly%20reportable%20swap%20tra

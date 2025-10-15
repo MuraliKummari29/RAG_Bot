@@ -1,0 +1,167 @@
+
+<div class="part" id="part-221"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2017-01-01/title-12/part-221&quot;,&quot;citation&quot;:&quot;12 CFR Part 221&quot;}">PART 221 - CREDIT BY BANKS AND PERSONS OTHER THAN BROKERS OR DEALERS FOR THE PURPOSE OF PURCHASING OR CARRYING MARGIN STOCK (REGULATION U)
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/15/78c" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78c</a>, <a href="https://www.govinfo.gov/link/uscode/15/78g" class="usc external" target="_blank" rel="noopener noreferrer">78g</a>, <a href="https://www.govinfo.gov/link/uscode/15/78q" class="usc external" target="_blank" rel="noopener noreferrer">78q</a>, and <a href="https://www.govinfo.gov/link/uscode/15/78w" class="usc external" target="_blank" rel="noopener noreferrer">78w</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph">Reg. U, <a href="https://www.federalregister.gov/citation/63-FR-2827" class="fr-reference" data-reference="63 FR 2827">63 FR 2827</a>, Jan. 16, 1998, unless otherwise noted.
+</p></div>
+<div class="section" id="221.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-01-01/title-12/section-221.1","citation":"12 CFR 221.1"}'>§ 221.1 Authority, purpose, and scope.</h4>
+<div id="p-221.1(a)">
+<p class="indent-1" data-title="221.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Authority.</em>  Regulation U (this part) is issued by the Board of Governors of the Federal Reserve System (the Board) pursuant to the Securities Exchange Act of 1934 (the Act) (<a href="https://www.govinfo.gov/link/uscode/15/78a" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78a</a> <em>et seq.</em>).</p>
+</div>
+<div id="p-221.1(b)">
+<p class="indent-1" data-title="221.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Purpose and scope.</em> </p>
+<div id="p-221.1(b)(1)">
+<p class="indent-2" data-title="221.1(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> This part imposes credit restrictions upon persons other than brokers or dealers (hereinafter lenders) that extend credit for the purpose of buying or carrying margin stock if the credit is secured directly or indirectly by margin stock. Lenders include “banks” (as defined in <a href="/on/2017-01-01/title-12/section-221.2" class="cfr external">§ 221.2</a>) and other persons who are required to register with the Board under <a href="/on/2017-01-01/title-12/section-221.3#p-221.3(b)" class="cfr external">§ 221.3(b)</a>. Lenders may not extend more than the maximum loan value of the collateral securing such credit, as set by the Board in <a href="/on/2017-01-01/title-12/section-221.7" class="cfr external">§ 221.7</a> (the Supplement).</p>
+</div>
+<div id="p-221.1(b)(2)">
+<p class="indent-2" data-title="221.1(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> This part does not apply to clearing agencies regulated by the Securities and Exchange Commission or the Commodity Futures Trading Commission that accept deposits of margin stock in connection with:</p>
+<div id="p-221.1(b)(2)(i)">
+<p class="indent-3" data-title="221.1(b)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> The issuance of, or guarantee of, or the clearance of transactions in, any security (including options on any security, certificate of deposit, securities index or foreign currency); or</p>
+</div>
+<div id="p-221.1(b)(2)(ii)">
+<p class="indent-3" data-title="221.1(b)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> The guarantee of contracts for the purchase or sale of a commodity for future delivery or options on such contracts.</p>
+</div>
+</div>
+<div id="p-221.1(b)(3)">
+<p class="indent-2" data-title="221.1(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> This part does not apply to credit extended to an exempted borrower.</p>
+</div>
+</div>
+<div id="p-221.1(c)"><p class="indent-1" data-title="221.1(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Availability of forms.</em>  The forms referenced in this part are available from the Federal Reserve Banks.</p></div>
+</div>
+
+<div class="section" id="221.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-01-01/title-12/section-221.2","citation":"12 CFR 221.2"}'>§ 221.2 Definitions.</h4>
+<p>The terms used in this part have the meanings given them in section 3(a) of the Act or as defined in this section as follows:</p>
+<div id="p-221.2(Affiliate)">
+<p class="indent-1" data-title="221.2 “Affiliate”" data-term="true"><em class="paragraph-hierarchy">Affiliate</em>   means:</p>
+<div id="p-221.2(Affiliate)(1)">
+<p class="indent-2" data-title="221.2 “Affiliate” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> For banks:</p>
+<div id="p-221.2(Affiliate)(1)(i)">
+<p class="indent-3" data-title="221.2 “Affiliate” (1)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Any bank holding company of which a bank is a subsidiary within the meaning of the Bank Holding Company Act of 1956, as amended (<a href="https://www.govinfo.gov/link/uscode/12/1841" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1841(d)</a>);</p>
+</div>
+<div id="p-221.2(Affiliate)(1)(ii)">
+<p class="indent-3" data-title="221.2 “Affiliate” (1)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Any other subsidiary of such bank holding company; and</p>
+</div>
+<div id="p-221.2(Affiliate)(1)(iii)">
+<p class="indent-3" data-title="221.2 “Affiliate” (1)(iii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Any other corporation, business trust, association, or other similar organization that is an affiliate as defined in section 2(b) of the Banking Act of 1933 (<a href="https://www.govinfo.gov/link/uscode/12/221a" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 221a(c)</a>);</p>
+</div>
+</div>
+<div id="p-221.2(Affiliate)(2)">
+<p class="indent-2" data-title="221.2 “Affiliate” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> For nonbank lenders, <em>affiliate</em> means any person who, directly or indirectly, through one or more intermediaries, controls, or is controlled by, or is under common control with the lender.</p>
+</div>
+</div>
+<div id="p-221.2(Bank)">
+<p class="indent-1" data-title="221.2 “Bank”" data-term="true"><em class="paragraph-hierarchy">Bank</em>  —</p>
+<div id="p-221.2(Bank)(1)">
+<p class="indent-2" data-title="221.2 “Bank” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Bank.</em>  Has the meaning given to it in section 3(a)(6) of the Act (<a href="https://www.govinfo.gov/link/uscode/15/78c" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78c(a)(6)</a>) and includes:</p>
+<div id="p-221.2(Bank)(1)(i)">
+<p class="indent-3" data-title="221.2 “Bank” (1)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Any subsidiary of a bank;</p>
+</div>
+<div id="p-221.2(Bank)(1)(ii)">
+<p class="indent-3" data-title="221.2 “Bank” (1)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Any corporation organized under section 25(a) of the Federal Reserve Act (<a href="https://www.govinfo.gov/link/uscode/12/611" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 611</a>); and</p>
+</div>
+<div id="p-221.2(Bank)(1)(iii)">
+<p class="indent-3" data-title="221.2 “Bank” (1)(iii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Any agency or branch of a foreign bank located within the United States.</p>
+</div>
+</div>
+<div id="p-221.2(Bank)(2)">
+<p class="indent-2" data-title="221.2 “Bank” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Bank</em>  does not include:</p>
+<div id="p-221.2(Bank)(2)(i)">
+<p class="indent-3" data-title="221.2 “Bank” (2)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Any savings and loan association;</p>
+</div>
+<div id="p-221.2(Bank)(2)(ii)">
+<p class="indent-3" data-title="221.2 “Bank” (2)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Any credit union;</p>
+</div>
+<div id="p-221.2(Bank)(2)(iii)">
+<p class="indent-3" data-title="221.2 “Bank” (2)(iii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Any lending institution that is an instrumentality or agency of the United States; or</p>
+</div>
+<div id="p-221.2(Bank)(2)(iv)">
+<p class="indent-3" data-title="221.2 “Bank” (2)(iv)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> Any member of a national securities exchange.</p>
+</div>
+</div>
+</div>
+<div id="p-221.2(Carrying)">
+<p class="indent-1" data-title="221.2 “Carrying”" data-term="true"><em class="paragraph-hierarchy">Carrying</em>   credit is credit that enables a customer to maintain, reduce, or retire indebtedness originally incurred to purchase a security that is currently a margin stock.</p>
+</div>
+<div id="p-221.2(Current%20market%20value)">
+<p class="indent-1" data-title="221.2 “Current market value”" data-term="true"><em class="paragraph-hierarchy">Current market value</em>   of:</p>
+<div id="p-221.2(Current%20market%20value)(1)">
+<p class="indent-2" data-title="221.2 “Current market value” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A security means:</p>
+<div id="p-221.2(Current%20market%20value)(1)(i)">
+<p class="indent-3" data-title="221.2 “Current market value” (1)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> If quotations are available, the closing sale price of the security on the preceding business day, as appearing on any regularly published reporting or quotation service; or</p>
+</div>
+<div id="p-221.2(Current%20market%20value)(1)(ii)">
+<p class="indent-3" data-title="221.2 “Current market value” (1)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> If there is no closing sale price, the lender may use any reasonable estimate of the market value of the security as of the close of business on the preceding business day; or</p>
+</div>
+<div id="p-221.2(Current%20market%20value)(1)(iii)">
+<p class="indent-3" data-title="221.2 “Current market value” (1)(iii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> If the credit is used to finance the purchase of the security, the total cost of purchase, which may include any commissions charged.</p>
+</div>
+</div>
+<div id="p-221.2(Current%20market%20value)(2)">
+<p class="indent-2" data-title="221.2 “Current market value” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Any other collateral means a value determined by any reasonable method.</p>
+</div>
+</div>
+<div id="p-221.2(Customer)">
+<p class="indent-1" data-title="221.2 “Customer”" data-term="true"><em class="paragraph-hierarchy">Customer</em>   excludes an exempted borrower and includes any person or persons acting jointly, to or for whom a lender extends or maintains credit.</p>
+</div>
+<div id="p-221.2(Examining%20authority)">
+<p class="indent-1" data-title="221.2 “Examining authority”" data-term="true"><em class="paragraph-hierarchy">Examining authority</em>   means:</p>
+<div id="p-221.2(Examining%20authority)(1)">
+<p class="indent-2" data-title="221.2 “Examining authority” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The national securities exchange or national securities association of which a broker or dealer is a member; or</p>
+</div>
+<div id="p-221.2(Examining%20authority)(2)">
+<p class="indent-2" data-title="221.2 “Examining authority” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> If a member of more than one self-regulatory organization, the organization designated by the Securities and Exchange Commission as the examining authority for the broker or dealer.</p>
+</div>
+</div>
+<div id="p-221.2(Exempted%20borrower)">
+<p class="indent-1" data-title="221.2 “Exempted borrower”" data-term="true"><em class="paragraph-hierarchy">Exempted borrower</em>   means a member of a national securities exchange or a registered broker or dealer, a substantial portion of whose business consists of transactions with persons other than brokers or dealers, and includes a borrower who:</p>
+<div id="p-221.2(Exempted%20borrower)(1)">
+<p class="indent-2" data-title="221.2 “Exempted borrower” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Maintains at least 1000 active accounts on an annual basis for persons other than brokers, dealers, and persons associated with a broker or dealer;</p>
+</div>
+<div id="p-221.2(Exempted%20borrower)(2)">
+<p class="indent-2" data-title="221.2 “Exempted borrower” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Earns at least $10 million in gross revenues on an annual basis from transactions with persons other than brokers, dealers, and persons associated with a broker or dealer; or</p>
+</div>
+<div id="p-221.2(Exempted%20borrower)(3)">
+<p class="indent-2" data-title="221.2 “Exempted borrower” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Earns at least 10 percent of its gross revenues on an annual basis from transactions with persons other than brokers, dealers, and persons associated with a broker-dealer.</p>
+</div>
+</div>
+<div id="p-221.2(Good%20faith)">
+<p class="indent-1" data-title="221.2 “Good faith”" data-term="true"><em class="paragraph-hierarchy">Good faith</em>   with respect to:</p>
+<div id="p-221.2(Good%20faith)(1)">
+<p class="indent-2" data-title="221.2 “Good faith” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The loan value of collateral means that amount (not exceeding 100 per cent of the current market value of the collateral) which a lender, exercising sound credit judgment, would lend, without regard to the customer's other assets held as collateral in connection with unrelated transactions.</p>
+</div>
+<div id="p-221.2(Good%20faith)(2)">
+<p class="indent-2" data-title="221.2 “Good faith” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Making a determination or accepting a statement concerning a borrower means that the lender or its duly authorized representative is alert to the circumstances surrounding the credit, and if in possession of information that would cause a prudent person not to make the determination or accept the notice or certification without inquiry, investigates and is satisfied that it is correct;</p>
+</div>
+</div>
+<div id="p-221.2(In%20the%20ordinary%20course%20of%20business)">
+<p class="indent-1" data-title="221.2 “In the ordinary course of business”" data-term="true"><em class="paragraph-hierarchy">In the ordinary course of business</em>   means occurring or reasonably expected to occur in carrying out or furthering any business purpose, or in the case of an individual, in the course of any activity for profit or the management or preservation of property.</p>
+</div>
+<div id="p-221.2(Indirectly%20secured)">
+<p class="indent-1" data-title="221.2 “Indirectly secured”" data-term="true"><em class="paragraph-hierarchy">Indirectly secured.</em>  </p>
+<div id="p-221.2(Indirectly%20secured)(1)">
+<p class="indent-2" data-title="221.2 “Indirectly secured” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Includes any arrangement with the customer under which:</p>
+<div id="p-221.2(Indirectly%20secured)(1)(i)">
+<p class="indent-3" data-title="221.2 “Indirectly secured” (1)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> The customer's right or ability to sell, pledge, or otherwise dispose of margin stock owned by the customer is in any way restricted while the credit remains outstanding; or</p>
+</div>
+<div id="p-221.2(Indirectly%20secured)(1)(ii)">
+<p class="indent-3" data-title="221.2 “Indirectly secured” (1)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> The exercise of such right is or may be cause for accelerating the maturity of the credit.</p>
+</div>
+</div>
+<div id="p-221.2(Indirectly%20secured)(2)">
+<p class="indent-2" data-title="221.2 “Indirectly secured” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Does not include such an arrangement if:</p>
+<div id="p-221.2(Indirectly%20secured)(2)(i)">
+<p class="indent-3" data-title="221.2 “Indirectly secured” (2)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> After applying the proceeds of the credit, not more than 25 percent of the value (as determined by any reasonable method) of the assets subject to the arrangement is represented by margin stock;</p>
+</div>
+<div id="p-221.2(Indirectly%20secured)(2)(ii)">
+<p class="indent-3" data-title="221.2 “Indirectly secured” (2)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> It is a lending arrangement that permits accelerating the maturity of the credit as a result of a default or renegotiation of another credit to the customer by another lender that is not an affiliate of the lender;</p>
+</div>
+<div id="p-221.2(Indirectly%20secured)(2)(iii)">
+<p class="indent-3" data-title="221.2 “Indirectly secured” (2)(iii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> The lender holds the margin stock only in the capacity of custodian, depositary, or trustee, or under similar circumstances, and, in good faith, has not relied upon the margin stock as collateral; or</p>
+</div>
+<div id="p-221.2(Indirectly%20secured)(2)(iv)">
+<p class="indent-3" data-title="221.2 “Indirectly secured” (2)(iv)" data-disable="true"><span class="paragraph-hierarc

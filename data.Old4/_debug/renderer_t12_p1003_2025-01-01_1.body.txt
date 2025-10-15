@@ -1,0 +1,141 @@
+
+<div class="part" id="part-1003"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2025-01-01/title-12/part-1003&quot;,&quot;citation&quot;:&quot;12 CFR Part 1003&quot;}">PART 1003—HOME MORTGAGE DISCLOSURE (REGULATION C)
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/2803" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 2803</a>, <a href="https://www.govinfo.gov/link/uscode/12/2804" class="usc external" target="_blank" rel="noopener noreferrer">2804</a>, <a href="https://www.govinfo.gov/link/uscode/12/2805" class="usc external" target="_blank" rel="noopener noreferrer">2805</a>, <a href="https://www.govinfo.gov/link/uscode/12/5512" class="usc external" target="_blank" rel="noopener noreferrer">5512</a>, <a href="https://www.govinfo.gov/link/uscode/12/5581" class="usc external" target="_blank" rel="noopener noreferrer">5581</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/76-FR-78468" class="fr-reference" data-reference="76 FR 78468">76 FR 78468</a>, Dec. 19, 2011, unless otherwise noted.
+</p></div>
+<div class="section" id="1003.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2025-01-01/title-12/section-1003.1","citation":"12 CFR 1003.1"}'>§ 1003.1 Authority, purpose, and scope.</h4>
+<div id="p-1003.1(a)">
+<p class="indent-1" data-title="1003.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Authority.</em>  This part, known as Regulation C, is issued by the Bureau of Consumer Financial Protection (Bureau) pursuant to the Home Mortgage Disclosure Act (HMDA) (<a href="https://www.govinfo.gov/link/uscode/12/2801" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 2801</a> <em>et seq.,</em>) as amended. The information-collection requirements have been approved by the U.S. Office of Management and Budget (OMB) under <a href="https://www.govinfo.gov/link/uscode/44/3501" class="usc external" target="_blank" rel="noopener noreferrer">44 U.S.C. 3501</a> <em>et seq.</em> and have been assigned OMB numbers for institutions reporting data to the Office of the Comptroller of the Currency (1557-0159), the Federal Deposit Insurance Corporation (3064-0046), the Federal Reserve System (7100-0247), the Department of Housing and Urban Development (HUD) (2502-0529), the National Credit Union Administration (3133-0166), and the Bureau of Consumer Financial Protection (3170-0008).</p>
+</div>
+<div id="p-1003.1(b)">
+<p class="indent-1" data-title="1003.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Purpose.</em> </p>
+<div id="p-1003.1(b)(1)">
+<p class="indent-2" data-title="1003.1(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> This part implements the Home Mortgage Disclosure Act, which is intended to provide the public with loan data that can be used:</p>
+<div id="p-1003.1(b)(1)(i)">
+<p class="indent-3" data-title="1003.1(b)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> To help determine whether financial institutions are serving the housing needs of their communities;</p>
+</div>
+<div id="p-1003.1(b)(1)(ii)">
+<p class="indent-3" data-title="1003.1(b)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> To assist public officials in distributing public-sector investment so as to attract private investment to areas where it is needed; and</p>
+</div>
+<div id="p-1003.1(b)(1)(iii)">
+<p class="indent-3" data-title="1003.1(b)(1)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> To assist in identifying possible discriminatory lending patterns and enforcing antidiscrimination statutes.</p>
+</div>
+</div>
+<div id="p-1003.1(b)(2)">
+<p class="indent-2" data-title="1003.1(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Neither the act nor this part is intended to encourage unsound lending practices or the allocation of credit.</p>
+</div>
+</div>
+<div id="p-1003.1(c)"><p class="indent-1" data-title="1003.1(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Scope.</em>  This part applies to financial institutions as defined in <a href="/on/2025-01-01/title-12/section-1003.2#p-1003.2(g)" class="cfr external">§ 1003.2(g)</a>. This part requires a financial institution to submit data to the appropriate Federal agency for the financial institution as defined in <a href="/on/2025-01-01/title-12/section-1003.5#p-1003.5(a)(4)" class="cfr external">§ 1003.5(a)(4)</a>, and to disclose certain data to the public, about covered loans for which the financial institution receives applications, or that it originates or purchases, and that are secured by a dwelling located in a State of the United States of America, the District of Columbia, or the Commonwealth of Puerto Rico.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/76-FR-78468" class="fr-reference" data-reference="76 FR 78468">76 FR 78468</a>, Dec. 19, 2011, as amended at <a href="https://www.federalregister.gov/citation/80-FR-66308" class="fr-reference" data-reference="80 FR 66308">80 FR 66308</a>, Oct. 28, 2015]
+</p>
+</div>
+
+<div class="section" id="1003.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2025-01-01/title-12/section-1003.2","citation":"12 CFR 1003.2"}'>§ 1003.2 Definitions.</h4>
+<p>In this part:</p>
+<div id="p-1003.2(a)">
+<p class="indent-1" data-title="1003.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Act</em>  means the Home Mortgage Disclosure Act (HMDA) (<a href="https://www.govinfo.gov/link/uscode/12/2801" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 2801</a> <em>et seq.</em>), as amended.</p>
+</div>
+<div id="p-1003.2(b)">
+<p class="indent-1" data-title="1003.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Application</em> —</p>
+<div id="p-1003.2(b)(1)">
+<p class="indent-2" data-title="1003.2(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">In general.</em>  Application means an oral or written request for a covered loan that is made in accordance with procedures used by a financial institution for the type of credit requested.</p>
+</div>
+<div id="p-1003.2(b)(2)">
+<p class="indent-2" data-title="1003.2(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Preapproval programs.</em>  A request for preapproval for a home purchase loan, other than a home purchase loan that will be an open-end line of credit, a reverse mortgage, or secured by a multifamily dwelling, is an application under this section if the request is reviewed under a program in which the financial institution, after a comprehensive analysis of the creditworthiness of the applicant, issues a written commitment to the applicant valid for a designated period of time to extend a home purchase loan up to a specified amount. The written commitment may not be subject to conditions other than:</p>
+<div id="p-1003.2(b)(2)(i)">
+<p class="indent-3" data-title="1003.2(b)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Conditions that require the identification of a suitable property;</p>
+</div>
+<div id="p-1003.2(b)(2)(ii)">
+<p class="indent-3" data-title="1003.2(b)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Conditions that require that no material change has occurred in the applicant's financial condition or creditworthiness prior to closing; and</p>
+</div>
+<div id="p-1003.2(b)(2)(iii)">
+<p class="indent-3" data-title="1003.2(b)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Limited conditions that are not related to the financial condition or creditworthiness of the applicant that the financial institution ordinarily attaches to a traditional home mortgage application.</p>
+</div>
+</div>
+</div>
+<div id="p-1003.2(c)">
+<p class="indent-1" data-title="1003.2(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Branch office</em>  means:</p>
+<div id="p-1003.2(c)(1)">
+<p class="indent-2" data-title="1003.2(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Any office of a bank, savings association, or credit union that is considered a branch by the Federal or State supervisory agency applicable to that institution, excluding automated teller machines and other free-standing electronic terminals; and</p>
+</div>
+<div id="p-1003.2(c)(2)">
+<p class="indent-2" data-title="1003.2(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Any office of a for-profit mortgage-lending institution (other than a bank, savings association, or credit union) that takes applications from the public for covered loans. A for-profit mortgage-lending institution (other than a bank, savings association, or credit union) is also deemed to have a branch office in an MSA or in an MD, if, in the preceding calendar year, it received applications for, originated, or purchased five or more covered loans related to property located in that MSA or MD, respectively.</p>
+</div>
+</div>
+<div id="p-1003.2(d)">
+<p class="indent-1" data-title="1003.2(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Closed-end mortgage loan</em>  means an extension of credit that is secured by a lien on a dwelling and that is not an open-end line of credit under <a href="/on/2025-01-01/title-12/section-1003.2#p-1003.2(o)" class="cfr external">paragraph (o)</a> of this section.</p>
+</div>
+<div id="p-1003.2(e)">
+<p class="indent-1" data-title="1003.2(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <em class="paragraph-heading">Covered loan</em>  means a closed-end mortgage loan or an open-end line of credit that is not an excluded transaction under <a href="/on/2025-01-01/title-12/section-1003.3#p-1003.3(c)" class="cfr external">§ 1003.3(c)</a>.</p>
+</div>
+<div id="p-1003.2(f)">
+<p class="indent-1" data-title="1003.2(f)"><span class="paragraph-hierarchy"><span class="paren">(</span>f<span class="paren">)</span></span> <em class="paragraph-heading">Dwelling</em>  means a residential structure, whether or not attached to real property. The term includes but is not limited to a detached home, an individual condominium or cooperative unit, a manufactured home or other factory-built home, or a multifamily residential structure or community.</p>
+</div>
+<div id="p-1003.2(g)">
+<p class="indent-1" data-title="1003.2(g)"><span class="paragraph-hierarchy"><span class="paren">(</span>g<span class="paren">)</span></span> <em class="paragraph-heading">Financial institution</em>  means a depository financial institution or a nondepository financial institution, where:</p>
+<div id="p-1003.2(g)(1)">
+<p class="indent-2" data-title="1003.2(g)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Depository financial institution</em>  means a bank, savings association, or credit union that:</p>
+<div id="p-1003.2(g)(1)(i)">
+<p class="indent-3" data-title="1003.2(g)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> On the preceding December 31 had assets in excess of the asset threshold established and published annually by the Bureau for coverage by the Act, based on the year-to-year change in the average of the Consumer Price Index for Urban Wage Earners and Clerical Workers, not seasonally adjusted, for each twelve month period ending in November, with rounding to the nearest million;</p>
+</div>
+<div id="p-1003.2(g)(1)(ii)">
+<p class="indent-3" data-title="1003.2(g)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> On the preceding December 31, had a home or branch office in an MSA;</p>
+</div>
+<div id="p-1003.2(g)(1)(iii)">
+<p class="indent-3" data-title="1003.2(g)(1)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> In the preceding calendar year, originated at least one home purchase loan or refinancing of a home purchase loan, secured by a first lien on a one- to four-unit dwelling;</p>
+</div>
+<div id="p-1003.2(g)(1)(iv)">
+<p class="indent-3" data-title="1003.2(g)(1)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> Meets one or more of the following two criteria:</p>
+<div id="p-1003.2(g)(1)(iv)(A)">
+<p class="indent-4" data-title="1003.2(g)(1)(iv)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> The institution is federally insured or regulated; or</p>
+</div>
+<div id="p-1003.2(g)(1)(iv)(B)">
+<p class="indent-4" data-title="1003.2(g)(1)(iv)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> Any loan referred to in <a href="/on/2025-01-01/title-12/section-1003.2#p-1003.2(g)(1)(iii)" class="cfr external">paragraph (g)(1)(iii)</a> of this section was insured, guaranteed, or supplemented by a Federal agency, or was intended by the institution for sale to the Federal National Mortgage Association or the Federal Home Loan Mortgage Corporation; and</p>
+</div>
+</div>
+<div id="p-1003.2(g)(1)(v)">
+<p class="indent-3" data-title="1003.2(g)(1)(v)"><span class="paragraph-hierarchy"><span class="paren">(</span>v<span class="paren">)</span></span> Meets at least one of the following criteria:</p>
+<div id="p-1003.2(g)(1)(v)(A)">
+<p class="indent-4" data-title="1003.2(g)(1)(v)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> In each of the two preceding calendar years, originated at least 25 closed-end mortgage loans that are not excluded from this part pursuant to <a href="/on/2025-01-01/title-12/section-1003.3#p-1003.3(c)(1)" class="cfr external">§ 1003.3(c)(1)</a> through <a href="/on/2025-01-01/title-12/section-1003.3#p-1003.3(c)(10)" class="cfr external">(10)</a> or <a href="/on/2025-01-01/title-12/section-1003.3#p-1003.3(c)(13)" class="cfr external">(c)(13)</a>; or</p>
+</div>
+<div id="p-1003.2(g)(1)(v)(B)">
+<p class="indent-4" data-title="1003.2(g)(1)(v)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> In each of the two preceding calendar years, originated at least 200 open-end lines of credit that are not excluded from this part pursuant to <a href="/on/2025-01-01/title-12/section-1003.3#p-1003.3(c)(1)" class="cfr external">§ 1003.3(c)(1)</a> through <a href="/on/2025-01-01/title-12/section-1003.3#p-1003.3(c)(10)" class="cfr external">(10)</a>; and</p>
+</div>
+</div>
+</div>
+<div id="p-1003.2(g)(2)">
+<p class="indent-2" data-title="1003.2(g)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Nondepository financial institution</em>  means a for-profit mortgage-lending institution (other than a bank, savings association, or credit union) that:</p>
+<div id="p-1003.2(g)(2)(i)">
+<p class="indent-3" data-title="1003.2(g)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> On the preceding December 31, had a home or branch office in an MSA; and</p>
+</div>
+<div id="p-1003.2(g)(2)(ii)">
+<p class="indent-3" data-title="1003.2(g)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Meets at least one of the following criteria:</p>
+<div id="p-1003.2(g)(2)(ii)(A)">
+<p class="indent-4" data-title="1003.2(g)(2)(ii)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> In each of the two preceding calendar years, originated at least 25 closed-end mortgage loans that are not excluded from this part pursuant to <a href="/on/2025-01-01/title-12/section-1003.3#p-1003.3(c)(1)" class="cfr external">§ 1003.3(c)(1)</a> through <a href="/on/2025-01-01/title-12/section-1003.3#p-1003.3(c)(10)" class="cfr external">(10)</a> or <a href="/on/2025-01-01/title-12/section-1003.3#p-1003.3(c)(13)" class="cfr external">(c)(13)</a>; or</p>
+</div>
+<div id="p-1003.2(g)(2)(ii)(B)">
+<p class="indent-4" data-title="1003.2(g)(2)(ii)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> In each of the two preceding calendar years, originated at least 200 open-end lines of credit that are not excluded from this part pursuant to <a href="/on/2025-01-01/title-12/section-1003.3#p-1003.3(c)(1)" class="cfr external">§ 1003.3(c)(1)</a> through <a href="/on/2025-01-01/title-12/section-1003.3#p-1003.3(c)(10)" class="cfr external">(10)</a>.</p>
+</div>
+</div>
+</div>
+</div>
+<div id="p-1003.2(h)">
+<p class="indent-1" data-title="1003.2(h)"><span class="paragraph-hierarchy"><span class="paren">(</span>h<span class="paren">)</span></span> [Reserved]</p>
+</div>
+<div id="p-1003.2(i)">
+<p class="indent-1" data-title="1003.2(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> <em class="paragraph-heading">Home improvement loan</em>  means a closed-end mortgage loan or an open-end line of credit that is for the purpose, in whole or in part, of repairing, rehabilitating, remodeling, or improving a dwelling or the real property on which the dwelling is located.</p>
+</div>
+<div id="p-1003.2(j)">
+<p class="indent-1" data-title="1003.2(j)"><span class="paragraph-hierarchy"><span class="paren">(</span>j<span class="paren">)</span></span> <em class="paragraph-heading">Home purchase loan</em>  means a closed-end mortgage loan or an open-end line of credit that is for the purpose, in whole or in part, of purchasing a dwelling.</p>
+</div>
+<div id="p-1003.2(k)">
+<p class="indent-1" data-title="1003.2(k)"><span class="paragraph-hierarchy"><span class="paren">(</span>k<span class="paren">)</span></span> <em class="paragraph-heading">Loan/Application Register</em>  means both the record of information required to be collected pursuant to <a href="/on/2025-01-01/title-12/section-1003.4" class="cfr external">§ 1003.4</a> and the record submitted annually or quarterly, as applicable, pursuant to <a href="/on/2025-01-01/title-12/section-1003.5#p-1003.5(a)" class="cfr external">§ 1003.5(a)</a>.</p>
+</div>
+<div id="p-1003.2(l)">
+<p class="indent-1" data-title="1003.2(l)"><span class="paragraph-hierarchy"><span class="paren">(</span>l<span class="paren">)</span></span> <em class="paragraph-heading">Manufactured home</em>  means any residential structure as defined under regulations of the U.S. Department of Housing and Urban Development establishing manufactured home construction and safety standards (<a href="/on/2025-01-01/title-24/section-3280.2" class="cfr external">24 CFR 3280.2</a>). For purposes of <a href="/on/2025-01-01/title-12/section-1003.4#p-1003.4(a)(5)" class="cfr e

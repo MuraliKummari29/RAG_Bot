@@ -1,0 +1,123 @@
+
+<div class="part" id="part-1240"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-04-02/title-12/part-1240&quot;,&quot;citation&quot;:&quot;12 CFR Part 1240&quot;}">PART 1240—CAPITAL ADEQUACY OF ENTERPRISES
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/4511" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 4511</a>, <a href="https://www.govinfo.gov/link/uscode/12/4513" class="usc external" target="_blank" rel="noopener noreferrer">4513</a>, <a href="https://www.govinfo.gov/link/uscode/12/4513b" class="usc external" target="_blank" rel="noopener noreferrer">4513b</a>, <a href="https://www.govinfo.gov/link/uscode/12/4514" class="usc external" target="_blank" rel="noopener noreferrer">4514</a>, <a href="https://www.govinfo.gov/link/uscode/12/4515" class="usc external" target="_blank" rel="noopener noreferrer">4515</a>, <a href="https://www.govinfo.gov/link/uscode/12/4517" class="usc external" target="_blank" rel="noopener noreferrer">4517</a>, <a href="https://www.govinfo.gov/link/uscode/12/4526" class="usc external" target="_blank" rel="noopener noreferrer">4526</a>, <a href="https://www.govinfo.gov/link/uscode/12/4611" class="usc external" target="_blank" rel="noopener noreferrer">4611-4612</a>, <a href="https://www.govinfo.gov/link/uscode/12/4631" class="usc external" target="_blank" rel="noopener noreferrer">4631</a>-36.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/85-FR-82198" class="fr-reference" data-reference="85 FR 82198">85 FR 82198</a>, Dec. 17, 2020, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-04-02/title-12/part-1240/subpart-A&quot;,&quot;citation&quot;:&quot;12 CFR Part 1240 Subpart A&quot;}">Subpart A—General Provisions</h2>
+<div class="section" id="1240.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-04-02/title-12/section-1240.1","citation":"12 CFR 1240.1"}'>§ 1240.1 Purpose, applicability, reservations of authority, reporting, and timing.</h4>
+<div id="p-1240.1(a)">
+<p class="indent-1" data-title="1240.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Purpose.</em>  This part establishes capital requirements and overall capital adequacy standards for the Enterprises. This part includes methodologies for calculating capital requirements, disclosure requirements related to the capital requirements, and transition provisions for the application of this part.</p>
+</div>
+<div id="p-1240.1(b)">
+<p class="indent-1" data-title="1240.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Authorities</em> —</p>
+<div id="p-1240.1(b)(1)">
+<p class="indent-2" data-title="1240.1(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Limitations of authority.</em>  Nothing in this part shall be read to limit the authority of FHFA to take action under other provisions of law, including action to address unsafe or unsound practices or conditions, deficient capital levels, or violations of law or regulation under the Safety and Soundness Act, and including action under sections 1313(a)(2), 1365-1367, 1371-1376 of the Safety and Soundness Act (<a href="https://www.govinfo.gov/link/uscode/12/4513" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 4513(a)(2)</a>, <a href="https://www.govinfo.gov/link/uscode/12/4615" class="usc external" target="_blank" rel="noopener noreferrer">4615-4617</a>, and <a href="https://www.govinfo.gov/link/uscode/12/4631" class="usc external" target="_blank" rel="noopener noreferrer">4631-4636</a>).</p>
+</div>
+<div id="p-1240.1(b)(2)">
+<p class="indent-2" data-title="1240.1(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Permissible activities.</em>  Nothing in this part may be construed to authorize, permit, or require an Enterprise to engage in any activity not authorized by its authorizing statute or that would otherwise be inconsistent with its authorizing statute or the Safety and Soundness Act.</p>
+</div>
+</div>
+<div id="p-1240.1(c)">
+<p class="indent-1" data-title="1240.1(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Applicability</em> —</p>
+<div id="p-1240.1(c)(1)">
+<p class="indent-2" data-title="1240.1(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Covered regulated entities.</em>  This part applies on a consolidated basis to each Enterprise.</p>
+</div>
+<div id="p-1240.1(c)(2)">
+<p class="indent-2" data-title="1240.1(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Capital requirements and overall capital adequacy standards.</em>  Subject to <a href="/on/2024-04-02/title-12/section-1240.4" class="cfr external">§ 1240.4</a>, each Enterprise must calculate its capital requirements and meet the overall capital adequacy standards in <a href="/on/2024-04-02/title-12/part-1240/subpart-B" class="cfr external">subpart B of this part</a>.</p>
+</div>
+<div id="p-1240.1(c)(3)">
+<p class="indent-2" data-title="1240.1(c)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> <em class="paragraph-heading">Regulatory capital.</em>  Subject to <a href="/on/2024-04-02/title-12/section-1240.4" class="cfr external">§ 1240.4</a>, each Enterprise must calculate its regulatory capital in accordance with <a href="/on/2024-04-02/title-12/part-1240/subpart-C" class="cfr external">subpart C of this part</a>.</p>
+</div>
+<div id="p-1240.1(c)(4)">
+<p class="indent-2" data-title="1240.1(c)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> <em class="paragraph-heading">Risk-weighted assets.</em> </p>
+<div id="p-1240.1(c)(4)(i)">
+<p class="indent-3" data-title="1240.1(c)(4)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Subject to <a href="/on/2024-04-02/title-12/section-1240.4" class="cfr external">§ 1240.4</a>, each Enterprise must use the methodologies in <a href="/on/2024-04-02/title-12/part-1240/subpart-D" class="cfr external">subparts D</a> and <a href="/on/2024-04-02/title-12/part-1240/subpart-F" class="cfr external">F of this part</a> to calculate standardized total risk-weighted assets.</p>
+</div>
+<div id="p-1240.1(c)(4)(ii)">
+<p class="indent-3" data-title="1240.1(c)(4)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Subject to <a href="/on/2024-04-02/title-12/section-1240.4" class="cfr external">§ 1240.4</a>, each Enterprise must use the methodologies in <a href="/on/2024-04-02/title-12/part-1240/subpart-E" class="cfr external">subparts E</a> and <a href="/on/2024-04-02/title-12/part-1240/subpart-F" class="cfr external">F of this part</a> to calculate advanced approaches total risk-weighted assets.</p>
+</div>
+</div>
+</div>
+<div id="p-1240.1(d)">
+<p class="indent-1" data-title="1240.1(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Reservation of authority regarding capital.</em>  Subject to applicable provisions of the Safety and Soundness Act—</p>
+<div id="p-1240.1(d)(1)">
+<p class="indent-2" data-title="1240.1(d)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Additional capital in the aggregate.</em>  FHFA may require an Enterprise to hold an amount of regulatory capital greater than otherwise required under this part if FHFA determines that the Enterprise's capital requirements under this part are not commensurate with the Enterprise's credit, market, operational, or other risks.</p>
+</div>
+<div id="p-1240.1(d)(2)">
+<p class="indent-2" data-title="1240.1(d)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Regulatory capital elements.</em> </p>
+<div id="p-1240.1(d)(2)(i)">
+<p class="indent-3" data-title="1240.1(d)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> If FHFA determines that a particular common equity tier 1 capital, additional tier 1 capital, or tier 2 capital element has characteristics or terms that diminish its ability to absorb losses, or otherwise present safety and soundness concerns, FHFA may require the Enterprise to exclude all or a portion of such element from common equity tier 1 capital, additional tier 1 capital, or tier 2 capital, as appropriate.</p>
+</div>
+<div id="p-1240.1(d)(2)(ii)">
+<p class="indent-3" data-title="1240.1(d)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Notwithstanding the criteria for regulatory capital instruments set forth in <a href="/on/2024-04-02/title-12/part-1240/subpart-C" class="cfr external">subpart C of this part</a>, FHFA may find that a capital element may be included in an Enterprise's common equity tier 1 capital, additional tier 1 capital, or tier 2 capital on a permanent or temporary basis consistent with the loss absorption capacity of the element and in accordance with <a href="/on/2024-04-02/title-12/section-1240.20#p-1240.20(e)" class="cfr external">§ 1240.20(e)</a>.</p>
+</div>
+</div>
+<div id="p-1240.1(d)(3)">
+<p class="indent-2" data-title="1240.1(d)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> <em class="paragraph-heading">Risk-weighted asset amounts.</em>  If FHFA determines that the risk-weighted asset amount calculated under this part by the Enterprise for one or more exposures is not commensurate with the risks associated with those exposures, FHFA may require the Enterprise to assign a different risk-weighted asset amount to the exposure(s) or to deduct the amount of the exposure(s) from its regulatory capital.</p>
+</div>
+<div id="p-1240.1(d)(4)">
+<p class="indent-2" data-title="1240.1(d)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> <em class="paragraph-heading">Total leverage.</em>  If FHFA determines that the adjusted total asset amount calculated by an Enterprise is inappropriate for the exposure(s) or the circumstances of the Enterprise, FHFA may require the Enterprise to adjust this exposure amount in the numerator and the denominator for purposes of the leverage ratio calculations.</p>
+</div>
+<div id="p-1240.1(d)(5)">
+<p class="indent-2" data-title="1240.1(d)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> <em class="paragraph-heading">Consolidation of certain exposures.</em>  FHFA may determine that the risk-based capital treatment for an exposure or the treatment provided to an entity that is not consolidated on the Enterprise's balance sheet is not commensurate with the risk of the exposure and the relationship of the Enterprise to the entity. Upon making this determination, FHFA may require the Enterprise to treat the exposure or entity as if it were consolidated on the balance sheet of the Enterprise for purposes of determining the Enterprise's risk-based capital requirements and calculating the Enterprise's risk-based capital ratios accordingly. FHFA will look to the substance of, and risk associated with, the transaction, as well as other relevant factors FHFA deems appropriate in determining whether to require such treatment.</p>
+</div>
+<div id="p-1240.1(d)(6)">
+<p class="indent-2" data-title="1240.1(d)(6)"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> <em class="paragraph-heading">Other reservation of authority.</em>  With respect to any deduction or limitation required under this part, FHFA may require a different deduction or limitation, provided that such alternative deduction or limitation is commensurate with the Enterprise's risk and consistent with safety and soundness.</p>
+</div>
+</div>
+<div id="p-1240.1(e)">
+<p class="indent-1" data-title="1240.1(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <em class="paragraph-heading">Corrective action and enforcement.</em> </p>
+<div id="p-1240.1(e)(1)">
+<p class="indent-2" data-title="1240.1(e)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> FHFA may enforce this part pursuant to sections 1371, 1372, and 1376 of the Safety and Soundness Act (<a href="https://www.govinfo.gov/link/uscode/12/4631" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 4631</a>, <a href="https://www.govinfo.gov/link/uscode/12/4632" class="usc external" target="_blank" rel="noopener noreferrer">4632</a>, <a href="https://www.govinfo.gov/link/uscode/12/4636" class="usc external" target="_blank" rel="noopener noreferrer">4636</a>).</p>
+</div>
+<div id="p-1240.1(e)(2)">
+<p class="indent-2" data-title="1240.1(e)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> FHFA also may enforce the total capital requirement established under <a href="/on/2024-04-02/title-12/section-1240.10#p-1240.10(a)" class="cfr external">§ 1240.10(a)</a> and the core capital requirement established under <a href="/on/2024-04-02/title-12/section-1240.10#p-1240.10(e)" class="cfr external">§ 1240.10(e)</a> pursuant to section 1364 of the Safety and Soundness Act (<a href="https://www.govinfo.gov/link/uscode/12/4614" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 4614</a>).</p>
+</div>
+<div id="p-1240.1(e)(3)">
+<p class="indent-2" data-title="1240.1(e)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> This part is also a prudential standard adopted under section 1313B of the Safety and Soundness Act (<a href="https://www.govinfo.gov/link/uscode/12/4513b" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 4513b</a>), excluding <a href="/on/2024-04-02/title-12/section-1240.11" class="cfr external">§ 1240.11</a>, which is a prudential standard only for purposes of <a href="/on/2024-04-02/title-12/section-1240.4" class="cfr external">§ 1240.4</a>. Section 1313B of the Safety and Soundness Act (<a href="https://www.govinfo.gov/link/uscode/12/4513b" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 4513b</a>) authorizes the Director to require that an Enterprise submit a corrective plan under <a href="/on/2024-04-02/title-12/section-1236.4" class="cfr external">§ 1236.4</a> specifying the actions the Enterprise will take to correct the deficiency if the Director determines that an Enterprise is not in compliance with this part.</p>
+</div>
+</div>
+<div id="p-1240.1(f)">
+<p class="indent-1" data-title="1240.1(f)"><span class="paragraph-hierarchy"><span class="paren">(</span>f<span class="paren">)</span></span> <em class="paragraph-heading">Reporting procedure and timing</em> —</p>
+<div id="p-1240.1(f)(1)">
+<p class="indent-2" data-title="1240.1(f)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Capital Reports</em> —</p>
+<div id="p-1240.1(f)(1)(i)">
+<p class="indent-3" data-title="1240.1(f)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> <em class="paragraph-heading">In general.</em>  Each Enterprise shall file a capital report with FHFA every calendar quarter providing the information and data required by FHFA. The specifics of required information and data, and the report format, will be separately provided to the Enterprise by FHFA.</p>
+</div>
+<div id="p-1240.1(f)(1)(ii)">
+<p class="indent-3" data-title="1240.1(f)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> <em class="paragraph-heading">Required content.</em>  The capital report shall include, as of the end of the last calendar quarter—</p>
+<div id="p-1240.1(f)(1)(ii)(A)">
+<p class="indent-4" data-title="1240.1(f)(1)(ii)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> The common equity tier 1 capital, core capital, tier 1 capital, total capital, and adjusted total capital of the Enterprise;</p>
+</div>
+<div id="p-1240.1(f)(1)(ii)(B)">
+<p class="indent-4" data-title="1240.1(f)(1)(ii)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> The stress capital buffer, the capital conservation buffer amount (if prescribed by FHFA), the stability capital buffer, and the maximum payout ratio of the Enterprise;</p>
+</div>
+<div id="p-1240.1(f)(1)(ii)(C)">
+<p class="indent-4" data-title="1240.1(f)(1)(ii)(C)"><span class="paragraph-hierarchy"><span class="paren">(</span>C<span class="paren">)</span></span> The adjusted total assets of the Enterprise; and</p>
+</div>
+<div id="p-1240.1(f)(1)(ii)(D)">
+<p class="indent-4" data-title="1240.1(f)(1)(ii)(D)"><span class="paragraph-hierarchy"><span class="paren">(</span>D<span class="paren">)</span></span> The standardized total risk-weighted assets of the Enterprise.</p>
+</div>
+</div>
+</div>
+<div id="p-1240.1(f)(2)">
+<p class="indent-2" data-title="1240.1(f)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Timing.</em>  The Enterprise must submit the capital report not later than 60 days after the last day of the calendar quarter or at such other time as the Director requires.</p>
+</div>
+<div id="p-1240.1(f)(3)">
+<p class="indent-2" data-title="1240.1(f)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> <em class="paragraph-heading">Approval.</em>  The capital report must be approved by the Chief Risk Officer and the Chief Financial Officer of an Enterprise prior to submission to FHFA.</p>
+</div>
+<div id="p-1240.1(f)(4)">
+<p class="indent-2" data-title="1240.1(f)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> <em class="paragraph-heading">Adjustment.</em>  In the event an Enterprise makes an adjustment to its financial statements for a quarter or a date for which information was provided pursuant to this <a href="/on/2024-04-02/title-12/section-1240.1#p-1240.1(f)" class="cfr external">paragraph (f)</a>, which would cause an adjustment to a capital report, an Enterprise must file with the Director an amended capital report not later than 15 days after the date of such adjustment.</p>
+</div>
+<div id="p-1240.1(f)(5)"><p class="indent-2" data-title="1240.1(f)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> <em class="paragraph-heading">Public disclosure.</em>  An Enterprise must disclose in an appropriate publicly available filing or other document each of the information reported under <a href="/on/2024-04-02/title-12/section-1240.1#p-1240.1(f)(1)(ii)" class="cfr external">paragraph (f)(1)(ii)</a> of this section.</p></div>
+</div>
+</div>
+
+<div class="section" id="1240.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-04-02/title-12/section-1240.2","citation":"12 CFR 1240.2

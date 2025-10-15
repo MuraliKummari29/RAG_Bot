@@ -1,0 +1,388 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39785242,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 11905091,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 11841545,
+          "children": [
+            {
+              "identifier": "204",
+              "label": "Part 204\u2014Reserve Requirements of Depository Institutions (Regulation D)",
+              "label_level": "Part 204",
+              "label_description": "Reserve Requirements of Depository Institutions (Regulation D)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 152443,
+              "children": [
+                {
+                  "identifier": "204.1",
+                  "label": "\u00a7 204.1 Authority, purpose and scope.",
+                  "label_level": "\u00a7 204.1",
+                  "label_description": "Authority, purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3431
+                },
+                {
+                  "identifier": "204.2",
+                  "label": "\u00a7 204.2 Definitions.",
+                  "label_level": "\u00a7 204.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-07-17T20:00:17-0400",
+                  "size": 43383
+                },
+                {
+                  "identifier": "204.3",
+                  "label": "\u00a7 204.3 Reporting and location.",
+                  "label_level": "\u00a7 204.3",
+                  "label_description": "Reporting and location.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2019-02-14T06:00:05-0500",
+                  "size": 5005
+                },
+                {
+                  "identifier": "204.4",
+                  "label": "\u00a7 204.4 Computation of required reserves.",
+                  "label_level": "\u00a7 204.4",
+                  "label_description": "Computation of required reserves.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2024-12-23T17:40:32-0500",
+                  "size": 4292
+                },
+                {
+                  "identifier": "204.5",
+                  "label": "\u00a7 204.5 Maintenance of required reserves.",
+                  "label_level": "\u00a7 204.5",
+                  "label_description": "Maintenance of required reserves.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6574
+                },
+                {
+                  "identifier": "204.6",
+                  "label": "\u00a7 204.6 Charges for deficiencies.",
+                  "label_level": "\u00a7 204.6",
+                  "label_description": "Charges for deficiencies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1778
+                },
+                {
+                  "identifier": "204.7",
+                  "label": "\u00a7 204.7 Supplemental reserve requirement.",
+                  "label_level": "\u00a7 204.7",
+                  "label_description": "Supplemental reserve requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3231
+                },
+                {
+                  "identifier": "204.8",
+                  "label": "\u00a7 204.8 International banking facilities.",
+                  "label_level": "\u00a7 204.8",
+                  "label_description": "International banking facilities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 7726
+                },
+                {
+                  "identifier": "204.9",
+                  "label": "\u00a7 204.9 Emergency reserve requirement.",
+                  "label_level": "\u00a7 204.9",
+                  "label_description": "Emergency reserve requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1221
+                },
+                {
+                  "identifier": "204.10",
+                  "label": "\u00a7 204.10 Payment of interest on balances.",
+                  "label_level": "\u00a7 204.10",
+                  "label_description": "Payment of interest on balances.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2025-01-16T19:50:52-0500",
+                  "size": 7438
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR5df56aaf5d92cf7",
+                  "label": "Interpretations",
+                  "label_level": "Interpretations",
+                  "label_description": "Interpretations",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 68364,
+                  "children": [
+                    {
+                      "identifier": "204.121",
+                      "label": "\u00a7 204.121 Bankers' banks.",
+                      "label_level": "\u00a7 204.121",
+                      "label_description": "Bankers' banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2021-05-11T22:10:06-0400",
+                      "size": 7540
+                    },
+                    {
+                      "identifier": "204.122",
+                      "label": "\u00a7 204.122 Secondary market activities of international banking facilities.",
+                      "label_level": "\u00a7 204.122",
+                      "label_description": "Secondary market activities of international banking facilities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4597
+                    },
+                    {
+                      "identifier": "204.123",
+                      "label": "\u00a7 204.123 Sale of Federal funds by investment companies or trusts in which the entire beneficial interest is held exclusively by depository institutions.",
+                      "label_level": "\u00a7 204.123",
+                      "label_description": "Sale of Federal funds by investment companies or trusts in which the entire beneficial interest is held exclusively by depository institutions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4982
+                    },
+                    {
+                      "identifier": "204.124",
+                      "label": "\u00a7 204.124 Repurchase agreement involving shares of a money market mutual fund whose portfolio consists wholly of United States Treasury and Federal agency securities.",
+                      "label_level": "\u00a7 204.124",
+                      "label_description": "Repurchase agreement involving shares of a money market mutual fund whose portfolio consists wholly of United States Treasury and Federal agency securities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4191
+                    },
+                    {
+                      "identifier": "204.125",
+                      "label": "\u00a7 204.125 Foreign, international, and supranational entities referred to in \u00a7\u00a7 204.2(c)(1)(iii)(E) and (f)(1)(iv)(E) and 204.8(a)(2)(i)(B)(<em>5</em>).",
+                      "label_level": "\u00a7 204.125",
+                      "label_description": "Foreign, international, and supranational entities referred to in \u00a7\u00a7 204.2(c)(1)(iii)(E) and (f)(1)(iv)(E) and 204.8(a)(2)(i)(B)(<em>5</em>).",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2023-07-17T20:00:17-0400",
+                      "size": 2706
+                    },
+                    {
+                      "identifier": "204.126",
+                      "label": "\u00a7 204.126 Depository institution participation in \u201cFederal funds\u201d market.",
+                      "label_level": "\u00a7 204.126",
+                      "label_description": "Depository institution participation in \u201cFederal funds\u201d market.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2838
+                    },
+                    {
+                      "identifier": "204.127",
+                      "label": "\u00a7 204.127 Nondepository participation in \u201cFederal funds\u201d market.",
+                      "label_level": "\u00a7 204.127",
+                      "label_description": "Nondepository participation in \u201cFederal funds\u201d market.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2351
+                    },
+                    {
+                      "identifier": "204.128",
+                      "label": "\u00a7 204.128 Deposits at foreign branches guaranteed by domestic office of a depository institution.",
+                      "label_level": "\u00a7 204.128",
+                      "label_description": "Deposits at foreign branches guaranteed by domestic office of a depository institution.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3158
+                    },
+                    {
+                      "identifier": "204.130",
+                      "label": "\u00a7 204.130 Eligibility for NOW accounts.",
+                      "label_level": "\u00a7 204.130",
+                      "label_description": "Eligibility for NOW accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5107
+                    },
+                    {
+                      "identifier": "204.131",
+                      "label": "\u00a7 204.131 Participation by a depository institution in the secondary market for its own time deposits.",
+                      "label_level": "\u00a7 204.131",
+                      "label_description": "Participation by a depository institution in the secondary market for its own time deposits.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6741
+                    },
+                    {
+                      "identifier": "204.132",
+                      "label": "\u00a7 204.132 Treatment of loan strip participations.",
+                      "label_level": "\u00a7 204.132",
+                      "label_description": "Treatment of loan strip participations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2940
+                    },
+                    {
+                      "identifier": "204.133",
+                      "label": "\u00a7 204.133 Multiple savings deposits treated as a transaction account.",
+                      "label_level": "\u00a7 204.133",
+                      "label_description": "Multiple savings deposits treated as a transaction account.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5935
+                    },
+                    {
+                      "identifier": "204.134",
+                      "label": "\u00a7 204.134 Linked time deposits and transaction accounts.",
+                      "label_level": "\u00a7 204.134",
+                      "label_description": "Linked time deposits and transaction accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4401
+                    },
+                    {
+                      "identifier": "204.135",
+                      "label": "\u00a7 204.135 Shifting funds between depository institutions to make use of the low reserve tranche.",
+                      "label_level": "\u00a7 204.135",
+                      "label_description": "Shifting funds between depository institutions to make use of the low reserve tranche.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5689
+                    },
+                    {
+                      "identifier": "204.136",
+                      "label": "\u00a7 204.136 Treatment of trust overdrafts for reserve requirement reporting purposes.",
+                      "label_level": "\u00a7 204.136",
+                      "label_description": "Treatment of trust overdrafts for reserve requirement reporting purposes.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5188
+                    }
+                  ],
+                  "descendant_range": "204.121 \u2013 204.136"
+                }
+              ],
+              "descendant_range": "204.1 \u2013 204.136"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

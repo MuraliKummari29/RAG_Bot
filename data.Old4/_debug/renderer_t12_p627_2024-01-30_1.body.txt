@@ -1,0 +1,152 @@
+
+<div class="part" id="part-627"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-01-30/title-12/part-627&quot;,&quot;citation&quot;:&quot;12 CFR Part 627&quot;}">PART 627—TITLE IV CONSERVATORS, RECEIVERS, BRIDGE SYSTEM BANKS, AND VOLUNTARY LIQUIDATIONS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph">Secs. 4.2, 5.9, 5.10, 5.17, 5.51, 5.58, 5.61, 5.61C of the Farm Credit Act (<a href="https://www.govinfo.gov/link/uscode/12/2183" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 2183</a>, <a href="https://www.govinfo.gov/link/uscode/12/2243" class="usc external" target="_blank" rel="noopener noreferrer">2243</a>, <a href="https://www.govinfo.gov/link/uscode/12/2244" class="usc external" target="_blank" rel="noopener noreferrer">2244</a>, <a href="https://www.govinfo.gov/link/uscode/12/2252" class="usc external" target="_blank" rel="noopener noreferrer">2252</a>, <a href="https://www.govinfo.gov/link/uscode/12/2277a" class="usc external" target="_blank" rel="noopener noreferrer">2277a</a>, <a href="https://www.govinfo.gov/link/uscode/12/2277a-7" class="usc external" target="_blank" rel="noopener noreferrer">2277a-7</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/57-FR-46482" class="fr-reference" data-reference="57 FR 46482">57 FR 46482</a>, Oct. 9, 1992, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-01-30/title-12/part-627/subpart-A&quot;,&quot;citation&quot;:&quot;12 CFR Part 627 Subpart A&quot;}">Subpart A—General Provisions</h2>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/88-FR-82244" class="fr-reference" data-reference="88 FR 82244">88 FR 82244</a>, Nov. 24, 2023, unless otherwise noted.
+</p></div>
+<div class="section" id="627.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-01-30/title-12/section-627.1","citation":"12 CFR 627.1"}'>§ 627.1 Applicability.</h4>
+<p>The provisions of this part apply to conservatorships, receiverships, and voluntary liquidations of System institutions chartered under titles I, II, III, IV, and VII of the Act.</p>
+</div>
+
+<div class="section" id="627.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-01-30/title-12/section-627.2","citation":"12 CFR 627.2"}'>§ 627.2 Definitions.</h4>
+<p>For the purposes of this part, the following definitions apply:</p>
+<div id="p-627.2(Act)">
+<p class="indent-1" data-title="627.2 “Act”" data-term="true"><em class="paragraph-hierarchy">Act</em>   means the Farm Credit Act of 1971, as amended.</p>
+</div>
+<div id="p-627.2(Conservator)">
+<p class="indent-1" data-title="627.2 “Conservator”" data-term="true"><em class="paragraph-hierarchy">Conservator</em>   means the Farm Credit System Insurance Corporation acting in its capacity as the conservator of a Farm Credit institution.</p>
+</div>
+<div id="p-627.2(Farm%20Credit%20institution(s)%20or%20institution(s))">
+<p class="indent-1" data-title="627.2 “Farm Credit institution(s) or institution(s)”" data-term="true"><em class="paragraph-hierarchy">Farm Credit institution(s) or institution(s)</em>   means all Farm Credit banks, associations, service corporations chartered under title IV of the Act, and the Federal Farm Credit Banks Funding Corporation. These two terms do not include any bridge System bank chartered by FCA, in accordance with section 5.61C(h)(2) of the Act.</p>
+</div>
+<div id="p-627.2(FCSIC)">
+<p class="indent-1" data-title="627.2 “FCSIC”" data-term="true"><em class="paragraph-hierarchy">FCSIC</em>   means the Farm Credit System Insurance Corporation.</p>
+</div>
+<div id="p-627.2(Receiver)"><p class="indent-1" data-title="627.2 “Receiver”" data-term="true"><em class="paragraph-hierarchy">Receiver</em>   means FCSIC acting in its capacity as the receiver of a Farm Credit institution.</p></div>
+</div>
+
+<div class="section" id="627.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-01-30/title-12/section-627.3","citation":"12 CFR 627.3"}'>§ 627.3 Grounds for appointing FCSIC as conservator or receiver.</h4>
+<div id="p-627.3(a)">
+<p class="indent-1" data-title="627.3(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> FCA may, in its discretion, appoint a conservator or receiver of a Farm Credit institution if FCA determines that one or more of the grounds in <a href="/on/2024-01-30/title-12/section-627.3#p-627.3(b)" class="cfr external">paragraph (b)</a> of this section exists. FCA must appoint FCSIC as conservator or receiver of a Farm Credit institution. To the extent practicable, FCA will consult with FCSIC before taking a pre-resolution action that may result in a conservatorship or receivership of a Farm Credit institution.</p>
+</div>
+<div id="p-627.3(b)">
+<p class="indent-1" data-title="627.3(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> The grounds for appointing FCSIC as a conservator or receiver of a System institution are:</p>
+<div id="p-627.3(b)(1)">
+<p class="indent-2" data-title="627.3(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The institution is insolvent because the value of its assets is less than its obligations to creditors and others, including its members. For the purpose of determining insolvency, “obligations to members” does not include stock or allocated equites held by current or former borrowers.</p>
+</div>
+<div id="p-627.3(b)(2)">
+<p class="indent-2" data-title="627.3(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> There has been a substantial dissipation of assets or earnings of the institution due to the violation of any law, rule, or regulation, or one or more unsafe or unsound practice(s).</p>
+</div>
+<div id="p-627.3(b)(3)">
+<p class="indent-2" data-title="627.3(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> The institution is in an unsafe or unsound condition to transact business, including having insufficient capital levels or otherwise. For the purpose of this part, “unsafe or unsound condition” includes, but is not limited to, the following conditions:</p>
+<div id="p-627.3(b)(3)(i)">
+<p class="indent-3" data-title="627.3(b)(3)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> For associations, a default by the association of one or more terms of its general financing agreement with its funding bank that the Farm Credit Administration determines to be a material default;</p>
+</div>
+<div id="p-627.3(b)(3)(ii)">
+<p class="indent-3" data-title="627.3(b)(3)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> For all institutions, permanent capital of less than one-half the minimum required level for the institution; or</p>
+</div>
+<div id="p-627.3(b)(3)(iii)">
+<p class="indent-3" data-title="627.3(b)(3)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> For associations, stock impairment.</p>
+</div>
+</div>
+<div id="p-627.3(b)(4)">
+<p class="indent-2" data-title="627.3(b)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> The institution has committed a willful violation of a final cease and desist order issued by the Farm Credit Administration Board.</p>
+</div>
+<div id="p-627.3(b)(5)">
+<p class="indent-2" data-title="627.3(b)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> The institution is concealing its books, papers, records, or assets, or is refusing to submit its books, papers, records, assets, or other material relating to the affairs of the institution for inspection to any examiner or to any lawful agent of the Farm Credit Administration Board.</p>
+</div>
+<div id="p-627.3(b)(6)"><p class="indent-2" data-title="627.3(b)(6)"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> A Farm Credit bank is unable to make a timely payment of principal or interest on any insured obligation(s) defined in section 5.51(3) of the Act issued by the bank individually, or on which it is primarily liable.</p></div>
+</div>
+</div>
+
+<div class="section" id="627.4">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-01-30/title-12/section-627.4","citation":"12 CFR 627.4"}'>§ 627.4 Action for the removal of the conservator or receiver.</h4>
+<p>Within 30 days after the Farm Credit Administration Board appoints FCSIC as the conservator or receiver of a Farm Credit institution, pursuant to <a href="/on/2024-01-30/title-12/section-627.3" class="cfr external">§ 627.3</a>, the institution may bring an action in the United States District Court for the judicial district in which its home office is located, or the United States District Court for the District of Columbia, for an order requiring the Farm Credit Administration Board to remove such conservator or receiver and, if the charter has been canceled, to rescind the cancellation of the charter. The institution's board of directors is empowered to meet subsequent to the appointment of a conservator or receiver and authorize the filing of an action in Federal court to remove the conservator or receiver. Only the institution's board of directors has the power to authorize an action to remove the conservator or receiver.</p>
+</div>
+
+</div>
+
+<div class="subpart" id="subpart-B"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-01-30/title-12/part-627/subpart-B&quot;,&quot;citation&quot;:&quot;12 CFR Part 627 Subpart B&quot;}">Subpart B—Conservator and Conservatorships</h2>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/88-FR-82244" class="fr-reference" data-reference="88 FR 82244">88 FR 82244</a>, Nov. 24, 2023, unless otherwise noted.
+</p></div>
+<div class="section" id="627.10">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-01-30/title-12/section-627.10","citation":"12 CFR 627.10"}'>§ 627.10 FCSIC as Conservator.</h4>
+<div id="p-627.10(a)">
+<p class="indent-1" data-title="627.10(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Appointment.</em> </p>
+<div id="p-627.10(a)(1)">
+<p class="indent-2" data-title="627.10(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The Farm Credit Administration Board may exercise its authority under section 4.12(b) of the Act and <a href="/on/2024-01-30/title-12/section-627.3" class="cfr external">§ 627.3</a> to appoint FCSIC as the conservator of a Farm Credit institution upon finding that one or more of the grounds identified in <a href="/on/2024-01-30/title-12/section-627.3#p-627.3(b)" class="cfr external">§ 627.3(b)</a> exists. The Farm Credit Administration Board may appoint, <em>ex parte</em> and without notice, FCSIC as conservator for any Farm Credit institution.</p>
+</div>
+<div id="p-627.10(a)(2)">
+<p class="indent-2" data-title="627.10(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Upon appointing FCSIC as the conservator of an institution, the Chairman of the Farm Credit Administration shall immediately notify such institution and, in the case of an association, its funding bank. The Farm Credit Administration will immediately publish notice of the appointment of the conservator in the <span class="minor-caps">Federal Register</span>.</p>
+</div>
+</div>
+<div id="p-627.10(b)">
+<p class="indent-1" data-title="627.10(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Conservatorship.</em> </p>
+<div id="p-627.10(b)(1)">
+<p class="indent-2" data-title="627.10(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Once the Farm Credit Administration Board issues the order placing a Farm Credit institution in conservatorship, all rights, privileges, and powers of its members, board of directors, officers, and employees, are transferred to and vested exclusively in FCSIC as conservator, except that the board of directors of the institution retains authority to initiate an action in a Federal district court to remove the conservator pursuant to <a href="/on/2024-01-30/title-12/section-627.4" class="cfr external">§ 627.4</a>.</p>
+</div>
+<div id="p-627.10(b)(2)">
+<p class="indent-2" data-title="627.10(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The Farm Credit Administration will continue to examine Farm Credit institutions in conservatorship in accordance with section 5.19 of the Act.</p>
+</div>
+<div id="p-627.10(b)(3)">
+<p class="indent-2" data-title="627.10(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> A qualified public accountant must audit a Farm Credit institution in conservatorship in accordance with <a href="/on/2024-01-30/title-12/part-621" class="cfr external">part 621 of this chapter</a>.</p>
+</div>
+<div id="p-627.10(b)(4)">
+<p class="indent-2" data-title="627.10(b)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Pursuant to the requirements of <a href="/on/2024-01-30/title-12/part-621" class="cfr external">part 621 of this chapter</a>, each institution in conservatorship must prepare and file with the Farm Credit Administration financial reports, certified by FCSIC, as required by <a href="/on/2024-01-30/title-12/section-621.14" class="cfr external">§ 621.14</a>.</p>
+</div>
+<div id="p-627.10(b)(5)">
+<p class="indent-2" data-title="627.10(b)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> Each institution in conservatorship must prepare and issue published financial reports in accordance with the requirements of <a href="/on/2024-01-30/title-12/part-620" class="cfr external">part 620 of this chapter</a>. FCSIC, as the conservator of the institution, will provide the signatures and certifications required by <a href="/on/2024-01-30/title-12/section-620.3" class="cfr external">§ 620.3</a>.</p>
+</div>
+</div>
+<div id="p-627.10(c)">
+<p class="indent-1" data-title="627.10(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Termination of the conservatorship.</em> </p>
+<div id="p-627.10(c)(1)">
+<p class="indent-2" data-title="627.10(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Whenever the Farm Credit Administration Board determines the problem(s) or condition(s) that led to the conservatorship have been corrected and resolved, and the institution is in a position to resume normal operations, it may terminate the conservatorship and direct FCSIC to turn over the institution's operations to such management that FCA designates. Once new management is in place, the conservatorship terminates and FCA discharges FCSIC as conservator; or</p>
+</div>
+<div id="p-627.10(c)(2)"><p class="indent-2" data-title="627.10(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Whenever the Farm Credit Administration Board determines the institution should be placed in receivership, the Farm Credit Administration Board will appoint FCSIC as the receiver of such institution.</p></div>
+</div>
+</div>
+
+</div>
+
+<div class="subpart" id="subpart-C"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-01-30/title-12/part-627/subpart-C&quot;,&quot;citation&quot;:&quot;12 CFR Part 627 Subpart C&quot;}">Subpart C—Receiver and Receiverships</h2>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/88-FR-82244" class="fr-reference" data-reference="88 FR 82244">88 FR 82244</a>, Nov. 24, 2023, unless otherwise noted.
+</p></div>
+<div class="section" id="627.20">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-01-30/title-12/section-627.20","citation":"12 CFR 627.20"}'>§ 627.20 FCSIC as receiver.</h4>
+<div id="p-627.20(a)">
+<p class="indent-1" data-title="627.20(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Appointment.</em> </p>
+<div id="p-627.20(a)(1)">
+<p class="indent-2" data-title="627.20(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The Farm Credit Administration Board may exercise its authority under section 4.12(b) of the Act and <a href="/on/2024-01-30/title-12/section-627.3" class="cfr external">§ 627.3</a> to appoint FCSIC as the receiver of a Farm Credit institution upon finding that one or more of the grounds identified in <a href="/on/2024-01-30/title-12/section-627.3#p-627.3(b)" class="cfr external">§ 627.3(b)</a> exists. The Farm Credit Administration Board may appoint, <em>ex parte</em> and without notice, FCSIC as receiver for any Farm Credit institution.</p>
+</div>
+<div id="p-627.20(a)(2)">
+<p class="indent-2" data-title="627.20(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Upon appointing FCSIC as the receiver of an institution, the Chairman of the Farm Credit Administration shall immediately notify such institution and, in the case of an association, its funding bank. The Farm Credit Administration will immediately publish notice of the appointment of the receiver in the <span class="minor-caps">Federal Register</span>.</p>
+</div>
+</div>
+<div id="p-627.20(b)">
+<p class="indent-1" data-title="627.20(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Funding bank role for association in liquidation.</em>  In the event of the voluntary or involuntary liquidation of an association, the funding bank must institute appropriate measures to minimize the adverse effect of the liquidation on those borrowers whose loans are purchased by, or otherwise transferred to another System institution.</p>
+</div>
+<div id="p-627.20(c)">
+<p class="indent-1" data-title="627.20(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Receivership.</em> </p>
+<div id="p-627.20(c)(1)">
+<p class="indent-2" data-title="627.20(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Once the Farm Credit Administration Board issues the order placing a Farm Credit institution in receivership, all rights, privileges, and powers of its members, the board of directors, officers, and employees, are transferred to and vested exclusively in FCSIC as receiver, except that the institution's board of directors retains authority to initiate an action in a Federal district court to remove the receiver pursuant to <a href="/on/2024-01-30/title-12/section-627.4" class="cfr external">§ 627.4</a>.</p>
+</div>
+<div id="p-627.20(c)(2)">
+<p class="indent-2" data-title="627.20(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The Farm Credit Administration Board simultaneously will cancel the charter of the institution when it appoints FCSIC as receiver.</p>
+</div>
+</div>
+<div id="p-627.20(d)">
+<p class="indent-1" data-title="

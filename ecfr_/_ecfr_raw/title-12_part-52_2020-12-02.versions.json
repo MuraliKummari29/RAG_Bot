@@ -1,0 +1,76 @@
+{
+  "content_versions": [
+    {
+      "date": "2019-07-22",
+      "amendment_date": "2019-07-22",
+      "issue_date": "2019-07-22",
+      "identifier": "52.1",
+      "name": "\u00a7 52.1   Authority and purpose.",
+      "part": "52",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-07-22",
+      "amendment_date": "2019-07-22",
+      "issue_date": "2019-07-22",
+      "identifier": "52.2",
+      "name": "\u00a7 52.2   Definitions.",
+      "part": "52",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-07-22",
+      "amendment_date": "2019-07-22",
+      "issue_date": "2019-07-22",
+      "identifier": "52.3",
+      "name": "\u00a7 52.3   Reduced reporting.",
+      "part": "52",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-07-22",
+      "amendment_date": "2019-07-22",
+      "issue_date": "2019-07-22",
+      "identifier": "52.4",
+      "name": "\u00a7 52.4   Reservation of authority.",
+      "part": "52",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2020-12-02",
+      "amendment_date": "2020-12-02",
+      "issue_date": "2020-12-02",
+      "identifier": "52.5",
+      "name": "\u00a7 52.5   Temporary relief.",
+      "part": "52",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "52",
+    "result_count": "5",
+    "latest_amendment_date": "2020-12-02",
+    "latest_issue_date": "2020-12-02"
+  }
+}

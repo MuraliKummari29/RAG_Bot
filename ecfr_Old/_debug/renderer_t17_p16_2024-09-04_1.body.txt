@@ -1,0 +1,144 @@
+
+<div class="part" id="part-16"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-09-04/title-17/part-16&quot;,&quot;citation&quot;:&quot;17 CFR Part 16&quot;}">PART 16—REPORTS BY CONTRACT MARKETS AND SWAP EXECUTION FACILITIES
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/7/2" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 2</a>, <a href="https://www.govinfo.gov/link/uscode/7/6a" class="usc external" target="_blank" rel="noopener noreferrer">6a</a>, <a href="https://www.govinfo.gov/link/uscode/7/6c" class="usc external" target="_blank" rel="noopener noreferrer">6c</a>, <a href="https://www.govinfo.gov/link/uscode/7/6g" class="usc external" target="_blank" rel="noopener noreferrer">6g</a>, <a href="https://www.govinfo.gov/link/uscode/7/6i" class="usc external" target="_blank" rel="noopener noreferrer">6i</a>, <a href="https://www.govinfo.gov/link/uscode/7/7" class="usc external" target="_blank" rel="noopener noreferrer">7</a>, and <a href="https://www.govinfo.gov/link/uscode/7/7b-3" class="usc external" target="_blank" rel="noopener noreferrer">7b-3</a>.
+</p></div>
+<div class="section" id="16.00">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-09-04/title-17/section-16.00","citation":"17 CFR 16.00"}'>§ 16.00 Clearing member reports.</h4>
+<div id="p-16.00(a)">
+<p class="indent-1" data-title="16.00(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Information to be provided.</em>  Each reporting market shall submit to the Commission, in accordance with <a href="/on/2024-09-04/title-17/section-16.00#p-16.00(b)" class="cfr external">paragraph (b)</a> of this section, a report for each business day, showing for each clearing member, by proprietary and customer account, the following information separately for futures by commodity and by future, and, for options, by underlying futures contract (for options on futures contracts) or by underlying commodity (for other commodity options), and by put, by call, by expiration date and by strike price:</p>
+<div id="p-16.00(a)(1)">
+<p class="indent-2" data-title="16.00(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The total of all long open contracts and the total of all short open contracts carried at the end of the day covered by the report, excluding from open futures contracts the number of contracts against which delivery notices have been stopped or against which delivery notices have been issued by the clearing organization of the reporting market;</p>
+</div>
+<div id="p-16.00(a)(2)">
+<p class="indent-2" data-title="16.00(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The quantity of contracts bought and the quantity of contracts sold during the day covered by the report;</p>
+</div>
+<div id="p-16.00(a)(3)">
+<p class="indent-2" data-title="16.00(a)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> [Reserved]</p>
+</div>
+<div id="p-16.00(a)(4)">
+<p class="indent-2" data-title="16.00(a)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> The quantity of purchases of futures for commodities or for derivatives positions and the quantity of sales of futures for commodities or for derivatives positions which are included in the total quantity of contracts bought and sold during the day covered by the report, and the names of the clearing members who made the purchases or sales;</p>
+</div>
+<div id="p-16.00(a)(5)">
+<p class="indent-2" data-title="16.00(a)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> For futures, the quantity of the commodity for which delivery notices have been issued by the clearing organization of the reporting market and the quantity for which notices have been stopped during the day covered by the report.</p>
+</div>
+</div>
+<div id="p-16.00(b)">
+<p class="indent-1" data-title="16.00(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Form, manner and time of filing reports.</em>  Unless otherwise approved by the Commission or its designee, reporting markets shall submit the information required by <a href="/on/2024-09-04/title-17/section-16.00#p-16.00(a)" class="cfr external">paragraph (a)</a> of this section as follows:</p>
+<div id="p-16.00(b)(1)">
+<p class="indent-2" data-title="16.00(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Using the format, coding structure, and electronic data transmission procedures approved in writing by the Commission or its designee; <em>provided however</em>, the information shall be made available to the Commission or its designee in hard copy upon request; and</p>
+</div>
+<div id="p-16.00(b)(2)">
+<p class="indent-2" data-title="16.00(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> When such data is first available but not later than 12:00 p.m. on the business day following the day to which the information pertains. Unless otherwise specified by the Commission or its designee, the stated time is eastern time for information concerning markets located in that time zone, and central time for information concerning all other markets.</p>
+</div>
+</div>
+<div id="p-16.00(c)"><p class="indent-1" data-title="16.00(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Exclusively self-cleared contracts.</em>  Unless determined otherwise by the Commission, <a href="/on/2024-09-04/title-17/section-16.00#p-16.00(a)" class="cfr external">paragraph (a)</a> of this section shall not apply to transactions involving exclusively self-cleared contracts.</p></div>
+<p class="approved">(Approved by the Office of Management and Budget under control number 3038-0009)
+</p>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/46-FR-54526" class="fr-reference" data-reference="46 FR 54526">46 FR 54526</a>, Nov. 3, 1981, as amended at <a href="https://www.federalregister.gov/citation/46-FR-63036" class="fr-reference" data-reference="46 FR 63036">46 FR 63036</a>, Dec. 30, 1981; <a href="https://www.federalregister.gov/citation/47-FR-57014" class="fr-reference" data-reference="47 FR 57014">47 FR 57014</a>, Dec. 22, 1982; <a href="https://www.federalregister.gov/citation/51-FR-4717" class="fr-reference" data-reference="51 FR 4717">51 FR 4717</a>, Feb. 7, 1986; <a href="https://www.federalregister.gov/citation/52-FR-18910" class="fr-reference" data-reference="52 FR 18910">52 FR 18910</a>, May 20, 1987; <a href="https://www.federalregister.gov/citation/62-FR-24031" class="fr-reference" data-reference="62 FR 24031">62 FR 24031</a>, May 2, 1997; <a href="https://www.federalregister.gov/citation/69-FR-76398" class="fr-reference" data-reference="69 FR 76398">69 FR 76398</a>, Dec. 21, 2004; <a href="https://www.federalregister.gov/citation/71-FR-37818" class="fr-reference" data-reference="71 FR 37818">71 FR 37818</a>, July 3, 2006; <a href="https://www.federalregister.gov/citation/77-FR-66333" class="fr-reference" data-reference="77 FR 66333">77 FR 66333</a>, Nov. 2, 2012]
+</p>
+</div>
+
+<div class="section" id="16.01">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-09-04/title-17/section-16.01","citation":"17 CFR 16.01"}'>§ 16.01 Publication of market data on futures, swaps and options thereon: trading volume, open contracts, prices, and critical dates.</h4>
+<div id="p-16.01(a)">
+<p class="indent-1" data-title="16.01(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Trading volume and open contracts.</em> </p>
+<div id="p-16.01(a)(1)">
+<p class="indent-2" data-title="16.01(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Each reporting market, as defined in <a href="/on/2024-09-04/title-17/part-15" class="cfr external">part 15 of this chapter</a>, must separately record for each business day the information prescribed in <a href="/on/2024-09-04/title-17/section-16.01#p-16.01(a)(2)(i)" class="cfr external">paragraphs (a)(2)(i)</a> through <a href="/on/2024-09-04/title-17/section-16.01#p-16.01(a)(2)(vi)" class="cfr external">(vi)</a> of this section for each of the following contract categories:</p>
+<div id="p-16.01(a)(1)(i)">
+<p class="indent-3" data-title="16.01(a)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> For futures, by commodity and by futures expiration date;</p>
+</div>
+<div id="p-16.01(a)(1)(ii)">
+<p class="indent-3" data-title="16.01(a)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> For options, by underlying futures contracts for options on futures contracts or by underlying commodity for options on commodities, and by put, by call, by expiration date and by strike price;</p>
+</div>
+<div id="p-16.01(a)(1)(iii)">
+<p class="indent-3" data-title="16.01(a)(1)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> For swaps or class of swaps, by product type and by term life of the swap; and</p>
+</div>
+<div id="p-16.01(a)(1)(iv)">
+<p class="indent-3" data-title="16.01(a)(1)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> For options on swaps or classes of options on swaps, by underlying swap contracts for options on swap contracts or by underlying commodity for options on swaps on commodities, and by put, by call, by expiration date and by strike price.</p>
+</div>
+</div>
+<div id="p-16.01(a)(2)">
+<p class="indent-2" data-title="16.01(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Each reporting market must record for each trading session the following trading volume and open interest summary data:</p>
+<div id="p-16.01(a)(2)(i)">
+<p class="indent-3" data-title="16.01(a)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> The option delta, where a delta system is used;</p>
+</div>
+<div id="p-16.01(a)(2)(ii)">
+<p class="indent-3" data-title="16.01(a)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> The total gross open contracts for futures, excluding those contracts against which delivery notices have been stopped;</p>
+</div>
+<div id="p-16.01(a)(2)(iii)">
+<p class="indent-3" data-title="16.01(a)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> For futures products that specify delivery, open contracts against which delivery notices have been issued on that business day;</p>
+</div>
+<div id="p-16.01(a)(2)(iv)">
+<p class="indent-3" data-title="16.01(a)(2)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> The total volume of trading, excluding transfer trades or office trades:</p>
+<div id="p-16.01(a)(2)(iv)(A)">
+<p class="indent-4" data-title="16.01(a)(2)(iv)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> For swaps and options on swaps, trading volume shall be reported in terms of the number of contracts traded for standard-sized contracts (<em>i.e.</em>, contracts with a set contract size for all transactions) or in terms of notional value for non-standard-sized contracts (<em>i.e.</em>, contracts whose contract size is not set and can vary for each transaction).</p>
+</div>
+<div id="p-16.01(a)(2)(iv)(B)">
+<p class="indent-4" data-title="16.01(a)(2)(iv)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> [Reserved]</p>
+</div>
+</div>
+<div id="p-16.01(a)(2)(v)">
+<p class="indent-3" data-title="16.01(a)(2)(v)"><span class="paragraph-hierarchy"><span class="paren">(</span>v<span class="paren">)</span></span> The total volume of futures/options/swaps/swaptions exchanged for commodities or for derivatives positions that are included in the total volume of trading; and</p>
+</div>
+<div id="p-16.01(a)(2)(vi)">
+<p class="indent-3" data-title="16.01(a)(2)(vi)"><span class="paragraph-hierarchy"><span class="paren">(</span>vi<span class="paren">)</span></span> The total volume of block trades included in the total volume of trading.</p>
+</div>
+</div>
+</div>
+<div id="p-16.01(b)">
+<p class="indent-1" data-title="16.01(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Prices.</em> </p>
+<div id="p-16.01(b)(1)">
+<p class="indent-2" data-title="16.01(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Each reporting market must record the following contract types separately</p>
+<div id="p-16.01(b)(1)(i)">
+<p class="indent-3" data-title="16.01(b)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> For futures, by commodity and by futures expiration;</p>
+</div>
+<div id="p-16.01(b)(1)(ii)">
+<p class="indent-3" data-title="16.01(b)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> For options, by underlying futures contracts for options on futures contracts or by underlying commodity for options on commodities, and by put, by call, by expiration date and by strike price;</p>
+</div>
+<div id="p-16.01(b)(1)(iii)">
+<p class="indent-3" data-title="16.01(b)(1)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> For swaps, by product type and contract month or term life of the swap; and</p>
+</div>
+<div id="p-16.01(b)(1)(iv)">
+<p class="indent-3" data-title="16.01(b)(1)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> For options on swaps or classes of options on swaps, by underlying swap contracts for options on swap contracts or by underlying commodity for options on swaps on commodities, and by put, by call, by expiration date and by strike price.</p>
+</div>
+</div>
+<div id="p-16.01(b)(2)">
+<p class="indent-2" data-title="16.01(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Each reporting market must record for the trading session and for the opening and closing periods of trading as determined by each reporting market:</p>
+<div id="p-16.01(b)(2)(i)">
+<p class="indent-3" data-title="16.01(b)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> The opening and closing prices of each futures, option, swap or swaption;</p>
+</div>
+<div id="p-16.01(b)(2)(ii)">
+<p class="indent-3" data-title="16.01(b)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> The price that is used for settlement purposes, if different from the closing price; and</p>
+</div>
+<div id="p-16.01(b)(2)(iii)">
+<p class="indent-3" data-title="16.01(b)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> The lowest price of a sale or offer, whichever is lower, and the highest price of a sale or bid, whichever is higher, that the reporting market reasonably determines accurately reflects market conditions. Bids and offers vacated or withdrawn shall not be used in making this determination. A bid is vacated if followed by a higher bid or price and an offer is vacated if followed by a lower offer or price.</p>
+</div>
+</div>
+<div id="p-16.01(b)(3)">
+<p class="indent-2" data-title="16.01(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> If there are no transactions, bids, or offers during the opening or closing periods, the reporting market may record as appropriate:</p>
+<div id="p-16.01(b)(3)(i)">
+<p class="indent-3" data-title="16.01(b)(3)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> The first price (in lieu of opening price data) or the last price (in lieu of closing price data) occurring during the trading session, clearly indicating that such prices are the first and last prices; or</p>
+</div>
+<div id="p-16.01(b)(3)(ii)">
+<p class="indent-3" data-title="16.01(b)(3)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Nominal opening or nominal closing prices that the reporting market reasonably determines to accurately reflect market conditions, clearly indicating that such prices are nominal.</p>
+</div>
+</div>
+<div id="p-16.01(b)(4)">
+<p class="indent-2" data-title="16.01(b)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Additional information. Each reporting market must record the following information with respect to transactions in commodity futures, commodity options, swaps or options on swaps on that reporting market:</p>
+<div id="p-16.01(b)(4)(i)">
+<p class="indent-3" data-title="16.01(b)(4)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> The method used by the reporting market in determining nominal prices and settlement prices; and</p>
+</div>
+<div id="p-16.01(b)(4)(ii)">
+<p class="indent-3" data-title="16.01(b)(4)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> If discretion is used by the reporting market in determining the opening and/or closing ranges or the settlement prices, an explanation that certain discretion may be employed by the reporting market and a description of the manner in which that discretion may be employed. Discretionary authority must be noted explicitly in each case in which it is applied (for example, by use of an asterisk or footnote).</p>
+</div>
+</div>
+</div>
+<div id="p-16.01(c)">
+<p class="indent-1" data-title="16.01(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Critical dates.</em>  Each reporting market must report to the Commission, for each futures contract, the first notice date and the last trading date, and for each option contract, the expiration date in accordance with <a href="/on/2024-09-04/title-17/section-16.01#p-16.01(d)" class="cfr external">paragraph (d)</a> of this section.</p>
+</div>
+<div id="p-16.01(d)">
+<p class="indent-1" data-title="16.01(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Form, manner and time of filing reports.</em>  Unless otherwise approved by the Commission or its designee, reporting markets must submit to the Commission the information specified in <a href="/on/2024-09-04/title-17/section-16.01#p-16.01(a)" class="cfr external">paragraphs (a)</a>, <a href="/on/2024-09-04/title-17/section-16.01#p-16.01(b)" class="cfr external">(b)</a>, and <a href="/on/2024-09-04/title-17/section-16.01#p-16.01(c)" class="cfr external">(c)</a> of this section as follows:</p>
+<div id="p-16.01(d)(1)">
+<p class="indent-2" data-title="16.01(d)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Using the format, coding structure and electronic data transmission procedures approved in writing by the Commission or its designee; provided ho

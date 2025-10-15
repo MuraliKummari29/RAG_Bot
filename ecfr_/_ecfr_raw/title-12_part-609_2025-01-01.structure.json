@@ -1,0 +1,160 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39777631,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI\u2014Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941526,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1747587,
+          "children": [
+            {
+              "identifier": "609",
+              "label": "Part 609\u2014Cyber Risk Management",
+              "label_level": "Part 609",
+              "label_description": "Cyber Risk Management",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 9482,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014General Rules",
+                  "label_level": "Subpart A",
+                  "label_description": "General Rules",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 949,
+                  "children": [
+                    {
+                      "identifier": "609.905",
+                      "label": "\u00a7 609.905 In general.",
+                      "label_level": "\u00a7 609.905",
+                      "label_description": "In general.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2025-01-02T20:50:15-0500",
+                      "size": 949
+                    }
+                  ],
+                  "descendant_range": "609.905"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Standards for Boards and Management",
+                  "label_level": "Subpart B",
+                  "label_description": "Standards for Boards and Management",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 7222,
+                  "children": [
+                    {
+                      "identifier": "609.930",
+                      "label": "\u00a7 609.930 Cyber risk management.",
+                      "label_level": "\u00a7 609.930",
+                      "label_description": "Cyber risk management.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2025-01-02T20:50:15-0500",
+                      "size": 5849
+                    },
+                    {
+                      "identifier": "609.935",
+                      "label": "\u00a7 609.935 Business planning.",
+                      "label_level": "\u00a7 609.935",
+                      "label_description": "Business planning.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2025-01-02T20:50:15-0500",
+                      "size": 1036
+                    },
+                    {
+                      "identifier": "609.945",
+                      "label": "\u00a7 609.945 Records retention.",
+                      "label_level": "\u00a7 609.945",
+                      "label_description": "Records retention.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 337
+                    }
+                  ],
+                  "descendant_range": "609.930 \u2013 609.945"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014General Requirements for Electronic Communications",
+                  "label_level": "Subpart D",
+                  "label_description": "General Requirements for Electronic Communications",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 1311,
+                  "children": [
+                    {
+                      "identifier": "609.950",
+                      "label": "\u00a7 609.950 Electronic communications.",
+                      "label_level": "\u00a7 609.950",
+                      "label_description": "Electronic communications.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1311
+                    }
+                  ],
+                  "descendant_range": "609.950"
+                }
+              ],
+              "descendant_range": "609.905 \u2013 609.950"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36457483,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5070027,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4242226,
+          "children": [
+            {
+              "identifier": "337",
+              "label": "Part 337 - Unsafe and Unsound Banking Practices",
+              "label_level": "Part 337",
+              "label_description": "Unsafe and Unsound Banking Practices",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 40997,
+              "children": [
+                {
+                  "identifier": "337.1",
+                  "label": "\u00a7 337.1 Scope.",
+                  "label_level": "\u00a7 337.1",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 457
+                },
+                {
+                  "identifier": "337.2",
+                  "label": "\u00a7 337.2 Standby letters of credit.",
+                  "label_level": "\u00a7 337.2",
+                  "label_description": "Standby letters of credit.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2020-05-07T20:30:05-0400",
+                  "size": 3246
+                },
+                {
+                  "identifier": "337.3",
+                  "label": "\u00a7 337.3 Limits on extensions of credit to executive officers, directors, and principal shareholders of FDIC-supervised institutions.",
+                  "label_level": "\u00a7 337.3",
+                  "label_description": "Limits on extensions of credit to executive officers, directors, and principal shareholders of FDIC-supervised institutions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2020-05-07T20:30:05-0400",
+                  "size": 4648
+                },
+                {
+                  "identifier": "337.4",
+                  "label": "\u00a7 337.4 [Reserved]",
+                  "label_level": "\u00a7 337.4",
+                  "label_description": "\u00a7 337.4 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 216
+                },
+                {
+                  "identifier": "337.5",
+                  "label": "\u00a7 337.5 Exemption.",
+                  "label_level": "\u00a7 337.5",
+                  "label_description": "Exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 870
+                },
+                {
+                  "identifier": "337.6",
+                  "label": "\u00a7 337.6 Brokered deposits.",
+                  "label_level": "\u00a7 337.6",
+                  "label_description": "Brokered deposits.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 18967
+                },
+                {
+                  "identifier": "337.7",
+                  "label": "\u00a7 337.7 Interest rate restrictions.",
+                  "label_level": "\u00a7 337.7",
+                  "label_description": "Interest rate restrictions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 7127
+                },
+                {
+                  "identifier": "337.8-337.9",
+                  "label": "\u00a7\u00a7 337.8-337.9 [Reserved]",
+                  "label_level": "\u00a7\u00a7 337.8-337.9",
+                  "label_description": "\u00a7\u00a7 337.8-337.9 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2021-01-26T17:00:09-0500",
+                  "size": 242
+                },
+                {
+                  "identifier": "337.10",
+                  "label": "\u00a7 337.10 Waiver.",
+                  "label_level": "\u00a7 337.10",
+                  "label_description": "Waiver.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 778
+                },
+                {
+                  "identifier": "337.11",
+                  "label": "\u00a7 337.11 Effect on other banking practices.",
+                  "label_level": "\u00a7 337.11",
+                  "label_description": "Effect on other banking practices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2020-03-04T21:02:34-0500",
+                  "size": 1438
+                },
+                {
+                  "identifier": "337.12",
+                  "label": "\u00a7 337.12 Frequency of examination.",
+                  "label_level": "\u00a7 337.12",
+                  "label_description": "Frequency of examination.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2020-12-03T21:20:07-0500",
+                  "size": 3008
+                }
+              ],
+              "descendant_range": "337.1 \u2013 337.12"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

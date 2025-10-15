@@ -1,0 +1,115 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "340.1",
+      "name": "\u00a7 340.1   What is the statutory authority for the regulation, what are its purpose and scope, and can the FDIC have other policies on related topics?",
+      "part": "340",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "340.2",
+      "name": "\u00a7 340.2   Definitions.",
+      "part": "340",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "340.3",
+      "name": "\u00a7 340.3   What are the restrictions on the sale of assets by the FDIC if the buyer wants to finance the purchase with a loan from the FDIC?",
+      "part": "340",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "340.4",
+      "name": "\u00a7 340.4   What are the restrictions on the sale of assets by the FDIC regardless of the method of financing?",
+      "part": "340",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "340.5",
+      "name": "\u00a7 340.5   Can the FDIC deny a loan to a buyer who is not disqualified from purchasing assets using seller-financing under this regulation?",
+      "part": "340",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "340.6",
+      "name": "\u00a7 340.6   What is the effect of this part on transactions that were entered into before its effective date?",
+      "part": "340",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "340.7",
+      "name": "\u00a7 340.7   When is a certification required, and who does not have to provide a certification?",
+      "part": "340",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "340.8",
+      "name": "\u00a7 340.8   Does this part apply in the case of a workout, resolution, or settlement of obligations?",
+      "part": "340",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "340",
+    "result_count": "8",
+    "latest_amendment_date": "2016-12-28",
+    "latest_issue_date": "2017-01-01"
+  }
+}

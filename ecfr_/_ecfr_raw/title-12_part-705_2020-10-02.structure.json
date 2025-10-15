@@ -1,0 +1,180 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37403384,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2750476,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2497994,
+          "children": [
+            {
+              "identifier": "705",
+              "label": "Part 705 - Community Development Revolving Loan Fund Access for Credit Unions",
+              "label_level": "Part 705",
+              "label_description": "Community Development Revolving Loan Fund Access for Credit Unions",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 27362,
+              "children": [
+                {
+                  "identifier": "705.1",
+                  "label": "\u00a7 705.1 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 705.1",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1996
+                },
+                {
+                  "identifier": "705.2",
+                  "label": "\u00a7 705.2 Definitions.",
+                  "label_level": "\u00a7 705.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-10-05T22:00:08-0400",
+                  "size": 2304
+                },
+                {
+                  "identifier": "705.3",
+                  "label": "\u00a7 705.3 Eligibility requirements.",
+                  "label_level": "\u00a7 705.3",
+                  "label_description": "Eligibility requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 686
+                },
+                {
+                  "identifier": "705.4",
+                  "label": "\u00a7 705.4 Permissible uses of loan funds.",
+                  "label_level": "\u00a7 705.4",
+                  "label_description": "Permissible uses of loan funds.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 998
+                },
+                {
+                  "identifier": "705.5",
+                  "label": "\u00a7 705.5 Terms and conditions for loans.",
+                  "label_level": "\u00a7 705.5",
+                  "label_description": "Terms and conditions for loans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2018-01-10T00:00:00-0500",
+                  "size": 5439
+                },
+                {
+                  "identifier": "705.6",
+                  "label": "\u00a7 705.6 Terms and conditions for technical assistance grants.",
+                  "label_level": "\u00a7 705.6",
+                  "label_description": "Terms and conditions for technical assistance grants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 637
+                },
+                {
+                  "identifier": "705.7",
+                  "label": "\u00a7 705.7 Application and award processes.",
+                  "label_level": "\u00a7 705.7",
+                  "label_description": "Application and award processes.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-10-05T22:00:08-0400",
+                  "size": 9108
+                },
+                {
+                  "identifier": "705.8",
+                  "label": "\u00a7 705.8 Urgency.",
+                  "label_level": "\u00a7 705.8",
+                  "label_description": "Urgency.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1501
+                },
+                {
+                  "identifier": "705.9",
+                  "label": "\u00a7 705.9 Reporting and monitoring.",
+                  "label_level": "\u00a7 705.9",
+                  "label_description": "Reporting and monitoring.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2618
+                },
+                {
+                  "identifier": "705.10",
+                  "label": "\u00a7 705.10 Appeals.",
+                  "label_level": "\u00a7 705.10",
+                  "label_description": "Appeals.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2018-01-05T00:00:00-0500",
+                  "size": 2075
+                }
+              ],
+              "descendant_range": "705.1 \u2013 705.10"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

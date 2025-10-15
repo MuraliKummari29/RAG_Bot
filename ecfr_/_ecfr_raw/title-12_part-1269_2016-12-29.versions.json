@@ -1,0 +1,76 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1269.1",
+      "name": "\u00a7 1269.1   Definitions.",
+      "part": "1269",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1269.2",
+      "name": "\u00a7 1269.2   Standby letters of credit on behalf of members.",
+      "part": "1269",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1269.3",
+      "name": "\u00a7 1269.3   Standby letters of credit on behalf of housing associates.",
+      "part": "1269",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1269.4",
+      "name": "\u00a7 1269.4   Obligation to Bank under all standby letters of credit.",
+      "part": "1269",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1269.5",
+      "name": "\u00a7 1269.5   Additional provisions applying to all standby letters of credit.",
+      "part": "1269",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "1269",
+    "result_count": "5",
+    "latest_amendment_date": "2016-12-29",
+    "latest_issue_date": "2017-01-01"
+  }
+}

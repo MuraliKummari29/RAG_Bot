@@ -1,0 +1,89 @@
+{
+  "content_versions": [
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "214.1",
+      "name": "\u00a7 214.1   Scope of part.",
+      "part": "214",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "214.2",
+      "name": "\u00a7 214.2   Information to be furnished to the Board.",
+      "part": "214",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "214.3",
+      "name": "\u00a7 214.3   Conferences and negotiations with foreign banks, bankers, or States.",
+      "part": "214",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "214.4",
+      "name": "\u00a7 214.4   Agreements with foreign banks, bankers, or States, and participation in foreign accounts.",
+      "part": "214",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "214.5",
+      "name": "\u00a7 214.5   Accounts with foreign banks.",
+      "part": "214",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "214.6",
+      "name": "\u00a7 214.6   Amendments.",
+      "part": "214",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "214",
+    "result_count": "6",
+    "latest_amendment_date": "2017-01-01",
+    "latest_issue_date": "2017-01-01"
+  }
+}

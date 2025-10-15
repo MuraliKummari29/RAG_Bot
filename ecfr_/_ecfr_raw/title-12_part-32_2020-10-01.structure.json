@@ -1,0 +1,168 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37398332,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4869195,
+      "children": [
+        {
+          "identifier": "32",
+          "label": "Part 32 - Lending Limits",
+          "label_level": "Part 32",
+          "label_description": "Lending Limits",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 102154,
+          "children": [
+            {
+              "identifier": "32.1",
+              "label": "\u00a7 32.1 Authority, purpose and scope.",
+              "label_level": "\u00a7 32.1",
+              "label_description": "Authority, purpose and scope.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 3135
+            },
+            {
+              "identifier": "32.2",
+              "label": "\u00a7 32.2 Definitions.",
+              "label_level": "\u00a7 32.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-08-14T20:00:11-0400",
+              "size": 24079
+            },
+            {
+              "identifier": "32.3",
+              "label": "\u00a7 32.3 Lending limits.",
+              "label_level": "\u00a7 32.3",
+              "label_description": "Lending limits.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 25750
+            },
+            {
+              "identifier": "32.4",
+              "label": "\u00a7 32.4 Calculation of lending limits.",
+              "label_level": "\u00a7 32.4",
+              "label_description": "Calculation of lending limits.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2068
+            },
+            {
+              "identifier": "32.5",
+              "label": "\u00a7 32.5 Combination rules.",
+              "label_level": "\u00a7 32.5",
+              "label_description": "Combination rules.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 10434
+            },
+            {
+              "identifier": "32.6",
+              "label": "\u00a7 32.6 Nonconforming loans and extensions of credit.",
+              "label_level": "\u00a7 32.6",
+              "label_description": "Nonconforming loans and extensions of credit.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2244
+            },
+            {
+              "identifier": "32.7",
+              "label": "\u00a7 32.7 Residential real estate loans, loans to small businesses, and loans or extensions of credit to small farms (\u201cSupplemental Lending Limits Program\u201d).",
+              "label_level": "\u00a7 32.7",
+              "label_description": "Residential real estate loans, loans to small businesses, and loans or extensions of credit to small farms (\u201cSupplemental Lending Limits Program\u201d).",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-10-02T22:00:14-0400",
+              "size": 6311
+            },
+            {
+              "identifier": "32.8",
+              "label": "\u00a7 32.8 Temporary funding arrangements in emergency situations.",
+              "label_level": "\u00a7 32.8",
+              "label_description": "Temporary funding arrangements in emergency situations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1396
+            },
+            {
+              "identifier": "32.9",
+              "label": "\u00a7 32.9 Credit exposure arising from derivative and securities financing transactions.",
+              "label_level": "\u00a7 32.9",
+              "label_description": "Credit exposure arising from derivative and securities financing transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-04-02T20:30:06-0400",
+              "size": 19495
+            },
+            {
+              "identifier": "Appendix A to Part 32",
+              "label": "Appendix A to Part 32 - Interpretations\n",
+              "label_level": "Appendix A to Part 32",
+              "label_description": "Interpretations\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 7242
+            }
+          ],
+          "descendant_range": "32.1 \u2013 32.9"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

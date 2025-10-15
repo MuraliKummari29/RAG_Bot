@@ -1,0 +1,21 @@
+# Keep build context small; ensure eCFR needed files are included
+**/__pycache__/
+**/.pytest_cache/
+node_modules/
+dist/
+build/
+.venv/
+.env
+.env.*
+logs/
+
+# Allow eCFR and data needed by the pipeline
+!eCFR/
+!run_pipeline.py
+.git
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env

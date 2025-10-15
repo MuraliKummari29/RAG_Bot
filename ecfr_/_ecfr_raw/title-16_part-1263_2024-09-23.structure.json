@@ -1,0 +1,102 @@
+{
+  "identifier": "16",
+  "label": "Title 16\u2014Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6798105,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3728868,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Consumer Product Safety Act Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Consumer Product Safety Act Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1517997,
+          "children": [
+            {
+              "identifier": "1263",
+              "label": "Part 1263\u2014Safety Standard for Button Cell or Coin Batteries and Consumer Products Containing Such Batteries",
+              "label_level": "Part 1263",
+              "label_description": "Safety Standard for Button Cell or Coin Batteries and Consumer Products Containing Such Batteries",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 14190,
+              "children": [
+                {
+                  "identifier": "1263.1",
+                  "label": "\u00a7 1263.1 Scope, purpose, effective date, and exemption.",
+                  "label_level": "\u00a7 1263.1",
+                  "label_description": "Scope, purpose, effective date, and exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2024-09-24T18:41:20-0400",
+                  "size": 2095
+                },
+                {
+                  "identifier": "1263.2",
+                  "label": "\u00a7 1263.2 Definitions.",
+                  "label_level": "\u00a7 1263.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2024-09-24T18:41:20-0400",
+                  "size": 2156
+                },
+                {
+                  "identifier": "1263.3",
+                  "label": "\u00a7 1263.3 Requirements for consumer products containing button cell or coin batteries.",
+                  "label_level": "\u00a7 1263.3",
+                  "label_description": "Requirements for consumer products containing button cell or coin batteries.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2024-01-03T18:50:37-0500",
+                  "size": 1490
+                },
+                {
+                  "identifier": "1263.4",
+                  "label": "\u00a7 1263.4 Requirements for labeling of button cell or coin battery packaging.",
+                  "label_level": "\u00a7 1263.4",
+                  "label_description": "Requirements for labeling of button cell or coin battery packaging.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2024-09-24T18:41:20-0400",
+                  "size": 8449
+                }
+              ],
+              "descendant_range": "1263.1 \u2013 1263.4"
+            }
+          ],
+          "descendant_range": "1101 \u2013 1461"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}

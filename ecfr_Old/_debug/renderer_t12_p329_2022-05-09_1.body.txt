@@ -1,0 +1,136 @@
+
+<div class="part" id="part-329"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2022-05-09/title-12/part-329&quot;,&quot;citation&quot;:&quot;12 CFR Part 329&quot;}">PART 329 - LIQUIDITY RISK MEASUREMENT STANDARDS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/1815" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1815</a>, <a href="https://www.govinfo.gov/link/uscode/12/1816" class="usc external" target="_blank" rel="noopener noreferrer">1816</a>, <a href="https://www.govinfo.gov/link/uscode/12/1818" class="usc external" target="_blank" rel="noopener noreferrer">1818</a>, <a href="https://www.govinfo.gov/link/uscode/12/1819" class="usc external" target="_blank" rel="noopener noreferrer">1819</a>, <a href="https://www.govinfo.gov/link/uscode/12/1828" class="usc external" target="_blank" rel="noopener noreferrer">1828</a>, <a href="https://www.govinfo.gov/link/uscode/12/1831p-1" class="usc external" target="_blank" rel="noopener noreferrer">1831p-1</a>, <a href="https://www.govinfo.gov/link/uscode/12/5412" class="usc external" target="_blank" rel="noopener noreferrer">5412</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/79-FR-61523" class="fr-reference" data-reference="79 FR 61523">79 FR 61523</a>, Oct. 10, 2014, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2022-05-09/title-12/part-329/subpart-A&quot;,&quot;citation&quot;:&quot;12 CFR Part 329 Subpart A&quot;}">Subpart A - General Provisions</h2>
+<div class="section" id="329.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2022-05-09/title-12/section-329.1","citation":"12 CFR 329.1"}'>§ 329.1 Purpose and applicability.</h4>
+<div id="p-329.1(a)">
+<p class="indent-1" data-title="329.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Purpose.</em>  This part establishes a minimum liquidity standard and a minimum stable funding standard for certain FDIC-supervised institutions on a consolidated basis, as set forth herein.</p>
+</div>
+<div id="p-329.1(b)">
+<p class="indent-1" data-title="329.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Applicability.</em> </p>
+<div id="p-329.1(b)(1)">
+<p class="indent-2" data-title="329.1(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> An FDIC-supervised institution is subject to the minimum liquidity standard, minimum stable funding standard, and other requirements of this part if:</p>
+<div id="p-329.1(b)(1)(i)">
+<p class="indent-3" data-title="329.1(b)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> It is a:</p>
+<div id="p-329.1(b)(1)(i)(A)">
+<p class="indent-4" data-title="329.1(b)(1)(i)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> GSIB depository institution supervised by the FDIC;</p>
+</div>
+<div id="p-329.1(b)(1)(i)(B)">
+<p class="indent-4" data-title="329.1(b)(1)(i)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> Category II FDIC-supervised institution; or</p>
+</div>
+<div id="p-329.1(b)(1)(i)(C)">
+<p class="indent-4" data-title="329.1(b)(1)(i)(C)"><span class="paragraph-hierarchy"><span class="paren">(</span>C<span class="paren">)</span></span> Category III FDIC-supervised institution; or</p>
+</div>
+</div>
+<div id="p-329.1(b)(1)(ii)">
+<p class="indent-3" data-title="329.1(b)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> The FDIC has determined that application of this part is appropriate in light of the FDIC-supervised institution's asset size, level of complexity, risk profile, scope of operations, affiliation with foreign or domestic covered entities, or risk to the financial system.</p>
+</div>
+</div>
+<div id="p-329.1(b)(2)">
+<p class="indent-2" data-title="329.1(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> This part does not apply to:</p>
+<div id="p-329.1(b)(2)(i)">
+<p class="indent-3" data-title="329.1(b)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> A bridge financial company as defined in <a href="https://www.govinfo.gov/link/uscode/12/5381" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5381(a)(3)</a>, or a subsidiary of a bridge financial company;</p>
+</div>
+<div id="p-329.1(b)(2)(ii)">
+<p class="indent-3" data-title="329.1(b)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> A new depository institution or a bridge depository institution, as defined in <a href="https://www.govinfo.gov/link/uscode/12/1813" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1813(i)</a>; or</p>
+</div>
+<div id="p-329.1(b)(2)(iii)">
+<p class="indent-3" data-title="329.1(b)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> An insured branch.</p>
+</div>
+</div>
+<div id="p-329.1(b)(3)"><p class="indent-2" data-title="329.1(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> In making a determination under <a href="/on/2022-05-09/title-12/section-329.1#p-329.1(b)(1)(ii)" class="cfr external">paragraph (b)(1)(ii)</a> of this section, the FDIC will apply, as appropriate, notice and response procedures in the same manner and to the same extent as the notice and response procedures set forth in <a href="/on/2022-05-09/title-12/section-324.5" class="cfr external">12 CFR 324.5</a>.</p></div>
+</div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/84-FR-59279" class="fr-reference" data-reference="84 FR 59279">84 FR 59279</a>, Nov. 1, 2019, as amended at <a href="https://www.federalregister.gov/citation/86-FR-9218" class="fr-reference" data-reference="86 FR 9218">86 FR 9218</a>, Feb. 11, 2021]
+</p>
+</div>
+
+<div class="section" id="329.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2022-05-09/title-12/section-329.2","citation":"12 CFR 329.2"}'>§ 329.2 Reservation of authority.</h4>
+<div id="p-329.2(a)">
+<p class="indent-1" data-title="329.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> The FDIC may require an FDIC-supervised institution to hold an amount of high-quality liquid assets (HQLA) greater than otherwise required under this part, or to take any other measure to improve the FDIC-supervised institution's liquidity risk profile, if the FDIC determines that the FDIC-supervised institution's liquidity requirements as calculated under this part are not commensurate with the FDIC-supervised institution's liquidity risks. In making determinations under this section, the FDIC will apply notice and response procedures as set forth in <a href="/on/2022-05-09/title-12/section-324.5" class="cfr external">12 CFR 324.5</a>.</p>
+</div>
+<div id="p-329.2(b)">
+<p class="indent-1" data-title="329.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> The FDIC may require an FDIC-supervised institution to maintain an amount of available stable funding greater than otherwise required under this part, or to take any other measure to improve the FDIC-supervised institution's stable funding, if the FDIC determines that the FDIC-supervised institution's stable funding requirements as calculated under this part are not commensurate with the FDIC-supervised institution's funding risks. In making determinations under this section, the FDIC will apply notice and response procedures as set forth in <a href="/on/2022-05-09/title-12/section-324.5" class="cfr external">12 CFR 324.5</a>.</p>
+</div>
+<div id="p-329.2(c)"><p class="indent-1" data-title="329.2(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> Nothing in this part limits the authority of the FDIC under any other provision of law or regulation to take supervisory or enforcement action, including action to address unsafe or unsound practices or conditions, deficient liquidity levels, deficient stable funding levels, or violations of law.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/79-FR-61523" class="fr-reference" data-reference="79 FR 61523">79 FR 61523</a>, Oct. 10, 2014, as amended at <a href="https://www.federalregister.gov/citation/86-FR-9219" class="fr-reference" data-reference="86 FR 9219">86 FR 9219</a>, Feb. 11, 2021]
+</p>
+</div>
+
+<div class="section" id="329.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2022-05-09/title-12/section-329.3","citation":"12 CFR 329.3"}'>§ 329.3 Definitions.</h4>
+<p>For the purposes of this part:</p>
+<div id="p-329.3(Affiliated%20depository%20institution)">
+<p class="indent-1" data-title="329.3 “Affiliated depository institution”" data-term="true"><em class="paragraph-hierarchy">Affiliated depository institution</em>   means with respect to an FDIC-supervised institution that is a depository institution, another depository institution that is a consolidated subsidiary of a bank holding company or savings and loan holding company of which the FDIC-supervised institution is also a consolidated subsidiary.</p>
+</div>
+<div id="p-329.3(Asset%20exchange)">
+<p class="indent-1" data-title="329.3 “Asset exchange”" data-term="true"><em class="paragraph-hierarchy">Asset exchange</em>   means a transaction in which, as of the calculation date, the counterparties have previously exchanged non-cash assets, and have each agreed to return such assets to each other at a future date. Asset exchanges do not include secured funding and secured lending transactions.</p>
+</div>
+<div id="p-329.3(Average%20weighted%20short-term%20wholesale%20funding)">
+<p class="indent-1" data-title="329.3 “Average weighted short-term wholesale funding”" data-term="true"><em class="paragraph-hierarchy">Average weighted short-term wholesale funding</em>   means the average of the FDIC-supervised institution's weighted short-term wholesale funding for each of the four most recent calendar quarters as reported quarterly on the FR Y-15 or, if the FDIC-supervised institution has not filed the FR Y-15 for each of the four most recent calendar quarters, for the most recent quarter or averaged over the most recent quarters, as applicable.</p>
+</div>
+<div id="p-329.3(Bank%20holding%20company)">
+<p class="indent-1" data-title="329.3 “Bank holding company”" data-term="true"><em class="paragraph-hierarchy">Bank holding company</em>   is defined in section 2 of the Bank Holding Company Act of 1956, as amended (<a href="https://www.govinfo.gov/link/uscode/12/1841" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1841</a> <em>et seq.</em>).</p>
+</div>
+<div id="p-329.3(Brokered%20deposit)">
+<p class="indent-1" data-title="329.3 “Brokered deposit”" data-term="true"><em class="paragraph-hierarchy">Brokered deposit</em>   means any deposit held at the FDIC-supervised institution that is obtained, directly or indirectly, from or through the mediation or assistance of a deposit broker as that term is defined in section 29 of the Federal Deposit Insurance Act (<a href="https://www.govinfo.gov/link/uscode/12/1831f" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1831f(g)</a>) and the Federal Deposit Insurance Corporation's regulations.</p>
+</div>
+<div id="p-329.3(Brokered%20reciprocal%20deposit)">
+<p class="indent-1" data-title="329.3 “Brokered reciprocal deposit”" data-term="true"><em class="paragraph-hierarchy">Brokered reciprocal deposit</em>   means a brokered deposit that an FDIC-supervised institution receives through a deposit placement network on a reciprocal basis, such that:</p>
+<div id="p-329.3(Brokered%20reciprocal%20deposit)(1)">
+<p class="indent-2" data-title="329.3 “Brokered reciprocal deposit” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> For any deposit received, the FDIC-supervised institution (as agent for the depositors) places the same amount with other depository institutions through the network; and</p>
+</div>
+<div id="p-329.3(Brokered%20reciprocal%20deposit)(2)">
+<p class="indent-2" data-title="329.3 “Brokered reciprocal deposit” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Each member of the network sets the interest rate to be paid on the entire amount of funds it places with other network members.</p>
+</div>
+</div>
+<div id="p-329.3(Calculation%20date)">
+<p class="indent-1" data-title="329.3 “Calculation date”" data-term="true"><em class="paragraph-hierarchy">Calculation date</em>   means, for <a href="/on/2022-05-09/title-12/part-329/subpart-B" class="cfr external">subparts B</a> through <a href="/on/2022-05-09/title-12/part-329/subpart-J" class="cfr external">J of this part</a>, any date on which an FDIC-supervised institution calculates its liquidity coverage ratio under <a href="/on/2022-05-09/title-12/section-329.10" class="cfr external">§ 329.10</a>, and for <a href="/on/2022-05-09/title-12/part-329/subpart-K" class="cfr external">subparts K</a> through <a href="/on/2022-05-09/title-12/part-329/subpart-M" class="cfr external">M of this part</a>, any date on which an FDIC-supervised institution calculates its net stable funding ratio under <a href="/on/2022-05-09/title-12/section-329.100" class="cfr external">§ 329.100</a>.</p>
+</div>
+<div id="p-329.3(Call%20Report)">
+<p class="indent-1" data-title="329.3 “Call Report”" data-term="true"><em class="paragraph-hierarchy">Call Report</em>   means the Consolidated Reports of Condition and Income.</p>
+</div>
+<div id="p-329.3(Carrying%20value)">
+<p class="indent-1" data-title="329.3 “Carrying value”" data-term="true"><em class="paragraph-hierarchy">Carrying value</em>   means, with respect to an asset, NSFR regulatory capital element, or NSFR liability, the value on the balance sheet of the FDIC-supervised institution, each as determined in accordance with GAAP.</p>
+</div>
+<div id="p-329.3(Category%20II%20FDIC-supervised%20institution)">
+<p class="indent-1" data-title="329.3 “Category II FDIC-supervised institution”" data-term="true"><em class="paragraph-hierarchy">Category II FDIC-supervised institution</em>   means:</p>
+<div id="p-329.3(Category%20II%20FDIC-supervised%20institution)(1)">
+<p class="indent-2" data-title="329.3 “Category II FDIC-supervised institution” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> </p>
+<div id="p-329.3(Category%20II%20FDIC-supervised%20institution)(1)(i)">
+<p class="indent-3" data-title="329.3 “Category II FDIC-supervised institution” (1)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> An FDIC-supervised institution that:</p>
+<div id="p-329.3(Category%20II%20FDIC-supervised%20institution)(1)(i)(A)">
+<p class="indent-4" data-title="329.3 “Category II FDIC-supervised institution” (1)(i)(A)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> Is a consolidated subsidiary of:</p>
+<div id="p-329.3(Category%20II%20FDIC-supervised%20institution)(1)(i)(A)(1)">
+<p class="indent-5" data-title="329.3 “Category II FDIC-supervised institution” (1)(i)(A)(&lt;em&gt;1&lt;/em&gt;)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span><em>1</em><span class="paren">)</span></span> A company that is identified as a Category II banking organization pursuant to <a href="/on/2022-05-09/title-12/section-252.5" class="cfr external">12 CFR 252.5</a> or <a href="/on/2022-05-09/title-12/section-238.10" class="cfr external">12 CFR 238.10</a>, as applicable; or</p>
+</div>
+<div id="p-329.3(Category%20II%20FDIC-supervised%20institution)(1)(i)(A)(2)">
+<p class="indent-5" data-title="329.3 “Category II FDIC-supervised institution” (1)(i)(A)(&lt;em&gt;2&lt;/em&gt;)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span><em>2</em><span class="paren">)</span></span> A U.S. intermediate holding company that is identified as a Category II banking organization pursuant to <a href="/on/2022-05-09/title-12/section-252.5" class="cfr external">12 CFR 252.5</a>; or</p>
+</div>
+<div id="p-329.3(Category%20II%20FDIC-supervised%20institution)(1)(i)(A)(3)">
+<p class="indent-5" data-title="329.3 “Category II FDIC-supervised institution” (1)(i)(A)(&lt;em&gt;3&lt;/em&gt;)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span><em>3</em><span class="paren">)</span></span> A depository institution that meets the criteria in paragraph (2)(ii)(A) or (B) of this definition; and</p>
+</div>
+</div>
+<div id="p-329.3(Category%20II%20FDIC-supervised%20institution)(1)(i)(B)">
+<p class="indent-4" data-title="329.3 “Category II FDIC-supervised institution” (1)(i)(B)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> Has total consolidated assets, calculated based on the average of the FDIC-supervised institution's total consolidated assets for the four most recent calendar quarters as reported on the Call Report, equal to $10 billion or more.</p>
+</div>
+</div>
+<div id="p-329.3(Category%20II%20FDIC-supervised%20institution)(1)(ii)">
+<p class="indent-3" data-title="329.3 “Category II FDIC-supervised institution” (1)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> If the FDIC-supervised institution has not filed the Call Report for each of the four most recent calendar quarters, total consolidated assets is calculated based on its total consolidated assets, as reported on the Call Report, for the most recent quarter or the average of the most recent quarters, as applicable. After meeting the criteria under this <a href="/on/2022-05-09/title-12/section-329.3#p-329.3(1)" class="cfr external">paragraph (1)</a>, an FDIC-supervised institution continues to be a Category II FDIC-supervised institution until the FDIC-supervised institution has less than $10 billion in total consolidated assets, as reported on the Call Report, for each of the four most recent calendar quarters, or the FDIC-supervised institution is no longer a consolidated subsidiary of an entity described in paragraph (1)(i)(A)(<em>1</em>), (<em>2</em>), or (<em>3</em>) of this definition; or</p>
+</div>
+</div>
+<div id="p-329.3(Category%20II%20FDIC-supervised%20institution)(2)">
+<p class="indent-2" data-title="329.3 “Category II FDIC-supervised institution” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> An FDIC-supervised institution that:</p>
+<div id="p-329.3(Category%20II%20FDIC-supervised%20institution)(2)(i)">
+<p class="indent-3" data-title="329.3 “Category II FDIC-supervised institution” (2)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Is not a subsidiary of a depository institution holding company; and</p>
+</div>
+<div id="p-329.3(Category%20II%20FDIC-supervised%20institution)(2)(ii)">
+<p class="indent-3" data-title="329.3 “Category II FDIC-supervised institution” (2)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span 

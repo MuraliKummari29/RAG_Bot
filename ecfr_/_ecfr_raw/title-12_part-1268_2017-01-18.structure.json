@@ -1,0 +1,154 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38232630,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII - Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1763276,
+      "children": [
+        {
+          "identifier": "D",
+          "label": "Subchapter D - Federal Home Loan Banks",
+          "label_level": "Subchapter D",
+          "label_description": "Federal Home Loan Banks",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 413188,
+          "children": [
+            {
+              "identifier": "1268",
+              "label": "Part 1268 - Acquired Member Assets",
+              "label_level": "Part 1268",
+              "label_description": "Acquired Member Assets",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 16159,
+              "children": [
+                {
+                  "identifier": "1268.1",
+                  "label": "\u00a7 1268.1 Definitions.",
+                  "label_level": "\u00a7 1268.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-24T00:00:00-0500",
+                  "size": 2411
+                },
+                {
+                  "identifier": "1268.2",
+                  "label": "\u00a7 1268.2 Authorization for acquired member assets.",
+                  "label_level": "\u00a7 1268.2",
+                  "label_description": "Authorization for acquired member assets.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-24T00:00:00-0500",
+                  "size": 737
+                },
+                {
+                  "identifier": "1268.3",
+                  "label": "\u00a7 1268.3 Asset requirement.",
+                  "label_level": "\u00a7 1268.3",
+                  "label_description": "Asset requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-24T00:00:00-0500",
+                  "size": 1572
+                },
+                {
+                  "identifier": "1268.4",
+                  "label": "\u00a7 1268.4 Member or housing associate nexus requirement.",
+                  "label_level": "\u00a7 1268.4",
+                  "label_description": "Member or housing associate nexus requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-24T00:00:00-0500",
+                  "size": 2009
+                },
+                {
+                  "identifier": "1268.5",
+                  "label": "\u00a7 1268.5 Credit risk-sharing requirement.",
+                  "label_level": "\u00a7 1268.5",
+                  "label_description": "Credit risk-sharing requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-24T00:00:00-0500",
+                  "size": 6371
+                },
+                {
+                  "identifier": "1268.6",
+                  "label": "\u00a7 1268.6 Servicing of AMA loans.",
+                  "label_level": "\u00a7 1268.6",
+                  "label_description": "Servicing of AMA loans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-24T00:00:00-0500",
+                  "size": 978
+                },
+                {
+                  "identifier": "1268.7",
+                  "label": "\u00a7 1268.7 Reporting requirements for acquired member assets.",
+                  "label_level": "\u00a7 1268.7",
+                  "label_description": "Reporting requirements for acquired member assets.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-24T00:00:00-0500",
+                  "size": 437
+                },
+                {
+                  "identifier": "1268.8",
+                  "label": "\u00a7 1268.8 Administrative transactions and agreements between Banks.",
+                  "label_level": "\u00a7 1268.8",
+                  "label_description": "Administrative transactions and agreements between Banks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-24T00:00:00-0500",
+                  "size": 1644
+                }
+              ],
+              "descendant_range": "1268.1 \u2013 1268.8"
+            }
+          ],
+          "descendant_range": "1260 \u2013 1278"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

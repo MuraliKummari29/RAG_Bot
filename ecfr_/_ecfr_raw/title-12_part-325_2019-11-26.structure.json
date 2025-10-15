@@ -1,0 +1,141 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36394255,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5014543,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4233517,
+          "children": [
+            {
+              "identifier": "325",
+              "label": "Part 325 - Stress Testing",
+              "label_level": "Part 325",
+              "label_description": "Stress Testing",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 21243,
+              "children": [
+                {
+                  "identifier": "325.1",
+                  "label": "\u00a7 325.1 Authority, purpose, and reservation of authority.",
+                  "label_level": "\u00a7 325.1",
+                  "label_description": "Authority, purpose, and reservation of authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2019-11-28T03:30:06-0500",
+                  "size": 3294
+                },
+                {
+                  "identifier": "325.2",
+                  "label": "\u00a7 325.2 Definitions.",
+                  "label_level": "\u00a7 325.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2019-11-26T19:00:07-0500",
+                  "size": 5032
+                },
+                {
+                  "identifier": "325.3",
+                  "label": "\u00a7 325.3 Applicability.",
+                  "label_level": "\u00a7 325.3",
+                  "label_description": "Applicability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2019-11-28T03:30:06-0500",
+                  "size": 2208
+                },
+                {
+                  "identifier": "325.4",
+                  "label": "\u00a7 325.4 Periodic stress tests required.",
+                  "label_level": "\u00a7 325.4",
+                  "label_description": "Periodic stress tests required.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2019-11-26T19:00:07-0500",
+                  "size": 2159
+                },
+                {
+                  "identifier": "325.5",
+                  "label": "\u00a7 325.5 Methodologies and practices.",
+                  "label_level": "\u00a7 325.5",
+                  "label_description": "Methodologies and practices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2019-11-26T19:00:07-0500",
+                  "size": 2420
+                },
+                {
+                  "identifier": "325.6",
+                  "label": "\u00a7 325.6 Required reports of stress test results to the FDIC and the Board of Governors of the Federal Reserve System.",
+                  "label_level": "\u00a7 325.6",
+                  "label_description": "Required reports of stress test results to the FDIC and the Board of Governors of the Federal Reserve System.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2019-11-26T19:00:07-0500",
+                  "size": 2190
+                },
+                {
+                  "identifier": "325.7",
+                  "label": "\u00a7 325.7 Publication of stress test results.",
+                  "label_level": "\u00a7 325.7",
+                  "label_description": "Publication of stress test results.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2019-11-28T03:30:06-0500",
+                  "size": 3940
+                }
+              ],
+              "descendant_range": "325.1 \u2013 325.7"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

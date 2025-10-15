@@ -1,0 +1,1130 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17293405,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 6020533,
+      "children": [
+        {
+          "identifier": "1",
+          "label": "Part 1\u2014General Regulations Under the Commodity Exchange Act",
+          "label_level": "Part 1",
+          "label_description": "General Regulations Under the Commodity Exchange Act",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 803575,
+          "children": [
+            {
+              "generated_id": true,
+              "identifier": "ECFR893b3e8e94c8047",
+              "label": "Definitions",
+              "label_level": "Definitions",
+              "label_description": "Definitions",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 151569,
+              "children": [
+                {
+                  "identifier": "1.1",
+                  "label": "\u00a7 1.1 [Reserved]",
+                  "label_level": "\u00a7 1.1",
+                  "label_description": "\u00a7 1.1 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-05-09T01:00:00-0400",
+                  "size": 208
+                },
+                {
+                  "identifier": "1.2",
+                  "label": "\u00a7 1.2 Liability of principal for act of agent.",
+                  "label_level": "\u00a7 1.2",
+                  "label_description": "Liability of principal for act of agent.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 604
+                },
+                {
+                  "identifier": "1.3",
+                  "label": "\u00a7 1.3 Definitions.",
+                  "label_level": "\u00a7 1.3",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 132712
+                },
+                {
+                  "identifier": "1.4",
+                  "label": "\u00a7 1.4 Electronic signatures, acknowledgments and verifications.",
+                  "label_level": "\u00a7 1.4",
+                  "label_description": "Electronic signatures, acknowledgments and verifications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1995
+                },
+                {
+                  "identifier": "1.6",
+                  "label": "\u00a7 1.6 Anti-evasion.",
+                  "label_level": "\u00a7 1.6",
+                  "label_description": "Anti-evasion.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1490
+                },
+                {
+                  "identifier": "1.7",
+                  "label": "\u00a7 1.7 Books and records requirements for security-based swap agreements.",
+                  "label_level": "\u00a7 1.7",
+                  "label_description": "Books and records requirements for security-based swap agreements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2207
+                },
+                {
+                  "identifier": "1.8",
+                  "label": "\u00a7 1.8 Requests for interpretation of swaps, security-based swaps, and mixed swaps.",
+                  "label_level": "\u00a7 1.8",
+                  "label_description": "Requests for interpretation of swaps, security-based swaps, and mixed swaps.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 5597
+                },
+                {
+                  "identifier": "1.9",
+                  "label": "\u00a7 1.9 Regulation of mixed swaps.",
+                  "label_level": "\u00a7 1.9",
+                  "label_description": "Regulation of mixed swaps.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 6756
+                }
+              ],
+              "descendant_range": "1.1 \u2013 1.9"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR812208927193be3",
+              "label": "Minimum Financial and Related Reporting Requirements",
+              "label_level": "Minimum Financial and Related Reporting Requirements",
+              "label_description": "Minimum Financial and Related Reporting Requirements",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 257546,
+              "children": [
+                {
+                  "identifier": "1.10",
+                  "label": "\u00a7 1.10 Financial reports of futures commission merchants and introducing brokers.",
+                  "label_level": "\u00a7 1.10",
+                  "label_description": "Financial reports of futures commission merchants and introducing brokers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-11-18T01:20:04-0500",
+                  "size": 47693
+                },
+                {
+                  "identifier": "1.11",
+                  "label": "\u00a7 1.11 Risk Management Program for futures commission merchants.",
+                  "label_level": "\u00a7 1.11",
+                  "label_description": "Risk Management Program for futures commission merchants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 17143
+                },
+                {
+                  "identifier": "1.12",
+                  "label": "\u00a7 1.12 Maintenance of minimum financial requirements by futures commission merchants and introducing brokers.",
+                  "label_level": "\u00a7 1.12",
+                  "label_description": "Maintenance of minimum financial requirements by futures commission merchants and introducing brokers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 20080
+                },
+                {
+                  "identifier": "1.13",
+                  "label": "\u00a7 1.13 [Reserved]",
+                  "label_level": "\u00a7 1.13",
+                  "label_description": "\u00a7 1.13 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 212
+                },
+                {
+                  "identifier": "1.14",
+                  "label": "\u00a7 1.14 Risk assessment recordkeeping requirements for futures commission merchants.",
+                  "label_level": "\u00a7 1.14",
+                  "label_description": "Risk assessment recordkeeping requirements for futures commission merchants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 15999
+                },
+                {
+                  "identifier": "1.15",
+                  "label": "\u00a7 1.15 Risk assessment reporting requirements for futures commission merchants.",
+                  "label_level": "\u00a7 1.15",
+                  "label_description": "Risk assessment reporting requirements for futures commission merchants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 15410
+                },
+                {
+                  "identifier": "1.16",
+                  "label": "\u00a7 1.16 Qualifications and reports of accountants.",
+                  "label_level": "\u00a7 1.16",
+                  "label_description": "Qualifications and reports of accountants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 24468
+                },
+                {
+                  "identifier": "1.17",
+                  "label": "\u00a7 1.17 Minimum financial requirements for futures commission merchants and introducing brokers.",
+                  "label_level": "\u00a7 1.17",
+                  "label_description": "Minimum financial requirements for futures commission merchants and introducing brokers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 113244
+                },
+                {
+                  "identifier": "1.18",
+                  "label": "\u00a7 1.18 Records for and relating to financial reporting and monthly computation by futures commission merchants and introducing brokers.",
+                  "label_level": "\u00a7 1.18",
+                  "label_description": "Records for and relating to financial reporting and monthly computation by futures commission merchants and introducing brokers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3297
+                }
+              ],
+              "descendant_range": "1.10 \u2013 1.18"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR804d5a84b19fb92",
+              "label": "Prohibited Trading in Commodity Options",
+              "label_level": "Prohibited Trading in Commodity Options",
+              "label_description": "Prohibited Trading in Commodity Options",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 1049,
+              "children": [
+                {
+                  "identifier": "1.19",
+                  "label": "\u00a7 1.19 Prohibited trading in certain \u201cputs\u201d and \u201ccalls\u201d.",
+                  "label_level": "\u00a7 1.19",
+                  "label_description": "Prohibited trading in certain \u201cputs\u201d and \u201ccalls\u201d.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1049
+                }
+              ],
+              "descendant_range": "1.19"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR0b7db1d7cacc538",
+              "label": "Customers' Money, Securities, and Property",
+              "label_level": "Customers' Money, Securities, and Property",
+              "label_description": "Customers' Money, Securities, and Property",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 80852,
+              "children": [
+                {
+                  "identifier": "1.20",
+                  "label": "\u00a7 1.20 Futures customer funds to be segregated and separately accounted for.",
+                  "label_level": "\u00a7 1.20",
+                  "label_description": "Futures customer funds to be segregated and separately accounted for.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 20945
+                },
+                {
+                  "identifier": "1.21",
+                  "label": "\u00a7 1.21 Care of money and equities accruing to futures customers.",
+                  "label_level": "\u00a7 1.21",
+                  "label_description": "Care of money and equities accruing to futures customers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1349
+                },
+                {
+                  "identifier": "1.22",
+                  "label": "\u00a7 1.22 Use of futures customer funds restricted.",
+                  "label_level": "\u00a7 1.22",
+                  "label_description": "Use of futures customer funds restricted.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 5888
+                },
+                {
+                  "identifier": "1.23",
+                  "label": "\u00a7 1.23 Interest of futures commission merchant in segregated futures customer funds; additions and withdrawals.",
+                  "label_level": "\u00a7 1.23",
+                  "label_description": "Interest of futures commission merchant in segregated futures customer funds; additions and withdrawals.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 11735
+                },
+                {
+                  "identifier": "1.24",
+                  "label": "\u00a7 1.24 Segregated funds; exclusions therefrom.",
+                  "label_level": "\u00a7 1.24",
+                  "label_description": "Segregated funds; exclusions therefrom.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 815
+                },
+                {
+                  "identifier": "1.25",
+                  "label": "\u00a7 1.25 Investment of customer funds.",
+                  "label_level": "\u00a7 1.25",
+                  "label_description": "Investment of customer funds.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 32226
+                },
+                {
+                  "identifier": "1.26",
+                  "label": "\u00a7 1.26 Deposit of instruments purchased with futures customer funds.",
+                  "label_level": "\u00a7 1.26",
+                  "label_description": "Deposit of instruments purchased with futures customer funds.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 2524
+                },
+                {
+                  "identifier": "1.27",
+                  "label": "\u00a7 1.27 Record of investments.",
+                  "label_level": "\u00a7 1.27",
+                  "label_description": "Record of investments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2464
+                },
+                {
+                  "identifier": "1.28",
+                  "label": "\u00a7 1.28 Appraisal of instruments purchased with customer funds.",
+                  "label_level": "\u00a7 1.28",
+                  "label_description": "Appraisal of instruments purchased with customer funds.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 680
+                },
+                {
+                  "identifier": "1.29",
+                  "label": "\u00a7 1.29 Gains and losses resulting from investment of customer funds.",
+                  "label_level": "\u00a7 1.29",
+                  "label_description": "Gains and losses resulting from investment of customer funds.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1077
+                },
+                {
+                  "identifier": "1.30",
+                  "label": "\u00a7 1.30 Loans by futures commission merchants; treatment of proceeds.",
+                  "label_level": "\u00a7 1.30",
+                  "label_description": "Loans by futures commission merchants; treatment of proceeds.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1149
+                }
+              ],
+              "descendant_range": "1.20 \u2013 1.30"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR26e2c365a191fa7",
+              "label": "Recordkeeping",
+              "label_level": "Recordkeeping",
+              "label_description": "Recordkeeping",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 70594,
+              "children": [
+                {
+                  "identifier": "1.31",
+                  "label": "\u00a7 1.31 Regulatory records; retention and production.",
+                  "label_level": "\u00a7 1.31",
+                  "label_description": "Regulatory records; retention and production.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-08-30T01:00:00-0400",
+                  "size": 5713
+                },
+                {
+                  "identifier": "1.32",
+                  "label": "\u00a7 1.32 Reporting of segregated account computation and details regarding the holding of futures customer funds.",
+                  "label_level": "\u00a7 1.32",
+                  "label_description": "Reporting of segregated account computation and details regarding the holding of futures customer funds.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 8337
+                },
+                {
+                  "identifier": "1.33",
+                  "label": "\u00a7 1.33 Monthly and confirmation statements.",
+                  "label_level": "\u00a7 1.33",
+                  "label_description": "Monthly and confirmation statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 9012
+                },
+                {
+                  "identifier": "1.34",
+                  "label": "\u00a7 1.34 Monthly record, \u201cpoint balance\u201d.",
+                  "label_level": "\u00a7 1.34",
+                  "label_description": "Monthly record, \u201cpoint balance\u201d.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1860
+                },
+                {
+                  "identifier": "1.35",
+                  "label": "\u00a7 1.35 Records of commodity interest and related cash or forward transactions.",
+                  "label_level": "\u00a7 1.35",
+                  "label_description": "Records of commodity interest and related cash or forward transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-11-26T18:40:44-0500",
+                  "size": 33168
+                },
+                {
+                  "identifier": "1.36",
+                  "label": "\u00a7 1.36 Record of securities and property received from customers.",
+                  "label_level": "\u00a7 1.36",
+                  "label_description": "Record of securities and property received from customers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2711
+                },
+                {
+                  "identifier": "1.37",
+                  "label": "\u00a7 1.37 Customer's name, address, and occupation recorded; record of guarantor or controller of account.",
+                  "label_level": "\u00a7 1.37",
+                  "label_description": "Customer's name, address, and occupation recorded; record of guarantor or controller of account.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2832
+                },
+                {
+                  "identifier": "1.38",
+                  "label": "\u00a7 1.38 Execution of transactions.",
+                  "label_level": "\u00a7 1.38",
+                  "label_description": "Execution of transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1830
+                },
+                {
+                  "identifier": "1.39",
+                  "label": "\u00a7 1.39 Simultaneous buying and selling orders of different principals; execution of, for and between principals.",
+                  "label_level": "\u00a7 1.39",
+                  "label_description": "Simultaneous buying and selling orders of different principals; execution of, for and between principals.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 5131
+                }
+              ],
+              "descendant_range": "1.31 \u2013 1.39"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR13f523b74fee655",
+              "label": "Miscellaneous",
+              "label_level": "Miscellaneous",
+              "label_description": "Miscellaneous",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 198452,
+              "children": [
+                {
+                  "identifier": "1.40",
+                  "label": "\u00a7 1.40 Crop, market information letters, reports; copies required.",
+                  "label_level": "\u00a7 1.40",
+                  "label_description": "Crop, market information letters, reports; copies required.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1005
+                },
+                {
+                  "identifier": "1.41",
+                  "label": "\u00a7 1.41 Designation of hedging accounts.",
+                  "label_level": "\u00a7 1.41",
+                  "label_description": "Designation of hedging accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-05-14T21:50:05-0400",
+                  "size": 2070
+                },
+                {
+                  "identifier": "1.42",
+                  "label": "\u00a7 1.42 Delivery accounts.",
+                  "label_level": "\u00a7 1.42",
+                  "label_description": "Delivery accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-05-14T21:50:05-0400",
+                  "size": 983
+                },
+                {
+                  "identifier": "1.43",
+                  "label": "\u00a7 1.43 Letters of credit as collateral.",
+                  "label_level": "\u00a7 1.43",
+                  "label_description": "Letters of credit as collateral.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-05-14T21:50:05-0400",
+                  "size": 1768
+                },
+                {
+                  "identifier": "1.44",
+                  "label": "\u00a7 1.44 Margin adequacy and treatment of separate accounts.",
+                  "label_level": "\u00a7 1.44",
+                  "label_description": "Margin adequacy and treatment of separate accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 22252
+                },
+                {
+                  "identifier": "1.45",
+                  "label": "\u00a7 1.45 [Reserved]",
+                  "label_level": "\u00a7 1.45",
+                  "label_description": "\u00a7 1.45 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2025-01-23T18:45:41-0500",
+                  "size": 212
+                },
+                {
+                  "identifier": "1.46",
+                  "label": "\u00a7 1.46 Application and closing out of offsetting long and short positions.",
+                  "label_level": "\u00a7 1.46",
+                  "label_description": "Application and closing out of offsetting long and short positions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 9510
+                },
+                {
+                  "identifier": "1.47-1.48",
+                  "label": "\u00a7\u00a7 1.47-1.48 [Reserved]",
+                  "label_level": "\u00a7\u00a7 1.47-1.48",
+                  "label_description": "\u00a7\u00a7 1.47-1.48 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 234
+                },
+                {
+                  "identifier": "1.49",
+                  "label": "\u00a7 1.49 Denomination of customer funds and location of depositories.",
+                  "label_level": "\u00a7 1.49",
+                  "label_description": "Denomination of customer funds and location of depositories.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4853
+                },
+                {
+                  "identifier": "1.50-1.51",
+                  "label": "\u00a7\u00a7 1.50-1.51 [Reserved]",
+                  "label_level": "\u00a7\u00a7 1.50-1.51",
+                  "label_description": "\u00a7\u00a7 1.50-1.51 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 234
+                },
+                {
+                  "identifier": "1.52",
+                  "label": "\u00a7 1.52 Self-regulatory organization adoption and surveillance of minimum financial requirements.",
+                  "label_level": "\u00a7 1.52",
+                  "label_description": "Self-regulatory organization adoption and surveillance of minimum financial requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 32553
+                },
+                {
+                  "identifier": "1.53",
+                  "label": "\u00a7 1.53 [Reserved]",
+                  "label_level": "\u00a7 1.53",
+                  "label_description": "\u00a7 1.53 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 212
+                },
+                {
+                  "identifier": "1.54",
+                  "label": "\u00a7 1.54 Contract market rules submitted to and approved or not disapproved by the Secretary of Agriculture.",
+                  "label_level": "\u00a7 1.54",
+                  "label_description": "Contract market rules submitted to and approved or not disapproved by the Secretary of Agriculture.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1024
+                },
+                {
+                  "identifier": "1.55",
+                  "label": "\u00a7 1.55 Public disclosures by futures commission merchants.",
+                  "label_level": "\u00a7 1.55",
+                  "label_description": "Public disclosures by futures commission merchants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2025-02-24T18:30:36-0500",
+                  "size": 27857
+                },
+                {
+                  "identifier": "1.56",
+                  "label": "\u00a7 1.56 Prohibition of guarantees against loss.",
+                  "label_level": "\u00a7 1.56",
+                  "label_description": "Prohibition of guarantees against loss.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1528
+                },
+                {
+                  "identifier": "1.57",
+                  "label": "\u00a7 1.57 Operations and activities of introducing brokers.",
+                  "label_level": "\u00a7 1.57",
+                  "label_description": "Operations and activities of introducing brokers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3436
+                },
+                {
+                  "identifier": "1.58",
+                  "label": "\u00a7 1.58 Gross collection of exchange-set margins.",
+                  "label_level": "\u00a7 1.58",
+                  "label_description": "Gross collection of exchange-set margins.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 2111
+                },
+                {
+                  "identifier": "1.59",
+                  "label": "\u00a7 1.59 Activities of self-regulatory organization employees, governing board members, committee members, and consultants.",
+                  "label_level": "\u00a7 1.59",
+                  "label_description": "Activities of self-regulatory organization employees, governing board members, committee members, and consultants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 9848
+                },
+                {
+                  "identifier": "1.60",
+                  "label": "\u00a7 1.60 Pending legal proceedings.",
+                  "label_level": "\u00a7 1.60",
+                  "label_description": "Pending legal proceedings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4163
+                },
+                {
+                  "identifier": "1.61-1.62",
+                  "label": "\u00a7\u00a7 1.61-1.62 [Reserved]",
+                  "label_level": "\u00a7\u00a7 1.61-1.62",
+                  "label_description": "\u00a7\u00a7 1.61-1.62 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 234
+                },
+                {
+                  "identifier": "1.63",
+                  "label": "\u00a7 1.63 Service on self-regulatory organization governing boards or committees by persons with disciplinary histories.",
+                  "label_level": "\u00a7 1.63",
+                  "label_description": "Service on self-regulatory organization governing boards or committees by persons with disciplinary histories.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-03-05T10:30:06-0500",
+                  "size": 7348
+                },
+                {
+                  "identifier": "1.64",
+                  "label": "\u00a7 1.64 Composition of various self-regulatory organization governing boards and major disciplinary committees.",
+                  "label_level": "\u00a7 1.64",
+                  "label_description": "Composition of various self-regulatory organization governing boards and major disciplinary committees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-03-05T10:30:06-0500",
+                  "size": 6701
+                },
+                {
+                  "identifier": "1.65",
+                  "label": "\u00a7 1.65 Notice of bulk transfers and disclosure obligations to customers.",
+                  "label_level": "\u00a7 1.65",
+                  "label_description": "Notice of bulk transfers and disclosure obligations to customers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 7247
+                },
+                {
+                  "identifier": "1.66",
+                  "label": "\u00a7 1.66 No-action positions with respect to floor traders.",
+                  "label_level": "\u00a7 1.66",
+                  "label_description": "No-action positions with respect to floor traders.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 7406
+                },
+                {
+                  "identifier": "1.67",
+                  "label": "\u00a7 1.67 Notification of final disciplinary action involving financial harm to a customer.",
+                  "label_level": "\u00a7 1.67",
+                  "label_description": "Notification of final disciplinary action involving financial harm to a customer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2258
+                },
+                {
+                  "identifier": "1.68",
+                  "label": "\u00a7 1.68 [Reserved]",
+                  "label_level": "\u00a7 1.68",
+                  "label_description": "\u00a7 1.68 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 212
+                },
+                {
+                  "identifier": "1.69",
+                  "label": "\u00a7 1.69 Voting by interested members of self-regulatory organization governing boards and various committees.",
+                  "label_level": "\u00a7 1.69",
+                  "label_description": "Voting by interested members of self-regulatory organization governing boards and various committees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 10933
+                },
+                {
+                  "identifier": "1.70",
+                  "label": "\u00a7 1.70 Notification of State enforcement actions brought under the Commodity Exchange Act.",
+                  "label_level": "\u00a7 1.70",
+                  "label_description": "Notification of State enforcement actions brought under the Commodity Exchange Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 3285
+                },
+                {
+                  "identifier": "1.71",
+                  "label": "\u00a7 1.71 Conflicts of interest policies and procedures by futures commission merchants and introducing brokers.",
+                  "label_level": "\u00a7 1.71",
+                  "label_description": "Conflicts of interest policies and procedures by futures commission merchants and introducing brokers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 17336
+                },
+                {
+                  "identifier": "1.72",
+                  "label": "\u00a7 1.72 Restrictions on customer clearing arrangements.",
+                  "label_level": "\u00a7 1.72",
+                  "label_description": "Restrictions on customer clearing arrangements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1140
+                },
+                {
+                  "identifier": "1.73",
+                  "label": "\u00a7 1.73 Clearing futures commission merchant risk management.",
+                  "label_level": "\u00a7 1.73",
+                  "label_description": "Clearing futures commission merchant risk management.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 4740
+                },
+                {
+                  "identifier": "1.74",
+                  "label": "\u00a7 1.74 Futures commission merchant acceptance for clearing.",
+                  "label_level": "\u00a7 1.74",
+                  "label_description": "Futures commission merchant acceptance for clearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1867
+                },
+                {
+                  "identifier": "1.75",
+                  "label": "\u00a7 1.75 Delegation of authority to the Director of the Division of Clearing and Risk to establish an alternative compliance schedule to comply with futures commission merchant acceptance for clearing.",
+                  "label_level": "\u00a7 1.75",
+                  "label_description": "Delegation of authority to the Director of the Division of Clearing and Risk to establish an alternative compliance schedule to comply with futures commission merchant acceptance for clearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1892
+                }
+              ],
+              "descendant_range": "1.40 \u2013 1.75"
+            },
+            {
+              "identifier": "Appendix A to Part 1",
+              "label": "Appendix A to Part 1\u2014Treatment of Certain Foreign Currencies for Margin Adequacy Requirements Under Regulation 1.44\n",
+              "label_level": "Appendix A to Part 1",
+              "label_description": "Treatment of Certain Foreign Currencies for Margin Adequacy Requirements Under Regulation 1.44\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2025-03-25T17:40:10-0400",
+              "size": 1172
+            },
+            {
+              "identifier": "Appendix B to Part 1",
+              "label": "Appendix B to Part 1\u2014Fees for Contract Market Rule Enforcement Reviews and Financial Reviews\n",
+              "label_level": "Appendix B to Part 1",
+              "label_description": "Fees for Contract Market Rule Enforcement Reviews and Financial Reviews\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 1209
+            },
+            {
+              "identifier": "Appendix C to Part 1",
+              "label": "Appendix C to Part 1\u2014Futures Commission Merchant Acknowledgment Letter for CFTC Regulation 1.20 Customer Segregated Account\n",
+              "label_level": "Appendix C to Part 1",
+              "label_description": "Futures Commission Merchant Acknowledgment Letter for CFTC Regulation 1.20 Customer Segregated Account\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2025-02-24T18:30:36-0500",
+              "size": 9786
+            },
+            {
+              "identifier": "Appendix D to Part 1",
+              "label": "Appendix D to Part 1\u2014Derivatives Clearing Organization Acknowledgment Letter for CFTC Regulation 1.20 Customer Segregated Account\n",
+              "label_level": "Appendix D to Part 1",
+              "label_description": "Derivatives Clearing Organization Acknowledgment Letter for CFTC Regulation 1.20 Customer Segregated Account\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2025-02-24T18:30:36-0500",
+              "size": 8834
+            },
+            {
+              "identifier": "Appendix E to Part 1",
+              "label": "Appendix E to Part 1\u2014Government Money Market Fund Prospectus Provisions Acceptable for Compliance with \u00a7 1.25(c)(5)\n",
+              "label_level": "Appendix E to Part 1",
+              "label_description": "Government Money Market Fund Prospectus Provisions Acceptable for Compliance with \u00a7 1.25(c)(5)\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2025-02-24T18:30:36-0500",
+              "size": 2073
+            },
+            {
+              "identifier": "Appendix F to Part 1",
+              "label": "Appendix F to Part 1\u2014Futures Commission Merchant Acknowledgment Letter for CFTC Regulation 1.26 Customer Segregated Government Money Market Fund Account\n",
+              "label_level": "Appendix F to Part 1",
+              "label_description": "Futures Commission Merchant Acknowledgment Letter for CFTC Regulation 1.26 Customer Segregated Government Money Market Fund Account\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2025-02-24T18:30:36-0500",
+              "size": 10656
+            },
+            {
+              "identifier": "Appendix G to Part 1",
+              "label": "Appendix G to Part 1\u2014Derivatives Clearing Organization Acknowledgment Letter for CFTC Regulation 1.26 Customer Segregated Government Money Market Fund Account\n",
+              "label_level": "Appendix G to Part 1",
+              "label_description": "Derivatives Clearing Organization Acknowledgment Letter for CFTC Regulation 1.26 Customer Segregated Government Money Market Fund Account\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2025-02-24T18:30:36-0500",
+              "size": 9783
+            }
+          ],
+          "descendant_range": "1.1 \u2013 1.75"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

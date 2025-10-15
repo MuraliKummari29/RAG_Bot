@@ -1,0 +1,167 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38308045,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5054270,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4258688,
+          "children": [
+            {
+              "identifier": "371",
+              "label": "Part 371 - Recordkeeping Requirements for Qualified Financial Contracts",
+              "label_level": "Part 371",
+              "label_description": "Recordkeeping Requirements for Qualified Financial Contracts",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 133209,
+              "children": [
+                {
+                  "identifier": "371.1",
+                  "label": "\u00a7 371.1 Scope, purpose, and compliance dates.",
+                  "label_level": "\u00a7 371.1",
+                  "label_description": "Scope, purpose, and compliance dates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-10-11T01:00:00-0400",
+                  "size": 2872
+                },
+                {
+                  "identifier": "371.2",
+                  "label": "\u00a7 371.2 Definitions.",
+                  "label_level": "\u00a7 371.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-10-11T01:00:00-0400",
+                  "size": 8382
+                },
+                {
+                  "identifier": "371.3",
+                  "label": "\u00a7 371.3 Maintenance of records.",
+                  "label_level": "\u00a7 371.3",
+                  "label_description": "Maintenance of records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-10-11T01:00:00-0400",
+                  "size": 3602
+                },
+                {
+                  "identifier": "371.4",
+                  "label": "\u00a7 371.4 Content of records.",
+                  "label_level": "\u00a7 371.4",
+                  "label_description": "Content of records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-10-11T01:00:00-0400",
+                  "size": 7915
+                },
+                {
+                  "identifier": "371.5",
+                  "label": "\u00a7 371.5 Exemptions.",
+                  "label_level": "\u00a7 371.5",
+                  "label_description": "Exemptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-10-11T01:00:00-0400",
+                  "size": 1485
+                },
+                {
+                  "identifier": "371.6",
+                  "label": "\u00a7 371.6 Transition for existing records entities.",
+                  "label_level": "\u00a7 371.6",
+                  "label_description": "Transition for existing records entities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-10-11T01:00:00-0400",
+                  "size": 3218
+                },
+                {
+                  "identifier": "371.7",
+                  "label": "\u00a7 371.7 Enforcement actions.",
+                  "label_level": "\u00a7 371.7",
+                  "label_description": "Enforcement actions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-10-11T01:00:00-0400",
+                  "size": 458
+                },
+                {
+                  "identifier": "Appendix A to Part 371",
+                  "label": "Appendix A to Part 371 - File Structure for Qualified Financial Contract (QFC) Records for Limited Scope Entities\n",
+                  "label_level": "Appendix A to Part 371",
+                  "label_description": "File Structure for Qualified Financial Contract (QFC) Records for Limited Scope Entities\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-10-03T01:00:00-0400",
+                  "size": 36099
+                },
+                {
+                  "identifier": "Appendix B to Part 371",
+                  "label": "Appendix B to Part 371 - File Structure for Qualified Financial Contract Records for Full Scope Entities\n",
+                  "label_level": "Appendix B to Part 371",
+                  "label_description": "File Structure for Qualified Financial Contract Records for Full Scope Entities\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-10-11T01:00:00-0400",
+                  "size": 69178
+                }
+              ],
+              "descendant_range": "371.1 \u2013 371.7"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

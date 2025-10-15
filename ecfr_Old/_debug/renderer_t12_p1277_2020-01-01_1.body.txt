@@ -1,0 +1,133 @@
+
+<div class="part" id="part-1277"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2020-01-01/title-12/part-1277&quot;,&quot;citation&quot;:&quot;12 CFR Part 1277&quot;}">PART 1277 - FEDERAL HOME LOAN BANK CAPITAL REQUIREMENTS, CAPITAL STOCK AND CAPITAL PLANS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/1426" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1426</a>, <a href="https://www.govinfo.gov/link/uscode/12/1436" class="usc external" target="_blank" rel="noopener noreferrer">1436(a)</a>, <a href="https://www.govinfo.gov/link/uscode/12/1440" class="usc external" target="_blank" rel="noopener noreferrer">1440</a>, <a href="https://www.govinfo.gov/link/uscode/12/1443" class="usc external" target="_blank" rel="noopener noreferrer">1443</a>, <a href="https://www.govinfo.gov/link/uscode/12/1446" class="usc external" target="_blank" rel="noopener noreferrer">1446</a>, <a href="https://www.govinfo.gov/link/uscode/12/4511" class="usc external" target="_blank" rel="noopener noreferrer">4511</a>, <a href="https://www.govinfo.gov/link/uscode/12/4513" class="usc external" target="_blank" rel="noopener noreferrer">4513</a>, <a href="https://www.govinfo.gov/link/uscode/12/4514" class="usc external" target="_blank" rel="noopener noreferrer">4514</a>, <a href="https://www.govinfo.gov/link/uscode/12/4526" class="usc external" target="_blank" rel="noopener noreferrer">4526</a>, <a href="https://www.govinfo.gov/link/uscode/12/4612" class="usc external" target="_blank" rel="noopener noreferrer">4612</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/80-FR-12755" class="fr-reference" data-reference="80 FR 12755">80 FR 12755</a>, Mar. 11, 2015, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2020-01-01/title-12/part-1277/subpart-A&quot;,&quot;citation&quot;:&quot;12 CFR Part 1277 Subpart A&quot;}">Subpart A - Definitions</h2>
+<div class="section" id="1277.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2020-01-01/title-12/section-1277.1","citation":"12 CFR 1277.1"}'>§ 1277.1 Definitions.</h4>
+<p>As used in this part:</p>
+<div id="p-1277.1(Affiliated%20counterparty)">
+<p class="indent-1" data-title="1277.1 “Affiliated counterparty”" data-term="true"><em class="paragraph-hierarchy">Affiliated counterparty</em>   means a counterparty of a Bank that controls, is controlled by, or is under common control with another counterparty of the Bank. For the purposes of this definition only, direct or indirect ownership (including beneficial ownership) of more than 50 percent of the voting securities or voting interests of an entity constitutes control.</p>
+</div>
+<div id="p-1277.1(Bankruptcy%20remote)">
+<p class="indent-1" data-title="1277.1 “Bankruptcy remote”" data-term="true"><em class="paragraph-hierarchy">Bankruptcy remote</em>   means, in the context of any asset that a Bank has posted as collateral to a counterparty, that the asset would be excluded from that counterparty's estate in receivership, insolvency, liquidation, or similar proceeding.</p>
+</div>
+<div id="p-1277.1(Class%20A%20stock)">
+<p class="indent-1" data-title="1277.1 “Class A stock”" data-term="true"><em class="paragraph-hierarchy">Class A stock</em>   means capital stock issued by a Bank, including subclasses, that has the characteristics specified by <a href="/on/2020-01-01/title-12/section-1277.20#p-1277.20(a)" class="cfr external">§ 1277.20(a)</a>.</p>
+</div>
+<div id="p-1277.1(Class%20B%20stock)">
+<p class="indent-1" data-title="1277.1 “Class B stock”" data-term="true"><em class="paragraph-hierarchy">Class B stock</em>   means capital stock issued by a Bank, including subclasses, that has the characteristics specified by <a href="/on/2020-01-01/title-12/section-1277.20#p-1277.20(b)" class="cfr external">§ 1277.20(b)</a>.</p>
+</div>
+<div id="p-1277.1(Collateralized%20mortgage%20obligation%20or%20CMO)">
+<p class="indent-1" data-title="1277.1 “Collateralized mortgage obligation, or CMO”" data-term="true"><span class="paragraph-hierarchy"><em>Collateralized mortgage obligation,</em> or <em>CMO,</em></span>   means any instrument backed or collateralized by residential mortgages or residential mortgage securities, that includes two or more tranches or classes, or is otherwise structured in any manner other than as a pass-through security.</p>
+</div>
+<div id="p-1277.1(Commitment%20to%20make%20an%20advance%20or%20acquire%20a%20loan%20subject%20to%20certain%20drawdown)">
+<p class="indent-1" data-title="1277.1 “Commitment to make an advance or acquire a loan subject to certain drawdown”" data-term="true"><em class="paragraph-hierarchy">Commitment to make an advance or acquire a loan subject to certain drawdown</em>   means a legally binding agreement that commits the Bank to make an advance or acquire a loan, at or by a specified future date.</p>
+</div>
+<div id="p-1277.1(Credit%20derivative)">
+<p class="indent-1" data-title="1277.1 “Credit derivative”" data-term="true"><em class="paragraph-hierarchy">Credit derivative</em>   means a derivative contract that transfers credit risk.</p>
+</div>
+<div id="p-1277.1(Credit%20risk)">
+<p class="indent-1" data-title="1277.1 “Credit risk”" data-term="true"><em class="paragraph-hierarchy">Credit risk</em>   means the risk that the market value, or estimated fair value if market value is not available, of an obligation will decline as a result of deterioration in the creditworthiness of the obligor.</p>
+</div>
+<div id="p-1277.1(Derivatives%20clearing%20organization)">
+<p class="indent-1" data-title="1277.1 “Derivatives clearing organization”" data-term="true"><em class="paragraph-hierarchy">Derivatives clearing organization</em>   means an organization that clears derivative contracts and is registered with the Commodity Futures Trading Commission as a derivatives clearing organization pursuant to section 5b(a) of the Commodity Exchange Act (<a href="https://www.govinfo.gov/link/uscode/7/7a-1" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 7a-1</a>), or that the Commodity Futures Trading Commission has exempted from registration by rule or order pursuant to section 5b(h) of the Commodity Exchange Act (<a href="https://www.govinfo.gov/link/uscode/7/7a-1" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 7a-1(h)</a>), or is registered with the Securities and Exchange Commission as a clearing agency pursuant to section 17A of the Securities Exchange Act of 1934 (<a href="https://www.govinfo.gov/link/uscode/15/78q-1" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78q-1</a>), or that the SEC has exempted from registration as a clearing agency under section 17A of the Securities Exchange Act of 1934 (<a href="https://www.govinfo.gov/link/uscode/15/78q-1" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78q-1(k)</a>).</p>
+</div>
+<div id="p-1277.1(Derivative%20contract)">
+<p class="indent-1" data-title="1277.1 “Derivative contract”" data-term="true"><em class="paragraph-hierarchy">Derivative contract</em>   means generally a financial contract the value of which is derived from the values of one or more underlying assets, reference rates, or indices of asset values, or credit-related events. Derivative contracts include interest rate, foreign exchange rate, equity, precious metals, commodity, and credit derivative contracts, and any other instruments that pose similar counterparty credit risks.</p>
+</div>
+<div id="p-1277.1(Eligible%20master%20netting%20agreement)">
+<p class="indent-1" data-title="1277.1 “Eligible master netting agreement”" data-term="true"><em class="paragraph-hierarchy">Eligible master netting agreement</em>   has the same meaning as set forth in <a href="/on/2020-01-01/title-12/section-1221.2" class="cfr external">§ 1221.2 of this chapter</a>.</p>
+</div>
+<div id="p-1277.1(Exchange%20rate%20contracts)">
+<p class="indent-1" data-title="1277.1 “Exchange rate contracts”" data-term="true"><em class="paragraph-hierarchy">Exchange rate contracts</em>   include cross-currency interest-rate swaps, forward foreign exchange rate contracts, currency options purchased, and any similar instruments that give rise to similar risks.</p>
+</div>
+<div id="p-1277.1(Former%20member)">
+<p class="indent-1" data-title="1277.1 “Former member”" data-term="true"><em class="paragraph-hierarchy">Former member</em>   means an institution for which the membership in a Bank has been terminated but which continues to hold stock in the Bank as required by the Bank's capital plan, and includes any successor to such institution that continues to hold the stock in the Bank that had been issued to the acquired institution.</p>
+</div>
+<div id="p-1277.1(General%20allowance%20for%20losses)">
+<p class="indent-1" data-title="1277.1 “General allowance for losses”" data-term="true"><em class="paragraph-hierarchy">General allowance for losses</em>   means an allowance established by the Bank in accordance with GAAP for losses, but which does not include any amounts held against specific assets of the Bank.</p>
+</div>
+<div id="p-1277.1(Government%20Sponsored%20Enterprise%20or%20GSE)">
+<p class="indent-1" data-title="1277.1 “Government Sponsored Enterprise, or GSE”" data-term="true"><span class="paragraph-hierarchy"><em>Government Sponsored Enterprise,</em> or <em>GSE,</em></span>   means a United States Government-sponsored agency or instrumentality established or chartered to serve public purposes specified by the United States Congress, but whose obligations are not obligations of the United States and are not guaranteed by the United States.</p>
+</div>
+<div id="p-1277.1(Internal%20cash-flow%20model)">
+<p class="indent-1" data-title="1277.1 “Internal cash-flow model”" data-term="true"><em class="paragraph-hierarchy">Internal cash-flow model</em>   means a model developed and used by a Bank to estimate the potential evolving changes in the cash flows and market values of a portfolio for each month, extending out for a period of years, subject to a variety of plausible time paths of changes in interest rates, volatilities, and option adjusted spreads, and that incorporates assumptions about new or revolving business, including the roll-off and possible replacement of assets and liabilities as required.</p>
+</div>
+<div id="p-1277.1(Internal%20market-risk%20model)">
+<p class="indent-1" data-title="1277.1 “Internal market-risk model”" data-term="true"><em class="paragraph-hierarchy">Internal market-risk model</em>   means a model developed and used by a Bank to estimate the potential change in the market value of a portfolio subject to an instantaneous change in interest rates, volatilities, and option-adjusted spreads.</p>
+</div>
+<div id="p-1277.1(Market%20risk)">
+<p class="indent-1" data-title="1277.1 “Market risk”" data-term="true"><em class="paragraph-hierarchy">Market risk</em>   means the risk that the market value, or estimated fair value if market value is not available, of a Bank's portfolio will decline as a result of changes in interest rates, foreign exchange rates, or equity or commodity prices.</p>
+</div>
+<div id="p-1277.1(Market%20value-at-risk)">
+<p class="indent-1" data-title="1277.1 “Market value-at-risk”" data-term="true"><em class="paragraph-hierarchy">Market value-at-risk</em>   is the loss in the market value of a Bank's portfolio measured from a base line case, where the loss is estimated in accordance with <a href="/on/2020-01-01/title-12/section-1277.5" class="cfr external">§ 1277.5</a>.</p>
+</div>
+<div id="p-1277.1(Minimum%20investment)">
+<p class="indent-1" data-title="1277.1 “Minimum investment”" data-term="true"><em class="paragraph-hierarchy">Minimum investment</em>   means the minimum amount of stock that an institution is required to own in order to be a member of a Bank and in order to obtain advances and to engage in other business activities with the Bank in accordance with <a href="/on/2020-01-01/title-12/section-1277.22" class="cfr external">§ 1277.22</a>.</p>
+</div>
+<div id="p-1277.1(Non-mortgage%20asset)">
+<p class="indent-1" data-title="1277.1 “Non-mortgage asset”" data-term="true"><em class="paragraph-hierarchy">Non-mortgage asset</em>   means an asset held by a Bank other than an advance, a non-rated asset, a residential mortgage asset, a collateralized mortgage obligation, or a derivative contract.</p>
+</div>
+<div id="p-1277.1(Non-rated%20asset)">
+<p class="indent-1" data-title="1277.1 “Non-rated asset”" data-term="true"><em class="paragraph-hierarchy">Non-rated asset</em>   means a Bank's cash, premises, plant and equipment, and investments authorized pursuant to <a href="/on/2020-01-01/title-12/section-1265.3#p-1265.3(e)" class="cfr external">§ 1265.3(e)</a> and <a href="/on/2020-01-01/title-12/section-1265.3#p-1265.3(f)" class="cfr external">(f) of this chapter</a>.</p>
+</div>
+<div id="p-1277.1(Operational%20risk)">
+<p class="indent-1" data-title="1277.1 “Operational risk”" data-term="true"><em class="paragraph-hierarchy">Operational risk</em>   means the risk of loss resulting from inadequate or failed internal processes, people and systems, or from external events.</p>
+</div>
+<div id="p-1277.1(Permanent%20capital)">
+<p class="indent-1" data-title="1277.1 “Permanent capital”" data-term="true"><em class="paragraph-hierarchy">Permanent capital</em>   means the retained earnings of a Bank, determined in accordance with GAAP, plus the amount paid-in for the Bank's Class B stock.</p>
+</div>
+<div id="p-1277.1(Redeem%20or%20Redemption)">
+<p class="indent-1" data-title="1277.1 “Redeem or Redemption”" data-term="true"><em class="paragraph-hierarchy">Redeem or Redemption</em>   means the acquisition by a Bank of its outstanding Class A or Class B stock at par value following the expiration of the six-month or five-year statutory redemption period, respectively, for the stock.</p>
+</div>
+<div id="p-1277.1(Regulatory%20capital%20requirements)">
+<p class="indent-1" data-title="1277.1 “Regulatory capital requirements”" data-term="true"><em class="paragraph-hierarchy">Regulatory capital requirements</em>   means the minimum amounts of permanent and total capital that a Bank is required to maintain under section 6(a) of the Bank Act (<a href="https://www.govinfo.gov/link/uscode/12/1426" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1426(a)</a>) and any related regulations, as such requirements may be modified by the Director, or any similar requirement established for a Bank by regulation, order, written agreement or other action.</p>
+</div>
+<div id="p-1277.1(Repurchase)">
+<p class="indent-1" data-title="1277.1 “Repurchase”" data-term="true"><em class="paragraph-hierarchy">Repurchase</em>   means the acquisition by a Bank of excess stock prior to the expiration of the six-month or five-year statutory redemption period for the stock.</p>
+</div>
+<div id="p-1277.1(Residential%20mortgage)">
+<p class="indent-1" data-title="1277.1 “Residential mortgage”" data-term="true"><em class="paragraph-hierarchy">Residential mortgage</em>   means a loan secured by a residential structure that contains one-to-four dwelling units, regardless of whether the structure is attached to real property. The term encompasses, among other things, loans secured by individual condominium or cooperative units and manufactured housing, whether or not the manufactured housing is considered real property under state law, and participation interests in such loans.</p>
+</div>
+<div id="p-1277.1(Residential%20mortgage%20asset%20or%20RMA)">
+<p class="indent-1" data-title="1277.1 “Residential mortgage asset, or RMA”" data-term="true"><span class="paragraph-hierarchy"><em>Residential mortgage asset,</em> or <em>RMA,</em></span>   means any residential mortgage, residential mortgage pool, or residential mortgage security.</p>
+</div>
+<div id="p-1277.1(Residential%20mortgage%20security)">
+<p class="indent-1" data-title="1277.1 “Residential mortgage security”" data-term="true"><em class="paragraph-hierarchy">Residential mortgage security</em>   means any instrument representing an undivided interest in a pool of residential mortgages.</p>
+</div>
+<div id="p-1277.1(Sales%20of%20federal%20funds%20subject%20to%20a%20continuing%20contract)">
+<p class="indent-1" data-title="1277.1 “Sales of federal funds subject to a continuing contract”" data-term="true"><em class="paragraph-hierarchy">Sales of federal funds subject to a continuing contract</em>   means an overnight federal funds loan that is automatically renewed each day unless terminated by either the lender or the borrower.</p>
+</div>
+<div id="p-1277.1(Total%20assets)">
+<p class="indent-1" data-title="1277.1 “Total assets”" data-term="true"><em class="paragraph-hierarchy">Total assets</em>   mean the total assets of a Bank, as determined in accordance with generally accepted accounting principles (GAAP).</p>
+</div>
+<div id="p-1277.1(Total%20capital)"><p class="indent-1" data-title="1277.1 “Total capital”" data-term="true"><em class="paragraph-hierarchy">Total capital</em>   of a Bank means the sum of permanent capital, the amounts paid-in for Class A stock, the amount of any general allowance for losses, and the amount of other instruments identified in a Bank's capital plan that the Director has determined to be available to absorb losses incurred by such Bank.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/80-FR-12755" class="fr-reference" data-reference="80 FR 12755">80 FR 12755</a>, Mar. 11, 2015, as amended at <a href="https://www.federalregister.gov/citation/84-FR-5325" class="fr-reference" data-reference="84 FR 5325">84 FR 5325</a>, Feb. 20, 2019]
+</p>
+</div>
+
+</div>
+
+<div class="subpart" id="subpart-B"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2020-01-01/title-12/part-1277/subpart-B&quot;,&quot;citation&quot;:&quot;12 CFR Part 1277 Subpart B&quot;}">Subpart B - Bank Capital Requirements</h2>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/84-FR-5326" class="fr-reference" data-reference="84 FR 5326">84 FR 5326</a>, Feb. 20, 2019, unless otherwise noted.
+</p></div>
+<div class="section" id="1277.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2020-01-01/title-12/section-1277.2","citation":"12 CFR 1277.2"}'>§ 1277.2 Total capital requirement.</h4>
+<p>Each Bank shall maintain at all times:</p>
+<div id="p-1277.2(a)">
+<p class="indent-1" data-title="1277.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> Total capital in an amount at least equal to 4.0 percent of the Bank's total assets; and</p>
+</div>
+<div id="p-1277.2(b)"><p class="indent-1" data-title="1277.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> A leverage ratio of total capital to total assets of at least 5.0 percent of the Bank's total assets. For purposes of determining this leverage ratio, total capital shall be computed by multiplying the Bank's permanent capital by 1.5 and adding to this product all other components of total capital.</p></div>
+</div>
+
+<div class="section" id="1277.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2020-01-01/title-12/section-1277.3","citation":"12 CFR 1277.3"}'>§ 1277.3 Risk-based capital requirement.</h4>
+<p>Each Bank shall maintain at all times permanent capital in an amount at least equal to the sum of its credit risk capital requirement, its market risk capital requirement, and its operational risk capital requirement, calculated in accordance with <a href="/on/2020-01-01/title-12/section-1277.4" class="cfr external">§§ 1277.4</a>, <a href="/on/2020-01-01/title-12/sect

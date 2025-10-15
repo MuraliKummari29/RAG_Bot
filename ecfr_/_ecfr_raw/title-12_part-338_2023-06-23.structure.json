@@ -1,0 +1,197 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37415841,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III\u2014Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5095765,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4261779,
+          "children": [
+            {
+              "identifier": "338",
+              "label": "Part 338\u2014Fair Housing",
+              "label_level": "Part 338",
+              "label_description": "Fair Housing",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 12721,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014Advertising",
+                  "label_level": "Subpart A",
+                  "label_description": "Advertising",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 8390,
+                  "children": [
+                    {
+                      "identifier": "338.1",
+                      "label": "\u00a7 338.1 Purpose.",
+                      "label_level": "\u00a7 338.1",
+                      "label_description": "Purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-03-08T21:00:08-0500",
+                      "size": 864
+                    },
+                    {
+                      "identifier": "338.2",
+                      "label": "\u00a7 338.2 Definitions applicable to this subpart.",
+                      "label_level": "\u00a7 338.2",
+                      "label_description": "Definitions applicable to this subpart.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-03-08T21:00:08-0500",
+                      "size": 2049
+                    },
+                    {
+                      "identifier": "338.3",
+                      "label": "\u00a7 338.3 Nondiscriminatory advertising.",
+                      "label_level": "\u00a7 338.3",
+                      "label_description": "Nondiscriminatory advertising.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-03-08T21:00:08-0500",
+                      "size": 2023
+                    },
+                    {
+                      "identifier": "338.4",
+                      "label": "\u00a7 338.4 Fair housing poster.",
+                      "label_level": "\u00a7 338.4",
+                      "label_description": "Fair housing poster.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-06-26T20:00:31-0400",
+                      "size": 3454
+                    }
+                  ],
+                  "descendant_range": "338.1 \u2013 338.4"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Recordkeeping",
+                  "label_level": "Subpart B",
+                  "label_description": "Recordkeeping",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 4331,
+                  "children": [
+                    {
+                      "identifier": "338.5",
+                      "label": "\u00a7 338.5 Purpose.",
+                      "label_level": "\u00a7 338.5",
+                      "label_description": "Purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-03-08T21:00:08-0500",
+                      "size": 992
+                    },
+                    {
+                      "identifier": "338.6",
+                      "label": "\u00a7 338.6 Definitions applicable to this subpart.",
+                      "label_level": "\u00a7 338.6",
+                      "label_description": "Definitions applicable to this subpart.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 990
+                    },
+                    {
+                      "identifier": "338.7",
+                      "label": "\u00a7 338.7 Recordkeeping requirements.",
+                      "label_level": "\u00a7 338.7",
+                      "label_description": "Recordkeeping requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-03-08T21:00:08-0500",
+                      "size": 643
+                    },
+                    {
+                      "identifier": "338.8",
+                      "label": "\u00a7 338.8 Compilation of loan data in register format.",
+                      "label_level": "\u00a7 338.8",
+                      "label_description": "Compilation of loan data in register format.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-03-08T21:00:08-0500",
+                      "size": 572
+                    },
+                    {
+                      "identifier": "338.9",
+                      "label": "\u00a7 338.9 Mortgage lending of a controlled entity.",
+                      "label_level": "\u00a7 338.9",
+                      "label_description": "Mortgage lending of a controlled entity.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-03-08T21:00:08-0500",
+                      "size": 1134
+                    }
+                  ],
+                  "descendant_range": "338.5 \u2013 338.9"
+                }
+              ],
+              "descendant_range": "338.1 \u2013 338.9"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

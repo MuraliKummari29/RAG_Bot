@@ -1,0 +1,103 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37398816,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4868229,
+      "children": [
+        {
+          "identifier": "8",
+          "label": "Part 8 - Assessment of Fees",
+          "label_level": "Part 8",
+          "label_description": "Assessment of Fees",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 29751,
+          "children": [
+            {
+              "identifier": "8.1",
+              "label": "\u00a7 8.1 Scope and application.",
+              "label_level": "\u00a7 8.1",
+              "label_description": "Scope and application.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 464
+            },
+            {
+              "identifier": "8.2",
+              "label": "\u00a7 8.2 Semiannual assessment.",
+              "label_level": "\u00a7 8.2",
+              "label_description": "Semiannual assessment.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-10-16T22:00:09-0400",
+              "size": 17250
+            },
+            {
+              "identifier": "8.6",
+              "label": "\u00a7 8.6 Fees for special examinations and investigations.",
+              "label_level": "\u00a7 8.6",
+              "label_description": "Fees for special examinations and investigations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2019-09-25T20:47:04-0400",
+              "size": 7101
+            },
+            {
+              "identifier": "8.7",
+              "label": "\u00a7 8.7 Payment of interest on delinquent assessments and examination and investigation fees.",
+              "label_level": "\u00a7 8.7",
+              "label_description": "Payment of interest on delinquent assessments and examination and investigation fees.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2019-09-25T20:47:04-0400",
+              "size": 3854
+            },
+            {
+              "identifier": "8.8",
+              "label": "\u00a7 8.8 Notice of Office of the Comptroller of the Currency fees and assessments.",
+              "label_level": "\u00a7 8.8",
+              "label_description": "Notice of Office of the Comptroller of the Currency fees and assessments.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2019-09-25T20:47:04-0400",
+              "size": 1082
+            }
+          ],
+          "descendant_range": "8.1 \u2013 8.8"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "identifier": "17",
+  "label": "Title 17 - Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 15167929,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 9421247,
+      "children": [
+        {
+          "identifier": "287",
+          "label": "Part 287 - General Rules and Regulations Pursuant to Section 11(a) of the Asian Development Bank Act",
+          "label_level": "Part 287",
+          "label_description": "General Rules and Regulations Pursuant to Section 11(a) of the Asian Development Bank Act",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "4"
+          ],
+          "size": 9487,
+          "children": [
+            {
+              "identifier": "287.1",
+              "label": "\u00a7 287.1 Applicability of this part.",
+              "label_level": "\u00a7 287.1",
+              "label_description": "Applicability of this part.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 436
+            },
+            {
+              "identifier": "287.2",
+              "label": "\u00a7 287.2 Periodic reports.",
+              "label_level": "\u00a7 287.2",
+              "label_description": "Periodic reports.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1083
+            },
+            {
+              "identifier": "287.3",
+              "label": "\u00a7 287.3 Reports with respect to proposed distribution of primary obligations.",
+              "label_level": "\u00a7 287.3",
+              "label_description": "Reports with respect to proposed distribution of primary obligations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 733
+            },
+            {
+              "identifier": "287.4",
+              "label": "\u00a7 287.4 Preparation and filing of reports.",
+              "label_level": "\u00a7 287.4",
+              "label_description": "Preparation and filing of reports.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1199
+            },
+            {
+              "identifier": "287.101",
+              "label": "\u00a7 287.101 Schedule A - Information required in reports pursuant to \u00a7 287.3.",
+              "label_level": "\u00a7 287.101",
+              "label_description": "Schedule A - Information required in reports pursuant to \u00a7 287.3.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 6036
+            }
+          ],
+          "descendant_range": "287.1 \u2013 287.101"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

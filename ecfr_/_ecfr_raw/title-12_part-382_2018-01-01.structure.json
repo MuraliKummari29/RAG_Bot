@@ -1,0 +1,141 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39167673,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 6226594,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 5430318,
+          "children": [
+            {
+              "identifier": "382",
+              "label": "Part 382 - Restrictions on Qualified Financial Contracts",
+              "label_level": "Part 382",
+              "label_description": "Restrictions on Qualified Financial Contracts",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 44747,
+              "children": [
+                {
+                  "identifier": "382.1",
+                  "label": "\u00a7 382.1 Definitions.",
+                  "label_level": "\u00a7 382.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-01-05T00:00:00-0500",
+                  "size": 14939
+                },
+                {
+                  "identifier": "382.2",
+                  "label": "\u00a7 382.2 Applicability.",
+                  "label_level": "\u00a7 382.2",
+                  "label_description": "Applicability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-01-05T00:00:00-0500",
+                  "size": 6336
+                },
+                {
+                  "identifier": "382.3",
+                  "label": "\u00a7 382.3 U.S. special resolution regimes.",
+                  "label_level": "\u00a7 382.3",
+                  "label_description": "U.S. special resolution regimes.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-01-05T00:00:00-0500",
+                  "size": 2805
+                },
+                {
+                  "identifier": "382.4",
+                  "label": "\u00a7 382.4 Insolvency proceedings.",
+                  "label_level": "\u00a7 382.4",
+                  "label_description": "Insolvency proceedings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-01-05T00:00:00-0500",
+                  "size": 10238
+                },
+                {
+                  "identifier": "382.5",
+                  "label": "\u00a7 382.5 Approval of enhanced creditor protection conditions.",
+                  "label_level": "\u00a7 382.5",
+                  "label_description": "Approval of enhanced creditor protection conditions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-01-05T00:00:00-0500",
+                  "size": 7210
+                },
+                {
+                  "identifier": "382.6",
+                  "label": "\u00a7 382.6 [Reserved]",
+                  "label_level": "\u00a7 382.6",
+                  "label_description": "\u00a7 382.6 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-01-05T00:00:00-0500",
+                  "size": 216
+                },
+                {
+                  "identifier": "382.7",
+                  "label": "\u00a7 382.7 Exclusion of certain QFCs.",
+                  "label_level": "\u00a7 382.7",
+                  "label_description": "Exclusion of certain QFCs.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-01-05T00:00:00-0500",
+                  "size": 3003
+                }
+              ],
+              "descendant_range": "382.1 \u2013 382.7"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

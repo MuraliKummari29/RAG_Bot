@@ -1,0 +1,89 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37158406,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2855719,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations Affecting the Operations of the National Credit Union Administration",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations Affecting the Operations of the National Credit Union Administration",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 258875,
+          "children": [
+            {
+              "identifier": "790",
+              "label": "Part 790 - Description of NCUA; Requests for Agency Action",
+              "label_level": "Part 790",
+              "label_description": "Description of NCUA; Requests for Agency Action",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 21603,
+              "children": [
+                {
+                  "identifier": "790.1",
+                  "label": "\u00a7 790.1 Scope.",
+                  "label_level": "\u00a7 790.1",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 477
+                },
+                {
+                  "identifier": "790.2",
+                  "label": "\u00a7 790.2 Central and field office organization.",
+                  "label_level": "\u00a7 790.2",
+                  "label_description": "Central and field office organization.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-01-04T21:00:09-0500",
+                  "size": 20410
+                },
+                {
+                  "identifier": "790.3",
+                  "label": "\u00a7 790.3 Requests for action.",
+                  "label_level": "\u00a7 790.3",
+                  "label_description": "Requests for action.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-08-09T20:30:06-0400",
+                  "size": 716
+                }
+              ],
+              "descendant_range": "790.1 \u2013 790.3"
+            }
+          ],
+          "descendant_range": "790 \u2013 799"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

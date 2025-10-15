@@ -1,0 +1,154 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37834201,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 11377287,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 11313715,
+          "children": [
+            {
+              "identifier": "253",
+              "label": "Part 253\u2014Regulations Implementing the Adjustable Interest Rate (LIBOR) Act (Regulation ZZ)",
+              "label_level": "Part 253",
+              "label_description": "Regulations Implementing the Adjustable Interest Rate (LIBOR) Act (Regulation ZZ)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "4"
+              ],
+              "size": 209136,
+              "children": [
+                {
+                  "identifier": "253.1",
+                  "label": "\u00a7 253.1 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 253.1",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-05-23T19:40:16-0400",
+                  "size": 2854
+                },
+                {
+                  "identifier": "253.2",
+                  "label": "\u00a7 253.2 Definitions.",
+                  "label_level": "\u00a7 253.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-03-01T01:00:16-0500",
+                  "size": 8117
+                },
+                {
+                  "identifier": "253.3",
+                  "label": "\u00a7 253.3 Applicability.",
+                  "label_level": "\u00a7 253.3",
+                  "label_description": "Applicability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5121
+                },
+                {
+                  "identifier": "253.4",
+                  "label": "\u00a7 253.4 Board-selected benchmark replacements.",
+                  "label_level": "\u00a7 253.4",
+                  "label_description": "Board-selected benchmark replacements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 6776
+                },
+                {
+                  "identifier": "253.5",
+                  "label": "\u00a7 253.5 Benchmark replacement conforming changes.",
+                  "label_level": "\u00a7 253.5",
+                  "label_description": "Benchmark replacement conforming changes.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-03-01T01:00:16-0500",
+                  "size": 3250
+                },
+                {
+                  "identifier": "253.6",
+                  "label": "\u00a7 253.6 Preemption.",
+                  "label_level": "\u00a7 253.6",
+                  "label_description": "Preemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 760
+                },
+                {
+                  "identifier": "253.7",
+                  "label": "\u00a7 253.7 Continuity of contract and safe harbor.",
+                  "label_level": "\u00a7 253.7",
+                  "label_description": "Continuity of contract and safe harbor.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-03-01T01:00:16-0500",
+                  "size": 702
+                },
+                {
+                  "identifier": "Appendix A to Part 253",
+                  "label": "Appendix A to Part 253\u2014ISDA Protocol\n",
+                  "label_level": "Appendix A to Part 253",
+                  "label_description": "ISDA Protocol\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2024-01-03T18:50:10-0500",
+                  "size": 181556
+                }
+              ],
+              "descendant_range": "253.1 \u2013 253.7"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

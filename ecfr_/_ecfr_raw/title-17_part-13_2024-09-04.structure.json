@@ -1,0 +1,64 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17246626,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5974024,
+      "children": [
+        {
+          "identifier": "13",
+          "label": "Part 13\u2014Procedures for Petitions for Rulemaking",
+          "label_level": "Part 13",
+          "label_description": "Procedures for Petitions for Rulemaking",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 1541,
+          "children": [
+            {
+              "identifier": "13.1",
+              "label": "\u00a7 13.1 Petition for issuance, amendment, or repeal of a rule.",
+              "label_level": "\u00a7 13.1",
+              "label_description": "Petition for issuance, amendment, or repeal of a rule.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 1329
+            },
+            {
+              "identifier": "13.2",
+              "label": "\u00a7 13.2 [Reserved]",
+              "label_level": "\u00a7 13.2",
+              "label_description": "\u00a7 13.2 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-01-17T20:00:05-0500",
+              "size": 212
+            }
+          ],
+          "descendant_range": "13.1 \u2013 13.2"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

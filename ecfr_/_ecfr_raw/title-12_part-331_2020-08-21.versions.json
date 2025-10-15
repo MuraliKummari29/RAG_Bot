@@ -1,0 +1,76 @@
+{
+  "content_versions": [
+    {
+      "date": "2020-08-21",
+      "amendment_date": "2020-08-21",
+      "issue_date": "2020-08-21",
+      "identifier": "331.1",
+      "name": "\u00a7  331.1   Authority, purpose, and scope.",
+      "part": "331",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2020-08-21",
+      "amendment_date": "2020-08-21",
+      "issue_date": "2020-08-21",
+      "identifier": "331.2",
+      "name": "\u00a7 331.2   Definitions.",
+      "part": "331",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2020-08-21",
+      "amendment_date": "2020-08-21",
+      "issue_date": "2020-08-21",
+      "identifier": "331.3",
+      "name": "\u00a7 331.3   Application of host State law.",
+      "part": "331",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2020-08-21",
+      "amendment_date": "2020-08-21",
+      "issue_date": "2020-08-21",
+      "identifier": "331.4",
+      "name": "\u00a7 331.4   Interest rate authority.",
+      "part": "331",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2020-08-21",
+      "amendment_date": "2020-08-21",
+      "issue_date": "2023-03-29",
+      "identifier": "331.2",
+      "name": "\u00a7 331.2   Definitions.",
+      "part": "331",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "331",
+    "result_count": "5",
+    "latest_amendment_date": "2020-08-21",
+    "latest_issue_date": "2023-03-29"
+  }
+}

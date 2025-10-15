@@ -1,0 +1,245 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37158406,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2855719,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2596844,
+          "children": [
+            {
+              "identifier": "725",
+              "label": "Part 725 - National Credit Union Administration Central Liquidity Facility",
+              "label_level": "Part 725",
+              "label_description": "National Credit Union Administration Central Liquidity Facility",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 33543,
+              "children": [
+                {
+                  "identifier": "725.1",
+                  "label": "\u00a7 725.1 Scope.",
+                  "label_level": "\u00a7 725.1",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 903
+                },
+                {
+                  "identifier": "725.2",
+                  "label": "\u00a7 725.2 Definitions.",
+                  "label_level": "\u00a7 725.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2021-03-25T22:00:07-0400",
+                  "size": 6510
+                },
+                {
+                  "identifier": "725.3",
+                  "label": "\u00a7 725.3 Regular membership.",
+                  "label_level": "\u00a7 725.3",
+                  "label_description": "Regular membership.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-04-30T20:31:39-0400",
+                  "size": 1199
+                },
+                {
+                  "identifier": "725.4",
+                  "label": "\u00a7 725.4 Agent membership.",
+                  "label_level": "\u00a7 725.4",
+                  "label_description": "Agent membership.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2021-03-25T22:00:07-0400",
+                  "size": 8549
+                },
+                {
+                  "identifier": "725.5",
+                  "label": "\u00a7 725.5 Capital stock.",
+                  "label_level": "\u00a7 725.5",
+                  "label_description": "Capital stock.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2384
+                },
+                {
+                  "identifier": "725.6",
+                  "label": "\u00a7 725.6 Termination of membership.",
+                  "label_level": "\u00a7 725.6",
+                  "label_description": "Termination of membership.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-01-04T21:00:09-0500",
+                  "size": 2071
+                },
+                {
+                  "identifier": "725.7",
+                  "label": "\u00a7 725.7 Special share accounts in federally chartered agent members.",
+                  "label_level": "\u00a7 725.7",
+                  "label_description": "Special share accounts in federally chartered agent members.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1513
+                },
+                {
+                  "identifier": "725.8-725.16",
+                  "label": "\u00a7\u00a7 725.8-725.16 [Reserved]",
+                  "label_level": "\u00a7\u00a7 725.8-725.16",
+                  "label_description": "\u00a7\u00a7 725.8-725.16 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 246
+                },
+                {
+                  "identifier": "725.17",
+                  "label": "\u00a7 725.17 Applications for extensions of credit.",
+                  "label_level": "\u00a7 725.17",
+                  "label_description": "Applications for extensions of credit.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2021-03-25T22:00:07-0400",
+                  "size": 3262
+                },
+                {
+                  "identifier": "725.18",
+                  "label": "\u00a7 725.18 Creditworthiness.",
+                  "label_level": "\u00a7 725.18",
+                  "label_description": "Creditworthiness.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2021-03-25T22:00:07-0400",
+                  "size": 2065
+                },
+                {
+                  "identifier": "725.19",
+                  "label": "\u00a7 725.19 Collateral requirements.",
+                  "label_level": "\u00a7 725.19",
+                  "label_description": "Collateral requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-04-30T20:31:39-0400",
+                  "size": 1425
+                },
+                {
+                  "identifier": "725.20",
+                  "label": "\u00a7 725.20 Repayment, security and credit reporting agreements; other terms and conditions.",
+                  "label_level": "\u00a7 725.20",
+                  "label_description": "Repayment, security and credit reporting agreements; other terms and conditions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 988
+                },
+                {
+                  "identifier": "725.21",
+                  "label": "\u00a7 725.21 Modification of agreements.",
+                  "label_level": "\u00a7 725.21",
+                  "label_description": "Modification of agreements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 659
+                },
+                {
+                  "identifier": "725.22",
+                  "label": "\u00a7 725.22 Advances to insurance organizations.",
+                  "label_level": "\u00a7 725.22",
+                  "label_description": "Advances to insurance organizations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1029
+                },
+                {
+                  "identifier": "725.23",
+                  "label": "\u00a7 725.23 Other advances.",
+                  "label_level": "\u00a7 725.23",
+                  "label_description": "Other advances.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 740
+                }
+              ],
+              "descendant_range": "725.1 \u2013 725.23"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

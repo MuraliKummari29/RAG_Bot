@@ -1,0 +1,695 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39805457,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 11904945,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 11841399,
+          "children": [
+            {
+              "identifier": "229",
+              "label": "Part 229\u2014Availability of Funds and Collection of Checks (Regulation CC)",
+              "label_level": "Part 229",
+              "label_description": "Availability of Funds and Collection of Checks (Regulation CC)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "3"
+              ],
+              "size": 680329,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014General",
+                  "label_level": "Subpart A",
+                  "label_description": "General",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 32383,
+                  "children": [
+                    {
+                      "identifier": "229.1",
+                      "label": "\u00a7 229.1 Authority and purpose; organization.",
+                      "label_level": "\u00a7 229.1",
+                      "label_description": "Authority and purpose; organization.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3966
+                    },
+                    {
+                      "identifier": "229.2",
+                      "label": "\u00a7 229.2 Definitions.",
+                      "label_level": "\u00a7 229.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 24803
+                    },
+                    {
+                      "identifier": "229.3",
+                      "label": "\u00a7 229.3 Administrative enforcement.",
+                      "label_level": "\u00a7 229.3",
+                      "label_description": "Administrative enforcement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3614
+                    }
+                  ],
+                  "descendant_range": "229.1 \u2013 229.3"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Availability of Funds and Disclosure of Funds Availability Policies",
+                  "label_level": "Subpart B",
+                  "label_description": "Availability of Funds and Disclosure of Funds Availability Policies",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 52878,
+                  "children": [
+                    {
+                      "identifier": "229.10",
+                      "label": "\u00a7 229.10 Next-day availability.",
+                      "label_level": "\u00a7 229.10",
+                      "label_description": "Next-day availability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2025-07-02T18:20:19-0400",
+                      "size": 4846
+                    },
+                    {
+                      "identifier": "229.11",
+                      "label": "\u00a7 229.11 Adjustment of dollar amounts.",
+                      "label_level": "\u00a7 229.11",
+                      "label_description": "Adjustment of dollar amounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2025-07-02T18:20:19-0400",
+                      "size": 5148
+                    },
+                    {
+                      "identifier": "229.12",
+                      "label": "\u00a7 229.12 Availability schedule.",
+                      "label_level": "\u00a7 229.12",
+                      "label_description": "Availability schedule.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2025-07-02T18:20:19-0400",
+                      "size": 4494
+                    },
+                    {
+                      "identifier": "229.13",
+                      "label": "\u00a7 229.13 Exceptions.",
+                      "label_level": "\u00a7 229.13",
+                      "label_description": "Exceptions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2025-07-02T18:20:19-0400",
+                      "size": 12163
+                    },
+                    {
+                      "identifier": "229.14",
+                      "label": "\u00a7 229.14 Payment of interest.",
+                      "label_level": "\u00a7 229.14",
+                      "label_description": "Payment of interest.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 1658
+                    },
+                    {
+                      "identifier": "229.15",
+                      "label": "\u00a7 229.15 General disclosure requirements.",
+                      "label_level": "\u00a7 229.15",
+                      "label_description": "General disclosure requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2022-05-31T22:10:09-0400",
+                      "size": 1727
+                    },
+                    {
+                      "identifier": "229.16",
+                      "label": "\u00a7 229.16 Specific availability policy disclosure.",
+                      "label_level": "\u00a7 229.16",
+                      "label_description": "Specific availability policy disclosure.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 7013
+                    },
+                    {
+                      "identifier": "229.17",
+                      "label": "\u00a7 229.17 Initial disclosures.",
+                      "label_level": "\u00a7 229.17",
+                      "label_description": "Initial disclosures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 453
+                    },
+                    {
+                      "identifier": "229.18",
+                      "label": "\u00a7 229.18 Additional disclosure requirements.",
+                      "label_level": "\u00a7 229.18",
+                      "label_description": "Additional disclosure requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1716
+                    },
+                    {
+                      "identifier": "229.19",
+                      "label": "\u00a7 229.19 Miscellaneous.",
+                      "label_level": "\u00a7 229.19",
+                      "label_description": "Miscellaneous.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 6062
+                    },
+                    {
+                      "identifier": "229.20",
+                      "label": "\u00a7 229.20 Relation to state law.",
+                      "label_level": "\u00a7 229.20",
+                      "label_description": "Relation to state law.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3308
+                    },
+                    {
+                      "identifier": "229.21",
+                      "label": "\u00a7 229.21 Civil liability.",
+                      "label_level": "\u00a7 229.21",
+                      "label_description": "Civil liability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2025-07-02T18:20:19-0400",
+                      "size": 4290
+                    }
+                  ],
+                  "descendant_range": "229.10 \u2013 229.21"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Collection of Checks",
+                  "label_level": "Subpart C",
+                  "label_description": "Collection of Checks",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 45873,
+                  "children": [
+                    {
+                      "identifier": "229.30",
+                      "label": "\u00a7 229.30 Electronic checks and electronic information.",
+                      "label_level": "\u00a7 229.30",
+                      "label_description": "Electronic checks and electronic information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2018-07-05T01:00:00-0400",
+                      "size": 1049
+                    },
+                    {
+                      "identifier": "229.31",
+                      "label": "\u00a7 229.31 Paying bank's responsibility for return of checks and notices of nonpayment.",
+                      "label_level": "\u00a7 229.31",
+                      "label_description": "Paying bank's responsibility for return of checks and notices of nonpayment.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 7073
+                    },
+                    {
+                      "identifier": "229.32",
+                      "label": "\u00a7 229.32 Returning bank's responsibility for return of checks.",
+                      "label_level": "\u00a7 229.32",
+                      "label_description": "Returning bank's responsibility for return of checks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4302
+                    },
+                    {
+                      "identifier": "229.33",
+                      "label": "\u00a7 229.33 Depositary bank's responsibility for returned checks and notices of nonpayment.",
+                      "label_level": "\u00a7 229.33",
+                      "label_description": "Depositary bank's responsibility for returned checks and notices of nonpayment.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4711
+                    },
+                    {
+                      "identifier": "229.34",
+                      "label": "\u00a7 229.34 Warranties and indemnities.",
+                      "label_level": "\u00a7 229.34",
+                      "label_description": "Warranties and indemnities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 10611
+                    },
+                    {
+                      "identifier": "229.35",
+                      "label": "\u00a7 229.35 Indorsements.",
+                      "label_level": "\u00a7 229.35",
+                      "label_description": "Indorsements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2838
+                    },
+                    {
+                      "identifier": "229.36",
+                      "label": "\u00a7 229.36 Presentment and issuance of checks.",
+                      "label_level": "\u00a7 229.36",
+                      "label_description": "Presentment and issuance of checks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3937
+                    },
+                    {
+                      "identifier": "229.37",
+                      "label": "\u00a7 229.37 Variation by agreement.",
+                      "label_level": "\u00a7 229.37",
+                      "label_description": "Variation by agreement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 663
+                    },
+                    {
+                      "identifier": "229.38",
+                      "label": "\u00a7 229.38 Liability.",
+                      "label_level": "\u00a7 229.38",
+                      "label_description": "Liability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 6368
+                    },
+                    {
+                      "identifier": "229.39",
+                      "label": "\u00a7 229.39 Insolvency of bank.",
+                      "label_level": "\u00a7 229.39",
+                      "label_description": "Insolvency of bank.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2018-07-05T01:00:00-0400",
+                      "size": 2524
+                    },
+                    {
+                      "identifier": "229.40",
+                      "label": "\u00a7 229.40 Effect of merger transaction.",
+                      "label_level": "\u00a7 229.40",
+                      "label_description": "Effect of merger transaction.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2018-07-05T01:00:00-0400",
+                      "size": 506
+                    },
+                    {
+                      "identifier": "229.41",
+                      "label": "\u00a7 229.41 Relation to State law.",
+                      "label_level": "\u00a7 229.41",
+                      "label_description": "Relation to State law.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 419
+                    },
+                    {
+                      "identifier": "229.42",
+                      "label": "\u00a7 229.42 Exclusions.",
+                      "label_level": "\u00a7 229.42",
+                      "label_description": "Exclusions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2018-07-05T01:00:00-0400",
+                      "size": 652
+                    },
+                    {
+                      "identifier": "229.43",
+                      "label": "\u00a7 229.43 [Reserved]",
+                      "label_level": "\u00a7 229.43",
+                      "label_description": "\u00a7 229.43 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2019-09-04T20:30:06-0400",
+                      "size": 220
+                    }
+                  ],
+                  "descendant_range": "229.30 \u2013 229.43"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014Substitute Checks",
+                  "label_level": "Subpart D",
+                  "label_description": "Substitute Checks",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 32012,
+                  "children": [
+                    {
+                      "identifier": "229.51",
+                      "label": "\u00a7 229.51 General provisions governing substitute checks.",
+                      "label_level": "\u00a7 229.51",
+                      "label_description": "General provisions governing substitute checks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2036
+                    },
+                    {
+                      "identifier": "229.52",
+                      "label": "\u00a7 229.52 Substitute check warranties.",
+                      "label_level": "\u00a7 229.52",
+                      "label_description": "Substitute check warranties.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 1985
+                    },
+                    {
+                      "identifier": "229.53",
+                      "label": "\u00a7 229.53 Substitute check indemnity.",
+                      "label_level": "\u00a7 229.53",
+                      "label_description": "Substitute check indemnity.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4051
+                    },
+                    {
+                      "identifier": "229.54",
+                      "label": "\u00a7 229.54 Expedited recredit for consumers.",
+                      "label_level": "\u00a7 229.54",
+                      "label_description": "Expedited recredit for consumers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 11411
+                    },
+                    {
+                      "identifier": "229.55",
+                      "label": "\u00a7 229.55 Expedited recredit for banks.",
+                      "label_level": "\u00a7 229.55",
+                      "label_description": "Expedited recredit for banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5438
+                    },
+                    {
+                      "identifier": "229.56",
+                      "label": "\u00a7 229.56 Liability.",
+                      "label_level": "\u00a7 229.56",
+                      "label_description": "Liability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3290
+                    },
+                    {
+                      "identifier": "229.57",
+                      "label": "\u00a7 229.57 Consumer awareness.",
+                      "label_level": "\u00a7 229.57",
+                      "label_description": "Consumer awareness.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2230
+                    },
+                    {
+                      "identifier": "229.58",
+                      "label": "\u00a7 229.58 Mode of delivery of information.",
+                      "label_level": "\u00a7 229.58",
+                      "label_description": "Mode of delivery of information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 700
+                    },
+                    {
+                      "identifier": "229.59",
+                      "label": "\u00a7 229.59 Relation to other law.",
+                      "label_level": "\u00a7 229.59",
+                      "label_description": "Relation to other law.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 466
+                    },
+                    {
+                      "identifier": "229.60",
+                      "label": "\u00a7 229.60 Variation by agreement.",
+                      "label_level": "\u00a7 229.60",
+                      "label_description": "Variation by agreement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 405
+                    }
+                  ],
+                  "descendant_range": "229.51 \u2013 229.60"
+                },
+                {
+                  "identifier": "Appendix A to Part 229",
+                  "label": "Appendix A to Part 229\u2014Routing Number Guide to Next-Day Availability Checks and Local Checks\n",
+                  "label_level": "Appendix A to Part 229",
+                  "label_description": "Routing Number Guide to Next-Day Availability Checks and Local Checks\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 8551
+                },
+                {
+                  "identifier": "Appendix B to Part 229",
+                  "label": "Appendix B to Part 229 [Reserved]\n",
+                  "label_level": "Appendix B to Part 229",
+                  "label_description": "Appendix B to Part 229 [Reserved]\n",
+                  "reserved": true,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 296
+                },
+                {
+                  "identifier": "Appendix C to Part 229",
+                  "label": "Appendix C to Part 229\u2014Model Availability Policy Disclosures, Clauses, and Notices; Model Substitute Check Policy Disclosure and Notices\n",
+                  "label_level": "Appendix C to Part 229",
+                  "label_description": "Model Availability Policy Disclosures, Clauses, and Notices; Model Substitute Check Policy Disclosure and Notices\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-12T18:40:16-0400",
+                  "size": 42027
+                },
+                {
+                  "identifier": "Appendix D to Part 229",
+                  "label": "Appendix D to Part 229 [Reserved]\n",
+                  "label_level": "Appendix D to Part 229",
+                  "label_description": "Appendix D to Part 229 [Reserved]\n",
+                  "reserved": true,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-07-05T01:00:00-0400",
+                  "size": 296
+                },
+                {
+                  "identifier": "Appendix E to Part 229",
+                  "label": "Appendix E to Part 229\u2014Commentary\n",
+                  "label_level": "Appendix E to Part 229",
+                  "label_description": "Commentary\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2025-07-02T18:20:19-0400",
+                  "size": 398429
+                },
+                {
+                  "identifier": "Appendix F to Part 229",
+                  "label": "Appendix F to Part 229\u2014Official Board Interpretations; Preemption Determinations\n",
+                  "label_level": "Appendix F to Part 229",
+                  "label_description": "Official Board Interpretations; Preemption Determinations\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-12T18:40:16-0400",
+                  "size": 67584
+                }
+              ],
+              "descendant_range": "229.1 \u2013 229.60"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

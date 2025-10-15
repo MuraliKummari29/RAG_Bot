@@ -1,0 +1,794 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39603627,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII\u2014Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2531386,
+      "children": [
+        {
+          "identifier": "C",
+          "label": "Subchapter C\u2014Enterprises",
+          "label_level": "Subchapter C",
+          "label_description": "Enterprises",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 621887,
+          "children": [
+            {
+              "identifier": "1240",
+              "label": "Part 1240\u2014Capital Adequacy of Enterprises",
+              "label_level": "Part 1240",
+              "label_description": "Capital Adequacy of Enterprises",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 492286,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014General Provisions",
+                  "label_level": "Subpart A",
+                  "label_description": "General Provisions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 96616,
+                  "children": [
+                    {
+                      "identifier": "1240.1",
+                      "label": "\u00a7 1240.1 Purpose, applicability, reservations of authority, reporting, and timing.",
+                      "label_level": "\u00a7 1240.1",
+                      "label_description": "Purpose, applicability, reservations of authority, reporting, and timing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 8334
+                    },
+                    {
+                      "identifier": "1240.2",
+                      "label": "\u00a7 1240.2 Definitions.",
+                      "label_level": "\u00a7 1240.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 80003
+                    },
+                    {
+                      "identifier": "1240.3",
+                      "label": "\u00a7 1240.3 Operational requirements for counterparty credit risk.",
+                      "label_level": "\u00a7 1240.3",
+                      "label_description": "Operational requirements for counterparty credit risk.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 5052
+                    },
+                    {
+                      "identifier": "1240.4",
+                      "label": "\u00a7 1240.4 Transition.",
+                      "label_level": "\u00a7 1240.4",
+                      "label_description": "Transition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 3227
+                    }
+                  ],
+                  "descendant_range": "1240.1 \u2013 1240.4"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Capital Requirements and Buffers",
+                  "label_level": "Subpart B",
+                  "label_description": "Capital Requirements and Buffers",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 11502,
+                  "children": [
+                    {
+                      "identifier": "1240.10",
+                      "label": "\u00a7 1240.10 Capital requirements.",
+                      "label_level": "\u00a7 1240.10",
+                      "label_description": "Capital requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 2285
+                    },
+                    {
+                      "identifier": "1240.11",
+                      "label": "\u00a7 1240.11 Capital conservation buffer and leverage buffer.",
+                      "label_level": "\u00a7 1240.11",
+                      "label_description": "Capital conservation buffer and leverage buffer.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 9217
+                    }
+                  ],
+                  "descendant_range": "1240.10 \u2013 1240.11"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Definition of Capital",
+                  "label_level": "Subpart C",
+                  "label_description": "Definition of Capital",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 26518,
+                  "children": [
+                    {
+                      "identifier": "1240.20",
+                      "label": "\u00a7 1240.20 Capital components and eligibility criteria for regulatory capital instruments.",
+                      "label_level": "\u00a7 1240.20",
+                      "label_description": "Capital components and eligibility criteria for regulatory capital instruments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 16774
+                    },
+                    {
+                      "identifier": "1240.21",
+                      "label": "\u00a7 1240.21 [Reserved]",
+                      "label_level": "\u00a7 1240.21",
+                      "label_description": "\u00a7 1240.21 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 224
+                    },
+                    {
+                      "identifier": "1240.22",
+                      "label": "\u00a7 1240.22 Regulatory capital adjustments and deductions.",
+                      "label_level": "\u00a7 1240.22",
+                      "label_description": "Regulatory capital adjustments and deductions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 9520
+                    }
+                  ],
+                  "descendant_range": "1240.20 \u2013 1240.22"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014Risk-Weighted Assets\u2014Standardized Approach",
+                  "label_level": "Subpart D",
+                  "label_description": "Risk-Weighted Assets\u2014Standardized Approach",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 279028,
+                  "children": [
+                    {
+                      "identifier": "1240.30",
+                      "label": "\u00a7 1240.30 Applicability.",
+                      "label_level": "\u00a7 1240.30",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 568
+                    },
+                    {
+                      "identifier": "1240.31",
+                      "label": "\u00a7 1240.31 Mechanics for calculating risk-weighted assets for general credit risk.",
+                      "label_level": "\u00a7 1240.31",
+                      "label_description": "Mechanics for calculating risk-weighted assets for general credit risk.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1788
+                    },
+                    {
+                      "identifier": "1240.32",
+                      "label": "\u00a7 1240.32 General risk weights.",
+                      "label_level": "\u00a7 1240.32",
+                      "label_description": "General risk weights.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-04-03T18:30:06-0400",
+                      "size": 6722
+                    },
+                    {
+                      "identifier": "1240.33",
+                      "label": "\u00a7 1240.33 Single-family mortgage exposures.",
+                      "label_level": "\u00a7 1240.33",
+                      "label_description": "Single-family mortgage exposures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 55745
+                    },
+                    {
+                      "identifier": "1240.34",
+                      "label": "\u00a7 1240.34 Multifamily mortgage exposures.",
+                      "label_level": "\u00a7 1240.34",
+                      "label_description": "Multifamily mortgage exposures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 10304
+                    },
+                    {
+                      "identifier": "1240.35",
+                      "label": "\u00a7 1240.35 Off-balance sheet exposures.",
+                      "label_level": "\u00a7 1240.35",
+                      "label_description": "Off-balance sheet exposures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 2788
+                    },
+                    {
+                      "identifier": "1240.36",
+                      "label": "\u00a7 1240.36 Derivative contracts.",
+                      "label_level": "\u00a7 1240.36",
+                      "label_description": "Derivative contracts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 44743
+                    },
+                    {
+                      "identifier": "1240.37",
+                      "label": "\u00a7 1240.37 Cleared transactions.",
+                      "label_level": "\u00a7 1240.37",
+                      "label_description": "Cleared transactions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 14340
+                    },
+                    {
+                      "identifier": "1240.38",
+                      "label": "\u00a7 1240.38 Guarantees and credit derivatives: substitution treatment.",
+                      "label_level": "\u00a7 1240.38",
+                      "label_description": "Guarantees and credit derivatives: substitution treatment.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 9594
+                    },
+                    {
+                      "identifier": "1240.39",
+                      "label": "\u00a7 1240.39 Collateralized transactions.",
+                      "label_level": "\u00a7 1240.39",
+                      "label_description": "Collateralized transactions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 19916
+                    },
+                    {
+                      "identifier": "1240.40",
+                      "label": "\u00a7 1240.40 Unsettled transactions.",
+                      "label_level": "\u00a7 1240.40",
+                      "label_description": "Unsettled transactions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 4464
+                    },
+                    {
+                      "identifier": "1240.41",
+                      "label": "\u00a7 1240.41 Operational requirements for CRT and other securitization exposures.",
+                      "label_level": "\u00a7 1240.41",
+                      "label_description": "Operational requirements for CRT and other securitization exposures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 10257
+                    },
+                    {
+                      "identifier": "1240.42",
+                      "label": "\u00a7 1240.42 Risk-weighted assets for CRT and other securitization exposures.",
+                      "label_level": "\u00a7 1240.42",
+                      "label_description": "Risk-weighted assets for CRT and other securitization exposures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 10756
+                    },
+                    {
+                      "identifier": "1240.43",
+                      "label": "\u00a7 1240.43 Simplified supervisory formula approach (SSFA).",
+                      "label_level": "\u00a7 1240.43",
+                      "label_description": "Simplified supervisory formula approach (SSFA).",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2022-05-17T22:00:09-0400",
+                      "size": 7127
+                    },
+                    {
+                      "identifier": "1240.44",
+                      "label": "\u00a7 1240.44 Credit risk transfer approach (CRTA).",
+                      "label_level": "\u00a7 1240.44",
+                      "label_description": "Credit risk transfer approach (CRTA).",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 18292
+                    },
+                    {
+                      "identifier": "1240.45",
+                      "label": "\u00a7 1240.45 Securitization exposures to which the SSFA and the CRTA do not apply.",
+                      "label_level": "\u00a7 1240.45",
+                      "label_description": "Securitization exposures to which the SSFA and the CRTA do not apply.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 501
+                    },
+                    {
+                      "identifier": "1240.46",
+                      "label": "\u00a7 1240.46 Recognition of credit risk mitigants for securitization exposures.",
+                      "label_level": "\u00a7 1240.46",
+                      "label_description": "Recognition of credit risk mitigants for securitization exposures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 1435
+                    },
+                    {
+                      "identifier": "1240.51",
+                      "label": "\u00a7 1240.51 Introduction and exposure measurement.",
+                      "label_level": "\u00a7 1240.51",
+                      "label_description": "Introduction and exposure measurement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 1923
+                    },
+                    {
+                      "identifier": "1240.52",
+                      "label": "\u00a7 1240.52 Simple risk-weight approach (SRWA).",
+                      "label_level": "\u00a7 1240.52",
+                      "label_description": "Simple risk-weight approach (SRWA).",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 1540
+                    },
+                    {
+                      "identifier": "1240.53-1240.60",
+                      "label": "\u00a7\u00a7 1240.53-1240.60 [Reserved]",
+                      "label_level": "\u00a7\u00a7 1240.53-1240.60",
+                      "label_description": "\u00a7\u00a7 1240.53-1240.60 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 258
+                    },
+                    {
+                      "identifier": "1240.61",
+                      "label": "\u00a7 1240.61 Purpose and scope.",
+                      "label_level": "\u00a7 1240.61",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2022-08-02T22:00:08-0400",
+                      "size": 466
+                    },
+                    {
+                      "identifier": "1240.62",
+                      "label": "\u00a7 1240.62 Disclosure requirements.",
+                      "label_level": "\u00a7 1240.62",
+                      "label_description": "Disclosure requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2022-08-02T22:00:08-0400",
+                      "size": 3023
+                    },
+                    {
+                      "identifier": "1240.63",
+                      "label": "\u00a7 1240.63 Disclosures.",
+                      "label_level": "\u00a7 1240.63",
+                      "label_description": "Disclosures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-07-05T19:50:14-0400",
+                      "size": 52478
+                    }
+                  ],
+                  "descendant_range": "1240.30 \u2013 1240.63"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E\u2014Risk-Weighted Assets\u2014Internal Ratings-Based and Advanced Measurement Approaches",
+                  "label_level": "Subpart E",
+                  "label_description": "Risk-Weighted Assets\u2014Internal Ratings-Based and Advanced Measurement Approaches",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 29632,
+                  "children": [
+                    {
+                      "identifier": "1240.100",
+                      "label": "\u00a7 1240.100 Purpose, applicability, and principle of conservatism.",
+                      "label_level": "\u00a7 1240.100",
+                      "label_description": "Purpose, applicability, and principle of conservatism.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 1684
+                    },
+                    {
+                      "identifier": "1240.101",
+                      "label": "\u00a7 1240.101 Definitions.",
+                      "label_level": "\u00a7 1240.101",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 7664
+                    },
+                    {
+                      "identifier": "1240.121",
+                      "label": "\u00a7 1240.121 Minimum requirements.",
+                      "label_level": "\u00a7 1240.121",
+                      "label_description": "Minimum requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 13580
+                    },
+                    {
+                      "identifier": "1240.122",
+                      "label": "\u00a7 1240.122 Ongoing qualification.",
+                      "label_level": "\u00a7 1240.122",
+                      "label_description": "Ongoing qualification.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 1409
+                    },
+                    {
+                      "identifier": "1240.123",
+                      "label": "\u00a7 1240.123 Advanced approaches credit risk-weighted asset calculations.",
+                      "label_level": "\u00a7 1240.123",
+                      "label_description": "Advanced approaches credit risk-weighted asset calculations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 963
+                    },
+                    {
+                      "identifier": "1240.124-1240.160",
+                      "label": "\u00a7\u00a7 1240.124-1240.160 [Reserved]",
+                      "label_level": "\u00a7\u00a7 1240.124-1240.160",
+                      "label_description": "\u00a7\u00a7 1240.124-1240.160 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 266
+                    },
+                    {
+                      "identifier": "1240.161",
+                      "label": "\u00a7 1240.161 Qualification requirements for incorporation of operational risk mitigants.",
+                      "label_level": "\u00a7 1240.161",
+                      "label_description": "Qualification requirements for incorporation of operational risk mitigants.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 2391
+                    },
+                    {
+                      "identifier": "1240.162",
+                      "label": "\u00a7 1240.162 Mechanics of operational risk risk-weighted asset calculation.",
+                      "label_level": "\u00a7 1240.162",
+                      "label_description": "Mechanics of operational risk risk-weighted asset calculation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 1675
+                    }
+                  ],
+                  "descendant_range": "1240.100 \u2013 1240.162"
+                },
+                {
+                  "identifier": "F",
+                  "label": "Subpart F\u2014Risk-weighted Assets\u2014Market Risk",
+                  "label_level": "Subpart F",
+                  "label_description": "Risk-weighted Assets\u2014Market Risk",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 19570,
+                  "children": [
+                    {
+                      "identifier": "1240.201",
+                      "label": "\u00a7 1240.201 Purpose, applicability, and reservation of authority.",
+                      "label_level": "\u00a7 1240.201",
+                      "label_description": "Purpose, applicability, and reservation of authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 1958
+                    },
+                    {
+                      "identifier": "1240.202",
+                      "label": "\u00a7 1240.202 Definitions.",
+                      "label_level": "\u00a7 1240.202",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2021-02-17T21:00:06-0500",
+                      "size": 2529
+                    },
+                    {
+                      "identifier": "1240.203",
+                      "label": "\u00a7 1240.203 Requirements for managing market risk.",
+                      "label_level": "\u00a7 1240.203",
+                      "label_description": "Requirements for managing market risk.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 6846
+                    },
+                    {
+                      "identifier": "1240.204",
+                      "label": "\u00a7 1240.204 Measure for spread risk.",
+                      "label_level": "\u00a7 1240.204",
+                      "label_description": "Measure for spread risk.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2837
+                    },
+                    {
+                      "identifier": "1240.205",
+                      "label": "\u00a7 1240.205 Market risk disclosures.",
+                      "label_level": "\u00a7 1240.205",
+                      "label_description": "Market risk disclosures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2022-08-02T22:00:08-0400",
+                      "size": 5400
+                    }
+                  ],
+                  "descendant_range": "1240.201 \u2013 1240.205"
+                },
+                {
+                  "identifier": "G",
+                  "label": "Subpart G\u2014Stability Capital Buffer",
+                  "label_level": "Subpart G",
+                  "label_description": "Stability Capital Buffer",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 3187,
+                  "children": [
+                    {
+                      "identifier": "1240.400",
+                      "label": "\u00a7 1240.400 Stability capital buffer.",
+                      "label_level": "\u00a7 1240.400",
+                      "label_description": "Stability capital buffer.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 3187
+                    }
+                  ],
+                  "descendant_range": "1240.400"
+                },
+                {
+                  "identifier": "H",
+                  "label": "Subpart H\u2014Capital Planning and Stress Capital Buffer Determination",
+                  "label_level": "Subpart H",
+                  "label_description": "Capital Planning and Stress Capital Buffer Determination",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 26233,
+                  "children": [
+                    {
+                      "identifier": "1240.500",
+                      "label": "\u00a7 1240.500 Capital planning and stress capital buffer determination.",
+                      "label_level": "\u00a7 1240.500",
+                      "label_description": "Capital planning and stress capital buffer determination.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 25967
+                    },
+                    {
+                      "identifier": "1240.501-1240.502",
+                      "label": "\u00a7\u00a7 1240.501-1240.502 [Reserved]",
+                      "label_level": "\u00a7\u00a7 1240.501-1240.502",
+                      "label_description": "\u00a7\u00a7 1240.501-1240.502 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2022-08-03T22:00:17-0400",
+                      "size": 266
+                    }
+                  ],
+                  "descendant_range": "1240.500 \u2013 1240.502"
+                }
+              ],
+              "descendant_range": "1240.1 \u2013 1240.502"
+            }
+          ],
+          "descendant_range": "1240 \u2013 1254"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

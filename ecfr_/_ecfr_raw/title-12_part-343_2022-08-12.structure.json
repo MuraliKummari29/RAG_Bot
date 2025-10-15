@@ -1,0 +1,141 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37052313,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5149286,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4315303,
+          "children": [
+            {
+              "identifier": "343",
+              "label": "Part 343 - Consumer Protection in Sales of Insurance",
+              "label_level": "Part 343",
+              "label_description": "Consumer Protection in Sales of Insurance",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 17656,
+              "children": [
+                {
+                  "identifier": "343.10",
+                  "label": "\u00a7 343.10 Purpose and scope.",
+                  "label_level": "\u00a7 343.10",
+                  "label_description": "Purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-05-04T01:00:00-0400",
+                  "size": 572
+                },
+                {
+                  "identifier": "343.20",
+                  "label": "\u00a7 343.20 Definitions.",
+                  "label_level": "\u00a7 343.20",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-05-04T01:00:00-0400",
+                  "size": 4166
+                },
+                {
+                  "identifier": "343.30",
+                  "label": "\u00a7 343.30 Prohibited practices.",
+                  "label_level": "\u00a7 343.30",
+                  "label_description": "Prohibited practices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-05-04T01:00:00-0400",
+                  "size": 2933
+                },
+                {
+                  "identifier": "343.40",
+                  "label": "\u00a7 343.40 What you must disclose.",
+                  "label_level": "\u00a7 343.40",
+                  "label_description": "What you must disclose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-05-04T01:00:00-0400",
+                  "size": 7132
+                },
+                {
+                  "identifier": "343.50",
+                  "label": "\u00a7 343.50 Where insurance activities may take place.",
+                  "label_level": "\u00a7 343.50",
+                  "label_description": "Where insurance activities may take place.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-05-04T01:00:00-0400",
+                  "size": 1216
+                },
+                {
+                  "identifier": "343.60",
+                  "label": "\u00a7 343.60 Qualification and licensing requirements for insurance sales personnel.",
+                  "label_level": "\u00a7 343.60",
+                  "label_description": "Qualification and licensing requirements for insurance sales personnel.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-05-04T01:00:00-0400",
+                  "size": 620
+                },
+                {
+                  "identifier": "Appendix A to Part 343",
+                  "label": "Appendix A to Part 343 - Consumer Grievance Process\n",
+                  "label_level": "Appendix A to Part 343",
+                  "label_description": "Consumer Grievance Process\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2022-08-15T21:50:19-0400",
+                  "size": 1017
+                }
+              ],
+              "descendant_range": "343.10 \u2013 343.60"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

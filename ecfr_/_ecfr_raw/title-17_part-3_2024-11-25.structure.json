@@ -1,0 +1,607 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17238063,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5973780,
+      "children": [
+        {
+          "identifier": "3",
+          "label": "Part 3\u2014Registration",
+          "label_level": "Part 3",
+          "label_description": "Registration",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 230518,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014Registration",
+              "label_level": "Subpart A",
+              "label_description": "Registration",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 106915,
+              "children": [
+                {
+                  "identifier": "3.1",
+                  "label": "\u00a7 3.1 Definitions.",
+                  "label_level": "\u00a7 3.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2018-09-28T01:00:00-0400",
+                  "size": 6037
+                },
+                {
+                  "identifier": "3.2",
+                  "label": "\u00a7 3.2 Registration processing by the National Futures Association; notification and duration of registration.",
+                  "label_level": "\u00a7 3.2",
+                  "label_description": "Registration processing by the National Futures Association; notification and duration of registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-06-02T23:33:35-0400",
+                  "size": 5083
+                },
+                {
+                  "identifier": "3.3",
+                  "label": "\u00a7 3.3 Chief compliance officer.",
+                  "label_level": "\u00a7 3.3",
+                  "label_description": "Chief compliance officer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 12427
+                },
+                {
+                  "identifier": "3.4",
+                  "label": "\u00a7 3.4 Registration in one capacity not included in registration in any other capacity.",
+                  "label_level": "\u00a7 3.4",
+                  "label_description": "Registration in one capacity not included in registration in any other capacity.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1700
+                },
+                {
+                  "identifier": "3.5-3.9",
+                  "label": "\u00a7\u00a7 3.5-3.9 [Reserved]",
+                  "label_level": "\u00a7\u00a7 3.5-3.9",
+                  "label_description": "\u00a7\u00a7 3.5-3.9 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 226
+                },
+                {
+                  "identifier": "3.10",
+                  "label": "\u00a7 3.10 Registration of futures commission merchants, retail foreign exchange dealers, introducing brokers, commodity trading advisors, commodity pool operators, swap dealers, major swap participants and leverage transaction merchants.",
+                  "label_level": "\u00a7 3.10",
+                  "label_description": "Registration of futures commission merchants, retail foreign exchange dealers, introducing brokers, commodity trading advisors, commodity pool operators, swap dealers, major swap participants and leverage transaction merchants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-11-26T18:40:44-0500",
+                  "size": 21913
+                },
+                {
+                  "identifier": "3.11",
+                  "label": "\u00a7 3.11 Registration of floor brokers and floor traders.",
+                  "label_level": "\u00a7 3.11",
+                  "label_description": "Registration of floor brokers and floor traders.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2018-03-15T01:00:00-0400",
+                  "size": 4036
+                },
+                {
+                  "identifier": "3.12",
+                  "label": "\u00a7 3.12 Registration of associated persons of futures commission merchants, retail foreign exchange dealers, introducing brokers, commodity trading advisors, commodity pool operators and leverage transaction merchants.",
+                  "label_level": "\u00a7 3.12",
+                  "label_description": "Registration of associated persons of futures commission merchants, retail foreign exchange dealers, introducing brokers, commodity trading advisors, commodity pool operators and leverage transaction merchants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 24960
+                },
+                {
+                  "identifier": "3.13-3.20",
+                  "label": "\u00a7\u00a7 3.13-3.20 [Reserved]",
+                  "label_level": "\u00a7\u00a7 3.13-3.20",
+                  "label_description": "\u00a7\u00a7 3.13-3.20 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 234
+                },
+                {
+                  "identifier": "3.21",
+                  "label": "\u00a7 3.21 Exemption from fingerprinting requirement in certain cases.",
+                  "label_level": "\u00a7 3.21",
+                  "label_description": "Exemption from fingerprinting requirement in certain cases.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2018-02-28T00:00:00-0500",
+                  "size": 9078
+                },
+                {
+                  "identifier": "3.22",
+                  "label": "\u00a7 3.22 Supplemental filings.",
+                  "label_level": "\u00a7 3.22",
+                  "label_description": "Supplemental filings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 2449
+                },
+                {
+                  "identifier": "3.23-3.29",
+                  "label": "\u00a7\u00a7 3.23-3.29 [Reserved]",
+                  "label_level": "\u00a7\u00a7 3.23-3.29",
+                  "label_description": "\u00a7\u00a7 3.23-3.29 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 234
+                },
+                {
+                  "identifier": "3.30",
+                  "label": "\u00a7 3.30 Current address for purpose of delivery of communications from the Commission or the National Futures Association.",
+                  "label_level": "\u00a7 3.30",
+                  "label_description": "Current address for purpose of delivery of communications from the Commission or the National Futures Association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2878
+                },
+                {
+                  "identifier": "3.31",
+                  "label": "\u00a7 3.31 Deficiencies, inaccuracies, and changes, to be reported.",
+                  "label_level": "\u00a7 3.31",
+                  "label_description": "Deficiencies, inaccuracies, and changes, to be reported.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2018-03-15T01:00:00-0400",
+                  "size": 5119
+                },
+                {
+                  "identifier": "3.33",
+                  "label": "\u00a7 3.33 Withdrawal from registration.",
+                  "label_level": "\u00a7 3.33",
+                  "label_description": "Withdrawal from registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 10541
+                }
+              ],
+              "descendant_range": "3.1 \u2013 3.33"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Temporary Licenses",
+              "label_level": "Subpart B",
+              "label_description": "Temporary Licenses",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 16260,
+              "children": [
+                {
+                  "identifier": "3.40",
+                  "label": "\u00a7 3.40 Temporary licensing of applicants for associated person, floor broker or floor trader registration.",
+                  "label_level": "\u00a7 3.40",
+                  "label_description": "Temporary licensing of applicants for associated person, floor broker or floor trader registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3663
+                },
+                {
+                  "identifier": "3.42",
+                  "label": "\u00a7 3.42 Termination.",
+                  "label_level": "\u00a7 3.42",
+                  "label_description": "Termination.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2665
+                },
+                {
+                  "identifier": "3.43",
+                  "label": "\u00a7 3.43 Relationship to registration.",
+                  "label_level": "\u00a7 3.43",
+                  "label_description": "Relationship to registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1034
+                },
+                {
+                  "identifier": "3.44",
+                  "label": "\u00a7 3.44 Temporary licensing of applicants for guaranteed introducing broker registration.",
+                  "label_level": "\u00a7 3.44",
+                  "label_description": "Temporary licensing of applicants for guaranteed introducing broker registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3298
+                },
+                {
+                  "identifier": "3.45",
+                  "label": "\u00a7 3.45 Restrictions upon activities.",
+                  "label_level": "\u00a7 3.45",
+                  "label_description": "Restrictions upon activities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 1697
+                },
+                {
+                  "identifier": "3.46",
+                  "label": "\u00a7 3.46 Termination.",
+                  "label_level": "\u00a7 3.46",
+                  "label_description": "Termination.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2988
+                },
+                {
+                  "identifier": "3.47",
+                  "label": "\u00a7 3.47 Relationship to registration.",
+                  "label_level": "\u00a7 3.47",
+                  "label_description": "Relationship to registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 915
+                }
+              ],
+              "descendant_range": "3.40 \u2013 3.47"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Denial, Suspension or Revocation of Registration",
+              "label_level": "Subpart C",
+              "label_description": "Denial, Suspension or Revocation of Registration",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 41827,
+              "children": [
+                {
+                  "identifier": "3.50",
+                  "label": "\u00a7 3.50 Service.",
+                  "label_level": "\u00a7 3.50",
+                  "label_description": "Service.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 2187
+                },
+                {
+                  "identifier": "3.51",
+                  "label": "\u00a7 3.51 Withdrawal of application for registration.",
+                  "label_level": "\u00a7 3.51",
+                  "label_description": "Withdrawal of application for registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1498
+                },
+                {
+                  "identifier": "3.52-3.54",
+                  "label": "\u00a7\u00a7 3.52-3.54 [Reserved]",
+                  "label_level": "\u00a7\u00a7 3.52-3.54",
+                  "label_description": "\u00a7\u00a7 3.52-3.54 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 234
+                },
+                {
+                  "identifier": "3.55",
+                  "label": "\u00a7 3.55 Suspension and revocation of registration pursuant to section 8a(2) of the Act.",
+                  "label_level": "\u00a7 3.55",
+                  "label_description": "Suspension and revocation of registration pursuant to section 8a(2) of the Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 4657
+                },
+                {
+                  "identifier": "3.56",
+                  "label": "\u00a7 3.56 Suspension or modification of registration pursuant to section 8a(11) of the Act.",
+                  "label_level": "\u00a7 3.56",
+                  "label_description": "Suspension or modification of registration pursuant to section 8a(11) of the Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 7074
+                },
+                {
+                  "identifier": "3.57",
+                  "label": "\u00a7 3.57 Proceedings under section 8a(2)(E) of the Act.",
+                  "label_level": "\u00a7 3.57",
+                  "label_description": "Proceedings under section 8a(2)(E) of the Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 464
+                },
+                {
+                  "identifier": "3.60",
+                  "label": "\u00a7 3.60 Procedure to deny, condition, suspend, revoke or place restrictions upon registration pursuant to sections 8a(2), 8a(3) and 8a(4) of the Act.",
+                  "label_level": "\u00a7 3.60",
+                  "label_description": "Procedure to deny, condition, suspend, revoke or place restrictions upon registration pursuant to sections 8a(2), 8a(3) and 8a(4) of the Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 19320
+                },
+                {
+                  "identifier": "3.61",
+                  "label": "\u00a7 3.61 Extensions of time for proceedings brought under \u00a7 3.55, \u00a7 3.56, and \u00a7 3.60 of this part.",
+                  "label_level": "\u00a7 3.61",
+                  "label_description": "Extensions of time for proceedings brought under \u00a7 3.55, \u00a7 3.56, and \u00a7 3.60 of this part.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1399
+                },
+                {
+                  "identifier": "3.62",
+                  "label": "\u00a7 3.62 [Reserved]",
+                  "label_level": "\u00a7 3.62",
+                  "label_description": "\u00a7 3.62 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 212
+                },
+                {
+                  "identifier": "3.63",
+                  "label": "\u00a7 3.63 Service of order issued by an Administrative Law Judge or the Commission.",
+                  "label_level": "\u00a7 3.63",
+                  "label_description": "Service of order issued by an Administrative Law Judge or the Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 777
+                },
+                {
+                  "identifier": "3.64",
+                  "label": "\u00a7 3.64 Procedure to lift or modify conditions or restrictions.",
+                  "label_level": "\u00a7 3.64",
+                  "label_description": "Procedure to lift or modify conditions or restrictions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4005
+                }
+              ],
+              "descendant_range": "3.50 \u2013 3.64"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Notice Under Section 4k(5) of the Act",
+              "label_level": "Subpart D",
+              "label_description": "Notice Under Section 4k(5) of the Act",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 2474,
+              "children": [
+                {
+                  "identifier": "3.70",
+                  "label": "\u00a7 3.70 Notification of certain information regarding associated persons.",
+                  "label_level": "\u00a7 3.70",
+                  "label_description": "Notification of certain information regarding associated persons.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 2474
+                }
+              ],
+              "descendant_range": "3.70"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E\u2014Delegation and Reservation of Authority",
+              "label_level": "Subpart E",
+              "label_description": "Delegation and Reservation of Authority",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 1909,
+              "children": [
+                {
+                  "identifier": "3.75",
+                  "label": "\u00a7 3.75 Delegation and reservation of authority.",
+                  "label_level": "\u00a7 3.75",
+                  "label_description": "Delegation and reservation of authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 1909
+                }
+              ],
+              "descendant_range": "3.75"
+            },
+            {
+              "identifier": "Appendix A to Part 3",
+              "label": "Appendix A to Part 3\u2014Interpretative Statement With Respect to Section 8<span class=\"standard\">a</span>(2)(C) and (E) and Section 8<span class=\"standard\">a</span>(3)(J) and (M) of the Commodity Exchange Act\n",
+              "label_level": "Appendix A to Part 3",
+              "label_description": "Interpretative Statement With Respect to Section 8<span class=\"standard\">a</span>(2)(C) and (E) and Section 8<span class=\"standard\">a</span>(3)(J) and (M) of the Commodity Exchange Act\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 43316
+            },
+            {
+              "identifier": "Appendix B to Part 3",
+              "label": "Appendix B to Part 3\u2014Statement of Acceptable Practices With Respect to Ethics Training\n",
+              "label_level": "Appendix B to Part 3",
+              "label_description": "Statement of Acceptable Practices With Respect to Ethics Training\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 8458
+            },
+            {
+              "identifier": "Appendix C to Part 3",
+              "label": "Appendix C to Part 3\u2014Guidance on the Application of \u00a7 3.3(e), Chief Compliance Officer Annual Report Form and Content\n",
+              "label_level": "Appendix C to Part 3",
+              "label_description": "Guidance on the Application of \u00a7 3.3(e), Chief Compliance Officer Annual Report Form and Content\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 9359
+            }
+          ],
+          "descendant_range": "3.1 \u2013 3.75"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

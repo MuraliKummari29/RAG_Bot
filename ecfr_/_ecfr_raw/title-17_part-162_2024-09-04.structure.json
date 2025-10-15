@@ -1,0 +1,291 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17246626,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5974024,
+      "children": [
+        {
+          "identifier": "162",
+          "label": "Part 162\u2014Protection of Consumer Information Under the Fair Credit Reporting Act",
+          "label_level": "Part 162",
+          "label_description": "Protection of Consumer Information Under the Fair Credit Reporting Act",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "2"
+          ],
+          "size": 75052,
+          "children": [
+            {
+              "identifier": "162.1",
+              "label": "\u00a7 162.1 Purpose and scope.",
+              "label_level": "\u00a7 162.1",
+              "label_description": "Purpose and scope.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1521
+            },
+            {
+              "identifier": "162.2",
+              "label": "\u00a7 162.2 Definitions.",
+              "label_level": "\u00a7 162.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 7692
+            },
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014Business Affiliate Marketing Rules",
+              "label_level": "Subpart A",
+              "label_description": "Business Affiliate Marketing Rules",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "2"
+              ],
+              "size": 26376,
+              "children": [
+                {
+                  "identifier": "162.3",
+                  "label": "\u00a7 162.3 Affiliate marketing opt out and exceptions.",
+                  "label_level": "\u00a7 162.3",
+                  "label_description": "Affiliate marketing opt out and exceptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 8028
+                },
+                {
+                  "identifier": "162.4",
+                  "label": "\u00a7 162.4 Scope and duration of opt out.",
+                  "label_level": "\u00a7 162.4",
+                  "label_description": "Scope and duration of opt out.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 6452
+                },
+                {
+                  "identifier": "162.5",
+                  "label": "\u00a7 162.5 Contents of opt-out notice; consolidated and equivalent notices.",
+                  "label_level": "\u00a7 162.5",
+                  "label_description": "Contents of opt-out notice; consolidated and equivalent notices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 4775
+                },
+                {
+                  "identifier": "162.6",
+                  "label": "\u00a7 162.6 Reasonable opportunity to opt out.",
+                  "label_level": "\u00a7 162.6",
+                  "label_description": "Reasonable opportunity to opt out.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1965
+                },
+                {
+                  "identifier": "162.7",
+                  "label": "\u00a7 162.7 Reasonable and simple methods of opting out.",
+                  "label_level": "\u00a7 162.7",
+                  "label_description": "Reasonable and simple methods of opting out.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1365
+                },
+                {
+                  "identifier": "162.8",
+                  "label": "\u00a7 162.8 Acceptable delivery methods of opt-out notices.",
+                  "label_level": "\u00a7 162.8",
+                  "label_description": "Acceptable delivery methods of opt-out notices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 720
+                },
+                {
+                  "identifier": "162.9",
+                  "label": "\u00a7 162.9 Renewal of opt out.",
+                  "label_level": "\u00a7 162.9",
+                  "label_description": "Renewal of opt out.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 2821
+                },
+                {
+                  "identifier": "162.10-162.20",
+                  "label": "\u00a7\u00a7 162.10-162.20 [Reserved]",
+                  "label_level": "\u00a7\u00a7 162.10-162.20",
+                  "label_description": "\u00a7\u00a7 162.10-162.20 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 250
+                }
+              ],
+              "descendant_range": "162.3 \u2013 162.20"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Disposal Rules",
+              "label_level": "Subpart B",
+              "label_description": "Disposal Rules",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "2"
+              ],
+              "size": 2531,
+              "children": [
+                {
+                  "identifier": "162.21",
+                  "label": "\u00a7 162.21 Proper disposal of consumer information.",
+                  "label_level": "\u00a7 162.21",
+                  "label_description": "Proper disposal of consumer information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 2531
+                }
+              ],
+              "descendant_range": "162.21"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Identity Theft Red Flags",
+              "label_level": "Subpart C",
+              "label_description": "Identity Theft Red Flags",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "2"
+              ],
+              "size": 10008,
+              "children": [
+                {
+                  "identifier": "162.30",
+                  "label": "\u00a7 162.30 Duties regarding the detection, prevention, and mitigation of identity theft.",
+                  "label_level": "\u00a7 162.30",
+                  "label_description": "Duties regarding the detection, prevention, and mitigation of identity theft.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 7431
+                },
+                {
+                  "identifier": "162.31",
+                  "label": "\u00a7 162.31 [Reserved]",
+                  "label_level": "\u00a7 162.31",
+                  "label_description": "\u00a7 162.31 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 220
+                },
+                {
+                  "identifier": "162.32",
+                  "label": "\u00a7 162.32 Duties of card issuers regarding changes of address.",
+                  "label_level": "\u00a7 162.32",
+                  "label_description": "Duties of card issuers regarding changes of address.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2357
+                }
+              ],
+              "descendant_range": "162.30 \u2013 162.32"
+            },
+            {
+              "identifier": "Appendix A to Part 162",
+              "label": "Appendix A to Part 162\u2014Sample Clauses\n",
+              "label_level": "Appendix A to Part 162",
+              "label_description": "Sample Clauses\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 10160
+            },
+            {
+              "identifier": "Appendix B to Part 162",
+              "label": "Appendix B to Part 162\u2014Interagency Guidelines on Identity Theft Detection, Prevention, and Mitigation\n",
+              "label_level": "Appendix B to Part 162",
+              "label_description": "Interagency Guidelines on Identity Theft Detection, Prevention, and Mitigation\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-06-18T18:50:50-0400",
+              "size": 16764
+            }
+          ],
+          "descendant_range": "162.1 \u2013 162.32"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

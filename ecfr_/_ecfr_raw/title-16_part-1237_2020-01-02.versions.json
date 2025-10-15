@@ -1,0 +1,37 @@
+{
+  "content_versions": [
+    {
+      "date": "2020-01-02",
+      "amendment_date": "2020-01-02",
+      "issue_date": "2020-01-02",
+      "identifier": "1237.1",
+      "name": "\u00a7 1237.1   Scope.",
+      "part": "1237",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2020-01-02",
+      "amendment_date": "2020-01-02",
+      "issue_date": "2020-01-02",
+      "identifier": "1237.2",
+      "name": "\u00a7 1237.2   Requirements for booster seats.",
+      "part": "1237",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "16",
+    "part": "1237",
+    "result_count": "2",
+    "latest_amendment_date": "2020-01-02",
+    "latest_issue_date": "2020-01-02"
+  }
+}

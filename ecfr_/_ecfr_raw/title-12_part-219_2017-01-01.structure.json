@@ -1,0 +1,210 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10152348,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 10096527,
+          "children": [
+            {
+              "identifier": "219",
+              "label": "Part 219 - Reimbursement for Providing Financial Records; Recordkeeping Requirements for Certain Financial Records (Regulation S)",
+              "label_level": "Part 219",
+              "label_description": "Reimbursement for Providing Financial Records; Recordkeeping Requirements for Certain Financial Records (Regulation S)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 21306,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Reimbursement to Financial Institutions for Providing Financial Records",
+                  "label_level": "Subpart A",
+                  "label_description": "Reimbursement to Financial Institutions for Providing Financial Records",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 15691,
+                  "children": [
+                    {
+                      "identifier": "219.1",
+                      "label": "\u00a7 219.1 Authority, purpose and scope.",
+                      "label_level": "\u00a7 219.1",
+                      "label_description": "Authority, purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 745
+                    },
+                    {
+                      "identifier": "219.2",
+                      "label": "\u00a7 219.2 Definitions.",
+                      "label_level": "\u00a7 219.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1653
+                    },
+                    {
+                      "identifier": "219.3",
+                      "label": "\u00a7 219.3 Cost reimbursement.",
+                      "label_level": "\u00a7 219.3",
+                      "label_description": "Cost reimbursement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6701
+                    },
+                    {
+                      "identifier": "219.4",
+                      "label": "\u00a7 219.4 Exceptions.",
+                      "label_level": "\u00a7 219.4",
+                      "label_description": "Exceptions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3434
+                    },
+                    {
+                      "identifier": "219.5",
+                      "label": "\u00a7 219.5 Conditions for payment.",
+                      "label_level": "\u00a7 219.5",
+                      "label_description": "Conditions for payment.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1978
+                    },
+                    {
+                      "identifier": "219.6",
+                      "label": "\u00a7 219.6 Payment procedures.",
+                      "label_level": "\u00a7 219.6",
+                      "label_description": "Payment procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1180
+                    }
+                  ],
+                  "descendant_range": "219.1 \u2013 219.6"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Recordkeeping and Reporting Requirements for Funds Transfers and Transmittals of Funds",
+                  "label_level": "Subpart B",
+                  "label_description": "Recordkeeping and Reporting Requirements for Funds Transfers and Transmittals of Funds",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 5615,
+                  "children": [
+                    {
+                      "identifier": "219.21",
+                      "label": "\u00a7 219.21 Authority, purpose and scope.",
+                      "label_level": "\u00a7 219.21",
+                      "label_description": "Authority, purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1813
+                    },
+                    {
+                      "identifier": "219.22",
+                      "label": "\u00a7 219.22 Definitions.",
+                      "label_level": "\u00a7 219.22",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1300
+                    },
+                    {
+                      "identifier": "219.23",
+                      "label": "\u00a7 219.23 Recordkeeping and reporting requirements.",
+                      "label_level": "\u00a7 219.23",
+                      "label_description": "Recordkeeping and reporting requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1827
+                    },
+                    {
+                      "identifier": "219.24",
+                      "label": "\u00a7 219.24 Retention period.",
+                      "label_level": "\u00a7 219.24",
+                      "label_description": "Retention period.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 675
+                    }
+                  ],
+                  "descendant_range": "219.21 \u2013 219.24"
+                }
+              ],
+              "descendant_range": "219.1 \u2013 219.24"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

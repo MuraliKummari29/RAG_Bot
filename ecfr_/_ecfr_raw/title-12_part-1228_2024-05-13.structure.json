@@ -1,0 +1,102 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39598362,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII\u2014Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2531018,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Entity Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Entity Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 579105,
+          "children": [
+            {
+              "identifier": "1228",
+              "label": "Part 1228\u2014Restrictions on the Acquisition of, or Taking Security Interests in, Mortgages on Properties Encumbered by Certain Private Transfer Fee Covenants and Related Securities",
+              "label_level": "Part 1228",
+              "label_description": "Restrictions on the Acquisition of, or Taking Security Interests in, Mortgages on Properties Encumbered by Certain Private Transfer Fee Covenants and Related Securities",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 5797,
+              "children": [
+                {
+                  "identifier": "1228.1",
+                  "label": "\u00a7 1228.1 Definitions.",
+                  "label_level": "\u00a7 1228.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-05-14T20:10:25-0400",
+                  "size": 4081
+                },
+                {
+                  "identifier": "1228.2",
+                  "label": "\u00a7 1228.2 Restrictions.",
+                  "label_level": "\u00a7 1228.2",
+                  "label_description": "Restrictions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 682
+                },
+                {
+                  "identifier": "1228.3",
+                  "label": "\u00a7 1228.3 Limitation on applicability.",
+                  "label_level": "\u00a7 1228.3",
+                  "label_description": "Limitation on applicability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-05-14T20:10:25-0400",
+                  "size": 602
+                },
+                {
+                  "identifier": "1228.4",
+                  "label": "\u00a7 1228.4 State restrictions unaffected.",
+                  "label_level": "\u00a7 1228.4",
+                  "label_description": "State restrictions unaffected.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 432
+                }
+              ],
+              "descendant_range": "1228.1 \u2013 1228.4"
+            }
+          ],
+          "descendant_range": "1221 \u2013 1239"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17138510,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5946420,
+      "children": [
+        {
+          "identifier": "44",
+          "label": "Part 44\u2014Interim Final Rule for Pre-Enactment Swap Transactions",
+          "label_level": "Part 44",
+          "label_description": "Interim Final Rule for Pre-Enactment Swap Transactions",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "2"
+          ],
+          "size": 7747,
+          "children": [
+            {
+              "identifier": "44.00",
+              "label": "\u00a7 44.00 Definition of terms used in part 44 of this chapter.",
+              "label_level": "\u00a7 44.00",
+              "label_description": "Definition of terms used in part 44 of this chapter.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1516
+            },
+            {
+              "identifier": "44.01",
+              "label": "\u00a7 44.01 Effective date.",
+              "label_level": "\u00a7 44.01",
+              "label_description": "Effective date.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 336
+            },
+            {
+              "identifier": "44.02",
+              "label": "\u00a7 44.02 Reporting pre-enactment swaps to a swap data repository or the Commission.",
+              "label_level": "\u00a7 44.02",
+              "label_description": "Reporting pre-enactment swaps to a swap data repository or the Commission.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2787
+            },
+            {
+              "identifier": "44.03",
+              "label": "\u00a7 44.03 Reporting transition swaps to a swap data repository or to the Commission.",
+              "label_level": "\u00a7 44.03",
+              "label_description": "Reporting transition swaps to a swap data repository or to the Commission.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-06-18T18:50:50-0400",
+              "size": 3108
+            }
+          ],
+          "descendant_range": "44.00 \u2013 44.03"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

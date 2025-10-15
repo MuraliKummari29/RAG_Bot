@@ -1,0 +1,76 @@
+{
+  "content_versions": [
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "168.1",
+      "name": "\u00a7 168.1   Authority, purpose, and scope.",
+      "part": "168",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "168.2",
+      "name": "\u00a7 168.2   Designation of security officer.",
+      "part": "168",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "168.3",
+      "name": "\u00a7 168.3   Security program.",
+      "part": "168",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "168.4",
+      "name": "\u00a7 168.4   Report.",
+      "part": "168",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "168.5",
+      "name": "\u00a7 168.5   Protection of customer information.",
+      "part": "168",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "168",
+    "result_count": "5",
+    "latest_amendment_date": "2017-01-01",
+    "latest_issue_date": "2017-01-01"
+  }
+}

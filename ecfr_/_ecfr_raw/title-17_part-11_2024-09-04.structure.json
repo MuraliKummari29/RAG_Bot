@@ -1,0 +1,155 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17246626,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5974024,
+      "children": [
+        {
+          "identifier": "11",
+          "label": "Part 11\u2014Rules Relating to Investigations",
+          "label_level": "Part 11",
+          "label_description": "Rules Relating to Investigations",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 20371,
+          "children": [
+            {
+              "identifier": "11.1",
+              "label": "\u00a7 11.1 Scope and applicability of rules.",
+              "label_level": "\u00a7 11.1",
+              "label_description": "Scope and applicability of rules.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1188
+            },
+            {
+              "identifier": "11.2",
+              "label": "\u00a7 11.2 Authority to conduct investigations.",
+              "label_level": "\u00a7 11.2",
+              "label_description": "Authority to conduct investigations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 2778
+            },
+            {
+              "identifier": "11.3",
+              "label": "\u00a7 11.3 Confidentiality of investigations.",
+              "label_level": "\u00a7 11.3",
+              "label_description": "Confidentiality of investigations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1354
+            },
+            {
+              "identifier": "11.4",
+              "label": "\u00a7 11.4 Subpoenas.",
+              "label_level": "\u00a7 11.4",
+              "label_description": "Subpoenas.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4007
+            },
+            {
+              "identifier": "11.5",
+              "label": "\u00a7 11.5 Transcripts.",
+              "label_level": "\u00a7 11.5",
+              "label_description": "Transcripts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 504
+            },
+            {
+              "identifier": "11.6",
+              "label": "\u00a7 11.6 Oath; false statements.",
+              "label_level": "\u00a7 11.6",
+              "label_description": "Oath; false statements.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 975
+            },
+            {
+              "identifier": "11.7",
+              "label": "\u00a7 11.7 Rights of witnesses.",
+              "label_level": "\u00a7 11.7",
+              "label_description": "Rights of witnesses.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 5949
+            },
+            {
+              "identifier": "11.8",
+              "label": "\u00a7 11.8 Sequestration.",
+              "label_level": "\u00a7 11.8",
+              "label_description": "Sequestration.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1166
+            },
+            {
+              "identifier": "Appendix A to Part 11",
+              "label": "Appendix A to Part 11\u2014Informal Procedure Relating to the Recommendation of Enforcement Proceedings\n",
+              "label_level": "Appendix A to Part 11",
+              "label_description": "Informal Procedure Relating to the Recommendation of Enforcement Proceedings\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 2450
+            }
+          ],
+          "descendant_range": "11.1 \u2013 11.8"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

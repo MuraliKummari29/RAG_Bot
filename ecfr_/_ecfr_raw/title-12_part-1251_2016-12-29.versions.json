@@ -1,0 +1,63 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1251.1",
+      "name": "\u00a7 1251.1   Purpose.",
+      "part": "1251",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1251.2",
+      "name": "\u00a7 1251.2   Definitions.",
+      "part": "1251",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1251.3",
+      "name": "\u00a7 1251.3   Prohibition on pass-through of cost of allocation; enforcement.",
+      "part": "1251",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1251.4",
+      "name": "\u00a7 1251.4   Submission of information.",
+      "part": "1251",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "1251",
+    "result_count": "4",
+    "latest_amendment_date": "2016-12-29",
+    "latest_issue_date": "2017-01-01"
+  }
+}

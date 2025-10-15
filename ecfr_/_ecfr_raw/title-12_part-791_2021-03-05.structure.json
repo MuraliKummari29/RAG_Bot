@@ -1,0 +1,396 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36340529,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2761595,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations Affecting the Operations of the National Credit Union Administration",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations Affecting the Operations of the National Credit Union Administration",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 258855,
+          "children": [
+            {
+              "identifier": "791",
+              "label": "Part 791 - Rules of NCUA Board Procedure; Promulgation of NCUA Rules and Regulations; Public Observation of NCUA Board Meetings",
+              "label_level": "Part 791",
+              "label_description": "Rules of NCUA Board Procedure; Promulgation of NCUA Rules and Regulations; Public Observation of NCUA Board Meetings",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 38698,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Rules of NCUA Board Procedure",
+                  "label_level": "Subpart A",
+                  "label_description": "Rules of NCUA Board Procedure",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 7146,
+                  "children": [
+                    {
+                      "identifier": "791.1",
+                      "label": "\u00a7 791.1 Scope.",
+                      "label_level": "\u00a7 791.1",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 510
+                    },
+                    {
+                      "identifier": "791.2",
+                      "label": "\u00a7 791.2 Number of votes required for board action.",
+                      "label_level": "\u00a7 791.2",
+                      "label_description": "Number of votes required for board action.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 353
+                    },
+                    {
+                      "identifier": "791.3",
+                      "label": "\u00a7 791.3 Voting by proxy.",
+                      "label_level": "\u00a7 791.3",
+                      "label_description": "Voting by proxy.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 292
+                    },
+                    {
+                      "identifier": "791.4",
+                      "label": "\u00a7 791.4 Methods of acting.",
+                      "label_level": "\u00a7 791.4",
+                      "label_description": "Methods of acting.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2610
+                    },
+                    {
+                      "identifier": "791.5",
+                      "label": "\u00a7 791.5 Scheduling of board meetings.",
+                      "label_level": "\u00a7 791.5",
+                      "label_description": "Scheduling of board meetings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2210
+                    },
+                    {
+                      "identifier": "791.6",
+                      "label": "\u00a7 791.6 Subject matter of a meeting.",
+                      "label_level": "\u00a7 791.6",
+                      "label_description": "Subject matter of a meeting.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1171
+                    }
+                  ],
+                  "descendant_range": "791.1 \u2013 791.6"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Promulgation of NCUA Rules and Regulations",
+                  "label_level": "Subpart B",
+                  "label_description": "Promulgation of NCUA Rules and Regulations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 4176,
+                  "children": [
+                    {
+                      "identifier": "791.7",
+                      "label": "\u00a7 791.7 Scope.",
+                      "label_level": "\u00a7 791.7",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 316
+                    },
+                    {
+                      "identifier": "791.8",
+                      "label": "\u00a7 791.8 Promulgation of NCUA rules and regulations.",
+                      "label_level": "\u00a7 791.8",
+                      "label_description": "Promulgation of NCUA rules and regulations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-27T21:00:07-0500",
+                      "size": 3860
+                    }
+                  ],
+                  "descendant_range": "791.7 \u2013 791.8"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Public Observation of NCUA Board Meetings Under the Sunshine Act",
+                  "label_level": "Subpart C",
+                  "label_description": "Public Observation of NCUA Board Meetings Under the Sunshine Act",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 21003,
+                  "children": [
+                    {
+                      "identifier": "791.9",
+                      "label": "\u00a7 791.9 Scope.",
+                      "label_level": "\u00a7 791.9",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 631
+                    },
+                    {
+                      "identifier": "791.10",
+                      "label": "\u00a7 791.10 Definitions.",
+                      "label_level": "\u00a7 791.10",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2191
+                    },
+                    {
+                      "identifier": "791.11",
+                      "label": "\u00a7 791.11 Open meetings.",
+                      "label_level": "\u00a7 791.11",
+                      "label_description": "Open meetings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 474
+                    },
+                    {
+                      "identifier": "791.12",
+                      "label": "\u00a7 791.12 Exemptions.",
+                      "label_level": "\u00a7 791.12",
+                      "label_description": "Exemptions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4726
+                    },
+                    {
+                      "identifier": "791.13",
+                      "label": "\u00a7 791.13 Public announcement of meetings.",
+                      "label_level": "\u00a7 791.13",
+                      "label_description": "Public announcement of meetings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2585
+                    },
+                    {
+                      "identifier": "791.14",
+                      "label": "\u00a7 791.14 Regular procedure for closing meeting discussions or limiting the disclosure of information.",
+                      "label_level": "\u00a7 791.14",
+                      "label_description": "Regular procedure for closing meeting discussions or limiting the disclosure of information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2685
+                    },
+                    {
+                      "identifier": "791.15",
+                      "label": "\u00a7 791.15 Requests for open meeting.",
+                      "label_level": "\u00a7 791.15",
+                      "label_description": "Requests for open meeting.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1871
+                    },
+                    {
+                      "identifier": "791.16",
+                      "label": "\u00a7 791.16 General counsel certification.",
+                      "label_level": "\u00a7 791.16",
+                      "label_description": "General counsel certification.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 988
+                    },
+                    {
+                      "identifier": "791.17",
+                      "label": "\u00a7 791.17 Maintenance of meeting records.",
+                      "label_level": "\u00a7 791.17",
+                      "label_description": "Maintenance of meeting records.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1902
+                    },
+                    {
+                      "identifier": "791.18",
+                      "label": "\u00a7 791.18 Public availability of meeting records and other documents.",
+                      "label_level": "\u00a7 791.18",
+                      "label_description": "Public availability of meeting records and other documents.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2950
+                    }
+                  ],
+                  "descendant_range": "791.9 \u2013 791.18"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D - Use of Supervisory Guidance",
+                  "label_level": "Subpart D",
+                  "label_description": "Use of Supervisory Guidance",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 6373,
+                  "children": [
+                    {
+                      "identifier": "791.19",
+                      "label": "\u00a7 791.19 Purpose.",
+                      "label_level": "\u00a7 791.19",
+                      "label_description": "Purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-03-08T21:00:08-0500",
+                      "size": 541
+                    },
+                    {
+                      "identifier": "791.20",
+                      "label": "\u00a7 791.20 Implementation of the Interagency Statement.",
+                      "label_level": "\u00a7 791.20",
+                      "label_description": "Implementation of the Interagency Statement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-03-08T21:00:08-0500",
+                      "size": 431
+                    },
+                    {
+                      "identifier": "791.21",
+                      "label": "\u00a7 791.21 Rule of construction.",
+                      "label_level": "\u00a7 791.21",
+                      "label_description": "Rule of construction.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-03-08T21:00:08-0500",
+                      "size": 438
+                    },
+                    {
+                      "identifier": "Appendix A to Subpart D",
+                      "label": "Appendix A to Subpart D - Statement Clarifying the Role of Supervisory Guidance\n",
+                      "label_level": "Appendix A to Subpart D",
+                      "label_description": "Statement Clarifying the Role of Supervisory Guidance\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-03-08T21:00:08-0500",
+                      "size": 4963
+                    }
+                  ],
+                  "descendant_range": "791.19 \u2013 791.21"
+                }
+              ],
+              "descendant_range": "791.1 \u2013 791.21"
+            }
+          ],
+          "descendant_range": "790 \u2013 799"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

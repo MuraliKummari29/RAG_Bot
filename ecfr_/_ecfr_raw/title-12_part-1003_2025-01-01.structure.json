@@ -1,0 +1,168 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39777631,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8202783,
+      "children": [
+        {
+          "identifier": "1003",
+          "label": "Part 1003\u2014Home Mortgage Disclosure (Regulation C)",
+          "label_level": "Part 1003",
+          "label_description": "Home Mortgage Disclosure (Regulation C)",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "8"
+          ],
+          "size": 335104,
+          "children": [
+            {
+              "identifier": "1003.1",
+              "label": "\u00a7 1003.1 Authority, purpose, and scope.",
+              "label_level": "\u00a7 1003.1",
+              "label_description": "Authority, purpose, and scope.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2018-01-05T00:00:00-0500",
+              "size": 2332
+            },
+            {
+              "identifier": "1003.2",
+              "label": "\u00a7 1003.2 Definitions.",
+              "label_level": "\u00a7 1003.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 8253
+            },
+            {
+              "identifier": "1003.3",
+              "label": "\u00a7 1003.3 Exempt institutions and excluded and partially exempt transactions.",
+              "label_level": "\u00a7 1003.3",
+              "label_description": "Exempt institutions and excluded and partially exempt transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2022-12-23T00:50:16-0500",
+              "size": 9253
+            },
+            {
+              "identifier": "1003.4",
+              "label": "\u00a7 1003.4 Compilation of reportable data.",
+              "label_level": "\u00a7 1003.4",
+              "label_description": "Compilation of reportable data.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2020-01-07T03:30:06-0500",
+              "size": 16832
+            },
+            {
+              "identifier": "1003.5",
+              "label": "\u00a7 1003.5 Disclosure and reporting.",
+              "label_level": "\u00a7 1003.5",
+              "label_description": "Disclosure and reporting.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 6549
+            },
+            {
+              "identifier": "1003.6",
+              "label": "\u00a7 1003.6 Enforcement.",
+              "label_level": "\u00a7 1003.6",
+              "label_description": "Enforcement.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2020-01-07T03:30:06-0500",
+              "size": 2247
+            },
+            {
+              "identifier": "Appendix A to Part 1003",
+              "label": "Appendix A to Part 1003 [Reserved]\n",
+              "label_level": "Appendix A to Part 1003",
+              "label_description": "Appendix A to Part 1003 [Reserved]\n",
+              "reserved": true,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2019-02-08T00:00:00-0500",
+              "size": 301
+            },
+            {
+              "identifier": "Appendix B to Part 1003",
+              "label": "Appendix B to Part 1003\u2014Form and Instructions for Data Collection on Ethnicity, Race, and Sex\n",
+              "label_level": "Appendix B to Part 1003",
+              "label_description": "Form and Instructions for Data Collection on Ethnicity, Race, and Sex\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 15251
+            },
+            {
+              "identifier": "Appendix C to Part 1003",
+              "label": "Appendix C to Part 1003\u2014Procedures for Generating a Check Digit and Validating a ULI\n",
+              "label_level": "Appendix C to Part 1003",
+              "label_description": "Procedures for Generating a Check Digit and Validating a ULI\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 5875
+            },
+            {
+              "identifier": "Supplement I to Part 1003",
+              "label": "Supplement I to Part 1003\u2014Official Interpretations\n",
+              "label_level": "Supplement I to Part 1003",
+              "label_description": "Official Interpretations\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2025-01-02T20:50:15-0500",
+              "size": 268211
+            }
+          ],
+          "descendant_range": "1003.1 \u2013 1003.6"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

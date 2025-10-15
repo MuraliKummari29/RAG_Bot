@@ -1,0 +1,344 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36823429,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII - Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1993465,
+      "children": [
+        {
+          "identifier": "D",
+          "label": "Subchapter D - Federal Home Loan Banks",
+          "label_level": "Subchapter D",
+          "label_description": "Federal Home Loan Banks",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 482533,
+          "children": [
+            {
+              "identifier": "1277",
+              "label": "Part 1277 - Federal Home Loan Bank Capital Requirements, Capital Stock and Capital Plans",
+              "label_level": "Part 1277",
+              "label_description": "Federal Home Loan Bank Capital Requirements, Capital Stock and Capital Plans",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 87203,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Definitions",
+                  "label_level": "Subpart A",
+                  "label_description": "Definitions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 8778,
+                  "children": [
+                    {
+                      "identifier": "1277.1",
+                      "label": "\u00a7 1277.1 Definitions.",
+                      "label_level": "\u00a7 1277.1",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2020-01-07T03:30:06-0500",
+                      "size": 8778
+                    }
+                  ],
+                  "descendant_range": "1277.1"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Bank Capital Requirements",
+                  "label_level": "Subpart B",
+                  "label_description": "Bank Capital Requirements",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 57357,
+                  "children": [
+                    {
+                      "identifier": "1277.2",
+                      "label": "\u00a7 1277.2 Total capital requirement.",
+                      "label_level": "\u00a7 1277.2",
+                      "label_description": "Total capital requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2020-01-07T03:30:06-0500",
+                      "size": 693
+                    },
+                    {
+                      "identifier": "1277.3",
+                      "label": "\u00a7 1277.3 Risk-based capital requirement.",
+                      "label_level": "\u00a7 1277.3",
+                      "label_description": "Risk-based capital requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2020-01-07T03:30:06-0500",
+                      "size": 543
+                    },
+                    {
+                      "identifier": "1277.4",
+                      "label": "\u00a7 1277.4 Credit risk capital requirement.",
+                      "label_level": "\u00a7 1277.4",
+                      "label_description": "Credit risk capital requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2020-01-07T03:30:06-0500",
+                      "size": 35080
+                    },
+                    {
+                      "identifier": "1277.5",
+                      "label": "\u00a7 1277.5 Market risk capital requirement.",
+                      "label_level": "\u00a7 1277.5",
+                      "label_description": "Market risk capital requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2020-01-07T03:30:06-0500",
+                      "size": 7256
+                    },
+                    {
+                      "identifier": "1277.6",
+                      "label": "\u00a7 1277.6 Operational risk capital requirement.",
+                      "label_level": "\u00a7 1277.6",
+                      "label_description": "Operational risk capital requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2020-01-07T03:30:06-0500",
+                      "size": 1070
+                    },
+                    {
+                      "identifier": "1277.7",
+                      "label": "\u00a7 1277.7 Limits on unsecured extensions of credit; reporting requirements.",
+                      "label_level": "\u00a7 1277.7",
+                      "label_description": "Limits on unsecured extensions of credit; reporting requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2020-01-07T03:30:06-0500",
+                      "size": 12264
+                    },
+                    {
+                      "identifier": "1277.8",
+                      "label": "\u00a7 1277.8 Reporting requirements.",
+                      "label_level": "\u00a7 1277.8",
+                      "label_description": "Reporting requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2020-01-07T03:30:06-0500",
+                      "size": 451
+                    }
+                  ],
+                  "descendant_range": "1277.2 \u2013 1277.8"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Bank Capital Stock",
+                  "label_level": "Subpart C",
+                  "label_description": "Bank Capital Stock",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 12655,
+                  "children": [
+                    {
+                      "identifier": "1277.20",
+                      "label": "\u00a7 1277.20 Classes of capital stock.",
+                      "label_level": "\u00a7 1277.20",
+                      "label_description": "Classes of capital stock.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1451
+                    },
+                    {
+                      "identifier": "1277.21",
+                      "label": "\u00a7 1277.21 Issuance of capital stock.",
+                      "label_level": "\u00a7 1277.21",
+                      "label_description": "Issuance of capital stock.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 776
+                    },
+                    {
+                      "identifier": "1277.22",
+                      "label": "\u00a7 1277.22 Minimum investment in capital stock.",
+                      "label_level": "\u00a7 1277.22",
+                      "label_description": "Minimum investment in capital stock.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2364
+                    },
+                    {
+                      "identifier": "1277.23",
+                      "label": "\u00a7 1277.23 Dividends.",
+                      "label_level": "\u00a7 1277.23",
+                      "label_description": "Dividends.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1329
+                    },
+                    {
+                      "identifier": "1277.24",
+                      "label": "\u00a7 1277.24 Liquidation, merger, or consolidation.",
+                      "label_level": "\u00a7 1277.24",
+                      "label_description": "Liquidation, merger, or consolidation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 846
+                    },
+                    {
+                      "identifier": "1277.25",
+                      "label": "\u00a7 1277.25 Transfer of capital stock.",
+                      "label_level": "\u00a7 1277.25",
+                      "label_description": "Transfer of capital stock.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 872
+                    },
+                    {
+                      "identifier": "1277.26",
+                      "label": "\u00a7 1277.26 Redemption and repurchase of capital stock.",
+                      "label_level": "\u00a7 1277.26",
+                      "label_description": "Redemption and repurchase of capital stock.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3031
+                    },
+                    {
+                      "identifier": "1277.27",
+                      "label": "\u00a7 1277.27 Other restrictions on the repurchase or redemption of Bank stock.",
+                      "label_level": "\u00a7 1277.27",
+                      "label_description": "Other restrictions on the repurchase or redemption of Bank stock.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1986
+                    }
+                  ],
+                  "descendant_range": "1277.20 \u2013 1277.27"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D - Bank Capital Plans",
+                  "label_level": "Subpart D",
+                  "label_description": "Bank Capital Plans",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 8413,
+                  "children": [
+                    {
+                      "identifier": "1277.28",
+                      "label": "\u00a7 1277.28 Bank capital plans.",
+                      "label_level": "\u00a7 1277.28",
+                      "label_description": "Bank capital plans.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5248
+                    },
+                    {
+                      "identifier": "1277.29",
+                      "label": "\u00a7 1277.29 Amendments to a Bank's capital plan.",
+                      "label_level": "\u00a7 1277.29",
+                      "label_description": "Amendments to a Bank's capital plan.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3165
+                    }
+                  ],
+                  "descendant_range": "1277.28 \u2013 1277.29"
+                }
+              ],
+              "descendant_range": "1277.1 \u2013 1277.29"
+            }
+          ],
+          "descendant_range": "1260 \u2013 1278"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

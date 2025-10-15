@@ -1,0 +1,24 @@
+{
+  "content_versions": [
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "601.100",
+      "name": "\u00a7 601.100   Cross-references to employee ethical conduct standards and financial disclosure regulations.",
+      "part": "601",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "601",
+    "result_count": "1",
+    "latest_amendment_date": "2017-01-01",
+    "latest_issue_date": "2017-01-01"
+  }
+}

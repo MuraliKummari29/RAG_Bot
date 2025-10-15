@@ -1,0 +1,76 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2017-01-01",
+      "identifier": "266.1",
+      "name": "\u00a7 266.1   Basis and scope.",
+      "part": "266",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2017-01-01",
+      "identifier": "266.2",
+      "name": "\u00a7 266.2   Definitions.",
+      "part": "266",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2017-01-01",
+      "identifier": "266.3",
+      "name": "\u00a7 266.3   Limitations.",
+      "part": "266",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2017-01-01",
+      "identifier": "266.4",
+      "name": "\u00a7 266.4   Suspension of appearance privilege.",
+      "part": "266",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2017-01-01",
+      "identifier": "266.5",
+      "name": "\u00a7 266.5   Criminal penalties.",
+      "part": "266",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "266",
+    "result_count": "5",
+    "latest_amendment_date": "2016-12-27",
+    "latest_issue_date": "2017-01-01"
+  }
+}

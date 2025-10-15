@@ -1,0 +1,232 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38291207,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII - Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1853787,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Organization and Operations",
+          "label_level": "Subchapter A",
+          "label_description": "Organization and Operations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 516786,
+          "children": [
+            {
+              "identifier": "1202",
+              "label": "Part 1202 - Freedom of Information Act",
+              "label_level": "Part 1202",
+              "label_description": "Freedom of Information Act",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 56715,
+              "children": [
+                {
+                  "identifier": "1202.1",
+                  "label": "\u00a7 1202.1 Why did FHFA issue this part?",
+                  "label_level": "\u00a7 1202.1",
+                  "label_description": "Why did FHFA issue this part?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-03-17T01:00:00-0400",
+                  "size": 1635
+                },
+                {
+                  "identifier": "1202.2",
+                  "label": "\u00a7 1202.2 What do the terms in this part mean?",
+                  "label_level": "\u00a7 1202.2",
+                  "label_description": "What do the terms in this part mean?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2018-02-13T00:00:00-0500",
+                  "size": 9714
+                },
+                {
+                  "identifier": "1202.3",
+                  "label": "\u00a7 1202.3 What information can I obtain through the FOIA?",
+                  "label_level": "\u00a7 1202.3",
+                  "label_description": "What information can I obtain through the FOIA?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-03-17T01:00:00-0400",
+                  "size": 1771
+                },
+                {
+                  "identifier": "1202.4",
+                  "label": "\u00a7 1202.4 What information is exempt from disclosure?",
+                  "label_level": "\u00a7 1202.4",
+                  "label_description": "What information is exempt from disclosure?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2018-02-13T00:00:00-0500",
+                  "size": 4295
+                },
+                {
+                  "identifier": "1202.5",
+                  "label": "\u00a7 1202.5 How do I request information from FHFA under the FOIA?",
+                  "label_level": "\u00a7 1202.5",
+                  "label_description": "How do I request information from FHFA under the FOIA?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2018-02-13T00:00:00-0500",
+                  "size": 3031
+                },
+                {
+                  "identifier": "1202.6",
+                  "label": "\u00a7 1202.6 What if my request does not have all the information FHFA requires?",
+                  "label_level": "\u00a7 1202.6",
+                  "label_description": "What if my request does not have all the information FHFA requires?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2018-02-13T00:00:00-0500",
+                  "size": 1432
+                },
+                {
+                  "identifier": "1202.7",
+                  "label": "\u00a7 1202.7 How will FHFA respond to my FOIA request?",
+                  "label_level": "\u00a7 1202.7",
+                  "label_description": "How will FHFA respond to my FOIA request?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2018-02-13T00:00:00-0500",
+                  "size": 6056
+                },
+                {
+                  "identifier": "1202.8",
+                  "label": "\u00a7 1202.8 If the requested records contain confidential commercial information, what procedures will FHFA follow?",
+                  "label_level": "\u00a7 1202.8",
+                  "label_description": "If the requested records contain confidential commercial information, what procedures will FHFA follow?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2018-02-13T00:00:00-0500",
+                  "size": 5682
+                },
+                {
+                  "identifier": "1202.9",
+                  "label": "\u00a7 1202.9 How do I appeal a response denying my FOIA request?",
+                  "label_level": "\u00a7 1202.9",
+                  "label_description": "How do I appeal a response denying my FOIA request?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2018-02-13T00:00:00-0500",
+                  "size": 4031
+                },
+                {
+                  "identifier": "1202.10",
+                  "label": "\u00a7 1202.10 Will FHFA expedite my request or appeal?",
+                  "label_level": "\u00a7 1202.10",
+                  "label_description": "Will FHFA expedite my request or appeal?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2018-02-13T00:00:00-0500",
+                  "size": 1959
+                },
+                {
+                  "identifier": "1202.11",
+                  "label": "\u00a7 1202.11 What will it cost to get the records I requested?",
+                  "label_level": "\u00a7 1202.11",
+                  "label_description": "What will it cost to get the records I requested?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2018-08-11T01:00:00-0400",
+                  "size": 11330
+                },
+                {
+                  "identifier": "1202.12",
+                  "label": "\u00a7 1202.12 Is there anything else I need to know about FOIA procedures?",
+                  "label_level": "\u00a7 1202.12",
+                  "label_description": "Is there anything else I need to know about FOIA procedures?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-03-17T01:00:00-0400",
+                  "size": 580
+                },
+                {
+                  "identifier": "Appendix A to Part 1202",
+                  "label": "Appendix A to Part 1202 - FHFA Headquarters\n",
+                  "label_level": "Appendix A to Part 1202",
+                  "label_description": "FHFA Headquarters\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2018-02-13T00:00:00-0500",
+                  "size": 2637
+                },
+                {
+                  "identifier": "Appendix B to Part 1202",
+                  "label": "Appendix B to Part 1202 - FHFA Office of Inspector General\n",
+                  "label_level": "Appendix B to Part 1202",
+                  "label_description": "FHFA Office of Inspector General\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-03-17T01:00:00-0400",
+                  "size": 2562
+                }
+              ],
+              "descendant_range": "1202.1 \u2013 1202.12"
+            }
+          ],
+          "descendant_range": "1200 \u2013 1217"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

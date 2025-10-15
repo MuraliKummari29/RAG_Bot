@@ -1,0 +1,117 @@
+
+<div class="part" id="part-1033"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2025-01-17/title-12/part-1033&quot;,&quot;citation&quot;:&quot;12 CFR Part 1033&quot;}">PART 1033—PERSONAL FINANCIAL DATA RIGHTS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/5512" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5512</a>; <a href="https://www.govinfo.gov/link/uscode/12/5514" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5514</a>; <a href="https://www.govinfo.gov/link/uscode/12/5533" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5533</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/89-FR-90989" class="fr-reference" data-reference="89 FR 90989">89 FR 90989</a>, Nov. 18, 2024, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2025-01-17/title-12/part-1033/subpart-A&quot;,&quot;citation&quot;:&quot;12 CFR Part 1033 Subpart A&quot;}">Subpart A—General</h2>
+<div class="section" id="1033.101">
+<h4 data-hierarchy-metadata='{"path":"/on/2025-01-17/title-12/section-1033.101","citation":"12 CFR 1033.101"}'>§ 1033.101 Authority, purpose, and organization.</h4>
+<div id="p-1033.101(a)">
+<p class="indent-1" data-title="1033.101(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Authority.</em>  The regulation in this part is issued by the Consumer Financial Protection Bureau (CFPB) pursuant to the Consumer Financial Protection Act of 2010 (CFPA), <a href="https://www.govinfo.gov/link/plaw/111/public/203" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 111-203</a>, tit. X, 124 Stat. 1955.</p>
+</div>
+<div id="p-1033.101(b)">
+<p class="indent-1" data-title="1033.101(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Purpose.</em>  This part implements the provisions of section 1033 of the CFPA by requiring data providers to make available to consumers and authorized third parties, upon request, covered data in the data provider's control or possession concerning a covered consumer financial product or service, in an electronic form usable by consumers and authorized third parties; and by prescribing standards to promote the development and use of standardized formats for covered data, including through industry standards developed by standard-setting bodies recognized by the CFPB. This part also sets forth obligations of third parties that would access covered data on a consumer's behalf, including limitations on their collection, use, and retention of covered data.</p>
+</div>
+<div id="p-1033.101(c)">
+<p class="indent-1" data-title="1033.101(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Organization.</em>  This part is divided into subparts as follows:</p>
+<div id="p-1033.101(c)(1)">
+<p class="indent-2" data-title="1033.101(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Subpart A establishes the authority, purpose, organization, coverage of data providers, compliance dates, and definitions applicable to this part.</p>
+</div>
+<div id="p-1033.101(c)(2)">
+<p class="indent-2" data-title="1033.101(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Subpart B provides the general obligation of data providers to make covered data available upon the request of a consumer or authorized third party, including what types of information must be made available.</p>
+</div>
+<div id="p-1033.101(c)(3)">
+<p class="indent-2" data-title="1033.101(c)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Subpart C provides the requirements for data providers to establish and maintain interfaces to receive and respond to requests for covered data.</p>
+</div>
+<div id="p-1033.101(c)(4)">
+<p class="indent-2" data-title="1033.101(c)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Subpart D provides the obligations of third parties that would access covered data on behalf of a consumer.</p>
+</div>
+<div id="p-1033.101(c)(5)"><p class="indent-2" data-title="1033.101(c)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> Appendix A to this part provides instructions for how a standard-setting body would apply for CFPB recognition.</p></div>
+</div>
+</div>
+
+<div class="section" id="1033.111">
+<h4 data-hierarchy-metadata='{"path":"/on/2025-01-17/title-12/section-1033.111","citation":"12 CFR 1033.111"}'>§ 1033.111 Coverage of data providers.</h4>
+<div id="p-1033.111(a)">
+<p class="indent-1" data-title="1033.111(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Coverage of data providers.</em>  A data provider has obligations under this part if it controls or possesses covered data concerning a covered consumer financial product or service that the consumer obtained from the data provider, subject to the exclusion in <a href="/on/2025-01-17/title-12/section-1033.111#p-1033.111(d)" class="cfr external">paragraph (d)</a> of this section.</p>
+</div>
+<div id="p-1033.111(b)">
+<p class="indent-1" data-title="1033.111(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Definition of covered consumer financial product or service. Covered consumer financial product or service</em>  means a consumer financial product or service, as defined in <a href="https://www.govinfo.gov/link/uscode/12/5481" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5481(5)</a>, that is:</p>
+<div id="p-1033.111(b)(1)">
+<p class="indent-2" data-title="1033.111(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A <em>Regulation E account,</em> which means an account, as defined in Regulation E, <a href="/on/2025-01-17/title-12/section-1005.2#p-1005.2(b)" class="cfr external">12 CFR 1005.2(b)</a>;</p>
+</div>
+<div id="p-1033.111(b)(2)">
+<p class="indent-2" data-title="1033.111(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> A <em>Regulation Z credit card,</em> which means a credit card, as defined in Regulation Z, <a href="/on/2025-01-17/title-12/section-1026.2#p-1026.2(a)(15)(i)" class="cfr external">12 CFR 1026.2(a)(15)(i)</a>; or</p>
+</div>
+<div id="p-1033.111(b)(3)">
+<p class="indent-2" data-title="1033.111(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Facilitation of payments from a Regulation E account or Regulation Z credit card, excluding products or services that merely facilitate first party payments. For purposes of this part, a first party payment is a transfer initiated by the payee or an agent acting on behalf of the underlying payee. First party payments include payments initiated by loan servicers.</p>
+</div>
+</div>
+<div id="p-1033.111(c)">
+<p class="indent-1" data-title="1033.111(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Definition of data provider. Data provider</em>  means a covered person, as defined in <a href="https://www.govinfo.gov/link/uscode/12/5481" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5481(6)</a>, that is:</p>
+<div id="p-1033.111(c)(1)">
+<p class="indent-2" data-title="1033.111(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A <em>financial institution,</em> as defined in Regulation E, <a href="/on/2025-01-17/title-12/section-1005.2#p-1005.2(i)" class="cfr external">12 CFR 1005.2(i)</a>;</p>
+</div>
+<div id="p-1033.111(c)(2)">
+<p class="indent-2" data-title="1033.111(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> A <em>card issuer,</em> as defined in Regulation Z, <a href="/on/2025-01-17/title-12/section-1026.2#p-1026.2(a)(7)" class="cfr external">12 CFR 1026.2(a)(7)</a>; or</p>
+</div>
+<div id="p-1033.111(c)(3)">
+<p class="indent-2" data-title="1033.111(c)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Any other person that controls or possesses information concerning a covered consumer financial product or service that the consumer obtained from that person.</p>
+</div>
+<div id="p-1033.111(c)(Example%201%20to%20paragraph%20(c))">
+<p class="indent-2" data-title="1033.111(c) “Example 1 to paragraph (c)”" data-term="true"><em class="paragraph-hierarchy">Example 1 to paragraph (c):</em>   A digital wallet provider is a data provider.</p>
+</div>
+</div>
+<div id="p-1033.111(d)">
+<p class="indent-1" data-title="1033.111(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Coverage threshold—Certain depository institutions.</em>  The requirements of <a href="/on/2025-01-17/title-12/part-1033/subpart-B" class="cfr external">subparts B</a> and <a href="/on/2025-01-17/title-12/part-1033/subpart-C" class="cfr external">C of this part</a> do not apply to data providers defined under <a href="/on/2025-01-17/title-12/section-1033.111#p-1033.111(c)(1)" class="cfr external">paragraphs (c)(1)</a> through <a href="/on/2025-01-17/title-12/section-1033.111#p-1033.111(c)(3)" class="cfr external">(3)</a> of this section that are depository institutions that hold total assets equal to or less than the Small Business Administration (SBA) size standard, as determined in accordance with this <a href="/on/2025-01-17/title-12/section-1033.111#p-1033.111(d)" class="cfr external">paragraph (d)</a>. If at any point a depository institution that held total assets greater than that SBA size standard as of or at any point after January 17, 2025 subsequently holds total assets below that amount, the requirements of <a href="/on/2025-01-17/title-12/part-1033/subpart-B" class="cfr external">subparts B</a> and <a href="/on/2025-01-17/title-12/part-1033/subpart-C" class="cfr external">C of this part</a> continue to apply.</p>
+<div id="p-1033.111(d)(1)">
+<p class="indent-2" data-title="1033.111(d)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Determining SBA size standard.</em>  For purposes of <a href="/on/2025-01-17/title-12/section-1033.111#p-1033.111(d)" class="cfr external">paragraph (d)</a> of this section, the SBA size standard is the SBA size standard for the data provider's appropriate North American Industry Classification System (NAICS) code for commercial banking, credit unions, savings institutions and other depository credit intermediation, or credit card issuing, as codified in <a href="/on/2025-01-17/title-13/section-121.201" class="cfr external">13 CFR 121.201</a>.</p>
+</div>
+<div id="p-1033.111(d)(2)">
+<p class="indent-2" data-title="1033.111(d)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Calculating total assets.</em>  For purposes of <a href="/on/2025-01-17/title-12/section-1033.111#p-1033.111(d)" class="cfr external">paragraph (d)</a> of this section, total assets held by a depository institution are determined by averaging the assets reported on its own four preceding quarterly call report submissions to the Federal Financial Institutions Examination Council or National Credit Union Association, as applicable, or its submissions to the appropriate oversight body to the extent it does not submit such reports to the Federal Financial Examination Council or National Credit Union Administration.</p>
+</div>
+<div id="p-1033.111(d)(3)"><p class="indent-2" data-title="1033.111(d)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> <em class="paragraph-heading">Merger or acquisition—coverage of surviving depository institution when there are not four quarterly call report submissions.</em>  After a merger or acquisition the surviving depository institution shall determine quarterly assets prior to the merger or acquisition by using the combined assets reported on the quarterly call report submissions by all predecessor depository institutions. The surviving depository institution shall determine quarterly assets after the merger or acquisition by using the assets reported on the quarterly call report submissions by the surviving depository institution. The surviving depository institution shall determine total assets by using the average of the quarterly assets for the four preceding quarters, whether the quarterly assets are the combined assets of the predecessor depository institutions or from the surviving depository institution.</p></div>
+</div>
+</div>
+
+<div class="section" id="1033.121">
+<h4 data-hierarchy-metadata='{"path":"/on/2025-01-17/title-12/section-1033.121","citation":"12 CFR 1033.121"}'>§ 1033.121 Compliance dates.</h4>
+<div id="p-1033.121(a)">
+<p class="indent-1" data-title="1033.121(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Determining assets and revenue for purposes of initial compliance dates.</em>  A data provider's compliance date in <a href="/on/2025-01-17/title-12/section-1033.121#p-1033.121(b)" class="cfr external">paragraph (b)</a> of this section is based on the calculation of total assets or total receipts, as appropriate, described in <a href="/on/2025-01-17/title-12/section-1033.121#p-1033.121(a)(1)" class="cfr external">paragraphs (a)(1)</a> and <a href="/on/2025-01-17/title-12/section-1033.121#p-1033.121(a)(2)" class="cfr external">(2)</a> of this section.</p>
+<div id="p-1033.121(a)(1)">
+<p class="indent-2" data-title="1033.121(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> With respect to a depository institution data provider, total assets are determined by averaging the assets reported on its 2023 third quarter, 2023 fourth quarter, 2024 first quarter, and 2024 second quarter call report submissions to the Federal Financial Institutions Examination Council or National Credit Union Administration, as applicable, or its submissions to the appropriate oversight body to the extent it does not submit such reports to the Federal Financial Examination Council or National Credit Union Administration. If, as a result of a merger or acquisition, a depository institution data provider does not have the named four quarterly call report submissions, the depository institution data provider shall use the process set out in <a href="/on/2025-01-17/title-12/section-1033.111#p-1033.111(d)(3)" class="cfr external">§ 1033.111(d)(3)</a> to determine total assets for the time period named in this <a href="/on/2025-01-17/title-12/section-1033.121#p-1033.121(a)(1)" class="cfr external">paragraph (a)(1)</a>.</p>
+</div>
+<div id="p-1033.121(a)(2)">
+<p class="indent-2" data-title="1033.121(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> With respect to a nondepository institution data provider, total receipts are calculated based on the SBA definition of receipts, as codified in <a href="/on/2025-01-17/title-13/section-121.104#p-121.104(a)" class="cfr external">13 CFR 121.104(a)</a>.</p>
+</div>
+</div>
+<div id="p-1033.121(b)">
+<p class="indent-1" data-title="1033.121(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Initial compliance dates.</em>  A data provider defined under <a href="/on/2025-01-17/title-12/section-1033.111#p-1033.111(c)(1)" class="cfr external">§ 1033.111(c)(1)</a> through <a href="/on/2025-01-17/title-12/section-1033.111#p-1033.111(c)(3)" class="cfr external">(3)</a> must comply with the requirements in <a href="/on/2025-01-17/title-12/part-1033/subpart-B" class="cfr external">subparts B</a> and <a href="/on/2025-01-17/title-12/part-1033/subpart-C" class="cfr external">C of this part</a> beginning on:</p>
+<div id="p-1033.121(b)(1)">
+<p class="indent-2" data-title="1033.121(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> April 1, 2026, for depository institution data providers that hold at least $250 billion in total assets and nondepository institution data providers that generated at least $10 billion in total receipts in either calendar year 2023 or calendar year 2024.</p>
+</div>
+<div id="p-1033.121(b)(2)">
+<p class="indent-2" data-title="1033.121(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> April 1, 2027, for data providers that are:</p>
+<div id="p-1033.121(b)(2)(i)">
+<p class="indent-3" data-title="1033.121(b)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Depository institutions that hold at least $10 billion in total assets but less than $250 billion in total assets; or</p>
+</div>
+<div id="p-1033.121(b)(2)(ii)">
+<p class="indent-3" data-title="1033.121(b)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Nondepository institutions that did not generate $10 billion or more in total receipts in both calendar year 2023 and calendar year 2024.</p>
+</div>
+</div>
+<div id="p-1033.121(b)(3)">
+<p class="indent-2" data-title="1033.121(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> April 1, 2028, for depository institution data providers that hold at least $3 billion in total assets but less than $10 billion in total assets.</p>
+</div>
+<div id="p-1033.121(b)(4)">
+<p class="indent-2" data-title="1033.121(b)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> April 1, 2029, for depository institution data providers that hold at least $1.5 billion in total assets but less than $3 billion in total assets.</p>
+</div>
+<div id="p-1033.121(b)(5)">
+<p class="indent-2" data-title="1033.121(b)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> April 1, 2030, for depository institution data providers that hold less than $1.5 billion in total assets but more than $850 million in total assets.</p>
+</div>
+</div>
+<div id="p-1033.121(c)"><p class="indent-1" data-title="1033.121(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Compliance dates for depository institution data providers that subsequently cross coverage threshold.</em>  A depository institution data provider under <a href="/on/2025-01-17/title-12/section-1033.111#p-1033.111(c)(1)" class="cfr external">§ 1033.111(c)(1)</a> through <a href="/on/2025-01-17/title-12/section-1033.111#p-1033.111(c)(3)" class="cfr external">(3)</a> that has total assets as calculated in <a href="/on/2025-01-17/title-12/section-1033.111#p-1033.111(d)(2)" class="cfr external">§ 1033.111(d)(2)</a> equal to or less than the SBA size standard as determined in accordance with <a href="/on/2025-01-17/title-12/section-1033.111#p-1033.111(d)(1)" class="cfr external">§

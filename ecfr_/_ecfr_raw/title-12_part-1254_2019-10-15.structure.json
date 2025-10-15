@@ -1,0 +1,193 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36365286,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII - Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1930039,
+      "children": [
+        {
+          "identifier": "C",
+          "label": "Subchapter C - Enterprises",
+          "label_level": "Subchapter C",
+          "label_description": "Enterprises",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 90317,
+          "children": [
+            {
+              "identifier": "1254",
+              "label": "Part 1254 - Validation and Approval of Credit Score Models",
+              "label_level": "Part 1254",
+              "label_description": "Validation and Approval of Credit Score Models",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 23427,
+              "children": [
+                {
+                  "identifier": "1254.1",
+                  "label": "\u00a7 1254.1 Purpose and scope.",
+                  "label_level": "\u00a7 1254.1",
+                  "label_description": "Purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-10-16T20:30:07-0400",
+                  "size": 745
+                },
+                {
+                  "identifier": "1254.2",
+                  "label": "\u00a7 1254.2 Definitions.",
+                  "label_level": "\u00a7 1254.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-10-16T20:30:07-0400",
+                  "size": 1363
+                },
+                {
+                  "identifier": "1254.3",
+                  "label": "\u00a7 1254.3 Computation of time.",
+                  "label_level": "\u00a7 1254.3",
+                  "label_description": "Computation of time.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-10-16T20:30:07-0400",
+                  "size": 557
+                },
+                {
+                  "identifier": "1254.4",
+                  "label": "\u00a7 1254.4 Requirements for use of a credit score.",
+                  "label_level": "\u00a7 1254.4",
+                  "label_description": "Requirements for use of a credit score.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-10-16T20:30:07-0400",
+                  "size": 1300
+                },
+                {
+                  "identifier": "1254.5",
+                  "label": "\u00a7 1254.5 Solicitation of applications.",
+                  "label_level": "\u00a7 1254.5",
+                  "label_description": "Solicitation of applications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-10-16T20:30:07-0400",
+                  "size": 2366
+                },
+                {
+                  "identifier": "1254.6",
+                  "label": "\u00a7 1254.6 Submission and initial review of applications.",
+                  "label_level": "\u00a7 1254.6",
+                  "label_description": "Submission and initial review of applications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-10-16T20:30:07-0400",
+                  "size": 4376
+                },
+                {
+                  "identifier": "1254.7",
+                  "label": "\u00a7 1254.7 Credit Score Assessment.",
+                  "label_level": "\u00a7 1254.7",
+                  "label_description": "Credit Score Assessment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-10-16T20:30:07-0400",
+                  "size": 4577
+                },
+                {
+                  "identifier": "1254.8",
+                  "label": "\u00a7 1254.8 Enterprise Business Assessment.",
+                  "label_level": "\u00a7 1254.8",
+                  "label_description": "Enterprise Business Assessment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-10-16T20:30:07-0400",
+                  "size": 4889
+                },
+                {
+                  "identifier": "1254.9",
+                  "label": "\u00a7 1254.9 Determinations on applications.",
+                  "label_level": "\u00a7 1254.9",
+                  "label_description": "Determinations on applications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-10-16T20:30:07-0400",
+                  "size": 1807
+                },
+                {
+                  "identifier": "1254.10",
+                  "label": "\u00a7 1254.10 Withdrawal of application.",
+                  "label_level": "\u00a7 1254.10",
+                  "label_description": "Withdrawal of application.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-10-16T20:30:07-0400",
+                  "size": 503
+                },
+                {
+                  "identifier": "1254.11",
+                  "label": "\u00a7 1254.11 Pilot programs.",
+                  "label_level": "\u00a7 1254.11",
+                  "label_description": "Pilot programs.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-10-16T20:30:07-0400",
+                  "size": 944
+                }
+              ],
+              "descendant_range": "1254.1 \u2013 1254.11"
+            }
+          ],
+          "descendant_range": "1248 \u2013 1254"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36946773,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1940368,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Administrative Provisions",
+          "label_level": "Subchapter A",
+          "label_description": "Administrative Provisions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 194216,
+          "children": [
+            {
+              "identifier": "600",
+              "label": "Part 600 - Organization and Functions",
+              "label_level": "Part 600",
+              "label_description": "Organization and Functions",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 10407,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Farm Credit Administration",
+                  "label_level": "Subpart A",
+                  "label_description": "Farm Credit Administration",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 9242,
+                  "children": [
+                    {
+                      "identifier": "600.1",
+                      "label": "\u00a7 600.1 The Farm Credit Act.",
+                      "label_level": "\u00a7 600.1",
+                      "label_description": "The Farm Credit Act.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1492
+                    },
+                    {
+                      "identifier": "600.2",
+                      "label": "\u00a7 600.2 Farm Credit Administration.",
+                      "label_level": "\u00a7 600.2",
+                      "label_description": "Farm Credit Administration.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1143
+                    },
+                    {
+                      "identifier": "600.3",
+                      "label": "\u00a7 600.3 Farm Credit Administration Board.",
+                      "label_level": "\u00a7 600.3",
+                      "label_description": "Farm Credit Administration Board.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1083
+                    },
+                    {
+                      "identifier": "600.4",
+                      "label": "\u00a7 600.4 Organization of the Farm Credit Administration.",
+                      "label_level": "\u00a7 600.4",
+                      "label_description": "Organization of the Farm Credit Administration.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2020-04-15T20:30:07-0400",
+                      "size": 5524
+                    }
+                  ],
+                  "descendant_range": "600.1 \u2013 600.4"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Rules and Procedures for Service Upon the Farm Credit Administration",
+                  "label_level": "Subpart B",
+                  "label_description": "Rules and Procedures for Service Upon the Farm Credit Administration",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 1165,
+                  "children": [
+                    {
+                      "identifier": "600.10",
+                      "label": "\u00a7 600.10 Service of Process.",
+                      "label_level": "\u00a7 600.10",
+                      "label_description": "Service of Process.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1165
+                    }
+                  ],
+                  "descendant_range": "600.10"
+                }
+              ],
+              "descendant_range": "600.1 \u2013 600.10"
+            }
+          ],
+          "descendant_range": "600 \u2013 608"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

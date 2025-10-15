@@ -1,0 +1,141 @@
+{
+  "content_versions": [
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2018-01-01",
+      "identifier": "47.1",
+      "name": "\u00a7 47.1   Authority and purpose.",
+      "part": "47",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2018-01-01",
+      "identifier": "47.2",
+      "name": "\u00a7 47.2   Definitions.",
+      "part": "47",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2018-01-01",
+      "identifier": "47.3",
+      "name": "\u00a7 47.3   Applicability.",
+      "part": "47",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2018-01-01",
+      "identifier": "47.4",
+      "name": "\u00a7 47.4   U.S. special resolution regimes.",
+      "part": "47",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2018-01-01",
+      "identifier": "47.5",
+      "name": "\u00a7 47.5   Insolvency proceedings.",
+      "part": "47",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2018-01-01",
+      "identifier": "47.6",
+      "name": "\u00a7 47.6   Approval of enhanced creditor protection conditions.",
+      "part": "47",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2018-01-01",
+      "identifier": "47.7",
+      "name": "\u00a7 47.7   Foreign bank multi-branch master agreements.",
+      "part": "47",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2018-01-01",
+      "identifier": "47.8",
+      "name": "\u00a7 47.8   Exclusion of certain QFCs.",
+      "part": "47",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2023-03-29",
+      "identifier": "47.3",
+      "name": "\u00a7 47.3   Applicability.",
+      "part": "47",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2023-03-29",
+      "identifier": "47.5",
+      "name": "\u00a7 47.5   Insolvency proceedings.",
+      "part": "47",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "47",
+    "result_count": "10",
+    "latest_amendment_date": "2018-01-01",
+    "latest_issue_date": "2023-03-29"
+  }
+}

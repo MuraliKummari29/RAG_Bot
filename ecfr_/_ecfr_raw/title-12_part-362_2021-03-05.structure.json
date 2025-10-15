@@ -1,0 +1,361 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36340529,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5017867,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4207928,
+          "children": [
+            {
+              "identifier": "362",
+              "label": "Part 362 - Activities of Insured State Banks and Insured Savings Associations",
+              "label_level": "Part 362",
+              "label_description": "Activities of Insured State Banks and Insured Savings Associations",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 97772,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Activities of Insured State Banks",
+                  "label_level": "Subpart A",
+                  "label_description": "Activities of Insured State Banks",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5",
+                    "6"
+                  ],
+                  "size": 56719,
+                  "children": [
+                    {
+                      "identifier": "362.1",
+                      "label": "\u00a7 362.1 Purpose and scope.",
+                      "label_level": "\u00a7 362.1",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3783
+                    },
+                    {
+                      "identifier": "362.2",
+                      "label": "\u00a7 362.2 Definitions.",
+                      "label_level": "\u00a7 362.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2018-04-26T01:00:00-0400",
+                      "size": 7458
+                    },
+                    {
+                      "identifier": "362.3",
+                      "label": "\u00a7 362.3 Activities of insured State banks.",
+                      "label_level": "\u00a7 362.3",
+                      "label_description": "Activities of insured State banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2021-03-04T21:00:08-0500",
+                      "size": 13366
+                    },
+                    {
+                      "identifier": "362.4",
+                      "label": "\u00a7 362.4 Subsidiaries of insured State banks.",
+                      "label_level": "\u00a7 362.4",
+                      "label_description": "Subsidiaries of insured State banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2021-03-04T21:00:08-0500",
+                      "size": 27997
+                    },
+                    {
+                      "identifier": "362.5",
+                      "label": "\u00a7 362.5 Approvals previously granted.",
+                      "label_level": "\u00a7 362.5",
+                      "label_description": "Approvals previously granted.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2021-03-04T21:00:08-0500",
+                      "size": 4115
+                    }
+                  ],
+                  "descendant_range": "362.1 \u2013 362.5"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Safety and Soundness Rules Governing Insured State Nonmember Banks",
+                  "label_level": "Subpart B",
+                  "label_description": "Safety and Soundness Rules Governing Insured State Nonmember Banks",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 4270,
+                  "children": [
+                    {
+                      "identifier": "362.6",
+                      "label": "\u00a7 362.6 Purpose and scope.",
+                      "label_level": "\u00a7 362.6",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 818
+                    },
+                    {
+                      "identifier": "362.7",
+                      "label": "\u00a7 362.7 Definitions.",
+                      "label_level": "\u00a7 362.7",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 688
+                    },
+                    {
+                      "identifier": "362.8",
+                      "label": "\u00a7 362.8 Restrictions on activities of insured state nonmember banks affiliated with certain securities companies.",
+                      "label_level": "\u00a7 362.8",
+                      "label_description": "Restrictions on activities of insured state nonmember banks affiliated with certain securities companies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2764
+                    }
+                  ],
+                  "descendant_range": "362.6 \u2013 362.8"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Activities of Insured State Savings Associations",
+                  "label_level": "Subpart C",
+                  "label_description": "Activities of Insured State Savings Associations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 21173,
+                  "children": [
+                    {
+                      "identifier": "362.9",
+                      "label": "\u00a7 362.9 Purpose and scope.",
+                      "label_level": "\u00a7 362.9",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3443
+                    },
+                    {
+                      "identifier": "362.10",
+                      "label": "\u00a7 362.10 Definitions.",
+                      "label_level": "\u00a7 362.10",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1804
+                    },
+                    {
+                      "identifier": "362.11",
+                      "label": "\u00a7 362.11 Activities of insured savings associations.",
+                      "label_level": "\u00a7 362.11",
+                      "label_description": "Activities of insured savings associations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 8123
+                    },
+                    {
+                      "identifier": "362.12",
+                      "label": "\u00a7 362.12 Service corporations of insured State savings associations.",
+                      "label_level": "\u00a7 362.12",
+                      "label_description": "Service corporations of insured State savings associations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2021-03-04T21:00:08-0500",
+                      "size": 6342
+                    },
+                    {
+                      "identifier": "362.13",
+                      "label": "\u00a7 362.13 Approvals previously granted.",
+                      "label_level": "\u00a7 362.13",
+                      "label_description": "Approvals previously granted.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1461
+                    }
+                  ],
+                  "descendant_range": "362.9 \u2013 362.13"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D - Acquiring, Establishing, or Conducting New Activities Through a Subsidiary by an Insured Savings Association",
+                  "label_level": "Subpart D",
+                  "label_description": "Acquiring, Establishing, or Conducting New Activities Through a Subsidiary by an Insured Savings Association",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5",
+                    "6"
+                  ],
+                  "size": 1657,
+                  "children": [
+                    {
+                      "identifier": "362.14",
+                      "label": "\u00a7 362.14 Purpose and scope.",
+                      "label_level": "\u00a7 362.14",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 764
+                    },
+                    {
+                      "identifier": "362.15",
+                      "label": "\u00a7 362.15 Acquiring or establishing a subsidiary; conducting new activities through a subsidiary.",
+                      "label_level": "\u00a7 362.15",
+                      "label_description": "Acquiring or establishing a subsidiary; conducting new activities through a subsidiary.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2021-03-08T21:00:08-0500",
+                      "size": 893
+                    }
+                  ],
+                  "descendant_range": "362.14 \u2013 362.15"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E - Financial Subsidiaries of Insured State Nonmember Banks",
+                  "label_level": "Subpart E",
+                  "label_description": "Financial Subsidiaries of Insured State Nonmember Banks",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 13953,
+                  "children": [
+                    {
+                      "identifier": "362.16",
+                      "label": "\u00a7 362.16 Purpose and scope.",
+                      "label_level": "\u00a7 362.16",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1714
+                    },
+                    {
+                      "identifier": "362.17",
+                      "label": "\u00a7 362.17 Definitions.",
+                      "label_level": "\u00a7 362.17",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2018-04-26T01:00:00-0400",
+                      "size": 2284
+                    },
+                    {
+                      "identifier": "362.18",
+                      "label": "\u00a7 362.18 Financial subsidiaries of insured state nonmember banks.",
+                      "label_level": "\u00a7 362.18",
+                      "label_description": "Financial subsidiaries of insured state nonmember banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 9955
+                    }
+                  ],
+                  "descendant_range": "362.16 \u2013 362.18"
+                }
+              ],
+              "descendant_range": "362.1 \u2013 362.18"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

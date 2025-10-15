@@ -1,0 +1,76 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-10-02",
+      "amendment_date": "2016-10-02",
+      "issue_date": "2016-12-22",
+      "identifier": "1020.1",
+      "name": "\u00a7 1020.1   Why is the Commission issuing this rule?",
+      "part": "1020",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2016-10-02",
+      "amendment_date": "2016-10-02",
+      "issue_date": "2016-12-22",
+      "identifier": "1020.2",
+      "name": "\u00a7 1020.2   What is the definition of \u201csmall business\u201d?",
+      "part": "1020",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2016-10-02",
+      "amendment_date": "2016-10-02",
+      "issue_date": "2016-12-22",
+      "identifier": "1020.3",
+      "name": "\u00a7 1020.3   What are the qualifications and duties of the Small Business Ombudsman?",
+      "part": "1020",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2016-10-02",
+      "amendment_date": "2016-10-02",
+      "issue_date": "2016-12-22",
+      "identifier": "1020.4",
+      "name": "\u00a7 1020.4   What is the Small Business Program?",
+      "part": "1020",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2016-10-02",
+      "amendment_date": "2016-10-02",
+      "issue_date": "2016-12-22",
+      "identifier": "1020.5",
+      "name": "\u00a7 1020.5   What is the Small Business Enforcement Policy?",
+      "part": "1020",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "16",
+    "part": "1020",
+    "result_count": "5",
+    "latest_amendment_date": "2016-10-02",
+    "latest_issue_date": "2016-12-22"
+  }
+}

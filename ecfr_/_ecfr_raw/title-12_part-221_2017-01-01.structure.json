@@ -1,0 +1,479 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10152348,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 10096527,
+          "children": [
+            {
+              "identifier": "221",
+              "label": "Part 221 - Credit by Banks and Persons Other Than Brokers or Dealers for the Purpose of Purchasing or Carrying Margin Stock (Regulation U)",
+              "label_level": "Part 221",
+              "label_description": "Credit by Banks and Persons Other Than Brokers or Dealers for the Purpose of Purchasing or Carrying Margin Stock (Regulation U)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "3"
+              ],
+              "size": 92348,
+              "children": [
+                {
+                  "identifier": "221.1",
+                  "label": "\u00a7 221.1 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 221.1",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1754
+                },
+                {
+                  "identifier": "221.2",
+                  "label": "\u00a7 221.2 Definitions.",
+                  "label_level": "\u00a7 221.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 8034
+                },
+                {
+                  "identifier": "221.3",
+                  "label": "\u00a7 221.3 General requirements.",
+                  "label_level": "\u00a7 221.3",
+                  "label_description": "General requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 10235
+                },
+                {
+                  "identifier": "221.4",
+                  "label": "\u00a7 221.4 Employee stock option, purchase, and ownership plans.",
+                  "label_level": "\u00a7 221.4",
+                  "label_description": "Employee stock option, purchase, and ownership plans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1707
+                },
+                {
+                  "identifier": "221.5",
+                  "label": "\u00a7 221.5 Special purpose loans to brokers and dealers.",
+                  "label_level": "\u00a7 221.5",
+                  "label_description": "Special purpose loans to brokers and dealers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4512
+                },
+                {
+                  "identifier": "221.6",
+                  "label": "\u00a7 221.6 Exempted transactions.",
+                  "label_level": "\u00a7 221.6",
+                  "label_description": "Exempted transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1950
+                },
+                {
+                  "identifier": "221.7",
+                  "label": "\u00a7 221.7 Supplement: Maximum loan value of margin stock and other collateral.",
+                  "label_level": "\u00a7 221.7",
+                  "label_description": "Supplement: Maximum loan value of margin stock and other collateral.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 799
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFRad421d040437bba",
+                  "label": "Interpretations",
+                  "label_level": "Interpretations",
+                  "label_description": "Interpretations",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 63357,
+                  "children": [
+                    {
+                      "identifier": "221.101",
+                      "label": "\u00a7 221.101 Determination and effect of purpose of loan.",
+                      "label_level": "\u00a7 221.101",
+                      "label_description": "Determination and effect of purpose of loan.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2173
+                    },
+                    {
+                      "identifier": "221.102",
+                      "label": "\u00a7 221.102 Application to committed credit where funds are disbursed thereafter.",
+                      "label_level": "\u00a7 221.102",
+                      "label_description": "Application to committed credit where funds are disbursed thereafter.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 714
+                    },
+                    {
+                      "identifier": "221.103",
+                      "label": "\u00a7 221.103 Loans to brokers or dealers.",
+                      "label_level": "\u00a7 221.103",
+                      "label_description": "Loans to brokers or dealers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1607
+                    },
+                    {
+                      "identifier": "221.104",
+                      "label": "\u00a7 221.104 Federal credit unions.",
+                      "label_level": "\u00a7 221.104",
+                      "label_description": "Federal credit unions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 320
+                    },
+                    {
+                      "identifier": "221.105",
+                      "label": "\u00a7 221.105 Arranging for extensions of credit to be made by a bank.",
+                      "label_level": "\u00a7 221.105",
+                      "label_description": "Arranging for extensions of credit to be made by a bank.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 388
+                    },
+                    {
+                      "identifier": "221.106",
+                      "label": "\u00a7 221.106 Reliance in \u201cgood faith\u201d on statement of purpose of loan.",
+                      "label_level": "\u00a7 221.106",
+                      "label_description": "Reliance in \u201cgood faith\u201d on statement of purpose of loan.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4120
+                    },
+                    {
+                      "identifier": "221.107",
+                      "label": "\u00a7 221.107 Arranging loan to purchase open-end investment company shares.",
+                      "label_level": "\u00a7 221.107",
+                      "label_description": "Arranging loan to purchase open-end investment company shares.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 400
+                    },
+                    {
+                      "identifier": "221.108",
+                      "label": "\u00a7 221.108 Effect of registration of stock subsequent to making of loan.",
+                      "label_level": "\u00a7 221.108",
+                      "label_description": "Effect of registration of stock subsequent to making of loan.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2230
+                    },
+                    {
+                      "identifier": "221.109",
+                      "label": "\u00a7 221.109 Loan to open-end investment company.",
+                      "label_level": "\u00a7 221.109",
+                      "label_description": "Loan to open-end investment company.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 998
+                    },
+                    {
+                      "identifier": "221.110",
+                      "label": "\u00a7 221.110 Questions arising under this part.",
+                      "label_level": "\u00a7 221.110",
+                      "label_description": "Questions arising under this part.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3520
+                    },
+                    {
+                      "identifier": "221.111",
+                      "label": "\u00a7 221.111 Contribution to joint venture as extension of credit when the contribution is disproportionate to the contributor's share in the venture's profits or losses.",
+                      "label_level": "\u00a7 221.111",
+                      "label_description": "Contribution to joint venture as extension of credit when the contribution is disproportionate to the contributor's share in the venture's profits or losses.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3302
+                    },
+                    {
+                      "identifier": "221.112",
+                      "label": "\u00a7 221.112 Loans by bank in capacity as trustee.",
+                      "label_level": "\u00a7 221.112",
+                      "label_description": "Loans by bank in capacity as trustee.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2732
+                    },
+                    {
+                      "identifier": "221.113",
+                      "label": "\u00a7 221.113 Loan which is secured indirectly by stock.",
+                      "label_level": "\u00a7 221.113",
+                      "label_description": "Loan which is secured indirectly by stock.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 7054
+                    },
+                    {
+                      "identifier": "221.114",
+                      "label": "\u00a7 221.114 Bank loans to purchase stock of American Telephone and Telegraph Company under Employees' Stock Plan.",
+                      "label_level": "\u00a7 221.114",
+                      "label_description": "Bank loans to purchase stock of American Telephone and Telegraph Company under Employees' Stock Plan.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3285
+                    },
+                    {
+                      "identifier": "221.115",
+                      "label": "\u00a7 221.115 Accepting a purpose statement through the mail without benefit of face-to-face interview.",
+                      "label_level": "\u00a7 221.115",
+                      "label_description": "Accepting a purpose statement through the mail without benefit of face-to-face interview.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3765
+                    },
+                    {
+                      "identifier": "221.116",
+                      "label": "\u00a7 221.116 Bank loans to replenish working capital used to purchase mutual fund shares.",
+                      "label_level": "\u00a7 221.116",
+                      "label_description": "Bank loans to replenish working capital used to purchase mutual fund shares.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2260
+                    },
+                    {
+                      "identifier": "221.117",
+                      "label": "\u00a7 221.117 When bank in \u201cgood faith\u201d has not relied on stock as collateral.",
+                      "label_level": "\u00a7 221.117",
+                      "label_description": "When bank in \u201cgood faith\u201d has not relied on stock as collateral.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1755
+                    },
+                    {
+                      "identifier": "221.118",
+                      "label": "\u00a7 221.118 Bank arranging for extension of credit by corporation.",
+                      "label_level": "\u00a7 221.118",
+                      "label_description": "Bank arranging for extension of credit by corporation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4397
+                    },
+                    {
+                      "identifier": "221.119",
+                      "label": "\u00a7 221.119 Applicability of plan-lender provisions to financing of stock options and stock purchase rights qualified or restricted under Internal Revenue Code.",
+                      "label_level": "\u00a7 221.119",
+                      "label_description": "Applicability of plan-lender provisions to financing of stock options and stock purchase rights qualified or restricted under Internal Revenue Code.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2104
+                    },
+                    {
+                      "identifier": "221.120",
+                      "label": "\u00a7 221.120 Allocation of stock collateral to purpose and nonpurpose credits to same customer.",
+                      "label_level": "\u00a7 221.120",
+                      "label_description": "Allocation of stock collateral to purpose and nonpurpose credits to same customer.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2388
+                    },
+                    {
+                      "identifier": "221.121",
+                      "label": "\u00a7 221.121 Extension of credit in certain stock option and stock purchase plans.",
+                      "label_level": "\u00a7 221.121",
+                      "label_description": "Extension of credit in certain stock option and stock purchase plans.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1505
+                    },
+                    {
+                      "identifier": "221.122",
+                      "label": "\u00a7 221.122 Applicability of margin requirements to credit in connection with Insurance Premium Funding Programs.",
+                      "label_level": "\u00a7 221.122",
+                      "label_description": "Applicability of margin requirements to credit in connection with Insurance Premium Funding Programs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2362
+                    },
+                    {
+                      "identifier": "221.123",
+                      "label": "\u00a7 221.123 Combined credit for exercising employee stock options and paying income taxes incurred as a result of such exercise.",
+                      "label_level": "\u00a7 221.123",
+                      "label_description": "Combined credit for exercising employee stock options and paying income taxes incurred as a result of such exercise.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1003
+                    },
+                    {
+                      "identifier": "221.124",
+                      "label": "\u00a7 221.124 Purchase of debt securities to finance corporate takeovers.",
+                      "label_level": "\u00a7 221.124",
+                      "label_description": "Purchase of debt securities to finance corporate takeovers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 7610
+                    },
+                    {
+                      "identifier": "221.125",
+                      "label": "\u00a7 221.125 Credit to brokers and dealers.",
+                      "label_level": "\u00a7 221.125",
+                      "label_description": "Credit to brokers and dealers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1365
+                    }
+                  ],
+                  "descendant_range": "221.101 \u2013 221.125"
+                }
+              ],
+              "descendant_range": "221.1 \u2013 221.125"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

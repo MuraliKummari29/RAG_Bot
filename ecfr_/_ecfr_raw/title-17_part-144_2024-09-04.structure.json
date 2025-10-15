@@ -1,0 +1,129 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17246626,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5974024,
+      "children": [
+        {
+          "identifier": "144",
+          "label": "Part 144\u2014Procedures Regarding the Disclosure of Information and the Testimony of Present or Former Officers and Employees in Response to Subpoenas or Other Demands of a Court",
+          "label_level": "Part 144",
+          "label_description": "Procedures Regarding the Disclosure of Information and the Testimony of Present or Former Officers and Employees in Response to Subpoenas or Other Demands of a Court",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "2"
+          ],
+          "size": 9754,
+          "children": [
+            {
+              "identifier": "144.0",
+              "label": "\u00a7 144.0 Purpose and scope.",
+              "label_level": "\u00a7 144.0",
+              "label_description": "Purpose and scope.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1749
+            },
+            {
+              "identifier": "144.1",
+              "label": "\u00a7 144.1 Service upon the Commission.",
+              "label_level": "\u00a7 144.1",
+              "label_description": "Service upon the Commission.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 1669
+            },
+            {
+              "identifier": "144.2",
+              "label": "\u00a7 144.2 Service upon an employee or former employee of the Commission.",
+              "label_level": "\u00a7 144.2",
+              "label_description": "Service upon an employee or former employee of the Commission.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1428
+            },
+            {
+              "identifier": "144.3",
+              "label": "\u00a7 144.3 Testimony by present or former Commission employees.",
+              "label_level": "\u00a7 144.3",
+              "label_description": "Testimony by present or former Commission employees.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 814
+            },
+            {
+              "identifier": "144.4",
+              "label": "\u00a7 144.4 Production or disclosure of records by present or former employees.",
+              "label_level": "\u00a7 144.4",
+              "label_description": "Production or disclosure of records by present or former employees.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1730
+            },
+            {
+              "identifier": "144.5",
+              "label": "\u00a7 144.5 Procedures when production or disclosure of Commission records or information relating to Commission business is sought.",
+              "label_level": "\u00a7 144.5",
+              "label_description": "Procedures when production or disclosure of Commission records or information relating to Commission business is sought.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 1999
+            },
+            {
+              "identifier": "144.6",
+              "label": "\u00a7 144.6 Fees.",
+              "label_level": "\u00a7 144.6",
+              "label_description": "Fees.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 365
+            }
+          ],
+          "descendant_range": "144.0 \u2013 144.6"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

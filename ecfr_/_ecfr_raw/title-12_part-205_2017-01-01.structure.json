@@ -1,0 +1,349 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10152348,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 10096527,
+          "children": [
+            {
+              "identifier": "205",
+              "label": "Part 205 - Electronic Fund Transfers (Regulation E)",
+              "label_level": "Part 205",
+              "label_description": "Electronic Fund Transfers (Regulation E)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 315236,
+              "children": [
+                {
+                  "identifier": "205.1",
+                  "label": "\u00a7 205.1 Authority and purpose.",
+                  "label_level": "\u00a7 205.1",
+                  "label_description": "Authority and purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1038
+                },
+                {
+                  "identifier": "205.2",
+                  "label": "\u00a7 205.2 Definitions.",
+                  "label_level": "\u00a7 205.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4577
+                },
+                {
+                  "identifier": "205.3",
+                  "label": "\u00a7 205.3 Coverage.",
+                  "label_level": "\u00a7 205.3",
+                  "label_description": "Coverage.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 9407
+                },
+                {
+                  "identifier": "205.4",
+                  "label": "\u00a7 205.4 General disclosure requirements; jointly offered services.",
+                  "label_level": "\u00a7 205.4",
+                  "label_description": "General disclosure requirements; jointly offered services.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2563
+                },
+                {
+                  "identifier": "205.5",
+                  "label": "\u00a7 205.5 Issuance of access devices.",
+                  "label_level": "\u00a7 205.5",
+                  "label_description": "Issuance of access devices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1437
+                },
+                {
+                  "identifier": "205.6",
+                  "label": "\u00a7 205.6 Liability of consumer for unauthorized transfers.",
+                  "label_level": "\u00a7 205.6",
+                  "label_description": "Liability of consumer for unauthorized transfers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4061
+                },
+                {
+                  "identifier": "205.7",
+                  "label": "\u00a7 205.7 Initial disclosures.",
+                  "label_level": "\u00a7 205.7",
+                  "label_description": "Initial disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3240
+                },
+                {
+                  "identifier": "205.8",
+                  "label": "\u00a7 205.8 Change in terms notice; error resolution notice.",
+                  "label_level": "\u00a7 205.8",
+                  "label_description": "Change in terms notice; error resolution notice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1910
+                },
+                {
+                  "identifier": "205.9",
+                  "label": "\u00a7 205.9 Receipts at electronic terminals; periodic statements.",
+                  "label_level": "\u00a7 205.9",
+                  "label_description": "Receipts at electronic terminals; periodic statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6305
+                },
+                {
+                  "identifier": "205.10",
+                  "label": "\u00a7 205.10 Preauthorized transfers.",
+                  "label_level": "\u00a7 205.10",
+                  "label_description": "Preauthorized transfers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4169
+                },
+                {
+                  "identifier": "205.11",
+                  "label": "\u00a7 205.11 Procedures for resolving errors.",
+                  "label_level": "\u00a7 205.11",
+                  "label_description": "Procedures for resolving errors.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 8288
+                },
+                {
+                  "identifier": "205.12",
+                  "label": "\u00a7 205.12 Relation to other laws.",
+                  "label_level": "\u00a7 205.12",
+                  "label_description": "Relation to other laws.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4136
+                },
+                {
+                  "identifier": "205.13",
+                  "label": "\u00a7 205.13 Administrative enforcement; record retention.",
+                  "label_level": "\u00a7 205.13",
+                  "label_description": "Administrative enforcement; record retention.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1150
+                },
+                {
+                  "identifier": "205.14",
+                  "label": "\u00a7 205.14 Electronic fund transfer service provider not holding consumer's account.",
+                  "label_level": "\u00a7 205.14",
+                  "label_description": "Electronic fund transfer service provider not holding consumer's account.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4715
+                },
+                {
+                  "identifier": "205.15",
+                  "label": "\u00a7 205.15 Electronic fund transfer of government benefits.",
+                  "label_level": "\u00a7 205.15",
+                  "label_description": "Electronic fund transfer of government benefits.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4594
+                },
+                {
+                  "identifier": "205.16",
+                  "label": "\u00a7 205.16 Disclosures at automated teller machines.",
+                  "label_level": "\u00a7 205.16",
+                  "label_description": "Disclosures at automated teller machines.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2585
+                },
+                {
+                  "identifier": "205.17",
+                  "label": "\u00a7 205.17 Requirements for overdraft services.",
+                  "label_level": "\u00a7 205.17",
+                  "label_description": "Requirements for overdraft services.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 8269
+                },
+                {
+                  "identifier": "205.18",
+                  "label": "\u00a7 205.18 Requirements for financial institutions offering payroll card accounts.",
+                  "label_level": "\u00a7 205.18",
+                  "label_description": "Requirements for financial institutions offering payroll card accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5321
+                },
+                {
+                  "identifier": "205.20",
+                  "label": "\u00a7 205.20 Requirements for gift cards and gift certificates.",
+                  "label_level": "\u00a7 205.20",
+                  "label_description": "Requirements for gift cards and gift certificates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 13276
+                },
+                {
+                  "identifier": "Appendix A to Part 205",
+                  "label": "Appendix A to Part 205 - Model Disclosure Clauses and Forms\n",
+                  "label_level": "Appendix A to Part 205",
+                  "label_description": "Model Disclosure Clauses and Forms\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 23189
+                },
+                {
+                  "identifier": "Appendix B to Part 205",
+                  "label": "Appendix B to Part 205 - Federal Enforcement Agencies\n",
+                  "label_level": "Appendix B to Part 205",
+                  "label_description": "Federal Enforcement Agencies\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2595
+                },
+                {
+                  "identifier": "Appendix C to Part 205",
+                  "label": "Appendix C to Part 205 - Issuance of Staff Interpretations\n",
+                  "label_level": "Appendix C to Part 205",
+                  "label_description": "Issuance of Staff Interpretations\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1495
+                },
+                {
+                  "identifier": "Supplement I to Part 205",
+                  "label": "Supplement I to Part 205 - Official Staff Interpretations\n",
+                  "label_level": "Supplement I to Part 205",
+                  "label_description": "Official Staff Interpretations\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 196916
+                }
+              ],
+              "descendant_range": "205.1 \u2013 205.20"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

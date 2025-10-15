@@ -1,0 +1,191 @@
+
+<div class="part" id="part-607"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2017-12-13/title-12/part-607&quot;,&quot;citation&quot;:&quot;12 CFR Part 607&quot;}">PART 607 - ASSESSMENT AND APPORTIONMENT OF ADMINISTRATIVE EXPENSES
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph">Secs. 5.15, 5.17 of the Farm Credit Act (<a href="https://www.govinfo.gov/link/uscode/12/2250" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 2250</a>, <a href="https://www.govinfo.gov/link/uscode/12/2252" class="usc external" target="_blank" rel="noopener noreferrer">2252</a>) and <a href="https://www.govinfo.gov/link/uscode/12/3025" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 3025</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/58-FR-10942" class="fr-reference" data-reference="58 FR 10942">58 FR 10942</a>, Feb. 23, 1993, unless otherwise noted.
+</p></div>
+<div class="section" id="607.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-12-13/title-12/section-607.1","citation":"12 CFR 607.1"}'>§ 607.1 Purpose and scope.</h4>
+<p>The regulations in part 607 implement the provisions of section 5.15 of the Farm Credit Act of 1971, <a href="https://www.govinfo.gov/link/uscode/12/2001" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 2001</a> <em>et seq.</em> (Act) relating to Farm Credit Administration (FCA) assessments. The regulations prescribe the procedures for the equitable apportionment of FCA annual administrative expenses and necessary reserves among Farm Credit System (System) institutions. Pursuant to section 5.15(a) of the Act, the regulations also provide for the separate assessment of the FCA's costs of supervising and examining the Federal Agricultural Mortgage Corporation (FAMC). The regulations further provide for the reimbursement of expenses incurred in performing statutorily required examinations of non-System entities.</p>
+</div>
+
+<div class="section" id="607.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-12-13/title-12/section-607.2","citation":"12 CFR 607.2"}'>§ 607.2 Definitions.</h4>
+<p>For the purpose of this part, the following definitions shall apply:</p>
+<div id="p-607.2(a)">
+<p class="indent-1" data-title="607.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Assessment</em>  means the annual amount to be paid by each System institution to the Farm Credit Administration in accordance with section 5.15 of the Act.</p>
+</div>
+<div id="p-607.2(b)">
+<p class="indent-1" data-title="607.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Average risk-adjusted asset base</em>  means the average of the risk-adjusted asset base (as defined in <a href="/on/2017-12-13/title-12/section-615.5201" class="cfr external">§ 615.5201 of this chapter</a>) of banks, associations, and designated other System entities, calculated as follows:</p>
+<div id="p-607.2(b)(1)">
+<p class="indent-2" data-title="607.2(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> For a bank, association, or designated other System entity with four quarters of risk-adjusted assets as of June 30 of each year, the sum of the average daily risk-adjusted assets as of the last day of the quarter for the most recent four quarters immediately preceding each September 15, divided by four;</p>
+</div>
+<div id="p-607.2(b)(2)">
+<p class="indent-2" data-title="607.2(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Except as provided in <a href="/on/2017-12-13/title-12/section-607.2#p-607.2(b)(3)" class="cfr external">paragraphs (b)(3)</a> and <a href="/on/2017-12-13/title-12/section-607.2#p-607.2(b)(4)" class="cfr external">(b)(4)</a> of this section, for a bank, association, or designated other System entity with less than four quarters of risk-adjusted assets as of June 30 of each year, the sum of the average daily risk-adjusted assets as of the last day of the quarter for the quarters in which it was in existence immediately preceding September 15, divided by the number of quarters in which it was in existence immediately preceding September 15;</p>
+</div>
+<div id="p-607.2(b)(3)">
+<p class="indent-2" data-title="607.2(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> For a bank, association, or designated other System entity that is the continuing institution after a merger of existing institutions or a newly formed institution formed through a consolidation of existing institutions and that has less than four quarters of risk-adjusted assets as of June 30 of each year, the sum of the average daily risk-adjusted assets as of the last day of the quarter for the most recent four quarters immediately preceding September 15 for all the institutions that were merged or consolidated, divided by four;</p>
+</div>
+<div id="p-607.2(b)(4)">
+<p class="indent-2" data-title="607.2(b)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> For a bank, association, or designated other System entity chartered during the period July 1 through September 30 of each year that is not the continuing institution after a merger of existing institutions or a newly formed institution formed through a consolidation of existing institutions, the total of the average daily risk-adjusted assets as of the last day of the quarter ending September 30.</p>
+</div>
+</div>
+<div id="p-607.2(c)">
+<p class="indent-1" data-title="607.2(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Composite Financial Institution Rating System (FIRS) rating</em>  means the composite numerical assessment of the financial condition of an institution assigned to the institution by the FCA based on its most recent examination of the institution. The FIRS factors are generally considered to be important indicators of an institution's financial health. Institutions are rated on each of the factors during an examination. The composite FIRS rating ranges from 1 to 5, with a lower number indicating a better financial condition than a higher number.</p>
+</div>
+<div id="p-607.2(d)">
+<p class="indent-1" data-title="607.2(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Delinquent amount</em>  means an amount owed to the FCA that has not been paid by the date specified in the FCA's Notice of Assessment or billing.</p>
+</div>
+<div id="p-607.2(e)">
+<p class="indent-1" data-title="607.2(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <em class="paragraph-heading">Designated other System entities</em>  means other System entities designated by the FCA in <a href="/on/2017-12-13/title-12/section-607.3#p-607.3(c)" class="cfr external">§ 607.3(c)</a> to be assessed on the same basis as banks and associations under <a href="/on/2017-12-13/title-12/section-607.3" class="cfr external">§ 607.3</a>.</p>
+</div>
+<div id="p-607.2(f)">
+<p class="indent-1" data-title="607.2(f)"><span class="paragraph-hierarchy"><span class="paren">(</span>f<span class="paren">)</span></span> <em class="paragraph-heading">Direct expenses</em>  means the expenses of the FCA attributable to the performance of examinations.</p>
+</div>
+<div id="p-607.2(g)">
+<p class="indent-1" data-title="607.2(g)"><span class="paragraph-hierarchy"><span class="paren">(</span>g<span class="paren">)</span></span> <em class="paragraph-heading">Indirect expenses</em>  means all FCA expenses that are not attributable to the performance of examinations.</p>
+</div>
+<div id="p-607.2(h)">
+<p class="indent-1" data-title="607.2(h)"><span class="paragraph-hierarchy"><span class="paren">(</span>h<span class="paren">)</span></span> <em class="paragraph-heading">Non-System entities</em>  means the National Consumer Cooperative Bank, the National Cooperative Bank Development Corporation, and any other entity that is required to be examined, supervised, or otherwise regulated by the FCA that is not a System institution.</p>
+</div>
+<div id="p-607.2(i)">
+<p class="indent-1" data-title="607.2(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> <em class="paragraph-heading">Notice of Assessment</em>  means a written notice to each System institution showing the total amount assessed and owing, the fiscal year covered by the assessment, the amounts of installment payments, and the due dates for such payments. For banks, associations, and designated other System entities, the Notice of Assessment shall also include an individualized assessment table showing the assessment under <a href="/on/2017-12-13/title-12/section-607.3#p-607.3(b)(2)" class="cfr external">§ 607.3(b)(2)</a>, where applicable.</p>
+</div>
+<div id="p-607.2(j)">
+<p class="indent-1" data-title="607.2(j)"><span class="paragraph-hierarchy"><span class="paren">(</span>j<span class="paren">)</span></span> <em class="paragraph-heading">Other System entities</em>  means any service corporation chartered under section 4.25 of the Act, the FAMC, the Federal Farm Credit Banks Funding Corporation, the Farm Credit Finance Corporation of Puerto Rico, and any other entity statutorily designated as a System institution that is not a bank or association.</p>
+</div>
+<div id="p-607.2(k)"><p class="indent-1" data-title="607.2(k)"><span class="paragraph-hierarchy"><span class="paren">(</span>k<span class="paren">)</span></span> <em class="paragraph-heading">System institutions</em>  means banks, associations, and other System entities.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/58-FR-10942" class="fr-reference" data-reference="58 FR 10942">58 FR 10942</a>, Feb. 23, 1993, as amended at <a href="https://www.federalregister.gov/citation/59-FR-37403" class="fr-reference" data-reference="59 FR 37403">59 FR 37403</a>, July 22, 1994; <a href="https://www.federalregister.gov/citation/63-FR-34268" class="fr-reference" data-reference="63 FR 34268">63 FR 34268</a>, June 24, 1998; <a href="https://www.federalregister.gov/citation/70-FR-35348" class="fr-reference" data-reference="70 FR 35348">70 FR 35348</a>, June 17, 2005; <a href="https://www.federalregister.gov/citation/75-FR-35968" class="fr-reference" data-reference="75 FR 35968">75 FR 35968</a>, June 24, 2010; <a href="https://www.federalregister.gov/citation/81-FR-49772" class="fr-reference" data-reference="81 FR 49772">81 FR 49772</a>, July 28, 2016; <a href="https://www.federalregister.gov/citation/82-FR-48759" class="fr-reference" data-reference="82 FR 48759">82 FR 48759</a>, Oct. 20, 2017]
+</p>
+</div>
+
+<div class="section" id="607.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-12-13/title-12/section-607.3","citation":"12 CFR 607.3"}'>§ 607.3 Assessment of banks, associations, and designated other System entities.</h4>
+<div id="p-607.3(a)">
+<p class="indent-1" data-title="607.3(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> Banks, associations, and other System entities designated in <a href="/on/2017-12-13/title-12/section-607.3#p-607.3(c)" class="cfr external">paragraph (c)</a> of this section will be assessed annually pursuant to this section for funds to cover a portion of the FCA's administrative expenses and for such funds as may be required to maintain a necessary reserve. The total amount of the annual assessment of banks, associations, and designated other System entities shall be based on the FCA budget for each fiscal year plus such amount as may be required to maintain a necessary reserve, excluding amounts to be assessed against other System entities and reimbursements received from non-System entities.</p>
+</div>
+<div id="p-607.3(b)">
+<p class="indent-1" data-title="607.3(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> The assessment shall be apportioned among the banks, associations, and designated other System entities as follows:</p>
+<div id="p-607.3(b)(1)">
+<p class="indent-2" data-title="607.3(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Thirty (30) percent of the assessment under this section shall be apportioned to each bank, association, and designated other System entity on the basis of each institution's pro rata share of the total average risk-adjusted asset base.</p>
+</div>
+<div id="p-607.3(b)(2)">
+<p class="indent-2" data-title="607.3(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Seventy (70) percent of the assessment under this section shall be apportioned to each bank, association, and designated other System entity based upon the amounts of the institution's average risk-adjusted assets that fall within the graduated risk-adjusted asset tiers contained in the following table. An institution's total assessment under this paragraph is the sum of the amounts assessed for risk-adjusted assets falling into each applicable tier, subject to adjustment for its FIRS rating as required in <a href="/on/2017-12-13/title-12/section-607.3#p-607.3(b)(2)(i)" class="cfr external">paragraphs (b)(2)(i)</a> and <a href="/on/2017-12-13/title-12/section-607.3#p-607.3(b)(2)(ii)" class="cfr external">(b)(2)(ii)</a> of this section. The same assessment rate (designated as X<sub>1</sub> or a declining percentage of X<sub>1</sub> in the following table) will be applied to each dollar value of risk-adjusted assets falling within each tier, increased where applicable, by the amounts prescribed in <a href="/on/2017-12-13/title-12/section-607.3#p-607.3(b)(2)(i)" class="cfr external">paragraphs (b)(2)(i)</a> and <a href="/on/2017-12-13/title-12/section-607.3#p-607.3(b)(2)(ii)" class="cfr external">(b)(2)(ii)</a> of this section. The actual assessment rate under this paragraph shall be determined annually based on relative average risk-adjusted asset bases, the FIRS ratings of individual institutions, and the FCA budget as adjusted pursuant to <a href="/on/2017-12-13/title-12/section-607.3#p-607.3(a)" class="cfr external">paragraph (a)</a> of this section, but the relationship between the rates applied to each tier shall remain constant as set forth in the following table.</p>
+<div class="table-wrapper">
+<div class="gpotbl_div"><table border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<thead>
+<tr>
+<th colspan="2" class="center border-top-single border-bottom-single border-right-single">Average risk-adjusted asset size range (in millions)</th>
+<th rowspan="2" class="center border-top-single border-bottom-single">Assessment rate</th>
+</tr>
+<tr>
+<th class="center border-bottom-single border-right-single">Over</th>
+<th class="center border-bottom-single border-right-single">To</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="left border-right-single">$0</td>
+<td class="right border-right-single">$25</td>
+<td class="left">X<sub>1</sub>
+</td>
+</tr>
+<tr>
+<td class="left border-right-single">25</td>
+<td class="right border-right-single">50</td>
+<td class="left">.85X<sub>1</sub>
+</td>
+</tr>
+<tr>
+<td class="left border-right-single">50</td>
+<td class="right border-right-single">100</td>
+<td class="left">.75X<sub>1</sub>
+</td>
+</tr>
+<tr>
+<td class="left border-right-single">100</td>
+<td class="right border-right-single">500</td>
+<td class="left">.60X<sub>1</sub>
+</td>
+</tr>
+<tr>
+<td class="left border-right-single">500</td>
+<td class="right border-right-single">1,000</td>
+<td class="left">.50X<sub>1</sub>
+</td>
+</tr>
+<tr>
+<td class="left border-right-single">1,000</td>
+<td class="right border-right-single">7,000</td>
+<td class="left">.35X<sub>1</sub>
+</td>
+</tr>
+<tr>
+<td class="left border-right-single">7,000</td>
+<td class="right border-right-single">10,000</td>
+<td class="left">.20X<sub>1</sub>
+</td>
+</tr>
+<tr>
+<td class="left border-bottom-single border-right-single">10,000</td>
+<td class="right border-bottom-single border-right-single"></td>
+<td class="left border-bottom-single">.10X<sub>1</sub>
+</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="example">
+<h1>Example:</h1>
+<p class="inline-paragraph">XYZ association has a FIRS rating of 2 and average risk-adjusted assets of $500.4 million. The value of X<sub>1</sub> has been determined to be .000917, based on an FCA budget of $40.29 million.
+</p>
+<div class="table-wrapper">
+<div class="gpotbl_div"><table border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<thead>
+</thead>
+<tbody>
+<tr>
+<td class="left">X<sub>1</sub>= .000917 therefore $25,000,000 × .0917%</td>
+<td class="right">=</td>
+<td class="right">$22,925</td>
+</tr>
+<tr>
+<td class="left">.85X<sub>1</sub>= .000780 therefore $25,000,000 × .0780%</td>
+<td class="right">=</td>
+<td class="right">19,500</td>
+</tr>
+<tr>
+<td class="left">.75X<sub>1</sub>= .000688 therefore $50,000,000 × .0688%</td>
+<td class="right">=</td>
+<td class="right">34,400</td>
+</tr>
+<tr>
+<td class="left">.60X<sub>1</sub>= .000550 therefore $400,000,000 × .0550%</td>
+<td class="right">=</td>
+<td class="right">220,000</td>
+</tr>
+<tr>
+<td class="left">.50X<sub>1</sub>= .000458 therefore $400,000 × .0458%</td>
+<td class="right">=</td>
+<td class="right border-bottom-single">183</td>
+</tr>
+<tr>
+<td class="left primary-indent-hanging-2">Total Assessment under <a href="/on/2017-12-13/title-12/section-607.3#p-607.3(b)(2)" class="cfr external">§ 607.3(b)(2)</a></td>
+<td class="right">=</td>
+<td class="right">297,008</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+<div id="p-607.3(b)(2)(i)">
+<p class="indent-3" data-title="607.3(b)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> If the FCA assigns a bank, association, or designated other System entity a composite FIRS rating of 3 following its most recent examination of the institution prior to the date of assessment, the assessment provided for in <a href="/on/2017-12-13/title-12/section-607.3#p-607.3(b)(2)" class="cfr external">paragraph (b)(2)</a> of this section shall be increased by 20 percent.</p>
+</div>
+<div id="p-607.3(b)(2)(ii)">
+<p class="indent-3" data-title="607.3(b)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> If the FCA assigns a bank, association, or designated other System entity a composite FIRS rating of 4 or 5 following its most recent examination of the institution prior to the date of assessment, the assessment provided for in <a href="/on/2017-12-13/title-12/section-607.3#p-607.3(b)(2)" class="cfr external">paragraph (b)(2)</a> of this section shall be increased by 40 percent.</p>
+</div>
+<div id="p-607.3(b)(2)(iii)">
+<p class="indent-3" data-title="607.3(b)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Banks, associations, and designated other System entities that were formed through mergers or consolidations and have not been examined before their initial assessment under this section shall be deemed to have a composite FIRS rating equivalent to the best composite FIRS rating assigned to the merged or consolidated institutions in the FCA's most recent examination of the individual institutions prior to the date of merger or consolidation. Newly chartered institutions not formed through mergers or consolidations that have not been examined before their initial assessment under this section 

@@ -1,0 +1,102 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37102819,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5229792,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4446184,
+          "children": [
+            {
+              "identifier": "331",
+              "label": "Part 331 - Federal Interest Rate Authority",
+              "label_level": "Part 331",
+              "label_description": "Federal Interest Rate Authority",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 7876,
+              "children": [
+                {
+                  "identifier": "331.1",
+                  "label": "\u00a7 331.1 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 331.1",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2020-08-28T14:00:09-0400",
+                  "size": 1649
+                },
+                {
+                  "identifier": "331.2",
+                  "label": "\u00a7 331.2 Definitions.",
+                  "label_level": "\u00a7 331.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2020-08-28T14:00:09-0400",
+                  "size": 1864
+                },
+                {
+                  "identifier": "331.3",
+                  "label": "\u00a7 331.3 Application of host State law.",
+                  "label_level": "\u00a7 331.3",
+                  "label_description": "Application of host State law.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2020-08-28T14:00:09-0400",
+                  "size": 635
+                },
+                {
+                  "identifier": "331.4",
+                  "label": "\u00a7 331.4 Interest rate authority.",
+                  "label_level": "\u00a7 331.4",
+                  "label_description": "Interest rate authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2020-08-28T14:00:09-0400",
+                  "size": 3728
+                }
+              ],
+              "descendant_range": "331.1 \u2013 331.4"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

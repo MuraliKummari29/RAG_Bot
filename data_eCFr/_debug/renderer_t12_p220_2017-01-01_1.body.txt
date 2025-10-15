@@ -1,0 +1,159 @@
+
+<div class="part" id="part-220"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2017-01-01/title-12/part-220&quot;,&quot;citation&quot;:&quot;12 CFR Part 220&quot;}">PART 220 - CREDIT BY BROKERS AND DEALERS (REGULATION T)
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/15/78c" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78c</a>, <a href="https://www.govinfo.gov/link/uscode/15/78g" class="usc external" target="_blank" rel="noopener noreferrer">78g</a>, <a href="https://www.govinfo.gov/link/uscode/15/78q" class="usc external" target="_blank" rel="noopener noreferrer">78q</a>, and <a href="https://www.govinfo.gov/link/uscode/15/78w" class="usc external" target="_blank" rel="noopener noreferrer">78w</a>.
+</p></div>
+<div class="editorial-note"><div class="box box-published no-footer"><div class="seal-block seal-block-header"><div class="seal-content"><h6>Editorial Note</h6></div></div><div class="content-block "><h4 class="inline-header">Editorial Note:</h4><p class="inline-paragraph">A copy of each form referred to in this part is filed as a part of the original document. Copies are available upon request to the Board of Governors of the Federal Reserve System or any Federal Reserve Bank.</p></div></div></div>
+<div class="section" id="220.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-01-01/title-12/section-220.1","citation":"12 CFR 220.1"}'>§ 220.1 Authority, purpose, and scope.</h4>
+<div id="p-220.1(a)">
+<p class="indent-1" data-title="220.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Authority and purpose.</em>  Regulation T (this part) is issued by the Board of Governors of the Federal Reserve System (the Board) pursuant to the Securities Exchange Act of 1934 (the Act) (<a href="https://www.govinfo.gov/link/uscode/15/78a" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C.78a</a> <em>et seq.</em>). Its principal purpose is to regulate extensions of credit by brokers and dealers; it also covers related transactions within the Board's authority under the Act. It imposes, among other obligations, initial margin requirements and payment rules on certain securities transactions.</p>
+</div>
+<div id="p-220.1(b)">
+<p class="indent-1" data-title="220.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Scope.</em> </p>
+<div id="p-220.1(b)(1)">
+<p class="indent-2" data-title="220.1(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> This part provides a margin account and four special purpose accounts in which to record all financial relations between a customer and a creditor. Any transaction not specifically permitted in a special purpose account shall be recorded in a margin account.</p>
+</div>
+<div id="p-220.1(b)(2)">
+<p class="indent-2" data-title="220.1(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> This part does not preclude any exchange, national securities association, or creditor from imposing additional requirements or taking action for its own protection.</p>
+</div>
+<div id="p-220.1(b)(3)">
+<p class="indent-2" data-title="220.1(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> This part does not apply to:</p>
+<div id="p-220.1(b)(3)(i)">
+<p class="indent-3" data-title="220.1(b)(3)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Financial relations between a customer and a creditor to the extent that they comply with a portfolio margining system under rules approved or amended by the SEC;</p>
+</div>
+<div id="p-220.1(b)(3)(ii)">
+<p class="indent-3" data-title="220.1(b)(3)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Credit extended by a creditor based on a good faith determination that the borrower is an exempted borrower;</p>
+</div>
+<div id="p-220.1(b)(3)(iii)">
+<p class="indent-3" data-title="220.1(b)(3)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Financial relations between a customer and a broker or dealer registered only under section 15C of the Act; and</p>
+</div>
+<div id="p-220.1(b)(3)(iv)"><p class="indent-3" data-title="220.1(b)(3)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> Financial relations between a foreign branch of a creditor and a foreign person involving foreign securities.</p></div>
+</div>
+</div>
+<p class="citation">[Reg. T, <a href="https://www.federalregister.gov/citation/63-FR-2820" class="fr-reference" data-reference="63 FR 2820">63 FR 2820</a>, Jan. 16, 1998]
+</p>
+</div>
+
+<div class="section" id="220.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-01-01/title-12/section-220.2","citation":"12 CFR 220.2"}'>§ 220.2 Definitions.</h4>
+<p>The terms used in this part have the meanings given them in section 3(a) of the Act or as defined in this section as follows:</p>
+<div id="p-220.2(Affiliated%20corporation)">
+<p class="indent-1" data-title="220.2 “Affiliated corporation”" data-term="true"><em class="paragraph-hierarchy">Affiliated corporation</em>   means a corporation of which all the common stock is owned directly or indirectly by the firm or general partners and employees of the firm, or by the corporation or holders of the controlling stock and employees of the corporation, and the affiliation has been approved by the creditor's examining authority.</p>
+</div>
+<div id="p-220.2(Cash%20equivalent)">
+<p class="indent-1" data-title="220.2 “Cash equivalent”" data-term="true"><em class="paragraph-hierarchy">Cash equivalent</em>   means securities issued or guaranteed by the United States or its agencies, negotiable bank certificates of deposit, bankers acceptances issued by banking institutions in the United States and payable in the United States, or money market mutual funds.</p>
+</div>
+<div id="p-220.2(Covered%20option%20transaction)">
+<p class="indent-1" data-title="220.2 “Covered option transaction”" data-term="true"><em class="paragraph-hierarchy">Covered option transaction</em>   means any transaction involving options or warrants in which the customer's risk is limited and all elements of the transaction are subject to contemporaneous exercise if:</p>
+<div id="p-220.2(Covered%20option%20transaction)(1)">
+<p class="indent-2" data-title="220.2 “Covered option transaction” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The amount at risk is held in the account in cash, cash equivalents, or via an escrow receipt; and</p>
+</div>
+<div id="p-220.2(Covered%20option%20transaction)(2)">
+<p class="indent-2" data-title="220.2 “Covered option transaction” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The transaction is eligible for the cash account by the rules of the registered national securities exchange authorized to trade the option or warrant or by the rules of the creditor's examining authority in the case of an unregistered option, provided that all such rules have been approved or amended by the SEC.</p>
+</div>
+</div>
+<div id="p-220.2(Credit%20balance)">
+<p class="indent-1" data-title="220.2 “Credit balance”" data-term="true"><em class="paragraph-hierarchy">Credit balance</em>   means the cash amount due the customer in a margin account after debiting amounts transferred to the special memorandum account.</p>
+</div>
+<div id="p-220.2(Creditor)">
+<p class="indent-1" data-title="220.2 “Creditor”" data-term="true"><em class="paragraph-hierarchy">Creditor</em>   means any broker or dealer (as defined in sections 3(a)(4) and 3(a)(5) of the Act), any member of a national securities exchange, or any person associated with a broker or dealer (as defined in section 3(a)(18) of the Act), except for business entities controlling or under common control with the creditor.</p>
+</div>
+<div id="p-220.2(Current%20market%20value)">
+<p class="indent-1" data-title="220.2 “Current market value”" data-term="true"><em class="paragraph-hierarchy">Current market value</em>   of:</p>
+<div id="p-220.2(Current%20market%20value)(1)">
+<p class="indent-2" data-title="220.2 “Current market value” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A security means:</p>
+<div id="p-220.2(Current%20market%20value)(1)(i)">
+<p class="indent-3" data-title="220.2 “Current market value” (1)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Throughout the day of the purchase or sale of a security, the security's total cost of purchase or the net proceeds of its sale including any commissions charged; or</p>
+</div>
+<div id="p-220.2(Current%20market%20value)(1)(ii)">
+<p class="indent-3" data-title="220.2 “Current market value” (1)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> At any other time, the closing sale price of the security on the preceding business day, as shown by any regularly published reporting or quotation service. If there is no closing sale price, the creditor may use any reasonable estimate of the market value of the security as of the close of business on the preceding business day.</p>
+</div>
+</div>
+<div id="p-220.2(Current%20market%20value)(2)">
+<p class="indent-2" data-title="220.2 “Current market value” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Any other collateral means a value determined by any reasonable method.</p>
+</div>
+</div>
+<div id="p-220.2(Customer)">
+<p class="indent-1" data-title="220.2 “Customer”" data-term="true"><em class="paragraph-hierarchy">Customer</em>   excludes an exempted borrower and includes:</p>
+<div id="p-220.2(Customer)(1)">
+<p class="indent-2" data-title="220.2 “Customer” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Any person or persons acting jointly:</p>
+<div id="p-220.2(Customer)(1)(i)">
+<p class="indent-3" data-title="220.2 “Customer” (1)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> To or for whom a creditor extends, arranges, or maintains any credit; or</p>
+</div>
+<div id="p-220.2(Customer)(1)(ii)">
+<p class="indent-3" data-title="220.2 “Customer” (1)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Who would be considered a customer of the creditor according to the ordinary usage of the trade;</p>
+</div>
+</div>
+<div id="p-220.2(Customer)(2)">
+<p class="indent-2" data-title="220.2 “Customer” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Any partner in a firm who would be considered a customer of the firm absent the partnership relationship; and</p>
+</div>
+<div id="p-220.2(Customer)(3)">
+<p class="indent-2" data-title="220.2 “Customer” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Any joint venture in which a creditor participates and which would be considered a customer of the creditor if the creditor were not a participant.</p>
+</div>
+</div>
+<div id="p-220.2(Debit%20balance)">
+<p class="indent-1" data-title="220.2 “Debit balance”" data-term="true"><em class="paragraph-hierarchy">Debit balance</em>   means the cash amount owed to the creditor in a margin account after debiting amounts transferred to the special memorandum account.</p>
+</div>
+<div id="p-220.2(Delivery%20against%20payment%20Payment%20against%20delivery%20or%20a%20C.O.D.%20transaction)">
+<p class="indent-1" data-title="220.2 “Delivery against payment, Payment against delivery, or a C.O.D. transaction”" data-term="true"><em class="paragraph-hierarchy">Delivery against payment, Payment against delivery, or a C.O.D. transaction</em>   refers to an arrangement under which a creditor and a customer agree that the creditor will deliver to, or accept from, the customer, or the customer's agent, a security against full payment of the purchase price.</p>
+</div>
+<div id="p-220.2(Equity)">
+<p class="indent-1" data-title="220.2 “Equity”" data-term="true"><em class="paragraph-hierarchy">Equity</em>   means the total current market value of security positions held in the margin account plus any credit balance less the debit balance in the margin account.</p>
+</div>
+<div id="p-220.2(Escrow%20agreement)">
+<p class="indent-1" data-title="220.2 “Escrow agreement”" data-term="true"><em class="paragraph-hierarchy">Escrow agreement</em>   means any agreement issued in connection with a call or put option under which a bank or any person designated as a control location under paragraph (c) of SEC Rule 15c3-3 (<a href="/on/2017-01-01/title-17/section-240.15c3-3#p-240.15c3-3(c)" class="cfr external">17 CFR 240.15c3-3(c)</a>), holding the underlying asset or required cash or cash equivalents, is obligated to deliver to the creditor (in the case of a call option) or accept from the creditor (in the case of a put option) the underlying asset or required cash or cash equivalent against payment of the exercise price upon exercise of the call or put.</p>
+</div>
+<div id="p-220.2(Examining%20authority)">
+<p class="indent-1" data-title="220.2 “Examining authority”" data-term="true"><em class="paragraph-hierarchy">Examining authority</em>   means:</p>
+<div id="p-220.2(Examining%20authority)(1)">
+<p class="indent-2" data-title="220.2 “Examining authority” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The national securities exchange or national securities association of which a creditor is a member; or</p>
+</div>
+<div id="p-220.2(Examining%20authority)(2)">
+<p class="indent-2" data-title="220.2 “Examining authority” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> If a member of more than one self-regulatory organization, the organization designated by the SEC as the examining authority for the creditor.</p>
+</div>
+</div>
+<div id="p-220.2(Exempted%20borrower)">
+<p class="indent-1" data-title="220.2 “Exempted borrower”" data-term="true"><em class="paragraph-hierarchy">Exempted borrower</em>   means a member of a national securities exchange or a registered broker or dealer, a substantial portion of whose business consists of transactions with persons other than brokers or dealers, and includes a borrower who:</p>
+<div id="p-220.2(Exempted%20borrower)(1)">
+<p class="indent-2" data-title="220.2 “Exempted borrower” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Maintains at least 1000 active accounts on an annual basis for persons other than brokers, dealers, and persons associated with a broker or dealer;</p>
+</div>
+<div id="p-220.2(Exempted%20borrower)(2)">
+<p class="indent-2" data-title="220.2 “Exempted borrower” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Earns at least $10 million in gross revenues on an annual basis from transactions with persons other than brokers, dealers, and persons associated with a broker or dealer; or</p>
+</div>
+<div id="p-220.2(Exempted%20borrower)(3)">
+<p class="indent-2" data-title="220.2 “Exempted borrower” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Earns at least 10 percent of its gross revenues on an annual basis from transactions with persons other than brokers, dealers, and persons associated with a broker or dealer.</p>
+</div>
+</div>
+<div id="p-220.2(Exempted%20securities%20mutual%20fund)">
+<p class="indent-1" data-title="220.2 “Exempted securities mutual fund”" data-term="true"><em class="paragraph-hierarchy">Exempted securities mutual fund</em>   means any security issued by an investment company registered under section 8 of the Investment Company Act of 1940 (<a href="https://www.govinfo.gov/link/uscode/15/80a-8" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 80a-8</a>), provided the company has at least 95 percent of its assets continuously invested in exempted securities (as defined in section 3(a)(12) of the Act).</p>
+</div>
+<div id="p-220.2(Foreign%20margin%20stock)">
+<p class="indent-1" data-title="220.2 “Foreign margin stock”" data-term="true"><em class="paragraph-hierarchy">Foreign margin stock</em>   means a foreign security that is an equity security that:</p>
+<div id="p-220.2(Foreign%20margin%20stock)(1)">
+<p class="indent-2" data-title="220.2 “Foreign margin stock” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Appears on the Board's periodically published List of Foreign Margin Stocks; or</p>
+</div>
+<div id="p-220.2(Foreign%20margin%20stock)(2)">
+<p class="indent-2" data-title="220.2 “Foreign margin stock” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Is deemed to have a “ready market” under SEC Rule 15c3-1 (<a href="/on/2017-01-01/title-17/section-240.15c3-1" class="cfr external">17 CFR 240.15c3-1</a>) or a “no-action” position issued thereunder.</p>
+</div>
+</div>
+<div id="p-220.2(Foreign%20person)">
+<p class="indent-1" data-title="220.2 “Foreign person”" data-term="true"><em class="paragraph-hierarchy">Foreign person</em>   means a person other than a United States person as defined in section 7(f) of the Act.</p>
+</div>
+<div id="p-220.2(Foreign%20security)">
+<p class="indent-1" data-title="220.2 “Foreign security”" data-term="true"><em class="paragraph-hierarchy">Foreign security</em>   means a security issued in a jurisdiction other than the United States.</p>
+</div>
+<div id="p-220.2(Good%20faith)">
+<p class="indent-1" data-title="220.2 “Good faith”" data-term="true"><em class="paragraph-hierarchy">Good faith</em>   with respect to:</p>
+<div id="p-220.2(Good%20faith)(1)">
+<p class="indent-2" data-title="220.2 “Good faith” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Margin means the amount of margin which a creditor would require in exercising sound credit judgment;</p>
+</div>
+<div id="p-220.2(Good%20faith)(2)">
+<p class="indent-2" data-title="220.2 “Good faith” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Making a determination or accepting a statement concerning a borrower means that the creditor is alert to the circumstances surrounding the credit, and if in possession of information that would cause a prudent person not to make the determination or accept the notice or certification without inquiry, investigates and is satisfied that it is correct.</p>
+</div>
+</div>
+<div id="p-220.2(Margin%20call)">
+<p class="indent-1" data-title="220.2 “Margin call”" data-term="true"><em class="paragraph-hierarchy">Margin call</em>   means a demand by a creditor to a customer for a deposit of additional cash or securities to eliminate or reduce a margin deficiency as required under this part.</p>
+</div>
+<div id="p-220.2(Margin%20

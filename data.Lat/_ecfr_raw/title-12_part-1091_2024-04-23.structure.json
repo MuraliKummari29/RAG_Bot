@@ -1,0 +1,332 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39598404,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8131600,
+      "children": [
+        {
+          "identifier": "1091",
+          "label": "Part 1091\u2014Procedures for Supervisory Designation Proceedings",
+          "label_level": "Part 1091",
+          "label_description": "Procedures for Supervisory Designation Proceedings",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "9"
+          ],
+          "size": 25753,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General",
+              "label_level": "Subpart A",
+              "label_description": "General",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 2535,
+              "children": [
+                {
+                  "identifier": "1091.100",
+                  "label": "\u00a7 1091.100 Scope and purpose.",
+                  "label_level": "\u00a7 1091.100",
+                  "label_description": "Scope and purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 559
+                },
+                {
+                  "identifier": "1091.101",
+                  "label": "\u00a7 1091.101 Definitions.",
+                  "label_level": "\u00a7 1091.101",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 1976
+                }
+              ],
+              "descendant_range": "1091.100 \u2013 1091.101"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Determination and Voluntary Consent Procedures",
+              "label_level": "Subpart B",
+              "label_description": "Determination and Voluntary Consent Procedures",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 10548,
+              "children": [
+                {
+                  "identifier": "1091.201",
+                  "label": "\u00a7 1091.201 Voluntary consent to supervisory authority.",
+                  "label_level": "\u00a7 1091.201",
+                  "label_description": "Voluntary consent to supervisory authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 1529
+                },
+                {
+                  "identifier": "1091.202",
+                  "label": "\u00a7 1091.202 Notice of Reasonable Cause.",
+                  "label_level": "\u00a7 1091.202",
+                  "label_description": "Notice of Reasonable Cause.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 2658
+                },
+                {
+                  "identifier": "1091.203",
+                  "label": "\u00a7 1091.203 Response.",
+                  "label_level": "\u00a7 1091.203",
+                  "label_description": "Response.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 2593
+                },
+                {
+                  "identifier": "1091.204",
+                  "label": "\u00a7 1091.204 Reply by initiating official.",
+                  "label_level": "\u00a7 1091.204",
+                  "label_description": "Reply by initiating official.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 462
+                },
+                {
+                  "identifier": "1091.205",
+                  "label": "\u00a7 1091.205 Supplemental oral response.",
+                  "label_level": "\u00a7 1091.205",
+                  "label_description": "Supplemental oral response.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 1818
+                },
+                {
+                  "identifier": "1091.206",
+                  "label": "\u00a7 1091.206 Determination by the Director.",
+                  "label_level": "\u00a7 1091.206",
+                  "label_description": "Determination by the Director.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 1488
+                }
+              ],
+              "descendant_range": "1091.201 \u2013 1091.206"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Post-Determination Procedures",
+              "label_level": "Subpart C",
+              "label_description": "Post-Determination Procedures",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 2311,
+              "children": [
+                {
+                  "identifier": "1091.301",
+                  "label": "\u00a7 1091.301 Petition for termination of order.",
+                  "label_level": "\u00a7 1091.301",
+                  "label_description": "Petition for termination of order.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 2311
+                }
+              ],
+              "descendant_range": "1091.301"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Miscellaneous Provisions",
+              "label_level": "Subpart D",
+              "label_description": "Miscellaneous Provisions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 10359,
+              "children": [
+                {
+                  "identifier": "1091.401",
+                  "label": "\u00a7 1091.401 Methods of filing and serving documents.",
+                  "label_level": "\u00a7 1091.401",
+                  "label_description": "Methods of filing and serving documents.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 1082
+                },
+                {
+                  "identifier": "1091.402",
+                  "label": "\u00a7 1091.402 Time limits.",
+                  "label_level": "\u00a7 1091.402",
+                  "label_description": "Time limits.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 932
+                },
+                {
+                  "identifier": "1091.403",
+                  "label": "\u00a7 1091.403 Word limits.",
+                  "label_level": "\u00a7 1091.403",
+                  "label_description": "Word limits.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 1005
+                },
+                {
+                  "identifier": "1091.404",
+                  "label": "\u00a7 1091.404 Changes to methods of filing and service, time limits, and word limits.",
+                  "label_level": "\u00a7 1091.404",
+                  "label_description": "Changes to methods of filing and service, time limits, and word limits.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 1372
+                },
+                {
+                  "identifier": "1091.405",
+                  "label": "\u00a7 1091.405 Confidentiality of proceedings.",
+                  "label_level": "\u00a7 1091.405",
+                  "label_description": "Confidentiality of proceedings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 1623
+                },
+                {
+                  "identifier": "1091.406",
+                  "label": "\u00a7 1091.406 Multiple respondents.",
+                  "label_level": "\u00a7 1091.406",
+                  "label_description": "Multiple respondents.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 927
+                },
+                {
+                  "identifier": "1091.407",
+                  "label": "\u00a7 1091.407 Adjudication proceedings otherwise brought by the Bureau.",
+                  "label_level": "\u00a7 1091.407",
+                  "label_description": "Adjudication proceedings otherwise brought by the Bureau.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 1218
+                },
+                {
+                  "identifier": "1091.408",
+                  "label": "\u00a7 1091.408 Issue exhaustion.",
+                  "label_level": "\u00a7 1091.408",
+                  "label_description": "Issue exhaustion.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 1562
+                },
+                {
+                  "identifier": "1091.409",
+                  "label": "\u00a7 1091.409 No limitation on relief sought in civil action or administrative adjudication.",
+                  "label_level": "\u00a7 1091.409",
+                  "label_description": "No limitation on relief sought in civil action or administrative adjudication.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-04-24T18:40:17-0400",
+                  "size": 638
+                }
+              ],
+              "descendant_range": "1091.401 \u2013 1091.409"
+            }
+          ],
+          "descendant_range": "1091.100 \u2013 1091.409"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

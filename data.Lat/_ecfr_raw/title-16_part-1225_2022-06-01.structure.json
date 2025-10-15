@@ -1,0 +1,76 @@
+{
+  "identifier": "16",
+  "label": "Title 16 - Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6507196,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3575002,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Consumer Product Safety Act Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Consumer Product Safety Act Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1362396,
+          "children": [
+            {
+              "identifier": "1225",
+              "label": "Part 1225 - Safety Standard for Hand-Held Infant Carriers",
+              "label_level": "Part 1225",
+              "label_description": "Safety Standard for Hand-Held Infant Carriers",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 1761,
+              "children": [
+                {
+                  "identifier": "1225.1",
+                  "label": "\u00a7 1225.1 Scope.",
+                  "label_level": "\u00a7 1225.1",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-03T00:00:00-0500",
+                  "size": 311
+                },
+                {
+                  "identifier": "1225.2",
+                  "label": "\u00a7 1225.2 Requirements for hand-held infant carriers.",
+                  "label_level": "\u00a7 1225.2",
+                  "label_description": "Requirements for hand-held infant carriers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2022-06-02T21:50:09-0400",
+                  "size": 1450
+                }
+              ],
+              "descendant_range": "1225.1 \u2013 1225.2"
+            }
+          ],
+          "descendant_range": "1101 \u2013 1460"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}

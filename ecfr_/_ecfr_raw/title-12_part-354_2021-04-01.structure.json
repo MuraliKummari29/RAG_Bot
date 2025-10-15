@@ -1,0 +1,128 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36457483,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5070027,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4242226,
+          "children": [
+            {
+              "identifier": "354",
+              "label": "Part 354 - Industrial Banks",
+              "label_level": "Part 354",
+              "label_description": "Industrial Banks",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "6"
+              ],
+              "size": 10408,
+              "children": [
+                {
+                  "identifier": "354.1",
+                  "label": "\u00a7 354.1 Scope.",
+                  "label_level": "\u00a7 354.1",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 915
+                },
+                {
+                  "identifier": "354.2",
+                  "label": "\u00a7 354.2 Definitions.",
+                  "label_level": "\u00a7 354.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 2048
+                },
+                {
+                  "identifier": "354.3",
+                  "label": "\u00a7 354.3 Written agreement.",
+                  "label_level": "\u00a7 354.3",
+                  "label_description": "Written agreement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 1067
+                },
+                {
+                  "identifier": "354.4",
+                  "label": "\u00a7 354.4 Required commitments and provisions of written agreement.",
+                  "label_level": "\u00a7 354.4",
+                  "label_description": "Required commitments and provisions of written agreement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 4587
+                },
+                {
+                  "identifier": "354.5",
+                  "label": "\u00a7 354.5 Restrictions on industrial bank subsidiaries of Covered Companies.",
+                  "label_level": "\u00a7 354.5",
+                  "label_description": "Restrictions on industrial bank subsidiaries of Covered Companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 1314
+                },
+                {
+                  "identifier": "354.6",
+                  "label": "\u00a7 354.6 Reservation of authority.",
+                  "label_level": "\u00a7 354.6",
+                  "label_description": "Reservation of authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 477
+                }
+              ],
+              "descendant_range": "354.1 \u2013 354.6"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

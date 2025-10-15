@@ -1,0 +1,142 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39604334,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5270439,
+      "children": [
+        {
+          "identifier": "24",
+          "label": "Part 24\u2014Community and Economic Development Entities, Community Development Projects, and Other Public Welfare Investments",
+          "label_level": "Part 24",
+          "label_description": "Community and Economic Development Entities, Community Development Projects, and Other Public Welfare Investments",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 18844,
+          "children": [
+            {
+              "identifier": "24.1",
+              "label": "\u00a7 24.1 Authority, purpose, and OMB control number.",
+              "label_level": "\u00a7 24.1",
+              "label_description": "Authority, purpose, and OMB control number.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1637
+            },
+            {
+              "identifier": "24.2",
+              "label": "\u00a7 24.2 Definitions.",
+              "label_level": "\u00a7 24.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-04-02T20:00:14-0400",
+              "size": 4475
+            },
+            {
+              "identifier": "24.3",
+              "label": "\u00a7 24.3 Public welfare investments.",
+              "label_level": "\u00a7 24.3",
+              "label_description": "Public welfare investments.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-04-02T20:00:14-0400",
+              "size": 737
+            },
+            {
+              "identifier": "24.4",
+              "label": "\u00a7 24.4 Investment limits.",
+              "label_level": "\u00a7 24.4",
+              "label_description": "Investment limits.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1358
+            },
+            {
+              "identifier": "24.5",
+              "label": "\u00a7 24.5 Public welfare investment after-the-fact notice and prior approval procedures.",
+              "label_level": "\u00a7 24.5",
+              "label_description": "Public welfare investment after-the-fact notice and prior approval procedures.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 4938
+            },
+            {
+              "identifier": "24.6",
+              "label": "\u00a7 24.6 Examples of qualifying public welfare investments.",
+              "label_level": "\u00a7 24.6",
+              "label_description": "Examples of qualifying public welfare investments.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 3887
+            },
+            {
+              "identifier": "24.7",
+              "label": "\u00a7 24.7 Examination, records, and remedial action.",
+              "label_level": "\u00a7 24.7",
+              "label_description": "Examination, records, and remedial action.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-04-02T20:00:14-0400",
+              "size": 1187
+            },
+            {
+              "identifier": "Appendix 1 to Part 24",
+              "label": "Appendix 1 to Part 24\u2014CD-1\u2014National Bank Community Development (Part 24) Investments\n",
+              "label_level": "Appendix 1 to Part 24",
+              "label_description": "CD-1\u2014National Bank Community Development (Part 24) Investments\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2023-09-20T19:50:24-0400",
+              "size": 625
+            }
+          ],
+          "descendant_range": "24.1 \u2013 24.7"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

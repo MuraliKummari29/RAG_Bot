@@ -1,0 +1,182 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17293405,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10990136,
+      "children": [
+        {
+          "identifier": "269",
+          "label": "Part 269\u2014Forms Prescribed Under the Trust Indenture Act of 1939",
+          "label_level": "Part 269",
+          "label_description": "Forms Prescribed Under the Trust Indenture Act of 1939",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "4",
+            "5"
+          ],
+          "size": 10726,
+          "children": [
+            {
+              "identifier": "269.0-1",
+              "label": "\u00a7 269.0-1 Availability of forms.",
+              "label_level": "\u00a7 269.0-1",
+              "label_description": "Availability of forms.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 848
+            },
+            {
+              "identifier": "269.1",
+              "label": "\u00a7 269.1 Form T-1, for statement of eligibility and qualification for corporate trustees.",
+              "label_level": "\u00a7 269.1",
+              "label_description": "Form T-1, for statement of eligibility and qualification for corporate trustees.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2019-02-14T11:00:18-0500",
+              "size": 837
+            },
+            {
+              "identifier": "269.2",
+              "label": "\u00a7 269.2 Form T-2, for statement of eligibility and qualification for individual trustees.",
+              "label_level": "\u00a7 269.2",
+              "label_description": "Form T-2, for statement of eligibility and qualification for individual trustees.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2019-02-14T11:00:18-0500",
+              "size": 2163
+            },
+            {
+              "identifier": "269.3",
+              "label": "\u00a7 269.3 Form T-3, for application for qualification of trust indentures.",
+              "label_level": "\u00a7 269.3",
+              "label_description": "Form T-3, for application for qualification of trust indentures.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2019-02-14T11:00:18-0500",
+              "size": 874
+            },
+            {
+              "identifier": "269.4",
+              "label": "\u00a7 269.4 Form T-4, for application for exemption pursuant to section 304(c) of the Act.",
+              "label_level": "\u00a7 269.4",
+              "label_description": "Form T-4, for application for exemption pursuant to section 304(c) of the Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2019-02-14T11:00:18-0500",
+              "size": 728
+            },
+            {
+              "identifier": "269.5",
+              "label": "\u00a7 269.5 Form F-X, for appointment of agent for service of process by issuers registering securities on Form F-8, F-9, F-10 or F-80 (\u00a7\u00a7 239.38, 239.39, 239.40 or 239.41 of this chapter) , or registering securities or filing periodic reports on Form 40-F (\u00a7 249.240f of this chapter) , or by any issuer or other non-U.S. person filing tender offer documents on Schedule 13E-4F, 14D-1F or 14D-9F (\u00a7\u00a7 240.13e-102, 240.14d-102 or 240.14d-103 of this chapter), or by any non-U.S. person acting as trustee with respect to securities registered on Form F-7 (\u00a7 239.37 of this chapter) , F-8, F-9, F-10 or F-80.",
+              "label_level": "\u00a7 269.5",
+              "label_description": "Form F-X, for appointment of agent for service of process by issuers registering securities on Form F-8, F-9, F-10 or F-80 (\u00a7\u00a7 239.38, 239.39, 239.40 or 239.41 of this chapter) , or registering securities or filing periodic reports on Form 40-F (\u00a7 249.240f of this chapter) , or by any issuer or other non-U.S. person filing tender offer documents on Schedule 13E-4F, 14D-1F or 14D-9F (\u00a7\u00a7 240.13e-102, 240.14d-102 or 240.14d-103 of this chapter), or by any non-U.S. person acting as trustee with respect to securities registered on Form F-7 (\u00a7 239.37 of this chapter) , F-8, F-9, F-10 or F-80.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2019-02-14T11:00:18-0500",
+              "size": 1853
+            },
+            {
+              "identifier": "269.6",
+              "label": "\u00a7 269.6 [Reserved]",
+              "label_level": "\u00a7 269.6",
+              "label_description": "\u00a7 269.6 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 216
+            },
+            {
+              "identifier": "269.7",
+              "label": "\u00a7 269.7 Form ID, application for EDGAR access.",
+              "label_level": "\u00a7 269.7",
+              "label_description": "Form ID, application for EDGAR access.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2025-03-25T17:40:10-0400",
+              "size": 496
+            },
+            {
+              "identifier": "269.8",
+              "label": "\u00a7 269.8 Form SE, form for submission of paper format exhibits by electronic filers.",
+              "label_level": "\u00a7 269.8",
+              "label_description": "Form SE, form for submission of paper format exhibits by electronic filers.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2019-02-14T11:00:18-0500",
+              "size": 810
+            },
+            {
+              "identifier": "269.9",
+              "label": "\u00a7 269.9 Form T-6 for application under section 310(a)(1) of the Trust Indenture Act for determination of the eligibility of a foreign person to act as institutional trustee.",
+              "label_level": "\u00a7 269.9",
+              "label_description": "Form T-6 for application under section 310(a)(1) of the Trust Indenture Act for determination of the eligibility of a foreign person to act as institutional trustee.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2019-02-14T11:00:18-0500",
+              "size": 1012
+            },
+            {
+              "identifier": "269.10",
+              "label": "\u00a7 269.10 Form TH\u2014Notification of reliance on temporary hardship exemption.",
+              "label_level": "\u00a7 269.10",
+              "label_description": "Form TH\u2014Notification of reliance on temporary hardship exemption.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 889
+            }
+          ],
+          "descendant_range": "269.0-1 \u2013 269.10"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

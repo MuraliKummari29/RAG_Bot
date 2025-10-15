@@ -1,0 +1,130 @@
+
+<div class="part" id="part-652"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2019-12-02/title-12/part-652&quot;,&quot;citation&quot;:&quot;12 CFR Part 652&quot;}">PART 652 - FEDERAL AGRICULTURAL MORTGAGE CORPORATION FUNDING AND FISCAL AFFAIRS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph">Secs. 4.12, 5.9, 5.17, 8.11, 8.31, 8.32, 8.33, 8.34, 8.35, 8.36, 8.37, 8.41 of the Farm Credit Act (<a href="https://www.govinfo.gov/link/uscode/12/2183" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 2183</a>, <a href="https://www.govinfo.gov/link/uscode/12/2243" class="usc external" target="_blank" rel="noopener noreferrer">2243</a>, <a href="https://www.govinfo.gov/link/uscode/12/2252" class="usc external" target="_blank" rel="noopener noreferrer">2252</a>, <a href="https://www.govinfo.gov/link/uscode/12/2279aa-11" class="usc external" target="_blank" rel="noopener noreferrer">2279aa-11</a>, <a href="https://www.govinfo.gov/link/uscode/12/2279bb" class="usc external" target="_blank" rel="noopener noreferrer">2279bb</a>, <a href="https://www.govinfo.gov/link/uscode/12/2279bb-1" class="usc external" target="_blank" rel="noopener noreferrer">2279bb-1</a>, <a href="https://www.govinfo.gov/link/uscode/12/2279bb-2" class="usc external" target="_blank" rel="noopener noreferrer">2279bb-2</a>, <a href="https://www.govinfo.gov/link/uscode/12/2279bb-3" class="usc external" target="_blank" rel="noopener noreferrer">2279bb-3</a>, <a href="https://www.govinfo.gov/link/uscode/12/2279bb-4" class="usc external" target="_blank" rel="noopener noreferrer">2279bb-4</a>, <a href="https://www.govinfo.gov/link/uscode/12/2279bb-5" class="usc external" target="_blank" rel="noopener noreferrer">2279bb-5</a>, <a href="https://www.govinfo.gov/link/uscode/12/2279bb-6" class="usc external" target="_blank" rel="noopener noreferrer">2279bb-6</a>, <a href="https://www.govinfo.gov/link/uscode/12/2279cc" class="usc external" target="_blank" rel="noopener noreferrer">2279cc</a>); sec. 514 of Pub. L. 102-552, 106 Stat. 4102; sec. 118 of <a href="https://www.govinfo.gov/link/plaw/104/public/105" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 104-105</a>, 110 Stat. 168; sec. 939A of <a href="https://www.govinfo.gov/link/plaw/111/public/203" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 111-203</a>, 124 Stat. 1326, 1887 (<a href="https://www.govinfo.gov/link/uscode/15/78o-7" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78o-7 note</a>) (July 21, 2010).
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/70-FR-40644" class="fr-reference" data-reference="70 FR 40644">70 FR 40644</a>, July 14, 2005, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2019-12-02/title-12/part-652/subpart-A&quot;,&quot;citation&quot;:&quot;12 CFR Part 652 Subpart A&quot;}">Subpart A - Investment Management</h2>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/77-FR-66382" class="fr-reference" data-reference="77 FR 66382">77 FR 66382</a>, Nov. 5, 2012, unless otherwise noted.
+</p></div>
+<div class="section" id="652.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2019-12-02/title-12/section-652.1","citation":"12 CFR 652.1"}'>§ 652.1 Purpose.</h4>
+<p>The purpose of this subpart is to ensure safety and soundness, continuity of funding, and appropriate use of non-program investments considering the Federal Agricultural Mortgage Corporation's (Farmer Mac or Corporation) special status as a Government-sponsored enterprise (GSE). The subpart contains requirements for Farmer Mac's board of directors to adopt policies covering such areas as investment management, interest rate risk, and liquidity reserves. The subpart also requires Farmer Mac to comply with various reporting requirements.</p>
+</div>
+
+<div class="section" id="652.5">
+<h4 data-hierarchy-metadata='{"path":"/on/2019-12-02/title-12/section-652.5","citation":"12 CFR 652.5"}'>§ 652.5 Definitions.</h4>
+<p>For purposes of this subpart, the following definitions will apply:</p>
+<div id="p-652.5(Affiliate)">
+<p class="indent-1" data-title="652.5 “Affiliate”" data-term="true"><em class="paragraph-hierarchy">Affiliate</em>   means any entity established under authority granted to the Corporation under section 8.3(c)(14) of the Farm Credit Act of 1971, as amended.</p>
+</div>
+<div id="p-652.5(Asset-backed%20securities%20(ABS))">
+<p class="indent-1" data-title="652.5 “Asset-backed securities (ABS)”" data-term="true"><em class="paragraph-hierarchy">Asset-backed securities (ABS)</em>   mean investment securities that provide for ownership of a fractional undivided interest or collateral interests in specific assets of a trust that are sold and traded in the capital markets. For the purpose of this subpart, ABS exclude mortgage-backed securities that are defined below.</p>
+</div>
+<div id="p-652.5(Cash)">
+<p class="indent-1" data-title="652.5 “Cash”" data-term="true"><em class="paragraph-hierarchy">Cash</em>   means cash balances held at Federal Reserve Banks, proceeds from traded-but-not-yet-settled debt, and deposit accounts at Federal Deposit Insurance Corporation-insured banks.</p>
+</div>
+<div id="p-652.5(Diversified%20investment%20fund%20(DIF))">
+<p class="indent-1" data-title="652.5 “Diversified investment fund (DIF)”" data-term="true"><em class="paragraph-hierarchy">Diversified investment fund (DIF)</em>   means an investment company registered under section 8 of the Investment Company Act of 1940.</p>
+</div>
+<div id="p-652.5(Farmer%20Mac%20Corporation%20you%20and%20your)">
+<p class="indent-1" data-title="652.5 “Farmer Mac, Corporation, you, and your”" data-term="true"><em class="paragraph-hierarchy">Farmer Mac, Corporation, you, and your</em>   means the Federal Agricultural Mortgage Corporation and its affiliates.</p>
+</div>
+<div id="p-652.5(FCA%20our%20us%20or%20we)">
+<p class="indent-1" data-title="652.5 “FCA, our, us, or we”" data-term="true"><em class="paragraph-hierarchy">FCA, our, us, or we</em>   means the Farm Credit Administration.</p>
+</div>
+<div id="p-652.5(Government-sponsored%20enterprise%20(GSE))">
+<p class="indent-1" data-title="652.5 “Government-sponsored enterprise (GSE)”" data-term="true"><em class="paragraph-hierarchy">Government-sponsored enterprise (GSE)</em>   means an entity established or chartered by the United States Government to serve public purposes specified by the United States Congress but whose debt obligations are not explicitly guaranteed by the full faith and credit of the United States Government.</p>
+</div>
+<div id="p-652.5(Long-Term%20Standby%20Purchase%20Commitment%20(LTSPC))">
+<p class="indent-1" data-title="652.5 “Long-Term Standby Purchase Commitment (LTSPC)”" data-term="true"><em class="paragraph-hierarchy">Long-Term Standby Purchase Commitment (LTSPC)</em>   is a commitment by Farmer Mac to purchase specified eligible loans on one or more undetermined future dates. In consideration for Farmer Mac's assumption of the credit risk on the specified loans underlying an LTSPC, Farmer Mac receives an annual commitment fee on the outstanding balance of those loans in monthly installments based on the outstanding balance of those loans.</p>
+</div>
+<div id="p-652.5(Market%20risk)">
+<p class="indent-1" data-title="652.5 “Market risk”" data-term="true"><em class="paragraph-hierarchy">Market risk</em>   means the risk to your financial condition because the value of your holdings may decline if interest rates or market prices change. Exposure to market risk is measured by assessing the effect of changing rates and prices on either the earnings or economic value of an individual instrument, a portfolio, or the entire Corporation.</p>
+</div>
+<div id="p-652.5(Maturing%20obligations)">
+<p class="indent-1" data-title="652.5 “Maturing obligations”" data-term="true"><em class="paragraph-hierarchy">Maturing obligations</em>   means maturing debt and other obligations that may be expected, such as buyouts of long-term standby purchase commitments or repurchases of agricultural mortgage securities.</p>
+</div>
+<div id="p-652.5(Mortgage-backed%20securities)">
+<p class="indent-1" data-title="652.5 “Mortgage-backed securities”" data-term="true"><em class="paragraph-hierarchy">Mortgage-backed securities</em>   (MBS) means securities that are either:</p>
+<div id="p-652.5(Mortgage-backed%20securities)(1)">
+<p class="indent-2" data-title="652.5 “Mortgage-backed securities” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Pass-through securities or participation certificates that represent ownership of a fractional undivided interest in a specified pool of residential (excluding home equity loans), multifamily or commercial mortgages, or</p>
+</div>
+<div id="p-652.5(Mortgage-backed%20securities)(2)">
+<p class="indent-2" data-title="652.5 “Mortgage-backed securities” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> A multiclass security (including collateralized mortgage obligations and real estate mortgage investment conduits) that is backed by a pool of residential, multifamily or commercial real estate mortgages, pass through MBS, or other multiclass MBS.</p>
+</div>
+<div id="p-652.5(Mortgage-backed%20securities)(3)">
+<p class="indent-2" data-title="652.5 “Mortgage-backed securities” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> This definition does not include agricultural mortgage-backed securities guaranteed by Farmer Mac itself.</p>
+</div>
+</div>
+<div id="p-652.5(Non-program%20investments)">
+<p class="indent-1" data-title="652.5 “Non-program investments”" data-term="true"><em class="paragraph-hierarchy">Non-program investments</em>   means investments other than those in:</p>
+<div id="p-652.5(Non-program%20investments)(1)">
+<p class="indent-2" data-title="652.5 “Non-program investments” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> “Qualified loans” as defined in section 8.0(9) of the Farm Credit Act of 1971, as amended; or</p>
+</div>
+<div id="p-652.5(Non-program%20investments)(2)">
+<p class="indent-2" data-title="652.5 “Non-program investments” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Securities collateralized by “qualified loans.”</p>
+</div>
+</div>
+<div id="p-652.5(OSMO)">
+<p class="indent-1" data-title="652.5 “OSMO”" data-term="true"><em class="paragraph-hierarchy">OSMO</em>   means FCA's Office of Secondary Market Oversight.</p>
+</div>
+<div id="p-652.5(Program%20assets)">
+<p class="indent-1" data-title="652.5 “Program assets”" data-term="true"><em class="paragraph-hierarchy">Program assets</em>   means on-balance sheet “qualified loans” as defined in section 8.0(9) of the Farm Credit Act of 1971, as amended.</p>
+</div>
+<div id="p-652.5(Program%20obligations)">
+<p class="indent-1" data-title="652.5 “Program obligations”" data-term="true"><em class="paragraph-hierarchy">Program obligations</em>   means off-balance sheet “qualified loans” as defined in section 8.0(9) of the Farm Credit Act of 1971, as amended.</p>
+</div>
+<div id="p-652.5(Regulatory%20capital)">
+<p class="indent-1" data-title="652.5 “Regulatory capital”" data-term="true"><em class="paragraph-hierarchy">Regulatory capital</em>   means your core capital plus an allowance for losses and guarantee claims, as determined in accordance with generally accepted accounting principles.</p>
+</div>
+<div id="p-652.5(U.S.%20Government%20agency)"><p class="indent-1" data-title="652.5 “U.S. Government agency”" data-term="true"><em class="paragraph-hierarchy">U.S. Government agency</em>   means an instrumentality of the U.S. Government whose obligations are fully guaranteed as to the payment of principal and interest by the full faith and credit of the U.S. Government.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/79-FR-53127" class="fr-reference" data-reference="79 FR 53127">79 FR 53127</a>, Sept. 8, 2014, as amended at <a href="https://www.federalregister.gov/citation/83-FR-55097" class="fr-reference" data-reference="83 FR 55097">83 FR 55097</a>, Nov. 2, 2018]
+</p>
+</div>
+
+<div class="section" id="652.10">
+<h4 data-hierarchy-metadata='{"path":"/on/2019-12-02/title-12/section-652.10","citation":"12 CFR 652.10"}'>§ 652.10 Investment management.</h4>
+<div id="p-652.10(a)">
+<p class="indent-1" data-title="652.10(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Responsibilities of the board of directors.</em>  Your board of directors must adopt written policies for managing your non-program investment activities. Your board must also ensure that management complies with these policies and that appropriate internal controls are in place to prevent loss. At least annually, your board, or a designated committee of the board, must review the sufficiency of these investment policies. Any changes to the policies must be adopted by the board. You must report any changes to these policies to the OSMO within 10 business days of adoption.</p>
+</div>
+<div id="p-652.10(b)">
+<p class="indent-1" data-title="652.10(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Investment policies—general requirements.</em>  Your investment policies must address the purposes and objectives of investments, risk tolerance, delegations of authority, internal controls, due diligence, and reporting requirements. Moreover, your investment policies must fully address the extent of pre-purchase analysis that management must perform for various types, classes, and structure of investments. Furthermore, the policies must include reporting requirements and approvals needed for exceptions to the board's policies. Investment policies must be sufficiently detailed, consistent with, and appropriate for the amounts, types, and risk characteristics of your investments. You must document in the Corporation's records any analyses used in formulating your policies or amendments to the policies.</p>
+</div>
+<div id="p-652.10(c)">
+<p class="indent-1" data-title="652.10(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Investment policies—risk tolerance.</em>  Your investment policies must establish risk limits for the various types, classes, and sectors of eligible investments. These policies must include concentration limits to ensure prudent diversification of credit, market, and liquidity risks in the investment portfolio. Risk limits must be based on all relevant factors, including the Corporation's objectives, capital position, earnings, and quality and reliability of risk management systems. Your policies must identify the types and quantity of investments that you will hold to achieve your objectives and control credit, market, liquidity, and operational risks. Your policies must establish risk limits for the following types of risk:</p>
+<div id="p-652.10(c)(1)">
+<p class="indent-2" data-title="652.10(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Credit risk.</em>  Your investment policies must establish:</p>
+<div id="p-652.10(c)(1)(i)">
+<p class="indent-3" data-title="652.10(c)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Credit quality standards, limits on counterparty risk, and risk diversification standards that limit concentrations in a single or related counterparty(ies), industry sectors, and asset classes or obligations with similar characteristics.</p>
+</div>
+<div id="p-652.10(c)(1)(ii)">
+<p class="indent-3" data-title="652.10(c)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Criteria for selecting brokers, dealers, and investment bankers (collectively, securities firms). You must buy and sell eligible investments with more than one securities firm. As part of your review of your investment policies required under <a href="/on/2019-12-02/title-12/section-652.10#p-652.10(a)" class="cfr external">paragraph (a)</a> of this section, your board of directors, or a designated committee of the board, must review the criteria for selecting securities firms. Any changes to the criteria must be approved by the board.</p>
+</div>
+<div id="p-652.10(c)(1)(iii)">
+<p class="indent-3" data-title="652.10(c)(1)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Collateral margin requirements on repurchase agreements. You must regularly mark the collateral to market and ensure appropriate controls are maintained over collateral held.</p>
+</div>
+</div>
+<div id="p-652.10(c)(2)">
+<p class="indent-2" data-title="652.10(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Market risk.</em>  Your investment policies must set market risk limits for specific types of investments and for the investment portfolio.</p>
+</div>
+<div id="p-652.10(c)(3)">
+<p class="indent-2" data-title="652.10(c)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> <em class="paragraph-heading">Liquidity risk.</em>  Your investment policies must describe the liquidity characteristics of eligible investments that you will hold to meet your liquidity needs and the Corporation's other objectives.</p>
+</div>
+<div id="p-652.10(c)(4)">
+<p class="indent-2" data-title="652.10(c)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> <em class="paragraph-heading">Operational risk.</em>  Investment policies must address operational risks, including delegations of authority and internal controls in accordance with <a href="/on/2019-12-02/title-12/section-652.10#p-652.10(d)" class="cfr external">paragraphs (d)</a> and <a href="/on/2019-12-02/title-12/section-652.10#p-652.10(e)" class="cfr external">(e)</a> of this section.</p>
+</div>
+<div id="p-652.10(c)(5)">
+<p class="indent-2" data-title="652.10(c)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> <em class="paragraph-heading">Concentration risk.</em>  Your investment policies must set risk diversification standards. Diversification parameters must be based on the carrying value of investments. You may not invest more than 10 percent of your Regulatory Capital in allowable investments issued by any single entity, issuer, or obligor. Only investments in obligations backed by U.S. Government agencies or GSEs may exceed the 10-percent limit.</p>
+</div>
+</div>
+<div id="p-652.10(d)">
+<p class="indent-1" data-title="652.10(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Delegation of authority.</em>  All delegations of authority to specified personnel or committees must state the extent of management's authority and responsibilities for investments.</p>
+</div>
+<div id="p-652.10(e)">
+<p class="indent-1" data-title="652.10(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <em class="paragraph-heading">Internal controls.</em> 

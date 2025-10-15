@@ -1,0 +1,466 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37123181,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5235127,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4451519,
+          "children": [
+            {
+              "identifier": "349",
+              "label": "Part 349 - Derivatives",
+              "label_level": "Part 349",
+              "label_description": "Derivatives",
+              "reserved": false,
+              "type": "part",
+              "volumes": [],
+              "size": 167969,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Margin and Capital Requirements for Covered Swap Entities",
+                  "label_level": "Subpart A",
+                  "label_description": "Margin and Capital Requirements for Covered Swap Entities",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 103530,
+                  "children": [
+                    {
+                      "identifier": "349.1",
+                      "label": "\u00a7 349.1 Authority, purpose, scope, exemptions and compliance dates.",
+                      "label_level": "\u00a7 349.1",
+                      "label_description": "Authority, purpose, scope, exemptions and compliance dates.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2020-09-03T17:00:13-0400",
+                      "size": 18288
+                    },
+                    {
+                      "identifier": "349.2",
+                      "label": "\u00a7 349.2 Definitions.",
+                      "label_level": "\u00a7 349.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2018-11-14T00:00:00-0500",
+                      "size": 22505
+                    },
+                    {
+                      "identifier": "349.3",
+                      "label": "\u00a7 349.3 Initial margin.",
+                      "label_level": "\u00a7 349.3",
+                      "label_description": "Initial margin.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2455
+                    },
+                    {
+                      "identifier": "349.4",
+                      "label": "\u00a7 349.4 Variation margin.",
+                      "label_level": "\u00a7 349.4",
+                      "label_description": "Variation margin.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1807
+                    },
+                    {
+                      "identifier": "349.5",
+                      "label": "\u00a7 349.5 Netting arrangements, minimum transfer amount, and satisfaction of collecting and posting requirements.",
+                      "label_level": "\u00a7 349.5",
+                      "label_description": "Netting arrangements, minimum transfer amount, and satisfaction of collecting and posting requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4783
+                    },
+                    {
+                      "identifier": "349.6",
+                      "label": "\u00a7 349.6 Eligible collateral.",
+                      "label_level": "\u00a7 349.6",
+                      "label_description": "Eligible collateral.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 12134
+                    },
+                    {
+                      "identifier": "349.7",
+                      "label": "\u00a7 349.7 Segregation of collateral.",
+                      "label_level": "\u00a7 349.7",
+                      "label_description": "Segregation of collateral.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2908
+                    },
+                    {
+                      "identifier": "349.8",
+                      "label": "\u00a7 349.8 Initial margin models and standardized amounts.",
+                      "label_level": "\u00a7 349.8",
+                      "label_description": "Initial margin models and standardized amounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 13184
+                    },
+                    {
+                      "identifier": "349.9",
+                      "label": "\u00a7 349.9 Cross-border application of margin requirements.",
+                      "label_level": "\u00a7 349.9",
+                      "label_description": "Cross-border application of margin requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2020-09-03T15:00:08-0400",
+                      "size": 10812
+                    },
+                    {
+                      "identifier": "349.10",
+                      "label": "\u00a7 349.10 Documentation of margin matters.",
+                      "label_level": "\u00a7 349.10",
+                      "label_description": "Documentation of margin matters.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2020-09-03T15:00:08-0400",
+                      "size": 1585
+                    },
+                    {
+                      "identifier": "349.11",
+                      "label": "\u00a7 349.11 Special rules for affiliates.",
+                      "label_level": "\u00a7 349.11",
+                      "label_description": "Special rules for affiliates.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2020-09-03T15:00:08-0400",
+                      "size": 4462
+                    },
+                    {
+                      "identifier": "349.12",
+                      "label": "\u00a7 349.12 Capital.",
+                      "label_level": "\u00a7 349.12",
+                      "label_description": "Capital.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 421
+                    },
+                    {
+                      "identifier": "Appendix A to Subpart A of Part 349",
+                      "label": "Appendix A to Subpart A of Part 349 - Standardized Minimum Initial Margin Requirements for Non-cleared Swaps and Non - cleared Security-based Swaps\n",
+                      "label_level": "Appendix A to Subpart A of Part 349",
+                      "label_description": "Standardized Minimum Initial Margin Requirements for Non-cleared Swaps and Non - cleared Security-based Swaps\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4121
+                    },
+                    {
+                      "identifier": "Appendix B to Subpart A of Part 349",
+                      "label": "Appendix B to Subpart A of Part 349 - Margin Values for Eligible Noncash Margin Collateral\n",
+                      "label_level": "Appendix B to Subpart A of Part 349",
+                      "label_description": "Margin Values for Eligible Noncash Margin Collateral\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2018-03-01T00:00:00-0500",
+                      "size": 4065
+                    }
+                  ],
+                  "descendant_range": "349.1 \u2013 349.12"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Retail Foreign Exchange Transactions",
+                  "label_level": "Subpart B",
+                  "label_description": "Retail Foreign Exchange Transactions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 64439,
+                  "children": [
+                    {
+                      "identifier": "349.13",
+                      "label": "\u00a7 349.13 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 349.13",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1303
+                    },
+                    {
+                      "identifier": "349.14",
+                      "label": "\u00a7 349.14 Definitions.",
+                      "label_level": "\u00a7 349.14",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 7205
+                    },
+                    {
+                      "identifier": "349.15",
+                      "label": "\u00a7 349.15 Prohibited transactions.",
+                      "label_level": "\u00a7 349.15",
+                      "label_description": "Prohibited transactions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1280
+                    },
+                    {
+                      "identifier": "349.16",
+                      "label": "\u00a7 349.16 Filing procedures.",
+                      "label_level": "\u00a7 349.16",
+                      "label_description": "Filing procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3585
+                    },
+                    {
+                      "identifier": "349.17",
+                      "label": "\u00a7 349.17 Application and closing out of offsetting long and short positions.",
+                      "label_level": "\u00a7 349.17",
+                      "label_description": "Application and closing out of offsetting long and short positions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2710
+                    },
+                    {
+                      "identifier": "349.18",
+                      "label": "\u00a7 349.18 Disclosure.",
+                      "label_level": "\u00a7 349.18",
+                      "label_description": "Disclosure.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 10823
+                    },
+                    {
+                      "identifier": "349.19",
+                      "label": "\u00a7 349.19 Recordkeeping.",
+                      "label_level": "\u00a7 349.19",
+                      "label_description": "Recordkeeping.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 12213
+                    },
+                    {
+                      "identifier": "349.20",
+                      "label": "\u00a7 349.20 Capital requirements.",
+                      "label_level": "\u00a7 349.20",
+                      "label_description": "Capital requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2018-04-26T01:00:00-0400",
+                      "size": 501
+                    },
+                    {
+                      "identifier": "349.21",
+                      "label": "\u00a7 349.21 Margin requirements.",
+                      "label_level": "\u00a7 349.21",
+                      "label_description": "Margin requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4214
+                    },
+                    {
+                      "identifier": "349.22",
+                      "label": "\u00a7 349.22 Required reporting to customers.",
+                      "label_level": "\u00a7 349.22",
+                      "label_description": "Required reporting to customers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5287
+                    },
+                    {
+                      "identifier": "349.23",
+                      "label": "\u00a7 349.23 Unlawful representations.",
+                      "label_level": "\u00a7 349.23",
+                      "label_description": "Unlawful representations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2024
+                    },
+                    {
+                      "identifier": "349.24",
+                      "label": "\u00a7 349.24 Authorization to trade.",
+                      "label_level": "\u00a7 349.24",
+                      "label_description": "Authorization to trade.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1155
+                    },
+                    {
+                      "identifier": "349.25",
+                      "label": "\u00a7 349.25 Trading and operational standards.",
+                      "label_level": "\u00a7 349.25",
+                      "label_description": "Trading and operational standards.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6067
+                    },
+                    {
+                      "identifier": "349.26",
+                      "label": "\u00a7 349.26 Supervision.",
+                      "label_level": "\u00a7 349.26",
+                      "label_description": "Supervision.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1346
+                    },
+                    {
+                      "identifier": "349.27",
+                      "label": "\u00a7 349.27 Notice of transfers.",
+                      "label_level": "\u00a7 349.27",
+                      "label_description": "Notice of transfers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2032
+                    },
+                    {
+                      "identifier": "349.28",
+                      "label": "\u00a7 349.28 Customer dispute resolution.",
+                      "label_level": "\u00a7 349.28",
+                      "label_description": "Customer dispute resolution.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2694
+                    }
+                  ],
+                  "descendant_range": "349.13 \u2013 349.28"
+                }
+              ],
+              "descendant_range": "349.1 \u2013 349.28"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

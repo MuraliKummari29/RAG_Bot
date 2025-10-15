@@ -1,0 +1,340 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39747785,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII\u2014National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2902314,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2643308,
+          "children": [
+            {
+              "identifier": "745",
+              "label": "Part 745\u2014Share Insurance and Appendix",
+              "label_level": "Part 745",
+              "label_description": "Share Insurance and Appendix",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 86945,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014Clarification and Definition of Account Insurance Coverage",
+                  "label_level": "Subpart A",
+                  "label_description": "Clarification and Definition of Account Insurance Coverage",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 49274,
+                  "children": [
+                    {
+                      "identifier": "745.0",
+                      "label": "\u00a7 745.0 Scope.",
+                      "label_level": "\u00a7 745.0",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-10-01T18:50:39-0400",
+                      "size": 1196
+                    },
+                    {
+                      "identifier": "745.1",
+                      "label": "\u00a7 745.1 Definitions.",
+                      "label_level": "\u00a7 745.1",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-10-01T18:50:39-0400",
+                      "size": 3055
+                    },
+                    {
+                      "identifier": "745.2",
+                      "label": "\u00a7 745.2 General principles applicable in determining insurance of accounts.",
+                      "label_level": "\u00a7 745.2",
+                      "label_description": "General principles applicable in determining insurance of accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-10-31T18:50:34-0400",
+                      "size": 6025
+                    },
+                    {
+                      "identifier": "745.3",
+                      "label": "\u00a7 745.3 Single ownership accounts.",
+                      "label_level": "\u00a7 745.3",
+                      "label_description": "Single ownership accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-10-31T18:50:34-0400",
+                      "size": 2358
+                    },
+                    {
+                      "identifier": "745.4",
+                      "label": "\u00a7 745.4 Revocable trust accounts.",
+                      "label_level": "\u00a7 745.4",
+                      "label_description": "Revocable trust accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-10-01T18:50:39-0400",
+                      "size": 14592
+                    },
+                    {
+                      "identifier": "745.5",
+                      "label": "\u00a7 745.5 Accounts held by executors or administrators.",
+                      "label_level": "\u00a7 745.5",
+                      "label_description": "Accounts held by executors or administrators.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 701
+                    },
+                    {
+                      "identifier": "745.6",
+                      "label": "\u00a7 745.6 Accounts held by a corporation, partnership, or unincorporated association.",
+                      "label_level": "\u00a7 745.6",
+                      "label_description": "Accounts held by a corporation, partnership, or unincorporated association.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1129
+                    },
+                    {
+                      "identifier": "745.7",
+                      "label": "\u00a7 745.7 Shares accepted in a foreign currency.",
+                      "label_level": "\u00a7 745.7",
+                      "label_description": "Shares accepted in a foreign currency.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1194
+                    },
+                    {
+                      "identifier": "745.8",
+                      "label": "\u00a7 745.8 Joint ownership accounts.",
+                      "label_level": "\u00a7 745.8",
+                      "label_description": "Joint ownership accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-03-29T22:00:07-0400",
+                      "size": 3564
+                    },
+                    {
+                      "identifier": "745.9-1",
+                      "label": "\u00a7 745.9-1 Trust accounts.",
+                      "label_level": "\u00a7 745.9-1",
+                      "label_description": "Trust accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-10-01T18:50:39-0400",
+                      "size": 1186
+                    },
+                    {
+                      "identifier": "745.9-2",
+                      "label": "\u00a7 745.9-2 Retirement and other employee benefit plan accounts.",
+                      "label_level": "\u00a7 745.9-2",
+                      "label_description": "Retirement and other employee benefit plan accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-10-01T18:50:39-0400",
+                      "size": 3248
+                    },
+                    {
+                      "identifier": "745.10",
+                      "label": "\u00a7 745.10 Accounts held by government depositors.",
+                      "label_level": "\u00a7 745.10",
+                      "label_description": "Accounts held by government depositors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-27T21:00:07-0500",
+                      "size": 4306
+                    },
+                    {
+                      "identifier": "745.11",
+                      "label": "\u00a7 745.11 Accounts evidenced by negotiable instruments.",
+                      "label_level": "\u00a7 745.11",
+                      "label_description": "Accounts evidenced by negotiable instruments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 914
+                    },
+                    {
+                      "identifier": "745.12",
+                      "label": "\u00a7 745.12 Account obligations for payment of items forwarded for collection by depository institution acting as agent.",
+                      "label_level": "\u00a7 745.12",
+                      "label_description": "Account obligations for payment of items forwarded for collection by depository institution acting as agent.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1103
+                    },
+                    {
+                      "identifier": "745.13",
+                      "label": "\u00a7 745.13 Notification to members/shareholders.",
+                      "label_level": "\u00a7 745.13",
+                      "label_description": "Notification to members/shareholders.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-10-01T18:50:39-0400",
+                      "size": 892
+                    },
+                    {
+                      "identifier": "745.14",
+                      "label": "\u00a7 745.14 Interest on lawyers trust accounts and other similar escrow accounts.",
+                      "label_level": "\u00a7 745.14",
+                      "label_description": "Interest on lawyers trust accounts and other similar escrow accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-10-31T18:50:34-0400",
+                      "size": 3811
+                    }
+                  ],
+                  "descendant_range": "745.0 \u2013 745.14"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Payment of Share Insurance and Appeals",
+                  "label_level": "Subpart B",
+                  "label_description": "Payment of Share Insurance and Appeals",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 6777,
+                  "children": [
+                    {
+                      "identifier": "745.200",
+                      "label": "\u00a7 745.200 General.",
+                      "label_level": "\u00a7 745.200",
+                      "label_description": "General.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-27T21:00:07-0500",
+                      "size": 3691
+                    },
+                    {
+                      "identifier": "745.201",
+                      "label": "\u00a7 745.201 Processing of insurance claims.",
+                      "label_level": "\u00a7 745.201",
+                      "label_description": "Processing of insurance claims.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 1563
+                    },
+                    {
+                      "identifier": "745.202",
+                      "label": "\u00a7 745.202 Judicial review.",
+                      "label_level": "\u00a7 745.202",
+                      "label_description": "Judicial review.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-27T21:00:07-0500",
+                      "size": 1523
+                    }
+                  ],
+                  "descendant_range": "745.200 \u2013 745.202"
+                },
+                {
+                  "identifier": "Appendix to Part 745",
+                  "label": "Appendix to Part 745\u2014Examples of Insurance Coverage Afforded Accounts in Credit Unions Insured by the National Credit Union Share Insurance Fund\n",
+                  "label_level": "Appendix to Part 745",
+                  "label_description": "Examples of Insurance Coverage Afforded Accounts in Credit Unions Insured by the National Credit Union Share Insurance Fund\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2024-10-01T18:50:39-0400",
+                  "size": 30894
+                }
+              ],
+              "descendant_range": "745.0 \u2013 745.202"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

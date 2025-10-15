@@ -1,0 +1,141 @@
+{
+  "content_versions": [
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "21.1",
+      "name": "\u00a7 21.1   Purpose and scope of subpart A of this part.",
+      "part": "21",
+      "substantive": true,
+      "removed": false,
+      "subpart": "A",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "21.2",
+      "name": "\u00a7 21.2   Designation of security officer.",
+      "part": "21",
+      "substantive": true,
+      "removed": false,
+      "subpart": "A",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "21.3",
+      "name": "\u00a7 21.3   Security program.",
+      "part": "21",
+      "substantive": true,
+      "removed": false,
+      "subpart": "A",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "21.4",
+      "name": "\u00a7 21.4   Report.",
+      "part": "21",
+      "substantive": true,
+      "removed": false,
+      "subpart": "A",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "21.11",
+      "name": "\u00a7 21.11   Suspicious Activity Report.",
+      "part": "21",
+      "substantive": true,
+      "removed": false,
+      "subpart": "B",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "21.21",
+      "name": "\u00a7 21.21   Procedures for monitoring Bank Secrecy Act (BSA) compliance.",
+      "part": "21",
+      "substantive": true,
+      "removed": false,
+      "subpart": "C",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2022-03-18",
+      "amendment_date": "2022-03-18",
+      "issue_date": "2022-03-18",
+      "identifier": "21.11",
+      "name": "\u00a7 21.11   Suspicious Activity Report.",
+      "part": "21",
+      "substantive": true,
+      "removed": false,
+      "subpart": "B",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2022-05-01",
+      "amendment_date": "2022-05-01",
+      "issue_date": "2022-05-02",
+      "identifier": "21.11",
+      "name": "\u00a7 21.11   Suspicious Activity Report.",
+      "part": "21",
+      "substantive": true,
+      "removed": false,
+      "subpart": "B",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2022-05-01",
+      "amendment_date": "2022-05-01",
+      "issue_date": "2023-03-29",
+      "identifier": "21.11",
+      "name": "\u00a7 21.11   Suspicious Activity Report.",
+      "part": "21",
+      "substantive": false,
+      "removed": false,
+      "subpart": "B",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2023-03-29",
+      "identifier": "21.21",
+      "name": "\u00a7 21.21   Procedures for monitoring Bank Secrecy Act (BSA) compliance.",
+      "part": "21",
+      "substantive": false,
+      "removed": false,
+      "subpart": "C",
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "21",
+    "result_count": "10",
+    "latest_amendment_date": "2022-05-01",
+    "latest_issue_date": "2023-03-29"
+  }
+}

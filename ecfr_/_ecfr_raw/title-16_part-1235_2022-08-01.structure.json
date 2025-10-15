@@ -1,0 +1,76 @@
+{
+  "identifier": "16",
+  "label": "Title 16 - Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6517115,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3584829,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Consumer Product Safety Act Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Consumer Product Safety Act Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1372223,
+          "children": [
+            {
+              "identifier": "1235",
+              "label": "Part 1235 - Safety Standard for Baby Changing Products",
+              "label_level": "Part 1235",
+              "label_description": "Safety Standard for Baby Changing Products",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 1700,
+              "children": [
+                {
+                  "identifier": "1235.1",
+                  "label": "\u00a7 1235.1 Scope.",
+                  "label_level": "\u00a7 1235.1",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2019-06-28T20:00:06-0400",
+                  "size": 308
+                },
+                {
+                  "identifier": "1235.2",
+                  "label": "\u00a7 1235.2 Requirements for baby changing products.",
+                  "label_level": "\u00a7 1235.2",
+                  "label_description": "Requirements for baby changing products.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2022-08-02T22:10:20-0400",
+                  "size": 1392
+                }
+              ],
+              "descendant_range": "1235.1 \u2013 1235.2"
+            }
+          ],
+          "descendant_range": "1101 \u2013 1460"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}

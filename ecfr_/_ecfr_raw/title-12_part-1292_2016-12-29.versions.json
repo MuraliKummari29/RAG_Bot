@@ -1,0 +1,128 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1292.1",
+      "name": "\u00a7 1292.1   Definitions.",
+      "part": "1292",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1292.2",
+      "name": "\u00a7 1292.2   Scope.",
+      "part": "1292",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1292.3",
+      "name": "\u00a7 1292.3   Purpose.",
+      "part": "1292",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1292.4",
+      "name": "\u00a7 1292.4   Targeted Community Lending Plan.",
+      "part": "1292",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1292.5",
+      "name": "\u00a7 1292.5   Community Investment Cash Advance Programs.",
+      "part": "1292",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1292.6",
+      "name": "\u00a7 1292.6   Reporting.",
+      "part": "1292",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1292.7",
+      "name": "\u00a7 1292.7   Documentation.",
+      "part": "1292",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2023-03-29",
+      "identifier": "1292.1",
+      "name": "\u00a7 1292.1   Definitions.",
+      "part": "1292",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2023-03-29",
+      "identifier": "1292.5",
+      "name": "\u00a7 1292.5   Community Investment Cash Advance Programs.",
+      "part": "1292",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "1292",
+    "result_count": "9",
+    "latest_amendment_date": "2016-12-29",
+    "latest_issue_date": "2023-03-29"
+  }
+}

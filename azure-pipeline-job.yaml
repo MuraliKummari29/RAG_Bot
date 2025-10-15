@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Azure/azure-dev/main/schemas/v1.0/azure.yaml.json
+
+name: azure-search-openai-demo-pipeline-job
+metadata:
+  template: azure-search-openai-demo@0.0.3
+requiredVersions:
+  azd: ">= 1.17.0"
+services:
+  pipeline-job:
+    project: ./app/backend
+    language: py
+    host: containerapp
+    docker:
+      remoteBuild: false
+      dockerfile: Dockerfile.job
+    hooks:
+      prebuild:
+        windows:
+          shell: pwsh
+          run: echo "Building pipeline job container"
+          interactive: false
+          continueOnError: false
+        posix:
+          shell: sh
+          run: echo "Building pipeline job container"
+          interactive: false
+          continueOnError: false
+hooks:
+  preprovision:
+    windows:
+      shell: pwsh
+      run: ./scripts/auth_init.ps1
+      interactive: true
+      continueOnError: false
+    posix:
+      shell: sh
+      run: ./scripts/auth_init.sh
+      interactive: true
+      continueOnError: false
+  postprovision:
+    windows:
+      shell: pwsh
+      run: ./scripts/auth_update.ps1
+      interactive: true
+      continueOnError: false
+    posix:
+      shell: sh
+      run: ./scripts/auth_update.sh
+      interactive: true
+      continueOnError: false

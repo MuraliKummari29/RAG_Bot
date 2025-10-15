@@ -1,0 +1,639 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39749184,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII\u2014National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2902865,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2643859,
+          "children": [
+            {
+              "identifier": "741",
+              "label": "Part 741\u2014Requirements for Insurance",
+              "label_level": "Part 741",
+              "label_description": "Requirements for Insurance",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 133633,
+              "children": [
+                {
+                  "identifier": "741.0",
+                  "label": "\u00a7 741.0 Scope.",
+                  "label_level": "\u00a7 741.0",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1120
+                },
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014Regulations That Apply to Both Federal Credit Unions and Federally Insured State-Chartered Credit Unions and That Are Not Codified Elsewhere in NCUA's Regulations",
+                  "label_level": "Subpart A",
+                  "label_description": "Regulations That Apply to Both Federal Credit Unions and Federally Insured State-Chartered Credit Unions and That Are Not Codified Elsewhere in NCUA's Regulations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 48220,
+                  "children": [
+                    {
+                      "identifier": "741.1",
+                      "label": "\u00a7 741.1 Examination.",
+                      "label_level": "\u00a7 741.1",
+                      "label_description": "Examination.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 931
+                    },
+                    {
+                      "identifier": "741.2",
+                      "label": "\u00a7 741.2 Maximum borrowing authority.",
+                      "label_level": "\u00a7 741.2",
+                      "label_description": "Maximum borrowing authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-07-05T01:00:00-0400",
+                      "size": 1473
+                    },
+                    {
+                      "identifier": "741.3",
+                      "label": "\u00a7 741.3 Criteria.",
+                      "label_level": "\u00a7 741.3",
+                      "label_description": "Criteria.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-10-31T18:50:34-0400",
+                      "size": 7390
+                    },
+                    {
+                      "identifier": "741.4",
+                      "label": "\u00a7 741.4 Insurance premium and one percent deposit.",
+                      "label_level": "\u00a7 741.4",
+                      "label_description": "Insurance premium and one percent deposit.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 23343
+                    },
+                    {
+                      "identifier": "741.5",
+                      "label": "\u00a7 741.5 Notice of termination of excess insurance coverage.",
+                      "label_level": "\u00a7 741.5",
+                      "label_description": "Notice of termination of excess insurance coverage.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 514
+                    },
+                    {
+                      "identifier": "741.6",
+                      "label": "\u00a7 741.6 Financial and statistical and other reports.",
+                      "label_level": "\u00a7 741.6",
+                      "label_description": "Financial and statistical and other reports.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-27T21:00:07-0500",
+                      "size": 2826
+                    },
+                    {
+                      "identifier": "741.7",
+                      "label": "\u00a7 741.7 Conversion to a state-chartered credit union.",
+                      "label_level": "\u00a7 741.7",
+                      "label_description": "Conversion to a state-chartered credit union.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 665
+                    },
+                    {
+                      "identifier": "741.8",
+                      "label": "\u00a7 741.8 Purchase of assets and assumption of liabilities.",
+                      "label_level": "\u00a7 741.8",
+                      "label_description": "Purchase of assets and assumption of liabilities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-27T21:00:07-0500",
+                      "size": 2605
+                    },
+                    {
+                      "identifier": "741.9",
+                      "label": "\u00a7 741.9 Uninsured membership shares.",
+                      "label_level": "\u00a7 741.9",
+                      "label_description": "Uninsured membership shares.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 614
+                    },
+                    {
+                      "identifier": "741.10",
+                      "label": "\u00a7 741.10 Disclosure of share insurance.",
+                      "label_level": "\u00a7 741.10",
+                      "label_description": "Disclosure of share insurance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1023
+                    },
+                    {
+                      "identifier": "741.11",
+                      "label": "\u00a7 741.11 Foreign branching.",
+                      "label_level": "\u00a7 741.11",
+                      "label_description": "Foreign branching.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 3452
+                    },
+                    {
+                      "identifier": "741.12",
+                      "label": "\u00a7 741.12 Liquidity and contingency funding plans.",
+                      "label_level": "\u00a7 741.12",
+                      "label_description": "Liquidity and contingency funding plans.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3384
+                    }
+                  ],
+                  "descendant_range": "741.1 \u2013 741.12"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Regulations Codified Elsewhere in NCUA's Regulations as Applying to Federal Credit Unions That Also Apply to Federally Insured State-Chartered Credit Unions",
+                  "label_level": "Subpart B",
+                  "label_description": "Regulations Codified Elsewhere in NCUA's Regulations as Applying to Federal Credit Unions That Also Apply to Federally Insured State-Chartered Credit Unions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 20439,
+                  "children": [
+                    {
+                      "identifier": "741.201",
+                      "label": "\u00a7 741.201 Minimum fidelity bond requirements.",
+                      "label_level": "\u00a7 741.201",
+                      "label_description": "Minimum fidelity bond requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-27T21:00:07-0500",
+                      "size": 1030
+                    },
+                    {
+                      "identifier": "741.202",
+                      "label": "\u00a7 741.202 Audit and verification requirements.",
+                      "label_level": "\u00a7 741.202",
+                      "label_description": "Audit and verification requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1092
+                    },
+                    {
+                      "identifier": "741.203",
+                      "label": "\u00a7 741.203 Minimum loan policy requirements.",
+                      "label_level": "\u00a7 741.203",
+                      "label_description": "Minimum loan policy requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-08-08T18:40:15-0400",
+                      "size": 2346
+                    },
+                    {
+                      "identifier": "741.204",
+                      "label": "\u00a7 741.204 Maximum public unit and nonmember accounts, and low-income designation.",
+                      "label_level": "\u00a7 741.204",
+                      "label_description": "Maximum public unit and nonmember accounts, and low-income designation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 1542
+                    },
+                    {
+                      "identifier": "741.205",
+                      "label": "\u00a7 741.205 Reporting requirements for credit unions that are newly chartered or in troubled condition.",
+                      "label_level": "\u00a7 741.205",
+                      "label_description": "Reporting requirements for credit unions that are newly chartered or in troubled condition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1056
+                    },
+                    {
+                      "identifier": "741.206",
+                      "label": "\u00a7 741.206 Corporate credit unions.",
+                      "label_level": "\u00a7 741.206",
+                      "label_description": "Corporate credit unions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 374
+                    },
+                    {
+                      "identifier": "741.207",
+                      "label": "\u00a7 741.207 Community development revolving loan program for credit unions.",
+                      "label_level": "\u00a7 741.207",
+                      "label_description": "Community development revolving loan program for credit unions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 595
+                    },
+                    {
+                      "identifier": "741.208",
+                      "label": "\u00a7 741.208 Mergers of federally insured credit unions: voluntary termination or conversion of insured status.",
+                      "label_level": "\u00a7 741.208",
+                      "label_description": "Mergers of federally insured credit unions: voluntary termination or conversion of insured status.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-27T21:00:07-0500",
+                      "size": 898
+                    },
+                    {
+                      "identifier": "741.209",
+                      "label": "\u00a7 741.209 Management official interlocks.",
+                      "label_level": "\u00a7 741.209",
+                      "label_description": "Management official interlocks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 546
+                    },
+                    {
+                      "identifier": "741.210",
+                      "label": "\u00a7 741.210 Central liquidity facility.",
+                      "label_level": "\u00a7 741.210",
+                      "label_description": "Central liquidity facility.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 434
+                    },
+                    {
+                      "identifier": "741.211",
+                      "label": "\u00a7 741.211 Advertising.",
+                      "label_level": "\u00a7 741.211",
+                      "label_description": "Advertising.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 372
+                    },
+                    {
+                      "identifier": "741.212",
+                      "label": "\u00a7 741.212 Share insurance.",
+                      "label_level": "\u00a7 741.212",
+                      "label_description": "Share insurance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 738
+                    },
+                    {
+                      "identifier": "741.213",
+                      "label": "\u00a7 741.213 Administrative actions, adjudicative hearings, rules of practice and procedure.",
+                      "label_level": "\u00a7 741.213",
+                      "label_description": "Administrative actions, adjudicative hearings, rules of practice and procedure.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 600
+                    },
+                    {
+                      "identifier": "741.214",
+                      "label": "\u00a7 741.214 Report of crime or catastrophic act and Bank Secrecy Act compliance.",
+                      "label_level": "\u00a7 741.214",
+                      "label_description": "Report of crime or catastrophic act and Bank Secrecy Act compliance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 424
+                    },
+                    {
+                      "identifier": "741.215",
+                      "label": "\u00a7 741.215 Records preservation program.",
+                      "label_level": "\u00a7 741.215",
+                      "label_description": "Records preservation program.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 405
+                    },
+                    {
+                      "identifier": "741.216",
+                      "label": "\u00a7 741.216 Flood insurance.",
+                      "label_level": "\u00a7 741.216",
+                      "label_description": "Flood insurance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 372
+                    },
+                    {
+                      "identifier": "741.217",
+                      "label": "\u00a7 741.217 Truth in savings.",
+                      "label_level": "\u00a7 741.217",
+                      "label_description": "Truth in savings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 373
+                    },
+                    {
+                      "identifier": "741.218",
+                      "label": "\u00a7 741.218 Involuntary liquidation and creditor claims.",
+                      "label_level": "\u00a7 741.218",
+                      "label_description": "Involuntary liquidation and creditor claims.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 471
+                    },
+                    {
+                      "identifier": "741.219",
+                      "label": "\u00a7 741.219 Investment requirements.",
+                      "label_level": "\u00a7 741.219",
+                      "label_description": "Investment requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-06-28T22:10:07-0400",
+                      "size": 832
+                    },
+                    {
+                      "identifier": "741.220",
+                      "label": "\u00a7 741.220 Privacy of consumer financial information.",
+                      "label_level": "\u00a7 741.220",
+                      "label_description": "Privacy of consumer financial information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 503
+                    },
+                    {
+                      "identifier": "741.221",
+                      "label": "\u00a7 741.221 Suretyship and guaranty requirements.",
+                      "label_level": "\u00a7 741.221",
+                      "label_description": "Suretyship and guaranty requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 582
+                    },
+                    {
+                      "identifier": "741.222",
+                      "label": "\u00a7 741.222 Credit union service organizations.",
+                      "label_level": "\u00a7 741.222",
+                      "label_description": "Credit union service organizations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1965
+                    },
+                    {
+                      "identifier": "741.223",
+                      "label": "\u00a7 741.223 Registration of residential mortgage loan originators.",
+                      "label_level": "\u00a7 741.223",
+                      "label_description": "Registration of residential mortgage loan originators.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 516
+                    },
+                    {
+                      "identifier": "741.224",
+                      "label": "\u00a7 741.224 Golden parachute and indemnification payments.",
+                      "label_level": "\u00a7 741.224",
+                      "label_description": "Golden parachute and indemnification payments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 443
+                    },
+                    {
+                      "identifier": "741.225",
+                      "label": "\u00a7 741.225 Loan participations.",
+                      "label_level": "\u00a7 741.225",
+                      "label_description": "Loan participations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-27T21:00:07-0500",
+                      "size": 539
+                    },
+                    {
+                      "identifier": "741.226",
+                      "label": "\u00a7 741.226 Subordinated Debt.",
+                      "label_level": "\u00a7 741.226",
+                      "label_description": "Subordinated Debt.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 639
+                    },
+                    {
+                      "identifier": "741.227",
+                      "label": "\u00a7 741.227 Loans to credit unions.",
+                      "label_level": "\u00a7 741.227",
+                      "label_description": "Loans to credit unions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 423
+                    },
+                    {
+                      "identifier": "741.228",
+                      "label": "\u00a7 741.228 xxx",
+                      "label_level": "\u00a7 741.228",
+                      "label_description": "xxx",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-12-27T18:50:23-0500",
+                      "size": 329
+                    }
+                  ],
+                  "descendant_range": "741.201 \u2013 741.228"
+                },
+                {
+                  "identifier": "Appendix A to Part 741",
+                  "label": "Appendix A to Part 741\u2014Guidance for an Interest Rate Risk Policy and an Effective Program\n",
+                  "label_level": "Appendix A to Part 741",
+                  "label_description": "Guidance for an Interest Rate Risk Policy and an Effective Program\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 28504
+                },
+                {
+                  "identifier": "Appendix B to Part 741",
+                  "label": "Appendix B to Part 741\u2014Loan Workouts, Nonaccrual Policy, and Regulatory Reporting of Troubled Debt Restructured Loans\n",
+                  "label_level": "Appendix B to Part 741",
+                  "label_description": "Loan Workouts, Nonaccrual Policy, and Regulatory Reporting of Troubled Debt Restructured Loans\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2024-06-12T18:40:16-0400",
+                  "size": 35350
+                }
+              ],
+              "descendant_range": "741.0 \u2013 741.228"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

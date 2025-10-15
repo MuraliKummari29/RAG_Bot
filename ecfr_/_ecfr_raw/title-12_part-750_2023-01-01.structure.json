@@ -1,0 +1,154 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37158406,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2855719,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2596844,
+          "children": [
+            {
+              "identifier": "750",
+              "label": "Part 750 - Golden Parachute and Indemnification Payments",
+              "label_level": "Part 750",
+              "label_description": "Golden Parachute and Indemnification Payments",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 27457,
+              "children": [
+                {
+                  "identifier": "750.0",
+                  "label": "\u00a7 750.0 Scope.",
+                  "label_level": "\u00a7 750.0",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-02-27T21:00:07-0500",
+                  "size": 3251
+                },
+                {
+                  "identifier": "750.1",
+                  "label": "\u00a7 750.1 Definitions.",
+                  "label_level": "\u00a7 750.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-02-27T21:00:07-0500",
+                  "size": 12697
+                },
+                {
+                  "identifier": "750.2",
+                  "label": "\u00a7 750.2 Golden parachute payments prohibited.",
+                  "label_level": "\u00a7 750.2",
+                  "label_description": "Golden parachute payments prohibited.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-02-27T21:00:07-0500",
+                  "size": 378
+                },
+                {
+                  "identifier": "750.3",
+                  "label": "\u00a7 750.3 Prohibited indemnification payments.",
+                  "label_level": "\u00a7 750.3",
+                  "label_description": "Prohibited indemnification payments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-02-27T21:00:07-0500",
+                  "size": 556
+                },
+                {
+                  "identifier": "750.4",
+                  "label": "\u00a7 750.4 Permissible golden parachute payments.",
+                  "label_level": "\u00a7 750.4",
+                  "label_description": "Permissible golden parachute payments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-02-27T21:00:07-0500",
+                  "size": 4124
+                },
+                {
+                  "identifier": "750.5",
+                  "label": "\u00a7 750.5 Permissible indemnification payments.",
+                  "label_level": "\u00a7 750.5",
+                  "label_description": "Permissible indemnification payments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-10-05T22:00:08-0400",
+                  "size": 3565
+                },
+                {
+                  "identifier": "750.6",
+                  "label": "\u00a7 750.6 Filing instructions; appeal.",
+                  "label_level": "\u00a7 750.6",
+                  "label_description": "Filing instructions; appeal.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-01-04T21:00:09-0500",
+                  "size": 1700
+                },
+                {
+                  "identifier": "750.7",
+                  "label": "\u00a7 750.7 Applicability in the event of liquidation or conservatorship.",
+                  "label_level": "\u00a7 750.7",
+                  "label_description": "Applicability in the event of liquidation or conservatorship.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-02-27T21:00:07-0500",
+                  "size": 1186
+                }
+              ],
+              "descendant_range": "750.0 \u2013 750.7"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

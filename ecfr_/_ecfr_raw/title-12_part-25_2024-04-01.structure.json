@@ -1,0 +1,635 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39604334,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5270439,
+      "children": [
+        {
+          "identifier": "25",
+          "label": "Part 25\u2014Community Reinvestment Act and Interstate Deposit Production Regulations",
+          "label_level": "Part 25",
+          "label_description": "Community Reinvestment Act and Interstate Deposit Production Regulations",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 619210,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General",
+              "label_level": "Subpart A",
+              "label_description": "General",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 56762,
+              "children": [
+                {
+                  "identifier": "25.11",
+                  "label": "\u00a7 25.11 Authority, purposes, and scope.",
+                  "label_level": "\u00a7 25.11",
+                  "label_description": "Authority, purposes, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 3777
+                },
+                {
+                  "identifier": "25.12",
+                  "label": "\u00a7 25.12 Definitions.",
+                  "label_level": "\u00a7 25.12",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 25329
+                },
+                {
+                  "identifier": "25.13",
+                  "label": "\u00a7 25.13 Consideration of community development loans, community development investments, and community development services.",
+                  "label_level": "\u00a7 25.13",
+                  "label_description": "Consideration of community development loans, community development investments, and community development services.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 21462
+                },
+                {
+                  "identifier": "25.14",
+                  "label": "\u00a7 25.14 Community development illustrative list; Confirmation of eligibility.",
+                  "label_level": "\u00a7 25.14",
+                  "label_description": "Community development illustrative list; Confirmation of eligibility.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 3255
+                },
+                {
+                  "identifier": "25.15",
+                  "label": "\u00a7 25.15 Impact and responsiveness review of community development loans, community development investments, and community development services.",
+                  "label_level": "\u00a7 25.15",
+                  "label_description": "Impact and responsiveness review of community development loans, community development investments, and community development services.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2939
+                }
+              ],
+              "descendant_range": "25.11 \u2013 25.15"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Geographic Considerations",
+              "label_level": "Subpart B",
+              "label_description": "Geographic Considerations",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 10584,
+              "children": [
+                {
+                  "identifier": "25.16",
+                  "label": "\u00a7 25.16 Facility-based assessment areas.",
+                  "label_level": "\u00a7 25.16",
+                  "label_description": "Facility-based assessment areas.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 3230
+                },
+                {
+                  "identifier": "25.17",
+                  "label": "\u00a7 25.17 Retail lending assessment areas.",
+                  "label_level": "\u00a7 25.17",
+                  "label_description": "Retail lending assessment areas.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 3827
+                },
+                {
+                  "identifier": "25.18",
+                  "label": "\u00a7 25.18 Outside retail lending areas.",
+                  "label_level": "\u00a7 25.18",
+                  "label_description": "Outside retail lending areas.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2712
+                },
+                {
+                  "identifier": "25.19",
+                  "label": "\u00a7 25.19 Areas for eligible community development loans, community development investments, and community development services.",
+                  "label_level": "\u00a7 25.19",
+                  "label_description": "Areas for eligible community development loans, community development investments, and community development services.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 599
+                },
+                {
+                  "identifier": "25.20",
+                  "label": "\u00a7 25.20 [Reserved]",
+                  "label_level": "\u00a7 25.20",
+                  "label_description": "\u00a7 25.20 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 216
+                }
+              ],
+              "descendant_range": "25.16 \u2013 25.20"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Standards for Assessing Performance",
+              "label_level": "Subpart C",
+              "label_description": "Standards for Assessing Performance",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 146257,
+              "children": [
+                {
+                  "identifier": "25.21",
+                  "label": "\u00a7 25.21 Evaluation of CRA performance in general.",
+                  "label_level": "\u00a7 25.21",
+                  "label_description": "Evaluation of CRA performance in general.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 14701
+                },
+                {
+                  "identifier": "25.22",
+                  "label": "\u00a7 25.22 Retail lending test.",
+                  "label_level": "\u00a7 25.22",
+                  "label_description": "Retail lending test.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 25004
+                },
+                {
+                  "identifier": "25.23",
+                  "label": "\u00a7 25.23 Retail services and products test.",
+                  "label_level": "\u00a7 25.23",
+                  "label_description": "Retail services and products test.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 17367
+                },
+                {
+                  "identifier": "25.24",
+                  "label": "\u00a7 25.24 Community development financing test.",
+                  "label_level": "\u00a7 25.24",
+                  "label_description": "Community development financing test.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 16592
+                },
+                {
+                  "identifier": "25.25",
+                  "label": "\u00a7 25.25 Community development services test.",
+                  "label_level": "\u00a7 25.25",
+                  "label_description": "Community development services test.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 4464
+                },
+                {
+                  "identifier": "25.26",
+                  "label": "\u00a7 25.26 Limited purpose banks and savings associations.",
+                  "label_level": "\u00a7 25.26",
+                  "label_description": "Limited purpose banks and savings associations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 11161
+                },
+                {
+                  "identifier": "25.27",
+                  "label": "\u00a7 25.27 Strategic plan.",
+                  "label_level": "\u00a7 25.27",
+                  "label_description": "Strategic plan.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 29753
+                },
+                {
+                  "identifier": "25.28",
+                  "label": "\u00a7 25.28 Assigned conclusions and ratings.",
+                  "label_level": "\u00a7 25.28",
+                  "label_description": "Assigned conclusions and ratings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 13665
+                },
+                {
+                  "identifier": "25.29",
+                  "label": "\u00a7 25.29 Small bank and savings association performance evaluation.",
+                  "label_level": "\u00a7 25.29",
+                  "label_description": "Small bank and savings association performance evaluation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 5648
+                },
+                {
+                  "identifier": "25.30",
+                  "label": "\u00a7 25.30 Intermediate bank and savings association performance evaluation.",
+                  "label_level": "\u00a7 25.30",
+                  "label_description": "Intermediate bank and savings association performance evaluation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 5173
+                },
+                {
+                  "identifier": "25.31",
+                  "label": "\u00a7 25.31 Effect of CRA performance on applications.",
+                  "label_level": "\u00a7 25.31",
+                  "label_description": "Effect of CRA performance on applications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2729
+                }
+              ],
+              "descendant_range": "25.21 \u2013 25.31"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Records, Reporting, Disclosure, and Public Engagement Requirements",
+              "label_level": "Subpart D",
+              "label_description": "Records, Reporting, Disclosure, and Public Engagement Requirements",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 49812,
+              "children": [
+                {
+                  "identifier": "25.42",
+                  "label": "\u00a7 25.42 Data collection, reporting, and disclosure.",
+                  "label_level": "\u00a7 25.42",
+                  "label_description": "Data collection, reporting, and disclosure.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 37387
+                },
+                {
+                  "identifier": "25.43",
+                  "label": "\u00a7 25.43 Content and availability of public file.",
+                  "label_level": "\u00a7 25.43",
+                  "label_description": "Content and availability of public file.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 8576
+                },
+                {
+                  "identifier": "25.44",
+                  "label": "\u00a7 25.44 Public notice by banks and savings associations.",
+                  "label_level": "\u00a7 25.44",
+                  "label_description": "Public notice by banks and savings associations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1038
+                },
+                {
+                  "identifier": "25.45",
+                  "label": "\u00a7 25.45 Publication of planned examination schedule.",
+                  "label_level": "\u00a7 25.45",
+                  "label_description": "Publication of planned examination schedule.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 498
+                },
+                {
+                  "identifier": "25.46",
+                  "label": "\u00a7 25.46 Public engagement.",
+                  "label_level": "\u00a7 25.46",
+                  "label_description": "Public engagement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2313
+                }
+              ],
+              "descendant_range": "25.42 \u2013 25.46"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E\u2014Transition Rules",
+              "label_level": "Subpart E",
+              "label_description": "Transition Rules",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 4830,
+              "children": [
+                {
+                  "identifier": "25.51",
+                  "label": "\u00a7 25.51 Applicability dates and transition provisions.",
+                  "label_level": "\u00a7 25.51",
+                  "label_description": "Applicability dates and transition provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 4830
+                }
+              ],
+              "descendant_range": "25.51"
+            },
+            {
+              "identifier": "F",
+              "label": "Subpart F\u2014Prohibition Against Use of Interstate Branches Primarily for Deposit Production",
+              "label_level": "Subpart F",
+              "label_description": "Prohibition Against Use of Interstate Branches Primarily for Deposit Production",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 10370,
+              "children": [
+                {
+                  "identifier": "25.61",
+                  "label": "\u00a7 25.61 Purpose and scope.",
+                  "label_level": "\u00a7 25.61",
+                  "label_description": "Purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1245
+                },
+                {
+                  "identifier": "25.62",
+                  "label": "\u00a7 25.62 Definitions.",
+                  "label_level": "\u00a7 25.62",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 4184
+                },
+                {
+                  "identifier": "25.63",
+                  "label": "\u00a7 25.63 Loan-to-deposit ratio screen.",
+                  "label_level": "\u00a7 25.63",
+                  "label_description": "Loan-to-deposit ratio screen.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1211
+                },
+                {
+                  "identifier": "25.64",
+                  "label": "\u00a7 25.64 Credit needs determination.",
+                  "label_level": "\u00a7 25.64",
+                  "label_description": "Credit needs determination.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1688
+                },
+                {
+                  "identifier": "25.65",
+                  "label": "\u00a7 25.65 Sanctions.",
+                  "label_level": "\u00a7 25.65",
+                  "label_description": "Sanctions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2042
+                }
+              ],
+              "descendant_range": "25.61 \u2013 25.65"
+            },
+            {
+              "identifier": "Appendix A to Part 25",
+              "label": "Appendix A to Part 25\u2014Calculations for the Retail Lending Test\n",
+              "label_level": "Appendix A to Part 25",
+              "label_description": "Calculations for the Retail Lending Test\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-04-02T20:00:14-0400",
+              "size": 89771
+            },
+            {
+              "identifier": "Appendix B to Part 25",
+              "label": "Appendix B to Part 25\u2014Calculations for the Community Development Tests\n",
+              "label_level": "Appendix B to Part 25",
+              "label_description": "Calculations for the Community Development Tests\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-04-02T20:00:14-0400",
+              "size": 75796
+            },
+            {
+              "identifier": "Appendix C to Part 25",
+              "label": "Appendix C to Part 25\u2014Performance Test Conclusions\n",
+              "label_level": "Appendix C to Part 25",
+              "label_description": "Performance Test Conclusions\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-04-02T20:00:14-0400",
+              "size": 25712
+            },
+            {
+              "identifier": "Appendix D to Part 25",
+              "label": "Appendix D to Part 25\u2014Ratings\n",
+              "label_level": "Appendix D to Part 25",
+              "label_description": "Ratings\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-04-02T20:00:14-0400",
+              "size": 16558
+            },
+            {
+              "identifier": "Appendix E to Part 25",
+              "label": "Appendix E to Part 25\u2014Small Bank and Savings Association and Intermediate Bank and Savings Association Performance Evaluation Conclusions and Ratings\n",
+              "label_level": "Appendix E to Part 25",
+              "label_description": "Small Bank and Savings Association and Intermediate Bank and Savings Association Performance Evaluation Conclusions and Ratings\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-04-02T20:00:14-0400",
+              "size": 8491
+            },
+            {
+              "identifier": "Appendix F to Part 25",
+              "label": "Appendix F to Part 25\u2014CRA Notice\n",
+              "label_level": "Appendix F to Part 25",
+              "label_description": "CRA Notice\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-04-02T20:00:14-0400",
+              "size": 6450
+            },
+            {
+              "identifier": "Appendix G to Part 25",
+              "label": "Appendix G to Part 25\u2014Community Reinvestment Act and Interstate Deposit Production Regulations\n",
+              "label_level": "Appendix G to Part 25",
+              "label_description": "Community Reinvestment Act and Interstate Deposit Production Regulations\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-04-02T20:00:14-0400",
+              "size": 117817
+            }
+          ],
+          "descendant_range": "25.11 \u2013 25.65"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

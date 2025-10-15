@@ -1,0 +1,193 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37384172,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII\u2014Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2473317,
+      "children": [
+        {
+          "identifier": "C",
+          "label": "Subchapter C\u2014Enterprises",
+          "label_level": "Subchapter C",
+          "label_description": "Enterprises",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 569234,
+          "children": [
+            {
+              "identifier": "1253",
+              "label": "Part 1253\u2014Prior Approval for Enterprise Products",
+              "label_level": "Part 1253",
+              "label_description": "Prior Approval for Enterprise Products",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 25364,
+              "children": [
+                {
+                  "identifier": "1253.1",
+                  "label": "\u00a7 1253.1 Purpose and authority.",
+                  "label_level": "\u00a7 1253.1",
+                  "label_description": "Purpose and authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2023-05-01T21:50:13-0400",
+                  "size": 538
+                },
+                {
+                  "identifier": "1253.2",
+                  "label": "\u00a7 1253.2 Definitions.",
+                  "label_level": "\u00a7 1253.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2023-05-01T21:50:13-0400",
+                  "size": 2105
+                },
+                {
+                  "identifier": "1253.3",
+                  "label": "\u00a7 1253.3 New activity description and exclusions.",
+                  "label_level": "\u00a7 1253.3",
+                  "label_description": "New activity description and exclusions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2023-05-01T21:50:13-0400",
+                  "size": 3196
+                },
+                {
+                  "identifier": "1253.4",
+                  "label": "\u00a7 1253.4 New product determination.",
+                  "label_level": "\u00a7 1253.4",
+                  "label_description": "New product determination.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2023-05-01T21:50:13-0400",
+                  "size": 1458
+                },
+                {
+                  "identifier": "1253.5",
+                  "label": "\u00a7 1253.5 Notice of new activity.",
+                  "label_level": "\u00a7 1253.5",
+                  "label_description": "Notice of new activity.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2023-05-01T21:50:13-0400",
+                  "size": 2674
+                },
+                {
+                  "identifier": "1253.6",
+                  "label": "\u00a7 1253.6 Request for prior approval of a new product; public notice; standards for approval.",
+                  "label_level": "\u00a7 1253.6",
+                  "label_description": "Request for prior approval of a new product; public notice; standards for approval.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2023-05-01T21:50:13-0400",
+                  "size": 4450
+                },
+                {
+                  "identifier": "1253.7",
+                  "label": "\u00a7 1253.7 Temporary approval of a new product.",
+                  "label_level": "\u00a7 1253.7",
+                  "label_description": "Temporary approval of a new product.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2023-05-01T21:50:13-0400",
+                  "size": 1872
+                },
+                {
+                  "identifier": "1253.8",
+                  "label": "\u00a7 1253.8 Substantially similar activities.",
+                  "label_level": "\u00a7 1253.8",
+                  "label_description": "Substantially similar activities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2023-05-01T21:50:13-0400",
+                  "size": 3033
+                },
+                {
+                  "identifier": "1253.9",
+                  "label": "\u00a7 1253.9 New activity and new product submission requirements.",
+                  "label_level": "\u00a7 1253.9",
+                  "label_description": "New activity and new product submission requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2023-05-01T21:50:13-0400",
+                  "size": 4585
+                },
+                {
+                  "identifier": "1253.10",
+                  "label": "\u00a7 1253.10 Public disclosure.",
+                  "label_level": "\u00a7 1253.10",
+                  "label_description": "Public disclosure.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2023-05-01T21:50:13-0400",
+                  "size": 718
+                },
+                {
+                  "identifier": "1253.11",
+                  "label": "\u00a7 1253.11 Preservation of authority.",
+                  "label_level": "\u00a7 1253.11",
+                  "label_description": "Preservation of authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2023-05-01T21:50:13-0400",
+                  "size": 735
+                }
+              ],
+              "descendant_range": "1253.1 \u2013 1253.11"
+            }
+          ],
+          "descendant_range": "1240 \u2013 1254"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

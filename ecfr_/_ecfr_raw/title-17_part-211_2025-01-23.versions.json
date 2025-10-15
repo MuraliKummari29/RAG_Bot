@@ -1,0 +1,50 @@
+{
+  "content_versions": [
+    {
+      "date": "2024-03-28",
+      "amendment_date": "2024-03-28",
+      "issue_date": "2024-03-28",
+      "identifier": "210.14-01-02",
+      "name": "\u00a7\u00a7 210.14-01-02   xxx",
+      "part": "211",
+      "substantive": true,
+      "removed": false,
+      "subpart": "B",
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2024-04-12",
+      "amendment_date": "2024-04-12",
+      "issue_date": "2024-04-12",
+      "identifier": "210.14-01-02",
+      "name": "\u00a7\u00a7 210.14-01-02   xxx",
+      "part": "211",
+      "substantive": true,
+      "removed": false,
+      "subpart": "B",
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2025-01-23",
+      "amendment_date": "2025-01-23",
+      "issue_date": "2025-01-23",
+      "identifier": "210.14-01-02",
+      "name": "\u00a7\u00a7 210.14-01-02   xxx",
+      "part": "211",
+      "substantive": true,
+      "removed": true,
+      "subpart": "B",
+      "title": "17",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "17",
+    "part": "211",
+    "result_count": "3",
+    "latest_amendment_date": "2025-01-23",
+    "latest_issue_date": "2025-01-23"
+  }
+}

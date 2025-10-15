@@ -1,0 +1,199 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38428272,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941227,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1747466,
+          "children": [
+            {
+              "identifier": "613",
+              "label": "Part 613 - Eligibility and Scope of Financing",
+              "label_level": "Part 613",
+              "label_description": "Eligibility and Scope of Financing",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 31443,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Financing Under Titles I and II of the Farm Credit Act",
+                  "label_level": "Subpart A",
+                  "label_description": "Financing Under Titles I and II of the Farm Credit Act",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 14644,
+                  "children": [
+                    {
+                      "identifier": "613.3000",
+                      "label": "\u00a7 613.3000 Financing for farmers, ranchers, and aquatic producers or harvesters.",
+                      "label_level": "\u00a7 613.3000",
+                      "label_description": "Financing for farmers, ranchers, and aquatic producers or harvesters.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1856
+                    },
+                    {
+                      "identifier": "613.3005",
+                      "label": "\u00a7 613.3005 Lending objective.",
+                      "label_level": "\u00a7 613.3005",
+                      "label_description": "Lending objective.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1570
+                    },
+                    {
+                      "identifier": "613.3010",
+                      "label": "\u00a7 613.3010 Financing for processing or marketing operations.",
+                      "label_level": "\u00a7 613.3010",
+                      "label_description": "Financing for processing or marketing operations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6761
+                    },
+                    {
+                      "identifier": "613.3020",
+                      "label": "\u00a7 613.3020 Financing for farm-related service businesses.",
+                      "label_level": "\u00a7 613.3020",
+                      "label_description": "Financing for farm-related service businesses.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1730
+                    },
+                    {
+                      "identifier": "613.3030",
+                      "label": "\u00a7 613.3030 Rural home financing.",
+                      "label_level": "\u00a7 613.3030",
+                      "label_description": "Rural home financing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2727
+                    }
+                  ],
+                  "descendant_range": "613.3000 \u2013 613.3030"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Financing for Banks Operating Under Title III of the Farm Credit Act",
+                  "label_level": "Subpart B",
+                  "label_description": "Financing for Banks Operating Under Title III of the Farm Credit Act",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 13222,
+                  "children": [
+                    {
+                      "identifier": "613.3100",
+                      "label": "\u00a7 613.3100 Domestic lending.",
+                      "label_level": "\u00a7 613.3100",
+                      "label_description": "Domestic lending.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 9564
+                    },
+                    {
+                      "identifier": "613.3200",
+                      "label": "\u00a7 613.3200 International lending.",
+                      "label_level": "\u00a7 613.3200",
+                      "label_description": "International lending.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3658
+                    }
+                  ],
+                  "descendant_range": "613.3100 \u2013 613.3200"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Similar Entity Authority Under Sections 3.1(11)(B) and 4.18A of the Act",
+                  "label_level": "Subpart C",
+                  "label_description": "Similar Entity Authority Under Sections 3.1(11)(B) and 4.18A of the Act",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 3577,
+                  "children": [
+                    {
+                      "identifier": "613.3300",
+                      "label": "\u00a7 613.3300 Participations and other interests in loans to similar entities.",
+                      "label_level": "\u00a7 613.3300",
+                      "label_description": "Participations and other interests in loans to similar entities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-07-05T01:00:00-0400",
+                      "size": 3577
+                    }
+                  ],
+                  "descendant_range": "613.3300"
+                }
+              ],
+              "descendant_range": "613.3000 \u2013 613.3300"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

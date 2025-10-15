@@ -1,0 +1,1044 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 35847913,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2780475,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations Affecting the Operations of the National Credit Union Administration",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations Affecting the Operations of the National Credit Union Administration",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 252095,
+          "children": [
+            {
+              "identifier": "792",
+              "label": "Part 792 - Requests for Information Under the Freedom of Information Act and Privacy Act, and by Subpoena; Security Procedures for Classified Information",
+              "label_level": "Part 792",
+              "label_description": "Requests for Information Under the Freedom of Information Act and Privacy Act, and by Subpoena; Security Procedures for Classified Information",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 112892,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - The Freedom of Information Act",
+                  "label_level": "Subpart A",
+                  "label_description": "The Freedom of Information Act",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 49544,
+                  "children": [
+                    {
+                      "generated_id": true,
+                      "identifier": "ECFR8f04904d4cf3008",
+                      "label": "General Purpose",
+                      "label_level": "General Purpose",
+                      "label_description": "General Purpose",
+                      "reserved": false,
+                      "type": "subject_group",
+                      "size": 396,
+                      "children": [
+                        {
+                          "identifier": "792.01",
+                          "label": "\u00a7 792.01 What is the purpose of this subpart?",
+                          "label_level": "\u00a7 792.01",
+                          "label_description": "What is the purpose of this subpart?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 396
+                        }
+                      ],
+                      "descendant_range": "792.01"
+                    },
+                    {
+                      "generated_id": true,
+                      "identifier": "ECFR3d0def7cff62ef7",
+                      "label": "Records Publicly Available",
+                      "label_level": "Records Publicly Available",
+                      "label_description": "Records Publicly Available",
+                      "reserved": false,
+                      "type": "subject_group",
+                      "size": 4871,
+                      "children": [
+                        {
+                          "identifier": "792.02",
+                          "label": "\u00a7 792.02 What records does NCUA make available to the public for inspection and copying?",
+                          "label_level": "\u00a7 792.02",
+                          "label_description": "What records does NCUA make available to the public for inspection and copying?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-07-05T01:00:00-0400",
+                          "size": 1487
+                        },
+                        {
+                          "identifier": "792.03",
+                          "label": "\u00a7 792.03 How will I know which records to request?",
+                          "label_level": "\u00a7 792.03",
+                          "label_description": "How will I know which records to request?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-07-05T01:00:00-0400",
+                          "size": 1875
+                        },
+                        {
+                          "identifier": "792.04",
+                          "label": "\u00a7 792.04 How can I obtain these records?",
+                          "label_level": "\u00a7 792.04",
+                          "label_description": "How can I obtain these records?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 947
+                        },
+                        {
+                          "identifier": "792.05",
+                          "label": "\u00a7 792.05 What is the significance of records made available and indexed?",
+                          "label_level": "\u00a7 792.05",
+                          "label_description": "What is the significance of records made available and indexed?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 562
+                        }
+                      ],
+                      "descendant_range": "792.02 \u2013 792.05"
+                    },
+                    {
+                      "generated_id": true,
+                      "identifier": "ECFR9b6133f9c7ee49b",
+                      "label": "Records Available Upon Request",
+                      "label_level": "Records Available Upon Request",
+                      "label_description": "Records Available Upon Request",
+                      "reserved": false,
+                      "type": "subject_group",
+                      "size": 21595,
+                      "children": [
+                        {
+                          "identifier": "792.06",
+                          "label": "\u00a7 792.06 Can I obtain other records?",
+                          "label_level": "\u00a7 792.06",
+                          "label_description": "Can I obtain other records?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 643
+                        },
+                        {
+                          "identifier": "792.07",
+                          "label": "\u00a7 792.07 Where do I send my request?",
+                          "label_level": "\u00a7 792.07",
+                          "label_description": "Where do I send my request?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 1314
+                        },
+                        {
+                          "identifier": "792.08",
+                          "label": "\u00a7 792.08 What must I include in my request?",
+                          "label_level": "\u00a7 792.08",
+                          "label_description": "What must I include in my request?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 1835
+                        },
+                        {
+                          "identifier": "792.09",
+                          "label": "\u00a7 792.09 What if my request does not meet the requirements of this subpart?",
+                          "label_level": "\u00a7 792.09",
+                          "label_description": "What if my request does not meet the requirements of this subpart?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 547
+                        },
+                        {
+                          "identifier": "792.10",
+                          "label": "\u00a7 792.10 What will NCUA do with my request?",
+                          "label_level": "\u00a7 792.10",
+                          "label_description": "What will NCUA do with my request?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-07-05T01:00:00-0400",
+                          "size": 2841
+                        },
+                        {
+                          "identifier": "792.11",
+                          "label": "\u00a7 792.11 What kind of records are exempt from public disclosure?",
+                          "label_level": "\u00a7 792.11",
+                          "label_description": "What kind of records are exempt from public disclosure?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-07-05T01:00:00-0400",
+                          "size": 5939
+                        },
+                        {
+                          "identifier": "792.12",
+                          "label": "\u00a7 792.12 How will I know what records NCUA has determined to be exempt?",
+                          "label_level": "\u00a7 792.12",
+                          "label_description": "How will I know what records NCUA has determined to be exempt?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 672
+                        },
+                        {
+                          "identifier": "792.13",
+                          "label": "\u00a7 792.13 Can I get the records in different forms or formats?",
+                          "label_level": "\u00a7 792.13",
+                          "label_description": "Can I get the records in different forms or formats?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 490
+                        },
+                        {
+                          "identifier": "792.14",
+                          "label": "\u00a7 792.14 Who is responsible for responding to my request?",
+                          "label_level": "\u00a7 792.14",
+                          "label_description": "Who is responsible for responding to my request?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 1273
+                        },
+                        {
+                          "identifier": "792.15",
+                          "label": "\u00a7 792.15 How long will it take to process my request?",
+                          "label_level": "\u00a7 792.15",
+                          "label_description": "How long will it take to process my request?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-07-05T01:00:00-0400",
+                          "size": 1652
+                        },
+                        {
+                          "identifier": "792.16",
+                          "label": "\u00a7 792.16 What unusual circumstances can delay NCUA's response?",
+                          "label_level": "\u00a7 792.16",
+                          "label_description": "What unusual circumstances can delay NCUA's response?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-07-05T01:00:00-0400",
+                          "size": 2357
+                        },
+                        {
+                          "identifier": "792.17",
+                          "label": "\u00a7 792.17 What can I do if the time limit passes and I still have not received a response?",
+                          "label_level": "\u00a7 792.17",
+                          "label_description": "What can I do if the time limit passes and I still have not received a response?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-07-05T01:00:00-0400",
+                          "size": 2032
+                        }
+                      ],
+                      "descendant_range": "792.06 \u2013 792.17"
+                    },
+                    {
+                      "generated_id": true,
+                      "identifier": "ECFR6ff88e59dfc0841",
+                      "label": "Expedited Processing",
+                      "label_level": "Expedited Processing",
+                      "label_description": "Expedited Processing",
+                      "reserved": false,
+                      "type": "subject_group",
+                      "size": 1801,
+                      "children": [
+                        {
+                          "identifier": "792.18",
+                          "label": "\u00a7 792.18 What if my request is urgent and I cannot wait for the records?",
+                          "label_level": "\u00a7 792.18",
+                          "label_description": "What if my request is urgent and I cannot wait for the records?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 1801
+                        }
+                      ],
+                      "descendant_range": "792.18"
+                    },
+                    {
+                      "generated_id": true,
+                      "identifier": "ECFR0bb7da5295dd593",
+                      "label": "Fees",
+                      "label_level": "Fees",
+                      "label_description": "Fees",
+                      "reserved": false,
+                      "type": "subject_group",
+                      "size": 9704,
+                      "children": [
+                        {
+                          "identifier": "792.19",
+                          "label": "\u00a7 792.19 How does NCUA calculate the fees for processing my request?",
+                          "label_level": "\u00a7 792.19",
+                          "label_description": "How does NCUA calculate the fees for processing my request?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 2527
+                        },
+                        {
+                          "identifier": "792.20",
+                          "label": "\u00a7 792.20 What are the charges for each fee category?",
+                          "label_level": "\u00a7 792.20",
+                          "label_description": "What are the charges for each fee category?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 3418
+                        },
+                        {
+                          "identifier": "792.21",
+                          "label": "\u00a7 792.21 Will NCUA provide a fee estimate?",
+                          "label_level": "\u00a7 792.21",
+                          "label_description": "Will NCUA provide a fee estimate?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 550
+                        },
+                        {
+                          "identifier": "792.22",
+                          "label": "\u00a7 792.22 What will NCUA charge for other services?",
+                          "label_level": "\u00a7 792.22",
+                          "label_description": "What will NCUA charge for other services?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 443
+                        },
+                        {
+                          "identifier": "792.23",
+                          "label": "\u00a7 792.23 Can I avoid charges by sending multiple, small requests?",
+                          "label_level": "\u00a7 792.23",
+                          "label_description": "Can I avoid charges by sending multiple, small requests?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 482
+                        },
+                        {
+                          "identifier": "792.24",
+                          "label": "\u00a7 792.24 Can NCUA charge me interest if I fail to pay my bill?",
+                          "label_level": "\u00a7 792.24",
+                          "label_description": "Can NCUA charge me interest if I fail to pay my bill?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 528
+                        },
+                        {
+                          "identifier": "792.25",
+                          "label": "\u00a7 792.25 Will NCUA charge me if the records are not found or are determined to be exempt?",
+                          "label_level": "\u00a7 792.25",
+                          "label_description": "Will NCUA charge me if the records are not found or are determined to be exempt?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 464
+                        },
+                        {
+                          "identifier": "792.26",
+                          "label": "\u00a7 792.26 Will I be asked to pay fees in advance?",
+                          "label_level": "\u00a7 792.26",
+                          "label_description": "Will I be asked to pay fees in advance?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 1292
+                        }
+                      ],
+                      "descendant_range": "792.19 \u2013 792.26"
+                    },
+                    {
+                      "generated_id": true,
+                      "identifier": "ECFR8a67916719ba1e4",
+                      "label": "Fee Waiver or Reduction",
+                      "label_level": "Fee Waiver or Reduction",
+                      "label_description": "Fee Waiver or Reduction",
+                      "reserved": false,
+                      "type": "subject_group",
+                      "size": 2852,
+                      "children": [
+                        {
+                          "identifier": "792.27",
+                          "label": "\u00a7 792.27 Can fees be reduced or waived?",
+                          "label_level": "\u00a7 792.27",
+                          "label_description": "Can fees be reduced or waived?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 2852
+                        }
+                      ],
+                      "descendant_range": "792.27"
+                    },
+                    {
+                      "generated_id": true,
+                      "identifier": "ECFRb0613050a37e8f7",
+                      "label": "Appeals",
+                      "label_level": "Appeals",
+                      "label_description": "Appeals",
+                      "reserved": false,
+                      "type": "subject_group",
+                      "size": 2652,
+                      "children": [
+                        {
+                          "identifier": "792.28",
+                          "label": "\u00a7 792.28 What if I am not satisfied with the response I receive?",
+                          "label_level": "\u00a7 792.28",
+                          "label_description": "What if I am not satisfied with the response I receive?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-07-05T01:00:00-0400",
+                          "size": 2652
+                        }
+                      ],
+                      "descendant_range": "792.28"
+                    },
+                    {
+                      "generated_id": true,
+                      "identifier": "ECFR99f7cac6c9bee45",
+                      "label": "Submitter Notice",
+                      "label_level": "Submitter Notice",
+                      "label_description": "Submitter Notice",
+                      "reserved": false,
+                      "type": "subject_group",
+                      "size": 3437,
+                      "children": [
+                        {
+                          "identifier": "792.29",
+                          "label": "\u00a7 792.29 If I send NCUA confidential commercial information, can it be disclosed under FOIA?",
+                          "label_level": "\u00a7 792.29",
+                          "label_description": "If I send NCUA confidential commercial information, can it be disclosed under FOIA?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 3437
+                        }
+                      ],
+                      "descendant_range": "792.29"
+                    },
+                    {
+                      "generated_id": true,
+                      "identifier": "ECFR74074bec3d73ac4",
+                      "label": "Release of Exempt Information",
+                      "label_level": "Release of Exempt Information",
+                      "label_description": "Release of Exempt Information",
+                      "reserved": false,
+                      "type": "subject_group",
+                      "size": 2236,
+                      "children": [
+                        {
+                          "identifier": "792.30",
+                          "label": "\u00a7 792.30 Is there a prohibition against disclosure of exempt records?",
+                          "label_level": "\u00a7 792.30",
+                          "label_description": "Is there a prohibition against disclosure of exempt records?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 715
+                        },
+                        {
+                          "identifier": "792.31",
+                          "label": "\u00a7 792.31 Can exempt records be disclosed to credit unions, financial institutions and state or federal agencies?",
+                          "label_level": "\u00a7 792.31",
+                          "label_description": "Can exempt records be disclosed to credit unions, financial institutions and state or federal agencies?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 887
+                        },
+                        {
+                          "identifier": "792.32",
+                          "label": "\u00a7 792.32 Can exempt records be disclosed to investigatory agencies?",
+                          "label_level": "\u00a7 792.32",
+                          "label_description": "Can exempt records be disclosed to investigatory agencies?",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 634
+                        }
+                      ],
+                      "descendant_range": "792.30 \u2013 792.32"
+                    }
+                  ],
+                  "descendant_range": "792.01 \u2013 792.32"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B [Reserved]",
+                  "label_level": "Subpart B",
+                  "label_description": "Subpart B [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Production of Nonpublic Records and Testimony of NCUA Employees in Legal Proceedings",
+                  "label_level": "Subpart C",
+                  "label_description": "Production of Nonpublic Records and Testimony of NCUA Employees in Legal Proceedings",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 18058,
+                  "children": [
+                    {
+                      "identifier": "792.40",
+                      "label": "\u00a7 792.40 What does this subpart prohibit?",
+                      "label_level": "\u00a7 792.40",
+                      "label_description": "What does this subpart prohibit?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3570
+                    },
+                    {
+                      "identifier": "792.41",
+                      "label": "\u00a7 792.41 When does this subpart apply?",
+                      "label_level": "\u00a7 792.41",
+                      "label_description": "When does this subpart apply?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 680
+                    },
+                    {
+                      "identifier": "792.42",
+                      "label": "\u00a7 792.42 How do I request nonpublic records or testimony?",
+                      "label_level": "\u00a7 792.42",
+                      "label_description": "How do I request nonpublic records or testimony?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1314
+                    },
+                    {
+                      "identifier": "792.43",
+                      "label": "\u00a7 792.43 What must my written request contain?",
+                      "label_level": "\u00a7 792.43",
+                      "label_description": "What must my written request contain?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1712
+                    },
+                    {
+                      "identifier": "792.44",
+                      "label": "\u00a7 792.44 When should I make a request?",
+                      "label_level": "\u00a7 792.44",
+                      "label_description": "When should I make a request?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1063
+                    },
+                    {
+                      "identifier": "792.45",
+                      "label": "\u00a7 792.45 Where do I send my request?",
+                      "label_level": "\u00a7 792.45",
+                      "label_description": "Where do I send my request?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 644
+                    },
+                    {
+                      "identifier": "792.46",
+                      "label": "\u00a7 792.46 What will the NCUA do with my request?",
+                      "label_level": "\u00a7 792.46",
+                      "label_description": "What will the NCUA do with my request?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2712
+                    },
+                    {
+                      "identifier": "792.47",
+                      "label": "\u00a7 792.47 If my request is granted, what fees apply?",
+                      "label_level": "\u00a7 792.47",
+                      "label_description": "If my request is granted, what fees apply?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2413
+                    },
+                    {
+                      "identifier": "792.48",
+                      "label": "\u00a7 792.48 If my request is granted, what restrictions apply?",
+                      "label_level": "\u00a7 792.48",
+                      "label_description": "If my request is granted, what restrictions apply?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1480
+                    },
+                    {
+                      "identifier": "792.49",
+                      "label": "\u00a7 792.49 Definitions.",
+                      "label_level": "\u00a7 792.49",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2470
+                    }
+                  ],
+                  "descendant_range": "792.40 \u2013 792.49"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D - Security Procedures for Classified Information",
+                  "label_level": "Subpart D",
+                  "label_description": "Security Procedures for Classified Information",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 4579,
+                  "children": [
+                    {
+                      "identifier": "792.50",
+                      "label": "\u00a7 792.50 Program.",
+                      "label_level": "\u00a7 792.50",
+                      "label_description": "Program.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1028
+                    },
+                    {
+                      "identifier": "792.51",
+                      "label": "\u00a7 792.51 Procedures.",
+                      "label_level": "\u00a7 792.51",
+                      "label_description": "Procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3551
+                    }
+                  ],
+                  "descendant_range": "792.50 \u2013 792.51"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E - The Privacy Act",
+                  "label_level": "Subpart E",
+                  "label_description": "The Privacy Act",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 40711,
+                  "children": [
+                    {
+                      "identifier": "792.52",
+                      "label": "\u00a7 792.52 Scope.",
+                      "label_level": "\u00a7 792.52",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 849
+                    },
+                    {
+                      "identifier": "792.53",
+                      "label": "\u00a7 792.53 Definitions.",
+                      "label_level": "\u00a7 792.53",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2269
+                    },
+                    {
+                      "identifier": "792.54",
+                      "label": "\u00a7 792.54 Procedures for requests pertaining to individual records in a system of records.",
+                      "label_level": "\u00a7 792.54",
+                      "label_description": "Procedures for requests pertaining to individual records in a system of records.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1473
+                    },
+                    {
+                      "identifier": "792.55",
+                      "label": "\u00a7 792.55 Times, places, and requirements for identification of individuals making requests and identification of records requested.",
+                      "label_level": "\u00a7 792.55",
+                      "label_description": "Times, places, and requirements for identification of individuals making requests and identification of records requested.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2898
+                    },
+                    {
+                      "identifier": "792.56",
+                      "label": "\u00a7 792.56 Notice of existence of records, access decisions and disclosure of requested information; time limits.",
+                      "label_level": "\u00a7 792.56",
+                      "label_description": "Notice of existence of records, access decisions and disclosure of requested information; time limits.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2609
+                    },
+                    {
+                      "identifier": "792.57",
+                      "label": "\u00a7 792.57 Special procedures: Information furnished by other agencies; medical records.",
+                      "label_level": "\u00a7 792.57",
+                      "label_description": "Special procedures: Information furnished by other agencies; medical records.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1324
+                    },
+                    {
+                      "identifier": "792.58",
+                      "label": "\u00a7 792.58 Requests for correction or amendment to a record; administrative review of requests.",
+                      "label_level": "\u00a7 792.58",
+                      "label_description": "Requests for correction or amendment to a record; administrative review of requests.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2052
+                    },
+                    {
+                      "identifier": "792.59",
+                      "label": "\u00a7 792.59 Appeal of initial determination.",
+                      "label_level": "\u00a7 792.59",
+                      "label_description": "Appeal of initial determination.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3744
+                    },
+                    {
+                      "identifier": "792.60",
+                      "label": "\u00a7 792.60 Disclosure of record to person other than the individual to whom it pertains.",
+                      "label_level": "\u00a7 792.60",
+                      "label_description": "Disclosure of record to person other than the individual to whom it pertains.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3126
+                    },
+                    {
+                      "identifier": "792.61",
+                      "label": "\u00a7 792.61 Accounting for disclosures.",
+                      "label_level": "\u00a7 792.61",
+                      "label_description": "Accounting for disclosures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1378
+                    },
+                    {
+                      "identifier": "792.62",
+                      "label": "\u00a7 792.62 Requests for accounting for disclosures.",
+                      "label_level": "\u00a7 792.62",
+                      "label_description": "Requests for accounting for disclosures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1122
+                    },
+                    {
+                      "identifier": "792.63",
+                      "label": "\u00a7 792.63 Collection of information from individuals; information forms.",
+                      "label_level": "\u00a7 792.63",
+                      "label_description": "Collection of information from individuals; information forms.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2452
+                    },
+                    {
+                      "identifier": "792.64",
+                      "label": "\u00a7 792.64 Contracting for the operation of a system of records.",
+                      "label_level": "\u00a7 792.64",
+                      "label_description": "Contracting for the operation of a system of records.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 704
+                    },
+                    {
+                      "identifier": "792.65",
+                      "label": "\u00a7 792.65 Fees.",
+                      "label_level": "\u00a7 792.65",
+                      "label_description": "Fees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1314
+                    },
+                    {
+                      "identifier": "792.66",
+                      "label": "\u00a7 792.66 Exemptions.",
+                      "label_level": "\u00a7 792.66",
+                      "label_description": "Exemptions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 7477
+                    },
+                    {
+                      "identifier": "792.67",
+                      "label": "\u00a7 792.67 Security of systems of records.",
+                      "label_level": "\u00a7 792.67",
+                      "label_description": "Security of systems of records.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1282
+                    },
+                    {
+                      "identifier": "792.68",
+                      "label": "\u00a7 792.68 Use and collection of Social Security numbers.",
+                      "label_level": "\u00a7 792.68",
+                      "label_description": "Use and collection of Social Security numbers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 770
+                    },
+                    {
+                      "identifier": "792.69",
+                      "label": "\u00a7 792.69 Training and employee standards of conduct with regard to privacy.",
+                      "label_level": "\u00a7 792.69",
+                      "label_description": "Training and employee standards of conduct with regard to privacy.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3868
+                    }
+                  ],
+                  "descendant_range": "792.52 \u2013 792.69"
+                }
+              ],
+              "descendant_range": "792.01 \u2013 792.69"
+            }
+          ],
+          "descendant_range": "790 \u2013 799"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17293405,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10990136,
+      "children": [
+        {
+          "identifier": "274",
+          "label": "Part 274\u2014Forms Prescribed Under the Investment Company Act of 1940",
+          "label_level": "Part 274",
+          "label_description": "Forms Prescribed Under the Investment Company Act of 1940",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "4",
+            "5"
+          ],
+          "size": 35608,
+          "children": [
+            {
+              "identifier": "274.0-1",
+              "label": "\u00a7 274.0-1 Availability of forms.",
+              "label_level": "\u00a7 274.0-1",
+              "label_description": "Availability of forms.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 852
+            },
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014Registration Statements",
+              "label_level": "Subpart A",
+              "label_description": "Registration Statements",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4",
+                "5"
+              ],
+              "size": 16234,
+              "children": [
+                {
+                  "identifier": "274.5",
+                  "label": "\u00a7 274.5 Form N-5, for registration statement of small business investment company under the Securities Act of 1933 and the Investment Company Act of 1940.",
+                  "label_level": "\u00a7 274.5",
+                  "label_description": "Form N-5, for registration statement of small business investment company under the Securities Act of 1933 and the Investment Company Act of 1940.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1110
+                },
+                {
+                  "identifier": "274.10",
+                  "label": "\u00a7 274.10 Form N-8A, for notification of registration.",
+                  "label_level": "\u00a7 274.10",
+                  "label_description": "Form N-8A, for notification of registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 672
+                },
+                {
+                  "identifier": "274.11",
+                  "label": "\u00a7 274.11 [Reserved]",
+                  "label_level": "\u00a7 274.11",
+                  "label_description": "\u00a7 274.11 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2020-07-02T22:30:07-0400",
+                  "size": 220
+                },
+                {
+                  "identifier": "274.11A",
+                  "label": "\u00a7 274.11A Form N-1A, registration statement of open-end management investment companies.",
+                  "label_level": "\u00a7 274.11A",
+                  "label_description": "Form N-1A, registration statement of open-end management investment companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1353
+                },
+                {
+                  "identifier": "274.11a-1",
+                  "label": "\u00a7 274.11a-1 Form N-2, registration statement of closed end management investment companies.",
+                  "label_level": "\u00a7 274.11a-1",
+                  "label_description": "Form N-2, registration statement of closed end management investment companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1263
+                },
+                {
+                  "identifier": "274.11b",
+                  "label": "\u00a7 274.11b Form N-3, registration statement of separate accounts organized as management investment companies.",
+                  "label_level": "\u00a7 274.11b",
+                  "label_description": "Form N-3, registration statement of separate accounts organized as management investment companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1020
+                },
+                {
+                  "identifier": "274.11c",
+                  "label": "\u00a7 274.11c Form N-4, registration statement of separate accounts organized as unit investment trusts.",
+                  "label_level": "\u00a7 274.11c",
+                  "label_description": "Form N-4, registration statement of separate accounts organized as unit investment trusts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1002
+                },
+                {
+                  "identifier": "274.11d",
+                  "label": "\u00a7 274.11d Form N-6, registration statement of separate accounts organized as unit investment trusts that offer variable life insurance policies.",
+                  "label_level": "\u00a7 274.11d",
+                  "label_description": "Form N-6, registration statement of separate accounts organized as unit investment trusts that offer variable life insurance policies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1052
+                },
+                {
+                  "identifier": "274.12",
+                  "label": "\u00a7 274.12 Form N-8B-2, registration statement of unit investment trusts that are currently issuing securities.",
+                  "label_level": "\u00a7 274.12",
+                  "label_description": "Form N-8B-2, registration statement of unit investment trusts that are currently issuing securities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 946
+                },
+                {
+                  "identifier": "274.13",
+                  "label": "\u00a7 274.13 Form N-8B-3, registration statement of unincorporated management investment companies currently issuing periodic payment plan certificates.",
+                  "label_level": "\u00a7 274.13",
+                  "label_description": "Form N-8B-3, registration statement of unincorporated management investment companies currently issuing periodic payment plan certificates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 855
+                },
+                {
+                  "identifier": "274.14",
+                  "label": "\u00a7 274.14 Form N-8B-4, registration statements of face-amount certificate companies.",
+                  "label_level": "\u00a7 274.14",
+                  "label_description": "Form N-8B-4, registration statements of face-amount certificate companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 696
+                },
+                {
+                  "identifier": "274.15",
+                  "label": "\u00a7 274.15 Form N-6F, notice of intent to elect to be subject to sections 55 through 65 of the Investment Company Act of 1940.",
+                  "label_level": "\u00a7 274.15",
+                  "label_description": "Form N-6F, notice of intent to elect to be subject to sections 55 through 65 of the Investment Company Act of 1940.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2022-07-01T17:50:21-0400",
+                  "size": 1468
+                },
+                {
+                  "identifier": "274.24",
+                  "label": "\u00a7 274.24 Form 24F-2, annual filing of securities sold pursuant to registration of certain investment company securities and registered non-variable annuities.",
+                  "label_level": "\u00a7 274.24",
+                  "label_description": "Form 24F-2, annual filing of securities sold pursuant to registration of certain investment company securities and registered non-variable annuities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-09-24T18:41:15-0400",
+                  "size": 981
+                },
+                {
+                  "identifier": "274.51",
+                  "label": "\u00a7 274.51 Form N-18F-1, for notification of election pursuant to \u00a7 270.18f-1 of this chapter.",
+                  "label_level": "\u00a7 274.51",
+                  "label_description": "Form N-18F-1, for notification of election pursuant to \u00a7 270.18f-1 of this chapter.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1007
+                },
+                {
+                  "identifier": "274.53",
+                  "label": "\u00a7 274.53 Form N-54A, notification of election to be subject to sections 55 through 65 of the Investment Company Act of 1940 filed pursuant to section 54(a) of the Act.",
+                  "label_level": "\u00a7 274.53",
+                  "label_description": "Form N-54A, notification of election to be subject to sections 55 through 65 of the Investment Company Act of 1940 filed pursuant to section 54(a) of the Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2022-07-01T17:50:21-0400",
+                  "size": 1346
+                },
+                {
+                  "identifier": "274.54",
+                  "label": "\u00a7 274.54 Form N-54C, notification of withdrawal of election to be subject to sections 55 through 65 of the Investment Company Act of 1940 filed pursuant to section 54(c) of the Investment Company Act of 1940.",
+                  "label_level": "\u00a7 274.54",
+                  "label_description": "Form N-54C, notification of withdrawal of election to be subject to sections 55 through 65 of the Investment Company Act of 1940 filed pursuant to section 54(c) of the Investment Company Act of 1940.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2022-07-01T17:50:21-0400",
+                  "size": 1243
+                }
+              ],
+              "descendant_range": "274.5 \u2013 274.54"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Forms for Reports",
+              "label_level": "Subpart B",
+              "label_description": "Forms for Reports",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4"
+              ],
+              "size": 7380,
+              "children": [
+                {
+                  "identifier": "274.101",
+                  "label": "\u00a7 274.101 Form N-CEN, annual report of registered investment companies.",
+                  "label_level": "\u00a7 274.101",
+                  "label_description": "Form N-CEN, annual report of registered investment companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 978
+                },
+                {
+                  "identifier": "274.102-274.126",
+                  "label": "\u00a7\u00a7 274.102-274.126 [Reserved]",
+                  "label_level": "\u00a7\u00a7 274.102-274.126",
+                  "label_description": "\u00a7\u00a7 274.102-274.126 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "274.127d-1",
+                  "label": "\u00a7 274.127d-1 Form N-27D-1 accounting of segregated trust account.",
+                  "label_level": "\u00a7 274.127d-1",
+                  "label_description": "Form N-27D-1 accounting of segregated trust account.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1310
+                },
+                {
+                  "identifier": "274.128",
+                  "label": "\u00a7 274.128 Form N-CSR, certified shareholder report.",
+                  "label_level": "\u00a7 274.128",
+                  "label_description": "Form N-CSR, certified shareholder report.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 868
+                },
+                {
+                  "identifier": "274.129",
+                  "label": "\u00a7 274.129 Form N-PX, annual report of proxy voting record.",
+                  "label_level": "\u00a7 274.129",
+                  "label_description": "Form N-PX, annual report of proxy voting record.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-07-02T19:30:30-0400",
+                  "size": 1028
+                },
+                {
+                  "identifier": "274.130",
+                  "label": "\u00a7 274.130 [Reserved]",
+                  "label_level": "\u00a7 274.130",
+                  "label_description": "\u00a7 274.130 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2020-05-05T20:30:04-0400",
+                  "size": 224
+                },
+                {
+                  "identifier": "274.150",
+                  "label": "\u00a7 274.150 Form N-PORT, Monthly portfolio holdings report.",
+                  "label_level": "\u00a7 274.150",
+                  "label_description": "Form N-PORT, Monthly portfolio holdings report.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-09-12T18:41:00-0400",
+                  "size": 1436
+                },
+                {
+                  "identifier": "274.200",
+                  "label": "\u00a7 274.200 Form N-17D-1, report filed by small business investment company (SBIC) registered under the Investment Company Act of 1940 and an affiliated bank, with respect to investments by the SBIC and the bank, submitted pursuant to paragraph (d)(3) of \u00a7 270.17d-1 of this chapter.",
+                  "label_level": "\u00a7 274.200",
+                  "label_description": "Form N-17D-1, report filed by small business investment company (SBIC) registered under the Investment Company Act of 1940 and an affiliated bank, with respect to investments by the SBIC and the bank, submitted pursuant to paragraph (d)(3) of \u00a7 270.17d-1 of this chapter.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1278
+                }
+              ],
+              "descendant_range": "274.101 \u2013 274.200"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Forms for Other Statements",
+              "label_level": "Subpart C",
+              "label_description": "Forms for Other Statements",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4"
+              ],
+              "size": 7792,
+              "children": [
+                {
+                  "identifier": "274.201",
+                  "label": "\u00a7 274.201 Form N-MFP, portfolio holdings of money market funds.",
+                  "label_level": "\u00a7 274.201",
+                  "label_description": "Form N-MFP, portfolio holdings of money market funds.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 851
+                },
+                {
+                  "identifier": "274.202",
+                  "label": "\u00a7 274.202 Form 3, initial statement of beneficial ownership of securities.",
+                  "label_level": "\u00a7 274.202",
+                  "label_description": "Form 3, initial statement of beneficial ownership of securities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 852
+                },
+                {
+                  "identifier": "274.203",
+                  "label": "\u00a7 274.203 Form 4, statement of changes in beneficial ownership of securities.",
+                  "label_level": "\u00a7 274.203",
+                  "label_description": "Form 4, statement of changes in beneficial ownership of securities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 858
+                },
+                {
+                  "identifier": "274.218",
+                  "label": "\u00a7 274.218 Form N-8F, application for deregistration of certain registered investment companies.",
+                  "label_level": "\u00a7 274.218",
+                  "label_description": "Form N-8F, application for deregistration of certain registered investment companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1324
+                },
+                {
+                  "identifier": "274.219",
+                  "label": "\u00a7 274.219 Form N-17f-1, cover page for each certificate of accounting of securities and similar investments of a management investment company in the custody of a member of a national securities exchange, filed pursuant to rule 17f-1.",
+                  "label_level": "\u00a7 274.219",
+                  "label_description": "Form N-17f-1, cover page for each certificate of accounting of securities and similar investments of a management investment company in the custody of a member of a national securities exchange, filed pursuant to rule 17f-1.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 753
+                },
+                {
+                  "identifier": "274.220",
+                  "label": "\u00a7 274.220 Form N-17f-2, cover page for each certificate of accounting of securities and similar investments in the custody of a registered management investment company, filed pursuant to rule 17f-2.",
+                  "label_level": "\u00a7 274.220",
+                  "label_description": "Form N-17f-2, cover page for each certificate of accounting of securities and similar investments in the custody of a registered management investment company, filed pursuant to rule 17f-2.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 718
+                },
+                {
+                  "identifier": "274.221",
+                  "label": "\u00a7 274.221 Form N-23c-3, Notification of repurchase offer.",
+                  "label_level": "\u00a7 274.221",
+                  "label_description": "Form N-23c-3, Notification of repurchase offer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 751
+                },
+                {
+                  "identifier": "274.222",
+                  "label": "\u00a7 274.222 Form N-CR, Current report of money market fund material events.",
+                  "label_level": "\u00a7 274.222",
+                  "label_description": "Form N-CR, Current report of money market fund material events.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 844
+                },
+                {
+                  "identifier": "274.223",
+                  "label": "\u00a7 274.223 Form N-RN, Current report, open- and closed-end investment company reporting.",
+                  "label_level": "\u00a7 274.223",
+                  "label_description": "Form N-RN, Current report, open- and closed-end investment company reporting.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2021-02-22T21:00:16-0500",
+                  "size": 841
+                }
+              ],
+              "descendant_range": "274.201 \u2013 274.223"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Forms for Exemptions",
+              "label_level": "Subpart D",
+              "label_description": "Forms for Exemptions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4"
+              ],
+              "size": 886,
+              "children": [
+                {
+                  "identifier": "274.301",
+                  "label": "\u00a7 274.301 Notification of claim of exemption pursuant to Rule 6e-2 or Rule 6e-3(T) under the Investment Company Act.",
+                  "label_level": "\u00a7 274.301",
+                  "label_description": "Notification of claim of exemption pursuant to Rule 6e-2 or Rule 6e-3(T) under the Investment Company Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 886
+                }
+              ],
+              "descendant_range": "274.301"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E\u2014Forms for Electronic Filing",
+              "label_level": "Subpart E",
+              "label_description": "Forms for Electronic Filing",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4",
+                "5"
+              ],
+              "size": 2464,
+              "children": [
+                {
+                  "identifier": "274.401",
+                  "label": "\u00a7 274.401 [Reserved]",
+                  "label_level": "\u00a7 274.401",
+                  "label_description": "\u00a7 274.401 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 224
+                },
+                {
+                  "identifier": "274.402",
+                  "label": "\u00a7 274.402 Form ID, uniform application for access codes to file on EDGAR.",
+                  "label_level": "\u00a7 274.402",
+                  "label_description": "Form ID, uniform application for access codes to file on EDGAR.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 529
+                },
+                {
+                  "identifier": "274.403",
+                  "label": "\u00a7 274.403 Form SE, form for submission of paper format exhibits by electronic filers.",
+                  "label_level": "\u00a7 274.403",
+                  "label_description": "Form SE, form for submission of paper format exhibits by electronic filers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 818
+                },
+                {
+                  "identifier": "274.404",
+                  "label": "\u00a7 274.404 Form TH\u2014Notification of reliance on temporary hardship exemption.",
+                  "label_level": "\u00a7 274.404",
+                  "label_description": "Form TH\u2014Notification of reliance on temporary hardship exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 893
+                }
+              ],
+              "descendant_range": "274.401 \u2013 274.404"
+            }
+          ],
+          "descendant_range": "274.0-1 \u2013 274.404"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

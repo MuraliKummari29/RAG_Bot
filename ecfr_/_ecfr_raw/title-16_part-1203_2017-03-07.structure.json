@@ -1,0 +1,604 @@
+{
+  "identifier": "16",
+  "label": "Title 16 - Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6329321,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3476828,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Consumer Product Safety Act Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Consumer Product Safety Act Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1312978,
+          "children": [
+            {
+              "identifier": "1203",
+              "label": "Part 1203 - Safety Standard for Bicycle Helmets",
+              "label_level": "Part 1203",
+              "label_description": "Safety Standard for Bicycle Helmets",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 59601,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - The Standard",
+                  "label_level": "Subpart A",
+                  "label_description": "The Standard",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 36929,
+                  "children": [
+                    {
+                      "identifier": "1203.1",
+                      "label": "\u00a7 1203.1 Scope, general requirements, and effective date.",
+                      "label_level": "\u00a7 1203.1",
+                      "label_description": "Scope, general requirements, and effective date.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1449
+                    },
+                    {
+                      "identifier": "1203.2",
+                      "label": "\u00a7 1203.2 Purpose and basis.",
+                      "label_level": "\u00a7 1203.2",
+                      "label_description": "Purpose and basis.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 413
+                    },
+                    {
+                      "identifier": "1203.3",
+                      "label": "\u00a7 1203.3 Referenced documents.",
+                      "label_level": "\u00a7 1203.3",
+                      "label_description": "Referenced documents.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1799
+                    },
+                    {
+                      "identifier": "1203.4",
+                      "label": "\u00a7 1203.4 Definitions.",
+                      "label_level": "\u00a7 1203.4",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 6196
+                    },
+                    {
+                      "identifier": "1203.5",
+                      "label": "\u00a7 1203.5 Construction requirements - projections.",
+                      "label_level": "\u00a7 1203.5",
+                      "label_description": "Construction requirements - projections.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 616
+                    },
+                    {
+                      "identifier": "1203.6",
+                      "label": "\u00a7 1203.6 Labeling and instructions.",
+                      "label_level": "\u00a7 1203.6",
+                      "label_description": "Labeling and instructions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2354
+                    },
+                    {
+                      "identifier": "1203.7",
+                      "label": "\u00a7 1203.7 Samples for testing.",
+                      "label_level": "\u00a7 1203.7",
+                      "label_description": "Samples for testing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 705
+                    },
+                    {
+                      "identifier": "1203.8",
+                      "label": "\u00a7 1203.8 Conditioning environments.",
+                      "label_level": "\u00a7 1203.8",
+                      "label_description": "Conditioning environments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1474
+                    },
+                    {
+                      "identifier": "1203.9",
+                      "label": "\u00a7 1203.9 Test headforms.",
+                      "label_level": "\u00a7 1203.9",
+                      "label_description": "Test headforms.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 488
+                    },
+                    {
+                      "identifier": "1203.10",
+                      "label": "\u00a7 1203.10 Selecting the test headform.",
+                      "label_level": "\u00a7 1203.10",
+                      "label_description": "Selecting the test headform.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 556
+                    },
+                    {
+                      "identifier": "1203.11",
+                      "label": "\u00a7 1203.11 Marking the impact test line.",
+                      "label_level": "\u00a7 1203.11",
+                      "label_description": "Marking the impact test line.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1124
+                    },
+                    {
+                      "identifier": "1203.12",
+                      "label": "\u00a7 1203.12 Test requirements.",
+                      "label_level": "\u00a7 1203.12",
+                      "label_description": "Test requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1637
+                    },
+                    {
+                      "identifier": "1203.13",
+                      "label": "\u00a7 1203.13 Test schedule.",
+                      "label_level": "\u00a7 1203.13",
+                      "label_description": "Test schedule.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 5533
+                    },
+                    {
+                      "identifier": "1203.14",
+                      "label": "\u00a7 1203.14 Peripheral vision test.",
+                      "label_level": "\u00a7 1203.14",
+                      "label_description": "Peripheral vision test.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 898
+                    },
+                    {
+                      "identifier": "1203.15",
+                      "label": "\u00a7 1203.15 Positional stability test (roll-off resistance).",
+                      "label_level": "\u00a7 1203.15",
+                      "label_description": "Positional stability test (roll-off resistance).",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-03-15T01:00:00-0400",
+                      "size": 2367
+                    },
+                    {
+                      "identifier": "1203.16",
+                      "label": "\u00a7 1203.16 Dynamic strength of retention system test.",
+                      "label_level": "\u00a7 1203.16",
+                      "label_description": "Dynamic strength of retention system test.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1701
+                    },
+                    {
+                      "identifier": "1203.17",
+                      "label": "\u00a7 1203.17 Impact attenuation test.",
+                      "label_level": "\u00a7 1203.17",
+                      "label_description": "Impact attenuation test.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 7619
+                    }
+                  ],
+                  "descendant_range": "1203.1 \u2013 1203.17"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Certification",
+                  "label_level": "Subpart B",
+                  "label_description": "Certification",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 10958,
+                  "children": [
+                    {
+                      "identifier": "1203.30",
+                      "label": "\u00a7 1203.30 Purpose, basis, and scope.",
+                      "label_level": "\u00a7 1203.30",
+                      "label_description": "Purpose, basis, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1347
+                    },
+                    {
+                      "identifier": "1203.31",
+                      "label": "\u00a7 1203.31 Applicability date.",
+                      "label_level": "\u00a7 1203.31",
+                      "label_description": "Applicability date.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 412
+                    },
+                    {
+                      "identifier": "1203.32",
+                      "label": "\u00a7 1203.32 Definitions.",
+                      "label_level": "\u00a7 1203.32",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1638
+                    },
+                    {
+                      "identifier": "1203.33",
+                      "label": "\u00a7 1203.33 Certification testing.",
+                      "label_level": "\u00a7 1203.33",
+                      "label_description": "Certification testing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2485
+                    },
+                    {
+                      "identifier": "1203.34",
+                      "label": "\u00a7 1203.34 Product certification and labeling by manufacturers (including importers).",
+                      "label_level": "\u00a7 1203.34",
+                      "label_description": "Product certification and labeling by manufacturers (including importers).",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 5076
+                    }
+                  ],
+                  "descendant_range": "1203.30 \u2013 1203.34"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Recordkeeping",
+                  "label_level": "Subpart C",
+                  "label_description": "Recordkeeping",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 3468,
+                  "children": [
+                    {
+                      "identifier": "1203.40",
+                      "label": "\u00a7 1203.40 Effective date.",
+                      "label_level": "\u00a7 1203.40",
+                      "label_description": "Effective date.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 339
+                    },
+                    {
+                      "identifier": "1203.41",
+                      "label": "\u00a7 1203.41 Recordkeeping requirements.",
+                      "label_level": "\u00a7 1203.41",
+                      "label_description": "Recordkeeping requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 3129
+                    }
+                  ],
+                  "descendant_range": "1203.40 \u2013 1203.41"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D - Requirements For Bicycle Helmets Manufactured From March 17, 1995, Through March 10, 1999",
+                  "label_level": "Subpart D",
+                  "label_description": "Requirements For Bicycle Helmets Manufactured From March 17, 1995, Through March 10, 1999",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 4100,
+                  "children": [
+                    {
+                      "identifier": "1203.51",
+                      "label": "\u00a7 1203.51 Purpose and basis.",
+                      "label_level": "\u00a7 1203.51",
+                      "label_description": "Purpose and basis.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 462
+                    },
+                    {
+                      "identifier": "1203.52",
+                      "label": "\u00a7 1203.52 Scope and effective date.",
+                      "label_level": "\u00a7 1203.52",
+                      "label_description": "Scope and effective date.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 971
+                    },
+                    {
+                      "identifier": "1203.53",
+                      "label": "\u00a7 1203.53 Interim safety standards.",
+                      "label_level": "\u00a7 1203.53",
+                      "label_description": "Interim safety standards.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2667
+                    }
+                  ],
+                  "descendant_range": "1203.51 \u2013 1203.53"
+                },
+                {
+                  "identifier": "Figure 1 to Part 1203",
+                  "label": "Figure 1 to Part 1203 - Anatomical Planes\n",
+                  "label_level": "Figure 1 to Part 1203",
+                  "label_description": "Anatomical Planes\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-03T00:00:00-0500",
+                  "size": 347
+                },
+                {
+                  "identifier": "Figure 2 to Part 1203",
+                  "label": "Figure 2 to Part 1203 - ISO Headform-Basic, Reference, and Median Planes\n",
+                  "label_level": "Figure 2 to Part 1203",
+                  "label_description": "ISO Headform-Basic, Reference, and Median Planes\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-03T00:00:00-0500",
+                  "size": 378
+                },
+                {
+                  "identifier": "Figure 3 to Part 1203",
+                  "label": "Figure 3 to Part 1203 - Location of Reference Plane\n",
+                  "label_level": "Figure 3 to Part 1203",
+                  "label_description": "Location of Reference Plane\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-03T00:00:00-0500",
+                  "size": 357
+                },
+                {
+                  "identifier": "Figure 4 to Part 1203",
+                  "label": "Figure 4 to Part 1203 - Location of Test Lines for Helmets Intended for Persons Five (5) Years of Age and Older\n",
+                  "label_level": "Figure 4 to Part 1203",
+                  "label_description": "Location of Test Lines for Helmets Intended for Persons Five (5) Years of Age and Older\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-03T00:00:00-0500",
+                  "size": 417
+                },
+                {
+                  "identifier": "Figure 5 to Part 1203",
+                  "label": "Figure 5 to Part 1203 - Location of Test Lines for Helmets Intended for Persons Ages 1 and Older\n",
+                  "label_level": "Figure 5 to Part 1203",
+                  "label_description": "Location of Test Lines for Helmets Intended for Persons Ages 1 and Older\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-03T00:00:00-0500",
+                  "size": 402
+                },
+                {
+                  "identifier": "Figure 6 to Part 1203",
+                  "label": "Figure 6 to Part 1203 - Field of Vision\n",
+                  "label_level": "Figure 6 to Part 1203",
+                  "label_description": "Field of Vision\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-03T00:00:00-0500",
+                  "size": 345
+                },
+                {
+                  "identifier": "Figure 7 to Part 1203",
+                  "label": "Figure 7 to Part 1203 - Typical Test Apparatus for Positional Stability Test\n",
+                  "label_level": "Figure 7 to Part 1203",
+                  "label_description": "Typical Test Apparatus for Positional Stability Test\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-03T00:00:00-0500",
+                  "size": 382
+                },
+                {
+                  "identifier": "Figure 8 to Part 1203",
+                  "label": "Figure 8 to Part 1203 - Apparatus for Test of Retention System Strength\n",
+                  "label_level": "Figure 8 to Part 1203",
+                  "label_description": "Apparatus for Test of Retention System Strength\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-03T00:00:00-0500",
+                  "size": 377
+                },
+                {
+                  "identifier": "Figure 9 to Part 1203",
+                  "label": "Figure 9 to Part 1203 - Impact Test Apparatus\n",
+                  "label_level": "Figure 9 to Part 1203",
+                  "label_description": "Impact Test Apparatus\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-03T00:00:00-0500",
+                  "size": 351
+                },
+                {
+                  "identifier": "Figure 10 to Part 1203",
+                  "label": "Figure 10 to Part 1203 - Center of Gravity for Drop Assembly\n",
+                  "label_level": "Figure 10 to Part 1203",
+                  "label_description": "Center of Gravity for Drop Assembly\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-03T00:00:00-0500",
+                  "size": 369
+                },
+                {
+                  "identifier": "Figures 11, 12 and 13 to Part 1203",
+                  "label": "Figures 11, 12 and 13 to Part 1203 - Hemispherical Anvil and Curbstone Anvil\n",
+                  "label_level": "Figures 11, 12 and 13 to Part 1203",
+                  "label_description": "Hemispherical Anvil and Curbstone Anvil\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-03T00:00:00-0500",
+                  "size": 421
+                }
+              ],
+              "descendant_range": "1203.1 \u2013 1203.53"
+            }
+          ],
+          "descendant_range": "1101 \u2013 1460"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}

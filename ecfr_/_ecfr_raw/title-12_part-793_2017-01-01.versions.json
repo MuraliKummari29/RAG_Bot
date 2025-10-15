@@ -1,0 +1,141 @@
+{
+  "content_versions": [
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "793.1",
+      "name": "\u00a7 793.1   Scope of regulations.",
+      "part": "793",
+      "substantive": true,
+      "removed": false,
+      "subpart": "A",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "793.2",
+      "name": "\u00a7 793.2   Administrative claim; when presented; place of filing.",
+      "part": "793",
+      "substantive": true,
+      "removed": false,
+      "subpart": "B",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "793.3",
+      "name": "\u00a7 793.3   Administrative claim; who may file.",
+      "part": "793",
+      "substantive": true,
+      "removed": false,
+      "subpart": "B",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "793.4",
+      "name": "\u00a7 793.4   Administrative claims; evidence and information to be submitted.",
+      "part": "793",
+      "substantive": true,
+      "removed": false,
+      "subpart": "B",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "793.5",
+      "name": "\u00a7 793.5   Investigation, examination, and determination of claims.",
+      "part": "793",
+      "substantive": true,
+      "removed": false,
+      "subpart": "B",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "793.6",
+      "name": "\u00a7 793.6   Final denial of claim.",
+      "part": "793",
+      "substantive": true,
+      "removed": false,
+      "subpart": "B",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "793.7",
+      "name": "\u00a7 793.7   Payment of approved claims.",
+      "part": "793",
+      "substantive": true,
+      "removed": false,
+      "subpart": "B",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "793.8",
+      "name": "\u00a7 793.8   Release.",
+      "part": "793",
+      "substantive": true,
+      "removed": false,
+      "subpart": "B",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "793.9",
+      "name": "\u00a7 793.9   Penalties.",
+      "part": "793",
+      "substantive": true,
+      "removed": false,
+      "subpart": "B",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "793.10",
+      "name": "\u00a7 793.10   Limitation on National Credit Union Administration's authority.",
+      "part": "793",
+      "substantive": true,
+      "removed": false,
+      "subpart": "B",
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "793",
+    "result_count": "10",
+    "latest_amendment_date": "2017-01-01",
+    "latest_issue_date": "2017-01-01"
+  }
+}

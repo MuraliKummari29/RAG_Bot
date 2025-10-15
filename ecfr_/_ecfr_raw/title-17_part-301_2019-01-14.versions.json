@@ -1,0 +1,102 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "301.0-1",
+      "name": "\u00a7 301.0-1   Availability of forms.",
+      "part": "301",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "301.300a",
+      "name": "\u00a7 301.300a   Form 300-A, for summary of buy-ins or sell-outs of all open contractual commitments.",
+      "part": "301",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "301.300b",
+      "name": "\u00a7 301.300b   Form 300-B, for report of all fails to deliver.",
+      "part": "301",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "301.300c",
+      "name": "\u00a7 301.300c   Form 300-C, for report of all fails to receive.",
+      "part": "301",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2019-01-14",
+      "amendment_date": "2019-01-14",
+      "issue_date": "2019-01-14",
+      "identifier": "301.300a",
+      "name": "\u00a7 301.300a   Form 300-A, for summary of buy-ins or sell-outs of all open contractual commitments.",
+      "part": "301",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2019-01-14",
+      "amendment_date": "2019-01-14",
+      "issue_date": "2019-01-14",
+      "identifier": "301.300b",
+      "name": "\u00a7 301.300b   Form 300-B, for report of all fails to deliver.",
+      "part": "301",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2019-01-14",
+      "amendment_date": "2019-01-14",
+      "issue_date": "2019-01-14",
+      "identifier": "301.300c",
+      "name": "\u00a7 301.300c   Form 300-C, for report of all fails to receive.",
+      "part": "301",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "17",
+    "part": "301",
+    "result_count": "7",
+    "latest_amendment_date": "2019-01-14",
+    "latest_issue_date": "2019-01-14"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 35859559,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII - Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1859640,
+      "children": [
+        {
+          "identifier": "D",
+          "label": "Subchapter D - Federal Home Loan Banks",
+          "label_level": "Subchapter D",
+          "label_description": "Federal Home Loan Banks",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 417884,
+          "children": [
+            {
+              "identifier": "1273",
+              "label": "Part 1273 - Office of Finance",
+              "label_level": "Part 1273",
+              "label_description": "Office of Finance",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 32712,
+              "children": [
+                {
+                  "identifier": "1273.1",
+                  "label": "\u00a7 1273.1 Definitions.",
+                  "label_level": "\u00a7 1273.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 875
+                },
+                {
+                  "identifier": "1273.2",
+                  "label": "\u00a7 1273.2 Authority of the OF.",
+                  "label_level": "\u00a7 1273.2",
+                  "label_description": "Authority of the OF.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1050
+                },
+                {
+                  "identifier": "1273.3",
+                  "label": "\u00a7 1273.3 Functions of the OF.",
+                  "label_level": "\u00a7 1273.3",
+                  "label_description": "Functions of the OF.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1394
+                },
+                {
+                  "identifier": "1273.4",
+                  "label": "\u00a7 1273.4 FHFA oversight.",
+                  "label_level": "\u00a7 1273.4",
+                  "label_description": "FHFA oversight.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1059
+                },
+                {
+                  "identifier": "1273.5",
+                  "label": "\u00a7 1273.5 Funding of the OF.",
+                  "label_level": "\u00a7 1273.5",
+                  "label_description": "Funding of the OF.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2681
+                },
+                {
+                  "identifier": "1273.6",
+                  "label": "\u00a7 1273.6 Debt management duties of the OF.",
+                  "label_level": "\u00a7 1273.6",
+                  "label_description": "Debt management duties of the OF.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3201
+                },
+                {
+                  "identifier": "1273.7",
+                  "label": "\u00a7 1273.7 Structure of the OF board of directors.",
+                  "label_level": "\u00a7 1273.7",
+                  "label_description": "Structure of the OF board of directors.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 9015
+                },
+                {
+                  "identifier": "1273.8",
+                  "label": "\u00a7 1273.8 General duties of the OF board of directors.",
+                  "label_level": "\u00a7 1273.8",
+                  "label_description": "General duties of the OF board of directors.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2018-12-20T00:00:00-0500",
+                  "size": 5138
+                },
+                {
+                  "identifier": "1273.9",
+                  "label": "\u00a7 1273.9 Audit Committee.",
+                  "label_level": "\u00a7 1273.9",
+                  "label_description": "Audit Committee.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5092
+                },
+                {
+                  "identifier": "Appendix A to Part 1273",
+                  "label": "Appendix A to Part 1273 - Exceptions to the General Disclosure Standards\n",
+                  "label_level": "Appendix A to Part 1273",
+                  "label_description": "Exceptions to the General Disclosure Standards\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3207
+                }
+              ],
+              "descendant_range": "1273.1 \u2013 1273.9"
+            }
+          ],
+          "descendant_range": "1260 \u2013 1278"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

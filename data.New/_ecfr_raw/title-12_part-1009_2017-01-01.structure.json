@@ -1,0 +1,129 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X - Bureau of Consumer Financial Protection",
+      "label_level": " Chapter X",
+      "label_description": "Bureau of Consumer Financial Protection",
+      "reserved": false,
+      "type": "chapter",
+      "size": 6371290,
+      "children": [
+        {
+          "identifier": "1009",
+          "label": "Part 1009 - Disclosure Requirements for Depository Institutions Lacking Federal Deposit Insurance (Regulation I)",
+          "label_level": "Part 1009",
+          "label_description": "Disclosure Requirements for Depository Institutions Lacking Federal Deposit Insurance (Regulation I)",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "8"
+          ],
+          "size": 9462,
+          "children": [
+            {
+              "identifier": "1009.1",
+              "label": "\u00a7 1009.1 Scope.",
+              "label_level": "\u00a7 1009.1",
+              "label_description": "Scope.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 740
+            },
+            {
+              "identifier": "1009.2",
+              "label": "\u00a7 1009.2 Definitions.",
+              "label_level": "\u00a7 1009.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1174
+            },
+            {
+              "identifier": "1009.3",
+              "label": "\u00a7 1009.3 Disclosures in periodic statements and account records.",
+              "label_level": "\u00a7 1009.3",
+              "label_description": "Disclosures in periodic statements and account records.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1065
+            },
+            {
+              "identifier": "1009.4",
+              "label": "\u00a7 1009.4 Disclosures in advertising and on the premises.",
+              "label_level": "\u00a7 1009.4",
+              "label_description": "Disclosures in advertising and on the premises.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1574
+            },
+            {
+              "identifier": "1009.5",
+              "label": "\u00a7 1009.5 Disclosure acknowledgment.",
+              "label_level": "\u00a7 1009.5",
+              "label_description": "Disclosure acknowledgment.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 3597
+            },
+            {
+              "identifier": "1009.6",
+              "label": "\u00a7 1009.6 Exception for certain depository institutions.",
+              "label_level": "\u00a7 1009.6",
+              "label_description": "Exception for certain depository institutions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 696
+            },
+            {
+              "identifier": "1009.7",
+              "label": "\u00a7 1009.7 Enforcement.",
+              "label_level": "\u00a7 1009.7",
+              "label_description": "Enforcement.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 616
+            }
+          ],
+          "descendant_range": "1009.1 \u2013 1009.7"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

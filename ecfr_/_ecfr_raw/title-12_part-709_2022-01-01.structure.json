@@ -1,0 +1,219 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36800761,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2870587,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2611709,
+          "children": [
+            {
+              "identifier": "709",
+              "label": "Part 709 - Involuntary Liquidation of Federal Credit Unions and Adjudication of Creditor Claims Involving Federally Insured Credit Unions in Liquidation",
+              "label_level": "Part 709",
+              "label_description": "Involuntary Liquidation of Federal Credit Unions and Adjudication of Creditor Claims Involving Federally Insured Credit Unions in Liquidation",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 64027,
+              "children": [
+                {
+                  "identifier": "709.0",
+                  "label": "\u00a7 709.0 Scope.",
+                  "label_level": "\u00a7 709.0",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-02-27T21:00:07-0500",
+                  "size": 1190
+                },
+                {
+                  "identifier": "709.1",
+                  "label": "\u00a7 709.1 Definitions.",
+                  "label_level": "\u00a7 709.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1320
+                },
+                {
+                  "identifier": "709.2",
+                  "label": "\u00a7 709.2 NCUA Board as liquidating agent.",
+                  "label_level": "\u00a7 709.2",
+                  "label_description": "NCUA Board as liquidating agent.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1026
+                },
+                {
+                  "identifier": "709.3",
+                  "label": "\u00a7 709.3 Challenge to revocation of charter and involuntary liquidation.",
+                  "label_level": "\u00a7 709.3",
+                  "label_description": "Challenge to revocation of charter and involuntary liquidation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1416
+                },
+                {
+                  "identifier": "709.4",
+                  "label": "\u00a7 709.4 Powers and duties of liquidating agent.",
+                  "label_level": "\u00a7 709.4",
+                  "label_description": "Powers and duties of liquidating agent.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-02-27T21:00:07-0500",
+                  "size": 7279
+                },
+                {
+                  "identifier": "709.5",
+                  "label": "\u00a7 709.5 Payout priorities in involuntary liquidation.",
+                  "label_level": "\u00a7 709.5",
+                  "label_description": "Payout priorities in involuntary liquidation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2022-01-05T01:10:06-0500",
+                  "size": 4589
+                },
+                {
+                  "identifier": "709.6",
+                  "label": "\u00a7 709.6 Initial determination of creditor claims by the liquidating agent.",
+                  "label_level": "\u00a7 709.6",
+                  "label_description": "Initial determination of creditor claims by the liquidating agent.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3323
+                },
+                {
+                  "identifier": "709.7",
+                  "label": "\u00a7 709.7 Procedures for agency review or judicial determination of claims.",
+                  "label_level": "\u00a7 709.7",
+                  "label_description": "Procedures for agency review or judicial determination of claims.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2018-01-05T00:00:00-0500",
+                  "size": 3172
+                },
+                {
+                  "identifier": "709.8",
+                  "label": "\u00a7 709.8 Expedited determination of creditor claims.",
+                  "label_level": "\u00a7 709.8",
+                  "label_description": "Expedited determination of creditor claims.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-10-05T22:00:08-0400",
+                  "size": 4989
+                },
+                {
+                  "identifier": "709.9",
+                  "label": "\u00a7 709.9 Treatment of financial assets transferred in connection with a securitization or participation.",
+                  "label_level": "\u00a7 709.9",
+                  "label_description": "Treatment of financial assets transferred in connection with a securitization or participation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-10-05T22:00:08-0400",
+                  "size": 31671
+                },
+                {
+                  "identifier": "709.10",
+                  "label": "\u00a7 709.10 Treatment by conservator or liquidating agent of collateralized public funds.",
+                  "label_level": "\u00a7 709.10",
+                  "label_description": "Treatment by conservator or liquidating agent of collateralized public funds.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2018-01-05T00:00:00-0500",
+                  "size": 1619
+                },
+                {
+                  "identifier": "709.11",
+                  "label": "\u00a7 709.11 Prepayment fees to Federal Home Loan Bank.",
+                  "label_level": "\u00a7 709.11",
+                  "label_description": "Prepayment fees to Federal Home Loan Bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-02-27T21:00:07-0500",
+                  "size": 1653
+                },
+                {
+                  "identifier": "709.12",
+                  "label": "\u00a7 709.12 Treatment of swap agreements in liquidation or conservatorship.",
+                  "label_level": "\u00a7 709.12",
+                  "label_description": "Treatment of swap agreements in liquidation or conservatorship.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2018-01-05T00:00:00-0500",
+                  "size": 780
+                }
+              ],
+              "descendant_range": "709.0 \u2013 709.12"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

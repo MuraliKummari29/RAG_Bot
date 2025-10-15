@@ -1,0 +1,141 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10152348,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 10096527,
+          "children": [
+            {
+              "identifier": "214",
+              "label": "Part 214 - Relations with Foreign Banks and Bankers (Regulation N)",
+              "label_level": "Part 214",
+              "label_description": "Relations with Foreign Banks and Bankers (Regulation N)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 8448,
+              "children": [
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR808c6b2dc82365f",
+                  "label": "Regulations",
+                  "label_level": "Regulations",
+                  "label_description": "Regulations",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 8448,
+                  "children": [
+                    {
+                      "identifier": "214.1",
+                      "label": "\u00a7 214.1 Scope of part.",
+                      "label_level": "\u00a7 214.1",
+                      "label_description": "Scope of part.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 742
+                    },
+                    {
+                      "identifier": "214.2",
+                      "label": "\u00a7 214.2 Information to be furnished to the Board.",
+                      "label_level": "\u00a7 214.2",
+                      "label_description": "Information to be furnished to the Board.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1455
+                    },
+                    {
+                      "identifier": "214.3",
+                      "label": "\u00a7 214.3 Conferences and negotiations with foreign banks, bankers, or States.",
+                      "label_level": "\u00a7 214.3",
+                      "label_description": "Conferences and negotiations with foreign banks, bankers, or States.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2048
+                    },
+                    {
+                      "identifier": "214.4",
+                      "label": "\u00a7 214.4 Agreements with foreign banks, bankers, or States, and participation in foreign accounts.",
+                      "label_level": "\u00a7 214.4",
+                      "label_description": "Agreements with foreign banks, bankers, or States, and participation in foreign accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1255
+                    },
+                    {
+                      "identifier": "214.5",
+                      "label": "\u00a7 214.5 Accounts with foreign banks.",
+                      "label_level": "\u00a7 214.5",
+                      "label_description": "Accounts with foreign banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2186
+                    },
+                    {
+                      "identifier": "214.6",
+                      "label": "\u00a7 214.6 Amendments.",
+                      "label_level": "\u00a7 214.6",
+                      "label_description": "Amendments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 762
+                    }
+                  ],
+                  "descendant_range": "214.1 \u2013 214.6"
+                }
+              ],
+              "descendant_range": "214.1 \u2013 214.6"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

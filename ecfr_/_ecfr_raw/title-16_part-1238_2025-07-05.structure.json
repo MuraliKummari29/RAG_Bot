@@ -1,0 +1,76 @@
+{
+  "identifier": "16",
+  "label": "Title 16\u2014Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6907111,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3793051,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Consumer Product Safety Act Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Consumer Product Safety Act Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1578043,
+          "children": [
+            {
+              "identifier": "1238",
+              "label": "Part 1238\u2014Safety Standard for Stationary Activity Centers",
+              "label_level": "Part 1238",
+              "label_description": "Safety Standard for Stationary Activity Centers",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 1832,
+              "children": [
+                {
+                  "identifier": "1238.1",
+                  "label": "\u00a7 1238.1 Scope.",
+                  "label_level": "\u00a7 1238.1",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2019-12-20T03:00:08-0500",
+                  "size": 313
+                },
+                {
+                  "identifier": "1238.2",
+                  "label": "\u00a7 1238.2 Requirements for stationary activity centers.",
+                  "label_level": "\u00a7 1238.2",
+                  "label_description": "Requirements for stationary activity centers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2025-07-08T18:00:21-0400",
+                  "size": 1519
+                }
+              ],
+              "descendant_range": "1238.1 \u2013 1238.2"
+            }
+          ],
+          "descendant_range": "1101 \u2013 1461"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}

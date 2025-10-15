@@ -1,0 +1,76 @@
+{
+  "identifier": "16",
+  "label": "Title 16 - Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6516944,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3584750,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Consumer Product Safety Act Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Consumer Product Safety Act Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1372144,
+          "children": [
+            {
+              "identifier": "1231",
+              "label": "Part 1231 - Safety Standard for High Chairs",
+              "label_level": "Part 1231",
+              "label_description": "Safety Standard for High Chairs",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 1636,
+              "children": [
+                {
+                  "identifier": "1231.1",
+                  "label": "\u00a7 1231.1 Scope.",
+                  "label_level": "\u00a7 1231.1",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2019-06-20T20:00:05-0400",
+                  "size": 297
+                },
+                {
+                  "identifier": "1231.2",
+                  "label": "\u00a7 1231.2 Requirements for high chairs.",
+                  "label_level": "\u00a7 1231.2",
+                  "label_description": "Requirements for high chairs.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2022-07-27T02:10:30-0400",
+                  "size": 1339
+                }
+              ],
+              "descendant_range": "1231.1 \u2013 1231.2"
+            }
+          ],
+          "descendant_range": "1101 \u2013 1460"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}

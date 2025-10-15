@@ -1,0 +1,181 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 35860477,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4772292,
+      "children": [
+        {
+          "identifier": "128",
+          "label": "Part 128 - Nondiscrimination Requirements",
+          "label_level": "Part 128",
+          "label_description": "Nondiscrimination Requirements",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 22761,
+          "children": [
+            {
+              "identifier": "128.1",
+              "label": "\u00a7 128.1 Definitions.",
+              "label_level": "\u00a7 128.1",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 894
+            },
+            {
+              "identifier": "128.2",
+              "label": "\u00a7 128.2 Nondiscrimination in lending and other services.",
+              "label_level": "\u00a7 128.2",
+              "label_description": "Nondiscrimination in lending and other services.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1789
+            },
+            {
+              "identifier": "128.3",
+              "label": "\u00a7 128.3 Nondiscrimination in applications.",
+              "label_level": "\u00a7 128.3",
+              "label_description": "Nondiscrimination in applications.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2019-02-05T00:00:00-0500",
+              "size": 1433
+            },
+            {
+              "identifier": "128.4",
+              "label": "\u00a7 128.4 Nondiscriminatory advertising.",
+              "label_level": "\u00a7 128.4",
+              "label_description": "Nondiscriminatory advertising.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 769
+            },
+            {
+              "identifier": "128.5",
+              "label": "\u00a7 128.5 Equal Housing Lender Poster.",
+              "label_level": "\u00a7 128.5",
+              "label_description": "Equal Housing Lender Poster.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2409
+            },
+            {
+              "identifier": "128.6",
+              "label": "\u00a7 128.6 Loan application register.",
+              "label_level": "\u00a7 128.6",
+              "label_description": "Loan application register.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 512
+            },
+            {
+              "identifier": "128.7",
+              "label": "\u00a7 128.7 Nondiscrimination in employment.",
+              "label_level": "\u00a7 128.7",
+              "label_description": "Nondiscrimination in employment.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2983
+            },
+            {
+              "identifier": "128.8",
+              "label": "\u00a7 128.8 Complaints.",
+              "label_level": "\u00a7 128.8",
+              "label_description": "Complaints.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 829
+            },
+            {
+              "identifier": "128.9",
+              "label": "\u00a7 128.9 Guidelines relating to nondiscrimination in lending.",
+              "label_level": "\u00a7 128.9",
+              "label_description": "Guidelines relating to nondiscrimination in lending.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 9564
+            },
+            {
+              "identifier": "128.10",
+              "label": "\u00a7 128.10 Supplementary guidelines.",
+              "label_level": "\u00a7 128.10",
+              "label_description": "Supplementary guidelines.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 533
+            },
+            {
+              "identifier": "128.11",
+              "label": "\u00a7 128.11 Nondiscriminatory appraisal and underwriting.",
+              "label_level": "\u00a7 128.11",
+              "label_description": "Nondiscriminatory appraisal and underwriting.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1046
+            }
+          ],
+          "descendant_range": "128.1 \u2013 128.11"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

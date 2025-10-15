@@ -1,0 +1,89 @@
+{
+  "content_versions": [
+    {
+      "date": "2021-04-01",
+      "amendment_date": "2021-04-01",
+      "issue_date": "2021-04-01",
+      "identifier": "354.1",
+      "name": "\u00a7 354.1   Scope.",
+      "part": "354",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-04-01",
+      "amendment_date": "2021-04-01",
+      "issue_date": "2021-04-01",
+      "identifier": "354.2",
+      "name": "\u00a7 354.2   Definitions.",
+      "part": "354",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-04-01",
+      "amendment_date": "2021-04-01",
+      "issue_date": "2021-04-01",
+      "identifier": "354.3",
+      "name": "\u00a7 354.3   Written agreement.",
+      "part": "354",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-04-01",
+      "amendment_date": "2021-04-01",
+      "issue_date": "2021-04-01",
+      "identifier": "354.4",
+      "name": "\u00a7 354.4   Required commitments and provisions of written agreement.",
+      "part": "354",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-04-01",
+      "amendment_date": "2021-04-01",
+      "issue_date": "2021-04-01",
+      "identifier": "354.5",
+      "name": "\u00a7 354.5   Restrictions on industrial bank subsidiaries of Covered Companies.",
+      "part": "354",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-04-01",
+      "amendment_date": "2021-04-01",
+      "issue_date": "2021-04-01",
+      "identifier": "354.6",
+      "name": "\u00a7 354.6   Reservation of authority.",
+      "part": "354",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "354",
+    "result_count": "6",
+    "latest_amendment_date": "2021-04-01",
+    "latest_issue_date": "2021-04-01"
+  }
+}

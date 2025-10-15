@@ -1,0 +1,466 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37768632,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI\u2014Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1938559,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1744343,
+          "children": [
+            {
+              "identifier": "619",
+              "label": "Part 619\u2014Definitions",
+              "label_level": "Part 619",
+              "label_description": "Definitions",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 15539,
+              "children": [
+                {
+                  "identifier": "619.9000",
+                  "label": "\u00a7 619.9000 The Act.",
+                  "label_level": "\u00a7 619.9000",
+                  "label_description": "The Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 293
+                },
+                {
+                  "identifier": "619.9010",
+                  "label": "\u00a7 619.9010 Additional security.",
+                  "label_level": "\u00a7 619.9010",
+                  "label_description": "Additional security.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 329
+                },
+                {
+                  "identifier": "619.9015",
+                  "label": "\u00a7 619.9015 Agricultural credit associations.",
+                  "label_level": "\u00a7 619.9015",
+                  "label_description": "Agricultural credit associations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 659
+                },
+                {
+                  "identifier": "619.9020",
+                  "label": "\u00a7 619.9020 Agricultural credit banks.",
+                  "label_level": "\u00a7 619.9020",
+                  "label_description": "Agricultural credit banks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 453
+                },
+                {
+                  "identifier": "619.9025",
+                  "label": "\u00a7 619.9025 Agricultural land.",
+                  "label_level": "\u00a7 619.9025",
+                  "label_description": "Agricultural land.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 524
+                },
+                {
+                  "identifier": "619.9050",
+                  "label": "\u00a7 619.9050 Associations.",
+                  "label_level": "\u00a7 619.9050",
+                  "label_description": "Associations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 495
+                },
+                {
+                  "identifier": "619.9060",
+                  "label": "\u00a7 619.9060 Bank for cooperatives.",
+                  "label_level": "\u00a7 619.9060",
+                  "label_description": "Bank for cooperatives.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 381
+                },
+                {
+                  "identifier": "619.9110",
+                  "label": "\u00a7 619.9110 Consolidation.",
+                  "label_level": "\u00a7 619.9110",
+                  "label_description": "Consolidation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 334
+                },
+                {
+                  "identifier": "619.9130",
+                  "label": "\u00a7 619.9130 Differential interest rates.",
+                  "label_level": "\u00a7 619.9130",
+                  "label_description": "Differential interest rates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 466
+                },
+                {
+                  "identifier": "619.9135",
+                  "label": "\u00a7 619.9135 Direct lender.",
+                  "label_level": "\u00a7 619.9135",
+                  "label_description": "Direct lender.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 539
+                },
+                {
+                  "identifier": "619.9140",
+                  "label": "\u00a7 619.9140 Farm Credit bank(s).",
+                  "label_level": "\u00a7 619.9140",
+                  "label_description": "Farm Credit bank(s).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2024-01-31T18:40:10-0500",
+                  "size": 572
+                },
+                {
+                  "identifier": "619.9145",
+                  "label": "\u00a7 619.9145 Farm Credit Bank.",
+                  "label_level": "\u00a7 619.9145",
+                  "label_description": "Farm Credit Bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 626
+                },
+                {
+                  "identifier": "619.9146",
+                  "label": "\u00a7 619.9146 Farm Credit institutions.",
+                  "label_level": "\u00a7 619.9146",
+                  "label_description": "Farm Credit institutions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2024-01-31T18:40:10-0500",
+                  "size": 629
+                },
+                {
+                  "identifier": "619.9155",
+                  "label": "\u00a7 619.9155 Federal land credit association.",
+                  "label_level": "\u00a7 619.9155",
+                  "label_description": "Federal land credit association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 514
+                },
+                {
+                  "identifier": "619.9170",
+                  "label": "\u00a7 619.9170 Fixed interest rate.",
+                  "label_level": "\u00a7 619.9170",
+                  "label_description": "Fixed interest rate.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 402
+                },
+                {
+                  "identifier": "619.9180",
+                  "label": "\u00a7 619.9180 Fixed interest spread.",
+                  "label_level": "\u00a7 619.9180",
+                  "label_description": "Fixed interest spread.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 365
+                },
+                {
+                  "identifier": "619.9185",
+                  "label": "\u00a7 619.9185 Funding Corporation.",
+                  "label_level": "\u00a7 619.9185",
+                  "label_description": "Funding Corporation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 441
+                },
+                {
+                  "identifier": "619.9195",
+                  "label": "\u00a7 619.9195 [Reserved]",
+                  "label_level": "\u00a7 619.9195",
+                  "label_description": "\u00a7 619.9195 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 228
+                },
+                {
+                  "identifier": "619.9200",
+                  "label": "\u00a7 619.9200 Loss-sharing agreements.",
+                  "label_level": "\u00a7 619.9200",
+                  "label_description": "Loss-sharing agreements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 450
+                },
+                {
+                  "identifier": "619.9210",
+                  "label": "\u00a7 619.9210 Merger.",
+                  "label_level": "\u00a7 619.9210",
+                  "label_description": "Merger.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 310
+                },
+                {
+                  "identifier": "619.9230",
+                  "label": "\u00a7 619.9230 Open-end mortgage loan plans.",
+                  "label_level": "\u00a7 619.9230",
+                  "label_description": "Open-end mortgage loan plans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 352
+                },
+                {
+                  "identifier": "619.9235",
+                  "label": "\u00a7 619.9235 Outside director.",
+                  "label_level": "\u00a7 619.9235",
+                  "label_description": "Outside director.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 464
+                },
+                {
+                  "identifier": "619.9240",
+                  "label": "\u00a7 619.9240 Participation agreement.",
+                  "label_level": "\u00a7 619.9240",
+                  "label_description": "Participation agreement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 391
+                },
+                {
+                  "identifier": "619.9250",
+                  "label": "\u00a7 619.9250 Participation certificates.",
+                  "label_level": "\u00a7 619.9250",
+                  "label_description": "Participation certificates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 431
+                },
+                {
+                  "identifier": "619.9260",
+                  "label": "\u00a7 619.9260 Primary security.",
+                  "label_level": "\u00a7 619.9260",
+                  "label_description": "Primary security.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 282
+                },
+                {
+                  "identifier": "619.9270",
+                  "label": "\u00a7 619.9270 Qualified Public Accountant or External Auditor.",
+                  "label_level": "\u00a7 619.9270",
+                  "label_description": "Qualified Public Accountant or External Auditor.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1711
+                },
+                {
+                  "identifier": "619.9310",
+                  "label": "\u00a7 619.9310 Senior officer.",
+                  "label_level": "\u00a7 619.9310",
+                  "label_description": "Senior officer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 531
+                },
+                {
+                  "identifier": "619.9320",
+                  "label": "\u00a7 619.9320 Shareholder or stockholder.",
+                  "label_level": "\u00a7 619.9320",
+                  "label_description": "Shareholder or stockholder.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 366
+                },
+                {
+                  "identifier": "619.9330",
+                  "label": "\u00a7 619.9330 Speculative purposes.",
+                  "label_level": "\u00a7 619.9330",
+                  "label_description": "Speculative purposes.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 373
+                },
+                {
+                  "identifier": "619.9335",
+                  "label": "\u00a7 619.9335 Supplemental retirement plan or supplemental executive retirement plan.",
+                  "label_level": "\u00a7 619.9335",
+                  "label_description": "Supplemental retirement plan or supplemental executive retirement plan.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 532
+                },
+                {
+                  "identifier": "619.9338",
+                  "label": "\u00a7 619.9338 Unincorporated business entities.",
+                  "label_level": "\u00a7 619.9338",
+                  "label_description": "Unincorporated business entities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 676
+                },
+                {
+                  "identifier": "619.9340",
+                  "label": "\u00a7 619.9340 Variable interest rate.",
+                  "label_level": "\u00a7 619.9340",
+                  "label_description": "Variable interest rate.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 420
+                }
+              ],
+              "descendant_range": "619.9000 \u2013 619.9340"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

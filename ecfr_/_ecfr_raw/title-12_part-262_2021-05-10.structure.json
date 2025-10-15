@@ -1,0 +1,180 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36516208,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10832757,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 10769188,
+          "children": [
+            {
+              "identifier": "262",
+              "label": "Part 262 - Rules of Procedure",
+              "label_level": "Part 262",
+              "label_description": "Rules of Procedure",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "4"
+              ],
+              "size": 43049,
+              "children": [
+                {
+                  "identifier": "262.1",
+                  "label": "\u00a7 262.1 Basis and scope.",
+                  "label_level": "\u00a7 262.1",
+                  "label_description": "Basis and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 595
+                },
+                {
+                  "identifier": "262.2",
+                  "label": "\u00a7 262.2 Procedure for regulations.",
+                  "label_level": "\u00a7 262.2",
+                  "label_description": "Procedure for regulations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4041
+                },
+                {
+                  "identifier": "262.3",
+                  "label": "\u00a7 262.3 Applications.",
+                  "label_level": "\u00a7 262.3",
+                  "label_description": "Applications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-25T16:00:06-0500",
+                  "size": 19299
+                },
+                {
+                  "identifier": "262.4",
+                  "label": "\u00a7 262.4 Adjudication with formal hearing.",
+                  "label_level": "\u00a7 262.4",
+                  "label_description": "Adjudication with formal hearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 474
+                },
+                {
+                  "identifier": "262.5",
+                  "label": "\u00a7 262.5 Appearance and practice.",
+                  "label_level": "\u00a7 262.5",
+                  "label_description": "Appearance and practice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 335
+                },
+                {
+                  "identifier": "262.6",
+                  "label": "\u00a7 262.6 Forms.",
+                  "label_level": "\u00a7 262.6",
+                  "label_description": "Forms.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 956
+                },
+                {
+                  "identifier": "262.7",
+                  "label": "\u00a7 262.7 Use of supervisory guidance.",
+                  "label_level": "\u00a7 262.7",
+                  "label_description": "Use of supervisory guidance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2021-05-11T22:10:06-0400",
+                  "size": 1051
+                },
+                {
+                  "identifier": "262.8-262.24",
+                  "label": "\u00a7\u00a7 262.8-262.24 [Reserved]",
+                  "label_level": "\u00a7\u00a7 262.8-262.24",
+                  "label_description": "\u00a7\u00a7 262.8-262.24 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2021-04-09T22:00:08-0400",
+                  "size": 246
+                },
+                {
+                  "identifier": "262.25",
+                  "label": "\u00a7 262.25 Policy statement regarding notice of applications; timeliness of comments; informal meetings.",
+                  "label_level": "\u00a7 262.25",
+                  "label_description": "Policy statement regarding notice of applications; timeliness of comments; informal meetings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 11363
+                },
+                {
+                  "identifier": "Appendix A to Part 262",
+                  "label": "Appendix A to Part 262 - Statement Clarifying the Role of Supervisory Guidance Statement Clarifying the Role of Supervisory Guidance\n",
+                  "label_level": "Appendix A to Part 262",
+                  "label_description": "Statement Clarifying the Role of Supervisory Guidance Statement Clarifying the Role of Supervisory Guidance\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2021-05-11T22:10:06-0400",
+                  "size": 4689
+                }
+              ],
+              "descendant_range": "262.1 \u2013 262.25"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

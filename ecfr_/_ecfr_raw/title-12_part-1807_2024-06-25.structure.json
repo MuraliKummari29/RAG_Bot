@@ -1,0 +1,667 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39570118,
+  "children": [
+    {
+      "identifier": "XVIII",
+      "label": " Chapter XVIII\u2014Community Development Financial Institutions Fund, Department of the Treasury",
+      "label_level": " Chapter XVIII",
+      "label_description": "Community Development Financial Institutions Fund, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 371571,
+      "children": [
+        {
+          "identifier": "1807",
+          "label": "Part 1807\u2014Capital Magnet Fund",
+          "label_level": "Part 1807",
+          "label_description": "Capital Magnet Fund",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "10"
+          ],
+          "size": 81276,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General Provisions",
+              "label_level": "Subpart A",
+              "label_description": "General Provisions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "10"
+              ],
+              "size": 28922,
+              "children": [
+                {
+                  "identifier": "1807.100",
+                  "label": "\u00a7 1807.100 Purpose.",
+                  "label_level": "\u00a7 1807.100",
+                  "label_description": "Purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 513
+                },
+                {
+                  "identifier": "1807.101",
+                  "label": "\u00a7 1807.101 Summary.",
+                  "label_level": "\u00a7 1807.101",
+                  "label_description": "Summary.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 964
+                },
+                {
+                  "identifier": "1807.102",
+                  "label": "\u00a7 1807.102 Relationship to other CDFI Fund programs.",
+                  "label_level": "\u00a7 1807.102",
+                  "label_description": "Relationship to other CDFI Fund programs.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 458
+                },
+                {
+                  "identifier": "1807.103",
+                  "label": "\u00a7 1807.103 Recipient not instrumentality.",
+                  "label_level": "\u00a7 1807.103",
+                  "label_description": "Recipient not instrumentality.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 354
+                },
+                {
+                  "identifier": "1807.104",
+                  "label": "\u00a7 1807.104 Definitions.",
+                  "label_level": "\u00a7 1807.104",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 24338
+                },
+                {
+                  "identifier": "1807.105",
+                  "label": "\u00a7 1807.105 Waiver authority.",
+                  "label_level": "\u00a7 1807.105",
+                  "label_description": "Waiver authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 799
+                },
+                {
+                  "identifier": "1807.106",
+                  "label": "\u00a7 1807.106 Presumptive Compliance with Other Federal Programs.",
+                  "label_level": "\u00a7 1807.106",
+                  "label_description": "Presumptive Compliance with Other Federal Programs.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 725
+                },
+                {
+                  "identifier": "1807.107",
+                  "label": "\u00a7 1807.107 Applicability of regulations for CMF Awards.",
+                  "label_level": "\u00a7 1807.107",
+                  "label_description": "Applicability of regulations for CMF Awards.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 771
+                }
+              ],
+              "descendant_range": "1807.100 \u2013 1807.107"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Eligibility",
+              "label_level": "Subpart B",
+              "label_description": "Eligibility",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "10"
+              ],
+              "size": 2262,
+              "children": [
+                {
+                  "identifier": "1807.200",
+                  "label": "\u00a7 1807.200 Applicant eligibility.",
+                  "label_level": "\u00a7 1807.200",
+                  "label_description": "Applicant eligibility.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 1996
+                },
+                {
+                  "identifier": "1807.201-1807.299",
+                  "label": "\u00a7\u00a7 1807.201-1807.299 [Reserved]",
+                  "label_level": "\u00a7\u00a7 1807.201-1807.299",
+                  "label_description": "\u00a7\u00a7 1807.201-1807.299 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 266
+                }
+              ],
+              "descendant_range": "1807.200 \u2013 1807.299"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Eligible Purposes; Eligible Uses; Restrictions",
+              "label_level": "Subpart C",
+              "label_description": "Eligible Purposes; Eligible Uses; Restrictions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "10"
+              ],
+              "size": 5754,
+              "children": [
+                {
+                  "identifier": "1807.300",
+                  "label": "\u00a7 1807.300 Eligible purposes.",
+                  "label_level": "\u00a7 1807.300",
+                  "label_description": "Eligible purposes.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 1058
+                },
+                {
+                  "identifier": "1807.301",
+                  "label": "\u00a7 1807.301 Eligible Uses.",
+                  "label_level": "\u00a7 1807.301",
+                  "label_description": "Eligible Uses.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 697
+                },
+                {
+                  "identifier": "1807.302",
+                  "label": "\u00a7 1807.302 Restrictions on use of a CMF Award.",
+                  "label_level": "\u00a7 1807.302",
+                  "label_description": "Restrictions on use of a CMF Award.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 3280
+                },
+                {
+                  "identifier": "1807.303",
+                  "label": "\u00a7 1807.303 Authorized uses of Program Income.",
+                  "label_level": "\u00a7 1807.303",
+                  "label_description": "Authorized uses of Program Income.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 719
+                }
+              ],
+              "descendant_range": "1807.300 \u2013 1807.303"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Qualification as Affordable Housing",
+              "label_level": "Subpart D",
+              "label_description": "Qualification as Affordable Housing",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "10"
+              ],
+              "size": 18132,
+              "children": [
+                {
+                  "identifier": "1807.400",
+                  "label": "\u00a7 1807.400 Affordable Housing\u2014General.",
+                  "label_level": "\u00a7 1807.400",
+                  "label_description": "Affordable Housing\u2014General.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 1517
+                },
+                {
+                  "identifier": "1807.401",
+                  "label": "\u00a7 1807.401 Affordable Housing\u2014Rental Housing.",
+                  "label_level": "\u00a7 1807.401",
+                  "label_description": "Affordable Housing\u2014Rental Housing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 6045
+                },
+                {
+                  "identifier": "1807.402",
+                  "label": "\u00a7 1807.402 Affordable Housing\u2014Homeownership.",
+                  "label_level": "\u00a7 1807.402",
+                  "label_description": "Affordable Housing\u2014Homeownership.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 8378
+                },
+                {
+                  "identifier": "1807.403",
+                  "label": "\u00a7 1807.403 Economic Development Activities.",
+                  "label_level": "\u00a7 1807.403",
+                  "label_description": "Economic Development Activities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 2192
+                }
+              ],
+              "descendant_range": "1807.400 \u2013 1807.403"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E\u2014Leveraged Capital; Eligible Project Costs; Commitments; Project Completion",
+              "label_level": "Subpart E",
+              "label_description": "Leveraged Capital; Eligible Project Costs; Commitments; Project Completion",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "10"
+              ],
+              "size": 9266,
+              "children": [
+                {
+                  "identifier": "1807.500",
+                  "label": "\u00a7 1807.500 Leveraged Capital; Eligible Project Costs.",
+                  "label_level": "\u00a7 1807.500",
+                  "label_description": "Leveraged Capital; Eligible Project Costs.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 1615
+                },
+                {
+                  "identifier": "1807.501",
+                  "label": "\u00a7 1807.501 Commitments.",
+                  "label_level": "\u00a7 1807.501",
+                  "label_description": "Commitments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 1907
+                },
+                {
+                  "identifier": "1807.502",
+                  "label": "\u00a7 1807.502 CMF Award limits.",
+                  "label_level": "\u00a7 1807.502",
+                  "label_description": "CMF Award limits.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 409
+                },
+                {
+                  "identifier": "1807.503",
+                  "label": "\u00a7 1807.503 Project Completion; Property standards.",
+                  "label_level": "\u00a7 1807.503",
+                  "label_description": "Project Completion; Property standards.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 5335
+                }
+              ],
+              "descendant_range": "1807.500 \u2013 1807.503"
+            },
+            {
+              "identifier": "F",
+              "label": "Subpart F\u2014Tracking Funds; Uniform Administrative Requirements; Nature of Funds",
+              "label_level": "Subpart F",
+              "label_description": "Tracking Funds; Uniform Administrative Requirements; Nature of Funds",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "10"
+              ],
+              "size": 1094,
+              "children": [
+                {
+                  "identifier": "1807.600",
+                  "label": "\u00a7 1807.600 Tracking funds.",
+                  "label_level": "\u00a7 1807.600",
+                  "label_description": "Tracking funds.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 422
+                },
+                {
+                  "identifier": "1807.601",
+                  "label": "\u00a7 1807.601 Uniform Administrative Requirements.",
+                  "label_level": "\u00a7 1807.601",
+                  "label_description": "Uniform Administrative Requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 326
+                },
+                {
+                  "identifier": "1807.602",
+                  "label": "\u00a7 1807.602 Nature of funds.",
+                  "label_level": "\u00a7 1807.602",
+                  "label_description": "Nature of funds.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 346
+                }
+              ],
+              "descendant_range": "1807.600 \u2013 1807.602"
+            },
+            {
+              "identifier": "G",
+              "label": "Subpart G\u2014Notice of Funds Availability; Applications",
+              "label_level": "Subpart G",
+              "label_description": "Notice of Funds Availability; Applications",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "10"
+              ],
+              "size": 1136,
+              "children": [
+                {
+                  "identifier": "1807.700",
+                  "label": "\u00a7 1807.700 Notice of funds availability.",
+                  "label_level": "\u00a7 1807.700",
+                  "label_description": "Notice of funds availability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 870
+                },
+                {
+                  "identifier": "1807.701-1807.799",
+                  "label": "\u00a7\u00a7 1807.701-1807.799 [Reserved]",
+                  "label_level": "\u00a7\u00a7 1807.701-1807.799",
+                  "label_description": "\u00a7\u00a7 1807.701-1807.799 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 266
+                }
+              ],
+              "descendant_range": "1807.700 \u2013 1807.799"
+            },
+            {
+              "identifier": "H",
+              "label": "Subpart H\u2014Evaluation and Selection of Applications",
+              "label_level": "Subpart H",
+              "label_description": "Evaluation and Selection of Applications",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "10"
+              ],
+              "size": 3210,
+              "children": [
+                {
+                  "identifier": "1807.800",
+                  "label": "\u00a7 1807.800 Evaluation and selection\u2014general.",
+                  "label_level": "\u00a7 1807.800",
+                  "label_description": "Evaluation and selection\u2014general.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 1552
+                },
+                {
+                  "identifier": "1807.801",
+                  "label": "\u00a7 1807.801 Evaluation of Applications.",
+                  "label_level": "\u00a7 1807.801",
+                  "label_description": "Evaluation of Applications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 1658
+                }
+              ],
+              "descendant_range": "1807.800 \u2013 1807.801"
+            },
+            {
+              "identifier": "I",
+              "label": "Subpart I\u2014Terms and Conditions of a CMF Award",
+              "label_level": "Subpart I",
+              "label_description": "Terms and Conditions of a CMF Award",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "10"
+              ],
+              "size": 11500,
+              "children": [
+                {
+                  "identifier": "1807.900",
+                  "label": "\u00a7 1807.900 Assistance agreement.",
+                  "label_level": "\u00a7 1807.900",
+                  "label_description": "Assistance agreement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 2023
+                },
+                {
+                  "identifier": "1807.901",
+                  "label": "\u00a7 1807.901 Payment of funds.",
+                  "label_level": "\u00a7 1807.901",
+                  "label_description": "Payment of funds.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 557
+                },
+                {
+                  "identifier": "1807.902",
+                  "label": "\u00a7 1807.902 Data collection and reporting.",
+                  "label_level": "\u00a7 1807.902",
+                  "label_description": "Data collection and reporting.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 5671
+                },
+                {
+                  "identifier": "1807.903",
+                  "label": "\u00a7 1807.903 Compliance with government requirements.",
+                  "label_level": "\u00a7 1807.903",
+                  "label_description": "Compliance with government requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-06-26T20:40:49-0400",
+                  "size": 703
+                },
+                {
+                  "identifier": "1807.904",
+                  "label": "\u00a7 1807.904 Lobbying restrictions.",
+                  "label_level": "\u00a7 1807.904",
+                  "label_description": "Lobbying restrictions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 651
+                },
+                {
+                  "identifier": "1807.905",
+                  "label": "\u00a7 1807.905 Criminal provisions.",
+                  "label_level": "\u00a7 1807.905",
+                  "label_description": "Criminal provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 385
+                },
+                {
+                  "identifier": "1807.906",
+                  "label": "\u00a7 1807.906 CDFI Fund deemed not to control.",
+                  "label_level": "\u00a7 1807.906",
+                  "label_description": "CDFI Fund deemed not to control.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 403
+                },
+                {
+                  "identifier": "1807.907",
+                  "label": "\u00a7 1807.907 Limitation on liability.",
+                  "label_level": "\u00a7 1807.907",
+                  "label_description": "Limitation on liability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 646
+                },
+                {
+                  "identifier": "1807.908",
+                  "label": "\u00a7 1807.908 Fraud, waste and abuse.",
+                  "label_level": "\u00a7 1807.908",
+                  "label_description": "Fraud, waste and abuse.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 461
+                }
+              ],
+              "descendant_range": "1807.900 \u2013 1807.908"
+            }
+          ],
+          "descendant_range": "1807.100 \u2013 1807.908"
+        }
+      ],
+      "descendant_range": "1800 \u2013 1899"
+    }
+  ]
+}

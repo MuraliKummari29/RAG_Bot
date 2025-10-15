@@ -1,0 +1,1389 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37158406,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1942407,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1748191,
+          "children": [
+            {
+              "identifier": "615",
+              "label": "Part 615 - Funding and Fiscal Affairs, Loan Policies and Operations, and Funding Operations",
+              "label_level": "Part 615",
+              "label_description": "Funding and Fiscal Affairs, Loan Policies and Operations, and Funding Operations",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 178988,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Funding",
+                  "label_level": "Subpart A",
+                  "label_description": "Funding",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 3224,
+                  "children": [
+                    {
+                      "identifier": "615.5000",
+                      "label": "\u00a7 615.5000 General responsibilities.",
+                      "label_level": "\u00a7 615.5000",
+                      "label_description": "General responsibilities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1063
+                    },
+                    {
+                      "identifier": "615.5010",
+                      "label": "\u00a7 615.5010 Funding Corporation.",
+                      "label_level": "\u00a7 615.5010",
+                      "label_description": "Funding Corporation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1150
+                    },
+                    {
+                      "identifier": "615.5030",
+                      "label": "\u00a7 615.5030 Borrowings from commercial banks.",
+                      "label_level": "\u00a7 615.5030",
+                      "label_description": "Borrowings from commercial banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 458
+                    },
+                    {
+                      "identifier": "615.5040",
+                      "label": "\u00a7 615.5040 Borrowings from financial institutions other than commercial banks.",
+                      "label_level": "\u00a7 615.5040",
+                      "label_description": "Borrowings from financial institutions other than commercial banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 553
+                    }
+                  ],
+                  "descendant_range": "615.5000 \u2013 615.5040"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Collateral",
+                  "label_level": "Subpart B",
+                  "label_description": "Collateral",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 7850,
+                  "children": [
+                    {
+                      "identifier": "615.5045",
+                      "label": "\u00a7 615.5045 Definitions.",
+                      "label_level": "\u00a7 615.5045",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 711
+                    },
+                    {
+                      "identifier": "615.5050",
+                      "label": "\u00a7 615.5050 Collateral requirements.",
+                      "label_level": "\u00a7 615.5050",
+                      "label_description": "Collateral requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 3549
+                    },
+                    {
+                      "identifier": "615.5060",
+                      "label": "\u00a7 615.5060 Special collateral requirement.",
+                      "label_level": "\u00a7 615.5060",
+                      "label_description": "Special collateral requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2954
+                    },
+                    {
+                      "identifier": "615.5090",
+                      "label": "\u00a7 615.5090 Reduction in carrying value of collateral.",
+                      "label_level": "\u00a7 615.5090",
+                      "label_description": "Reduction in carrying value of collateral.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 636
+                    }
+                  ],
+                  "descendant_range": "615.5045 \u2013 615.5090"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Issuance of Bonds, Notes, Debentures and Similar Obligations",
+                  "label_level": "Subpart C",
+                  "label_description": "Issuance of Bonds, Notes, Debentures and Similar Obligations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 4953,
+                  "children": [
+                    {
+                      "identifier": "615.5100",
+                      "label": "\u00a7 615.5100 Authority to issue.",
+                      "label_level": "\u00a7 615.5100",
+                      "label_description": "Authority to issue.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 827
+                    },
+                    {
+                      "identifier": "615.5101",
+                      "label": "\u00a7 615.5101 Requirements for issuance.",
+                      "label_level": "\u00a7 615.5101",
+                      "label_description": "Requirements for issuance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1713
+                    },
+                    {
+                      "identifier": "615.5102",
+                      "label": "\u00a7 615.5102 Issuance of debt obligations through the Funding Corporation.",
+                      "label_level": "\u00a7 615.5102",
+                      "label_description": "Issuance of debt obligations through the Funding Corporation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1399
+                    },
+                    {
+                      "identifier": "615.5103-615.5104",
+                      "label": "\u00a7\u00a7 615.5103-615.5104 [Reserved]",
+                      "label_level": "\u00a7\u00a7 615.5103-615.5104",
+                      "label_description": "\u00a7\u00a7 615.5103-615.5104 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 266
+                    },
+                    {
+                      "identifier": "615.5105",
+                      "label": "\u00a7 615.5105 Consolidated Systemwide notes.",
+                      "label_level": "\u00a7 615.5105",
+                      "label_description": "Consolidated Systemwide notes.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 748
+                    }
+                  ],
+                  "descendant_range": "615.5100 \u2013 615.5105"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D - Other Funding",
+                  "label_level": "Subpart D",
+                  "label_description": "Other Funding",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 5226,
+                  "children": [
+                    {
+                      "identifier": "615.5110",
+                      "label": "\u00a7 615.5110 Authority to issue (other funding).",
+                      "label_level": "\u00a7 615.5110",
+                      "label_description": "Authority to issue (other funding).",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 555
+                    },
+                    {
+                      "identifier": "615.5120",
+                      "label": "\u00a7 615.5120 Purchase eligibility requirement.",
+                      "label_level": "\u00a7 615.5120",
+                      "label_description": "Purchase eligibility requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4142
+                    },
+                    {
+                      "identifier": "615.5130",
+                      "label": "\u00a7 615.5130 Procedures.",
+                      "label_level": "\u00a7 615.5130",
+                      "label_description": "Procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 529
+                    }
+                  ],
+                  "descendant_range": "615.5110 \u2013 615.5130"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E - Investment Management",
+                  "label_level": "Subpart E",
+                  "label_description": "Investment Management",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 44776,
+                  "children": [
+                    {
+                      "identifier": "615.5131",
+                      "label": "\u00a7 615.5131 Definitions.",
+                      "label_level": "\u00a7 615.5131",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2020-11-19T21:00:08-0500",
+                      "size": 3667
+                    },
+                    {
+                      "identifier": "615.5132",
+                      "label": "\u00a7 615.5132 Investment purposes.",
+                      "label_level": "\u00a7 615.5132",
+                      "label_description": "Investment purposes.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 1429
+                    },
+                    {
+                      "identifier": "615.5133",
+                      "label": "\u00a7 615.5133 Investment management.",
+                      "label_level": "\u00a7 615.5133",
+                      "label_description": "Investment management.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 13448
+                    },
+                    {
+                      "identifier": "615.5134",
+                      "label": "\u00a7 615.5134 Liquidity reserve.",
+                      "label_level": "\u00a7 615.5134",
+                      "label_description": "Liquidity reserve.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 10602
+                    },
+                    {
+                      "identifier": "615.5136",
+                      "label": "\u00a7 615.5136 Emergencies impeding normal access of Farm Credit banks to capital markets.",
+                      "label_level": "\u00a7 615.5136",
+                      "label_description": "Emergencies impeding normal access of Farm Credit banks to capital markets.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1141
+                    },
+                    {
+                      "identifier": "615.5140",
+                      "label": "\u00a7 615.5140 Eligible investments.",
+                      "label_level": "\u00a7 615.5140",
+                      "label_description": "Eligible investments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 9592
+                    },
+                    {
+                      "identifier": "615.5142",
+                      "label": "\u00a7 615.5142 [Reserved]",
+                      "label_level": "\u00a7 615.5142",
+                      "label_description": "\u00a7 615.5142 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 228
+                    },
+                    {
+                      "identifier": "615.5143",
+                      "label": "\u00a7 615.5143 Management of ineligible investments and reservation of authority to require divestiture.",
+                      "label_level": "\u00a7 615.5143",
+                      "label_description": "Management of ineligible investments and reservation of authority to require divestiture.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 3083
+                    },
+                    {
+                      "identifier": "615.5144",
+                      "label": "\u00a7 615.5144 Banks for cooperatives and agricultural credit banks.",
+                      "label_level": "\u00a7 615.5144",
+                      "label_description": "Banks for cooperatives and agricultural credit banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1586
+                    }
+                  ],
+                  "descendant_range": "615.5131 \u2013 615.5144"
+                },
+                {
+                  "identifier": "F",
+                  "label": "Subpart F - Property, Transfers of Capital, and Other Investments",
+                  "label_level": "Subpart F",
+                  "label_description": "Property, Transfers of Capital, and Other Investments",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 9437,
+                  "children": [
+                    {
+                      "identifier": "615.5170",
+                      "label": "\u00a7 615.5170 Real and personal property.",
+                      "label_level": "\u00a7 615.5170",
+                      "label_description": "Real and personal property.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 856
+                    },
+                    {
+                      "identifier": "615.5171",
+                      "label": "\u00a7 615.5171 Transfer of capital from banks to associations.",
+                      "label_level": "\u00a7 615.5171",
+                      "label_description": "Transfer of capital from banks to associations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2287
+                    },
+                    {
+                      "identifier": "615.5172",
+                      "label": "\u00a7 615.5172 Production credit association and agricultural credit association investment in farmers' notes given to cooperatives and dealers.",
+                      "label_level": "\u00a7 615.5172",
+                      "label_description": "Production credit association and agricultural credit association investment in farmers' notes given to cooperatives and dealers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1903
+                    },
+                    {
+                      "identifier": "615.5173",
+                      "label": "\u00a7 615.5173 Stock of the Federal Agricultural Mortgage Corporation.",
+                      "label_level": "\u00a7 615.5173",
+                      "label_description": "Stock of the Federal Agricultural Mortgage Corporation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 535
+                    },
+                    {
+                      "identifier": "615.5174",
+                      "label": "\u00a7 615.5174 Farmer Mac securities.",
+                      "label_level": "\u00a7 615.5174",
+                      "label_description": "Farmer Mac securities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 3061
+                    },
+                    {
+                      "identifier": "615.5175",
+                      "label": "\u00a7 615.5175 Investments in Farm Credit System institution preferred stock.",
+                      "label_level": "\u00a7 615.5175",
+                      "label_description": "Investments in Farm Credit System institution preferred stock.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 795
+                    }
+                  ],
+                  "descendant_range": "615.5170 \u2013 615.5175"
+                },
+                {
+                  "identifier": "G",
+                  "label": "Subpart G - Risk Assessment and Management",
+                  "label_level": "Subpart G",
+                  "label_description": "Risk Assessment and Management",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 3616,
+                  "children": [
+                    {
+                      "identifier": "615.5180",
+                      "label": "\u00a7 615.5180 Bank interest rate risk management program.",
+                      "label_level": "\u00a7 615.5180",
+                      "label_description": "Bank interest rate risk management program.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 2783
+                    },
+                    {
+                      "identifier": "615.5182",
+                      "label": "\u00a7 615.5182 Interest rate risk management by associations and other Farm Credit System institutions other than banks.",
+                      "label_level": "\u00a7 615.5182",
+                      "label_description": "Interest rate risk management by associations and other Farm Credit System institutions other than banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 833
+                    }
+                  ],
+                  "descendant_range": "615.5180 \u2013 615.5182"
+                },
+                {
+                  "identifier": "H",
+                  "label": "Subpart H - Capital Adequacy",
+                  "label_level": "Subpart H",
+                  "label_description": "Capital Adequacy",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 21257,
+                  "children": [
+                    {
+                      "identifier": "615.5200",
+                      "label": "\u00a7 615.5200 Capital planning.",
+                      "label_level": "\u00a7 615.5200",
+                      "label_description": "Capital planning.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 3219
+                    },
+                    {
+                      "identifier": "615.5201",
+                      "label": "\u00a7 615.5201 Definitions.",
+                      "label_level": "\u00a7 615.5201",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 4965
+                    },
+                    {
+                      "identifier": "615.5205",
+                      "label": "\u00a7 615.5205 Minimum permanent capital standards.",
+                      "label_level": "\u00a7 615.5205",
+                      "label_description": "Minimum permanent capital standards.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 441
+                    },
+                    {
+                      "identifier": "615.5206",
+                      "label": "\u00a7 615.5206 Permanent capital ratio computation.",
+                      "label_level": "\u00a7 615.5206",
+                      "label_description": "Permanent capital ratio computation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 967
+                    },
+                    {
+                      "identifier": "615.5207",
+                      "label": "\u00a7 615.5207 Capital adjustments and associated reductions to assets.",
+                      "label_level": "\u00a7 615.5207",
+                      "label_description": "Capital adjustments and associated reductions to assets.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4615
+                    },
+                    {
+                      "identifier": "615.5208",
+                      "label": "\u00a7 615.5208 Allotment of allocated investments.",
+                      "label_level": "\u00a7 615.5208",
+                      "label_description": "Allotment of allocated investments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5218
+                    },
+                    {
+                      "identifier": "615.5209-615.5212",
+                      "label": "\u00a7\u00a7 615.5209-615.5212 [Reserved]",
+                      "label_level": "\u00a7\u00a7 615.5209-615.5212",
+                      "label_description": "\u00a7\u00a7 615.5209-615.5212 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 266
+                    },
+                    {
+                      "identifier": "615.5215",
+                      "label": "\u00a7 615.5215 Distribution of earnings.",
+                      "label_level": "\u00a7 615.5215",
+                      "label_description": "Distribution of earnings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1338
+                    },
+                    {
+                      "identifier": "615.5216",
+                      "label": "\u00a7 615.5216 [Reserved]",
+                      "label_level": "\u00a7 615.5216",
+                      "label_description": "\u00a7 615.5216 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 228
+                    }
+                  ],
+                  "descendant_range": "615.5200 \u2013 615.5216"
+                },
+                {
+                  "identifier": "I",
+                  "label": "Subpart I - Issuance of Equities",
+                  "label_level": "Subpart I",
+                  "label_description": "Issuance of Equities",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 18460,
+                  "children": [
+                    {
+                      "identifier": "615.5220",
+                      "label": "\u00a7 615.5220 Capitalization bylaws.",
+                      "label_level": "\u00a7 615.5220",
+                      "label_description": "Capitalization bylaws.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 3765
+                    },
+                    {
+                      "identifier": "615.5230",
+                      "label": "\u00a7 615.5230 Implementation of cooperative principles.",
+                      "label_level": "\u00a7 615.5230",
+                      "label_description": "Implementation of cooperative principles.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6190
+                    },
+                    {
+                      "identifier": "615.5240",
+                      "label": "\u00a7 615.5240 Regulatory capital requirements.",
+                      "label_level": "\u00a7 615.5240",
+                      "label_description": "Regulatory capital requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1400
+                    },
+                    {
+                      "identifier": "615.5245",
+                      "label": "\u00a7 615.5245 Limitations on association preferred stock.",
+                      "label_level": "\u00a7 615.5245",
+                      "label_description": "Limitations on association preferred stock.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 800
+                    },
+                    {
+                      "identifier": "615.5250",
+                      "label": "\u00a7 615.5250 Disclosure requirements for sales of borrower stock.",
+                      "label_level": "\u00a7 615.5250",
+                      "label_description": "Disclosure requirements for sales of borrower stock.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2052
+                    },
+                    {
+                      "identifier": "615.5255",
+                      "label": "\u00a7 615.5255 Disclosure and review requirements for sales of other equities.",
+                      "label_level": "\u00a7 615.5255",
+                      "label_description": "Disclosure and review requirements for sales of other equities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4253
+                    }
+                  ],
+                  "descendant_range": "615.5220 \u2013 615.5255"
+                },
+                {
+                  "identifier": "J",
+                  "label": "Subpart J - Retirement of Equities and Payment of Dividends",
+                  "label_level": "Subpart J",
+                  "label_description": "Retirement of Equities and Payment of Dividends",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 12547,
+                  "children": [
+                    {
+                      "identifier": "615.5260",
+                      "label": "\u00a7 615.5260 Retirement of eligible borrower stock.",
+                      "label_level": "\u00a7 615.5260",
+                      "label_description": "Retirement of eligible borrower stock.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2742
+                    },
+                    {
+                      "identifier": "615.5270",
+                      "label": "\u00a7 615.5270 Retirement of other equities.",
+                      "label_level": "\u00a7 615.5270",
+                      "label_description": "Retirement of other equities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3232
+                    },
+                    {
+                      "identifier": "615.5280",
+                      "label": "\u00a7 615.5280 Retirement in event of default.",
+                      "label_level": "\u00a7 615.5280",
+                      "label_description": "Retirement in event of default.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4139
+                    },
+                    {
+                      "identifier": "615.5290",
+                      "label": "\u00a7 615.5290 Retirement of capital stock and participation certificates in event of restructuring.",
+                      "label_level": "\u00a7 615.5290",
+                      "label_description": "Retirement of capital stock and participation certificates in event of restructuring.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1501
+                    },
+                    {
+                      "identifier": "615.5295",
+                      "label": "\u00a7 615.5295 Payment of dividends.",
+                      "label_level": "\u00a7 615.5295",
+                      "label_description": "Payment of dividends.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 933
+                    }
+                  ],
+                  "descendant_range": "615.5260 \u2013 615.5295"
+                },
+                {
+                  "identifier": "K",
+                  "label": "Subpart K [Reserved]",
+                  "label_level": "Subpart K",
+                  "label_description": "Subpart K [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "L",
+                  "label": "Subpart L - Establishment of Minimum Capital Ratios for an Individual Institution",
+                  "label_level": "Subpart L",
+                  "label_description": "Establishment of Minimum Capital Ratios for an Individual Institution",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 9221,
+                  "children": [
+                    {
+                      "identifier": "615.5350",
+                      "label": "\u00a7 615.5350 General - Applicability.",
+                      "label_level": "\u00a7 615.5350",
+                      "label_description": "General - Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2374
+                    },
+                    {
+                      "identifier": "615.5351",
+                      "label": "\u00a7 615.5351 Standards for determination of appropriate individual institution minimum capital ratios.",
+                      "label_level": "\u00a7 615.5351",
+                      "label_description": "Standards for determination of appropriate individual institution minimum capital ratios.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 1461
+                    },
+                    {
+                      "identifier": "615.5352",
+                      "label": "\u00a7 615.5352 Procedures.",
+                      "label_level": "\u00a7 615.5352",
+                      "label_description": "Procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3781
+                    },
+                    {
+                      "identifier": "615.5353",
+                      "label": "\u00a7 615.5353 Relation to other actions.",
+                      "label_level": "\u00a7 615.5353",
+                      "label_description": "Relation to other actions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 545
+                    },
+                    {
+                      "identifier": "615.5354",
+                      "label": "\u00a7 615.5354 Enforcement.",
+                      "label_level": "\u00a7 615.5354",
+                      "label_description": "Enforcement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1060
+                    }
+                  ],
+                  "descendant_range": "615.5350 \u2013 615.5354"
+                },
+                {
+                  "identifier": "M",
+                  "label": "Subpart M - Issuance of a Capital Directive",
+                  "label_level": "Subpart M",
+                  "label_description": "Issuance of a Capital Directive",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 7598,
+                  "children": [
+                    {
+                      "identifier": "615.5355",
+                      "label": "\u00a7 615.5355 Purpose and scope.",
+                      "label_level": "\u00a7 615.5355",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2387
+                    },
+                    {
+                      "identifier": "615.5356",
+                      "label": "\u00a7 615.5356 Notice of intent to issue a capital directive.",
+                      "label_level": "\u00a7 615.5356",
+                      "label_description": "Notice of intent to issue a capital directive.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 706
+                    },
+                    {
+                      "identifier": "615.5357",
+                      "label": "\u00a7 615.5357 Response to notice.",
+                      "label_level": "\u00a7 615.5357",
+                      "label_description": "Response to notice.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1615
+                    },
+                    {
+                      "identifier": "615.5358",
+                      "label": "\u00a7 615.5358 Decision.",
+                      "label_level": "\u00a7 615.5358",
+                      "label_description": "Decision.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 642
+                    },
+                    {
+                      "identifier": "615.5359",
+                      "label": "\u00a7 615.5359 Issuance of a capital directive.",
+                      "label_level": "\u00a7 615.5359",
+                      "label_description": "Issuance of a capital directive.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 674
+                    },
+                    {
+                      "identifier": "615.5360",
+                      "label": "\u00a7 615.5360 Reconsideration based on change in circumstances.",
+                      "label_level": "\u00a7 615.5360",
+                      "label_description": "Reconsideration based on change in circumstances.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 868
+                    },
+                    {
+                      "identifier": "615.5361",
+                      "label": "\u00a7 615.5361 Relation to other administrative actions.",
+                      "label_level": "\u00a7 615.5361",
+                      "label_description": "Relation to other administrative actions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 706
+                    }
+                  ],
+                  "descendant_range": "615.5355 \u2013 615.5361"
+                },
+                {
+                  "identifier": "N",
+                  "label": "Subpart N [Reserved]",
+                  "label_level": "Subpart N",
+                  "label_description": "Subpart N [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "O",
+                  "label": "Subpart O - Book-Entry Procedures for Farm Credit Securities",
+                  "label_level": "Subpart O",
+                  "label_description": "Book-Entry Procedures for Farm Credit Securities",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 26791,
+                  "children": [
+                    {
+                      "identifier": "615.5450",
+                      "label": "\u00a7 615.5450 Definitions.",
+                      "label_level": "\u00a7 615.5450",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5517
+                    },
+                    {
+                      "identifier": "615.5451",
+                      "label": "\u00a7 615.5451 Book-entry and definitive securities.",
+                      "label_level": "\u00a7 615.5451",
+                      "label_description": "Book-entry and definitive securities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 714
+                    },
+                    {
+                      "identifier": "615.5452",
+                      "label": "\u00a7 615.5452 Law governing rights and obligations of Federal Reserve Banks, Farm Credit banks, and Funding Corporation; rights of any person against Federal Reserve Banks, Farm Credit banks, and Funding Corporation.",
+                      "label_level": "\u00a7 615.5452",
+                      "label_description": "Law governing rights and obligations of Federal Reserve Banks, Farm Credit banks, and Funding Corporation; rights of any person against Federal Reserve Banks, Farm Credit banks, and Funding Corporation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2417
+                    },
+                    {
+                      "identifier": "615.5453",
+                      "label": "\u00a7 615.5453 Law governing other interests.",
+                      "label_level": "\u00a7 615.5453",
+                      "label_description": "Law governing other interests.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3583
+                    },
+                    {
+                      "identifier": "615.5454",
+                      "label": "\u00a7 615.5454 Creation of participant's security entitlement; security interests.",
+                      "label_level": "\u00a7 615.5454",
+                      "label_description": "Creation of participant's security entitlement; security interests.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3571
+                    },
+                    {
+                      "identifier": "615.5455",
+                      "label": "\u00a7 615.5455 Obligations of the Farm Credit banks and the Funding Corporation; no adverse claims.",
+                      "label_level": "\u00a7 615.5455",
+                      "label_description": "Obligations of the Farm Credit banks and the Funding Corporation; no adverse claims.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2527
+                    },
+                    {
+                      "identifier": "615.5456",
+                      "label": "\u00a7 615.5456 Authority of Federal Reserve Banks.",
+                      "label_level": "\u00a7 615.5456",
+                      "label_description": "Authority of Federal Reserve Banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1622
+                    },
+                    {
+                      "identifier": "615.5457",
+                      "label": "\u00a7 615.5457 Withdrawal of eligible book-entry securities for conversion to definitive form.",
+                      "label_level": "\u00a7 615.5457",
+                      "label_description": "Withdrawal of eligible book-entry securities for conversion to definitive form.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1193
+                    },
+                    {
+                      "identifier": "615.5458",
+                      "label": "\u00a7 615.5458 Waiver of regulations.",
+                      "label_level": "\u00a7 615.5458",
+                      "label_description": "Waiver of regulations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 849
+                    },
+                    {
+                      "identifier": "615.5459",
+                      "label": "\u00a7 615.5459 Liability of Farm Credit banks, Funding Corporation and Federal Reserve Banks.",
+                      "label_level": "\u00a7 615.5459",
+                      "label_description": "Liability of Farm Credit banks, Funding Corporation and Federal Reserve Banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 786
+                    },
+                    {
+                      "identifier": "615.5460",
+                      "label": "\u00a7 615.5460 Additional provisions.",
+                      "label_level": "\u00a7 615.5460",
+                      "label_description": "Additional provisions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1674
+                    },
+                    {
+                      "identifier": "615.5461",
+                      "label": "\u00a7 615.5461 Lost, stolen, destroyed, mutilated or defaced Farm Credit securities, including coupons.",
+                      "label_level": "\u00a7 615.5461",
+                      "label_description": "Lost, stolen, destroyed, mutilated or defaced Farm Credit securities, including coupons.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1363
+                    },
+                    {
+                      "identifier": "615.5462",
+                      "label": "\u00a7 615.5462 Restrictive endorsement of bearer securities.",
+                      "label_level": "\u00a7 615.5462",
+                      "label_description": "Restrictive endorsement of bearer securities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 975
+                    }
+                  ],
+                  "descendant_range": "615.5450 \u2013 615.5462"
+                },
+                {
+                  "identifier": "P",
+                  "label": "Subpart P - Global Debt Securities",
+                  "label_level": "Subpart P",
+                  "label_description": "Global Debt Securities",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 1642,
+                  "children": [
+                    {
+                      "identifier": "615.5500",
+                      "label": "\u00a7 615.5500 Definitions.",
+                      "label_level": "\u00a7 615.5500",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 871
+                    },
+                    {
+                      "identifier": "615.5502",
+                      "label": "\u00a7 615.5502 Issuance of global debt securities.",
+                      "label_level": "\u00a7 615.5502",
+                      "label_description": "Issuance of global debt securities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 771
+                    }
+                  ],
+                  "descendant_range": "615.5500 \u2013 615.5502"
+                },
+                {
+                  "identifier": "Q",
+                  "label": "Subpart Q - Bankers' Acceptances",
+                  "label_level": "Subpart Q",
+                  "label_description": "Bankers' Acceptances",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 510,
+                  "children": [
+                    {
+                      "identifier": "615.5550",
+                      "label": "\u00a7 615.5550 Bankers' acceptances.",
+                      "label_level": "\u00a7 615.5550",
+                      "label_description": "Bankers' acceptances.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 510
+                    }
+                  ],
+                  "descendant_range": "615.5550"
+                },
+                {
+                  "identifier": "R",
+                  "label": "Subpart R [Reserved]",
+                  "label_level": "Subpart R",
+                  "label_description": "Subpart R [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "S",
+                  "label": "Subpart S - Federal Agricultural Mortgage Corporation Securities",
+                  "label_level": "Subpart S",
+                  "label_description": "Federal Agricultural Mortgage Corporation Securities",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 1880,
+                  "children": [
+                    {
+                      "identifier": "615.5570",
+                      "label": "\u00a7 615.5570 Book-entry procedures for Federal Agricultural Mortgage Corporation Securities.",
+                      "label_level": "\u00a7 615.5570",
+                      "label_description": "Book-entry procedures for Federal Agricultural Mortgage Corporation Securities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1880
+                    }
+                  ],
+                  "descendant_range": "615.5570"
+                }
+              ],
+              "descendant_range": "615.5000 \u2013 615.5570"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

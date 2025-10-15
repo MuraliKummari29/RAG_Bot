@@ -1,0 +1,246 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17246626,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5974024,
+      "children": [
+        {
+          "identifier": "45",
+          "label": "Part 45\u2014Swap Data Recordkeeping and Reporting Requirements",
+          "label_level": "Part 45",
+          "label_description": "Swap Data Recordkeeping and Reporting Requirements",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "2"
+          ],
+          "size": 78098,
+          "children": [
+            {
+              "identifier": "45.1",
+              "label": "\u00a7 45.1 Definitions.",
+              "label_level": "\u00a7 45.1",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-06-18T18:50:50-0400",
+              "size": 9046
+            },
+            {
+              "identifier": "45.2",
+              "label": "\u00a7 45.2 Swap recordkeeping.",
+              "label_level": "\u00a7 45.2",
+              "label_description": "Swap recordkeeping.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 5239
+            },
+            {
+              "identifier": "45.3",
+              "label": "\u00a7 45.3 Swap data reporting: Creation data.",
+              "label_level": "\u00a7 45.3",
+              "label_description": "Swap data reporting: Creation data.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 4727
+            },
+            {
+              "identifier": "45.4",
+              "label": "\u00a7 45.4 Swap data reporting: Continuation data.",
+              "label_level": "\u00a7 45.4",
+              "label_description": "Swap data reporting: Continuation data.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 4055
+            },
+            {
+              "identifier": "45.5",
+              "label": "\u00a7 45.5 Unique transaction identifiers.",
+              "label_level": "\u00a7 45.5",
+              "label_description": "Unique transaction identifiers.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 11853
+            },
+            {
+              "identifier": "45.6",
+              "label": "\u00a7 45.6 Legal entity identifiers.",
+              "label_level": "\u00a7 45.6",
+              "label_description": "Legal entity identifiers.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 5073
+            },
+            {
+              "identifier": "45.7",
+              "label": "\u00a7 45.7 Unique product identifiers.",
+              "label_level": "\u00a7 45.7",
+              "label_description": "Unique product identifiers.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 3452
+            },
+            {
+              "identifier": "45.8",
+              "label": "\u00a7 45.8 Determination of which counterparty shall report.",
+              "label_level": "\u00a7 45.8",
+              "label_description": "Determination of which counterparty shall report.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 6551
+            },
+            {
+              "identifier": "45.9",
+              "label": "\u00a7 45.9 Third-party facilitation of data reporting.",
+              "label_level": "\u00a7 45.9",
+              "label_description": "Third-party facilitation of data reporting.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 637
+            },
+            {
+              "identifier": "45.10",
+              "label": "\u00a7 45.10 Reporting to a single swap data repository.",
+              "label_level": "\u00a7 45.10",
+              "label_description": "Reporting to a single swap data repository.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 7179
+            },
+            {
+              "identifier": "45.11",
+              "label": "\u00a7 45.11 Data reporting for swaps in a swap asset class not accepted by any swap data repository.",
+              "label_level": "\u00a7 45.11",
+              "label_description": "Data reporting for swaps in a swap asset class not accepted by any swap data repository.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 925
+            },
+            {
+              "identifier": "45.12",
+              "label": "\u00a7 45.12 [Reserved]",
+              "label_level": "\u00a7 45.12",
+              "label_description": "\u00a7 45.12 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 216
+            },
+            {
+              "identifier": "45.13",
+              "label": "\u00a7 45.13 Required data standards.",
+              "label_level": "\u00a7 45.13",
+              "label_description": "Required data standards.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 3229
+            },
+            {
+              "identifier": "45.14",
+              "label": "\u00a7 45.14 Correcting errors in swap data and verification of swap data accuracy.",
+              "label_level": "\u00a7 45.14",
+              "label_description": "Correcting errors in swap data and verification of swap data accuracy.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 9965
+            },
+            {
+              "identifier": "45.15",
+              "label": "\u00a7 45.15 Delegation of authority.",
+              "label_level": "\u00a7 45.15",
+              "label_description": "Delegation of authority.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 4383
+            },
+            {
+              "identifier": "Appendix 1 to Part 45",
+              "label": "Appendix 1 to Part 45\u2014Swap Data Elements\n",
+              "label_level": "Appendix 1 to Part 45",
+              "label_description": "Swap Data Elements\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 1568
+            }
+          ],
+          "descendant_range": "45.1 \u2013 45.15"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

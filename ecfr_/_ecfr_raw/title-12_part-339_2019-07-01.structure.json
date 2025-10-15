@@ -1,0 +1,206 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36340194,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5050715,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4275099,
+          "children": [
+            {
+              "identifier": "339",
+              "label": "Part 339 - Loans in Areas Having Special Flood Hazards",
+              "label_level": "Part 339",
+              "label_description": "Loans in Areas Having Special Flood Hazards",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 38916,
+              "children": [
+                {
+                  "identifier": "339.1",
+                  "label": "\u00a7 339.1 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 339.1",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 980
+                },
+                {
+                  "identifier": "339.2",
+                  "label": "\u00a7 339.2 Definitions.",
+                  "label_level": "\u00a7 339.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2019-07-03T06:30:05-0400",
+                  "size": 6540
+                },
+                {
+                  "identifier": "339.3",
+                  "label": "\u00a7 339.3 Requirement to purchase flood insurance where available.",
+                  "label_level": "\u00a7 339.3",
+                  "label_description": "Requirement to purchase flood insurance where available.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2019-07-03T06:30:05-0400",
+                  "size": 4473
+                },
+                {
+                  "identifier": "339.4",
+                  "label": "\u00a7 339.4 Exemptions.",
+                  "label_level": "\u00a7 339.4",
+                  "label_description": "Exemptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1519
+                },
+                {
+                  "identifier": "339.5",
+                  "label": "\u00a7 339.5 Escrow requirement.",
+                  "label_level": "\u00a7 339.5",
+                  "label_description": "Escrow requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 7622
+                },
+                {
+                  "identifier": "339.6",
+                  "label": "\u00a7 339.6 Required use of standard flood hazard determination form.",
+                  "label_level": "\u00a7 339.6",
+                  "label_description": "Required use of standard flood hazard determination form.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1116
+                },
+                {
+                  "identifier": "339.7",
+                  "label": "\u00a7 339.7 Force placement of flood insurance.",
+                  "label_level": "\u00a7 339.7",
+                  "label_description": "Force placement of flood insurance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2806
+                },
+                {
+                  "identifier": "339.8",
+                  "label": "\u00a7 339.8 Determination fees.",
+                  "label_level": "\u00a7 339.8",
+                  "label_description": "Determination fees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1838
+                },
+                {
+                  "identifier": "339.9",
+                  "label": "\u00a7 339.9 Notice of special flood hazards and availability of Federal disaster relief assistance.",
+                  "label_level": "\u00a7 339.9",
+                  "label_description": "Notice of special flood hazards and availability of Federal disaster relief assistance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4178
+                },
+                {
+                  "identifier": "339.10",
+                  "label": "\u00a7 339.10 Notice of servicer's identity.",
+                  "label_level": "\u00a7 339.10",
+                  "label_description": "Notice of servicer's identity.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1522
+                },
+                {
+                  "identifier": "Appendix A to Part 339",
+                  "label": "Appendix A to Part 339 - Sample Form of Notice of Special Flood Hazards and Availability of Federal Disaster Relief Assistance\n",
+                  "label_level": "Appendix A to Part 339",
+                  "label_description": "Sample Form of Notice of Special Flood Hazards and Availability of Federal Disaster Relief Assistance\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4874
+                },
+                {
+                  "identifier": "Appendix B to Part 339",
+                  "label": "Appendix B to Part 339 - Sample Clause for Option to Escrow for Outstanding Loans\n",
+                  "label_level": "Appendix B to Part 339",
+                  "label_description": "Sample Clause for Option to Escrow for Outstanding Loans\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1448
+                }
+              ],
+              "descendant_range": "339.1 \u2013 339.10"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4823368,
+      "children": [
+        {
+          "identifier": "100",
+          "label": "Part 100 - Rules Applicable to Savings Associations",
+          "label_level": "Part 100",
+          "label_description": "Rules Applicable to Savings Associations",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 1645,
+          "children": [
+            {
+              "identifier": "100.1",
+              "label": "\u00a7 100.1 Certain regulations superseded.",
+              "label_level": "\u00a7 100.1",
+              "label_description": "Certain regulations superseded.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1087
+            },
+            {
+              "identifier": "100.2",
+              "label": "\u00a7 100.2 Waiver authority.",
+              "label_level": "\u00a7 100.2",
+              "label_description": "Waiver authority.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 558
+            }
+          ],
+          "descendant_range": "100.1 \u2013 100.2"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

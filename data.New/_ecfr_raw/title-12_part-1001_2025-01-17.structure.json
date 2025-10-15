@@ -1,0 +1,64 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39845089,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8270598,
+      "children": [
+        {
+          "identifier": "1001",
+          "label": "Part 1001\u2014Financial Products or Services",
+          "label_level": "Part 1001",
+          "label_description": "Financial Products or Services",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "8"
+          ],
+          "size": 1880,
+          "children": [
+            {
+              "identifier": "1001.1",
+              "label": "\u00a7 1001.1 Authority and purpose.",
+              "label_level": "\u00a7 1001.1",
+              "label_description": "Authority and purpose.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 564
+            },
+            {
+              "identifier": "1001.2",
+              "label": "\u00a7 1001.2 Definitions.",
+              "label_level": "\u00a7 1001.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2025-01-21T19:52:00-0500",
+              "size": 1316
+            }
+          ],
+          "descendant_range": "1001.1 \u2013 1001.2"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

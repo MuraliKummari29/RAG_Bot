@@ -1,0 +1,156 @@
+
+<div class="part" id="part-1291"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2022-07-01/title-12/part-1291&quot;,&quot;citation&quot;:&quot;12 CFR Part 1291&quot;}">PART 1291 - FEDERAL HOME LOAN BANKS' AFFORDABLE HOUSING PROGRAM
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/1430" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1430(j)</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/83-FR-61231" class="fr-reference" data-reference="83 FR 61231">83 FR 61231</a>, Nov. 28, 2018, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2022-07-01/title-12/part-1291/subpart-A&quot;,&quot;citation&quot;:&quot;12 CFR Part 1291 Subpart A&quot;}">Subpart A - General</h2>
+<div class="section" id="1291.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2022-07-01/title-12/section-1291.1","citation":"12 CFR 1291.1"}'>§ 1291.1 Definitions.</h4>
+<p>As used in this part:</p>
+<div id="p-1291.1(Affordable)">
+<p class="indent-1" data-title="1291.1 “Affordable”" data-term="true"><em class="paragraph-hierarchy">Affordable</em>   means that:</p>
+<div id="p-1291.1(Affordable)(1)">
+<p class="indent-2" data-title="1291.1 “Affordable” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The rent charged to a household for a unit that is to be reserved for occupancy by a household with an income at or below 80 percent of the median income for the area, does not exceed 30 percent of the income of a household of the maximum income and size expected, under the commitment made in the AHP application, to occupy the unit (assuming occupancy of 1.5 persons per bedroom or 1.0 persons per unit without a separate bedroom); or</p>
+</div>
+<div id="p-1291.1(Affordable)(2)">
+<p class="indent-2" data-title="1291.1 “Affordable” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The rent charged to a household, for rental units subsidized with Section 8 assistance under <a href="https://www.govinfo.gov/link/uscode/42/1437f" class="usc external" target="_blank" rel="noopener noreferrer">42 U.S.C. 1437f</a> or subsidized under another assistance program where the rents are charged in the same way as under the Section 8 program, if the rent complied with this definition at the time of the household's initial occupancy and the household continues to be assisted through the Section 8 or another assistance program, respectively.</p>
+</div>
+</div>
+<div id="p-1291.1(AHP)">
+<p class="indent-1" data-title="1291.1 “AHP”" data-term="true"><em class="paragraph-hierarchy">AHP</em>   means the Affordable Housing Program required to be established by the Banks pursuant to <a href="https://www.govinfo.gov/link/uscode/12/1430" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1430(j)</a> and this part.</p>
+</div>
+<div id="p-1291.1(AHP%20project)">
+<p class="indent-1" data-title="1291.1 “AHP project”" data-term="true"><em class="paragraph-hierarchy">AHP project</em>   means a single-family or multifamily housing project for owner-occupied or rental housing that has been awarded or has received AHP subsidy under a Bank's General Fund and any Targeted Funds.</p>
+</div>
+<div id="p-1291.1(Cost%20of%20funds)">
+<p class="indent-1" data-title="1291.1 “Cost of funds”" data-term="true"><em class="paragraph-hierarchy">Cost of funds</em>   means, for purposes of a subsidized advance, the estimated cost of issuing Bank System consolidated obligations with maturities comparable to that of the subsidized advance.</p>
+</div>
+<div id="p-1291.1(Direct%20subsidy)">
+<p class="indent-1" data-title="1291.1 “Direct subsidy”" data-term="true"><em class="paragraph-hierarchy">Direct subsidy</em>   means an AHP subsidy in the form of a direct cash payment.</p>
+</div>
+<div id="p-1291.1(Eligible%20household)">
+<p class="indent-1" data-title="1291.1 “Eligible household”" data-term="true"><em class="paragraph-hierarchy">Eligible household</em>   means a household that meets the income limits and other requirements specified by a Bank for its General Fund and any Targeted Funds and Homeownership Set-Aside Programs, provided that:</p>
+<div id="p-1291.1(Eligible%20household)(1)">
+<p class="indent-2" data-title="1291.1 “Eligible household” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> In the case of owner-occupied housing, the household's income may not exceed 80 percent of the median income for the area; and</p>
+</div>
+<div id="p-1291.1(Eligible%20household)(2)">
+<p class="indent-2" data-title="1291.1 “Eligible household” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> In the case of rental housing, the household's income in at least 20 percent of the units may not exceed 50 percent of the median income for the area.</p>
+</div>
+</div>
+<div id="p-1291.1(Eligible%20project)">
+<p class="indent-1" data-title="1291.1 “Eligible project”" data-term="true"><em class="paragraph-hierarchy">Eligible project</em>   means a project eligible to receive AHP subsidy pursuant to the requirements of this part.</p>
+</div>
+<div id="p-1291.1(Extremely%20low-income%20household)">
+<p class="indent-1" data-title="1291.1 “Extremely low-income household”" data-term="true"><em class="paragraph-hierarchy">Extremely low-income household</em>   means a household that has an income at or below 30 percent of the median income for the area, with the income limit adjusted for household size in accordance with the methodology of the applicable median income standard selected from those enumerated in the definition of “median income for the area,” unless such median income standard has no household size adjustment methodology.</p>
+</div>
+<div id="p-1291.1(Family%20member)">
+<p class="indent-1" data-title="1291.1 “Family member”" data-term="true"><em class="paragraph-hierarchy">Family member</em>   means any individual related to a person by blood, marriage, or adoption.</p>
+</div>
+<div id="p-1291.1(Funding%20round)">
+<p class="indent-1" data-title="1291.1 “Funding round”" data-term="true"><em class="paragraph-hierarchy">Funding round</em>   means a time period, as determined by a Bank, during which the Bank accepts AHP applications for subsidy under its General Fund and any Targeted Funds.</p>
+</div>
+<div id="p-1291.1(General%20Fund)">
+<p class="indent-1" data-title="1291.1 “General Fund”" data-term="true"><em class="paragraph-hierarchy">General Fund</em>   means a program that each Bank is required to establish and under which the Bank approves <em>(i.e.,</em> awards) applications for AHP subsidy through a competitive application scoring process and disburses the subsidy, pursuant to the requirements of this part.</p>
+</div>
+<div id="p-1291.1(Homeownership%20Set-Aside%20Program)">
+<p class="indent-1" data-title="1291.1 “Homeownership Set-Aside Program”" data-term="true"><em class="paragraph-hierarchy">Homeownership Set-Aside Program</em>   means a program established by a Bank, in its discretion, under which the Bank approves (<em>i.e.,</em> awards) applications for AHP direct subsidy through a noncompetitive process developed by the Bank and disburses the subsidy, pursuant to the requirements of this part.</p>
+</div>
+<div id="p-1291.1(Households%20investment)">
+<p class="indent-1" data-title="1291.1 “Household's investment”" data-term="true"><em class="paragraph-hierarchy">Household's investment</em>   means the following, to the extent paid by the household and documented (in the Closing Disclosure or other settlement statement, if applicable, or elsewhere) to the Bank or its designee:</p>
+<div id="p-1291.1(Households%20investment)(1)">
+<p class="indent-2" data-title="1291.1 “Household's investment” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Reasonable and customary costs paid by the household in connection with the purchase of the unit (including real estate broker's commission, attorney's fees, and title search fees);</p>
+</div>
+<div id="p-1291.1(Households%20investment)(2)">
+<p class="indent-2" data-title="1291.1 “Household's investment” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Any down payment paid in connection with the household's purchase of the unit;</p>
+</div>
+<div id="p-1291.1(Households%20investment)(3)">
+<p class="indent-2" data-title="1291.1 “Household's investment” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> The cost of any capital improvements made after the household's purchase of the unit until the time of the subsequent sale, transfer, assignment of title or deed, or refinancing; and</p>
+</div>
+<div id="p-1291.1(Households%20investment)(4)">
+<p class="indent-2" data-title="1291.1 “Household's investment” (4)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> The amount of principal on any mortgage senior to the AHP subsidy lien or other legally enforceable AHP subsidy repayment obligation repaid by the household.</p>
+</div>
+</div>
+<div id="p-1291.1(LIHTC)">
+<p class="indent-1" data-title="1291.1 “LIHTC”" data-term="true"><em class="paragraph-hierarchy">LIHTC</em>   means Low-Income Housing Tax Credits under section 42 of the Internal Revenue Code (<a href="https://www.govinfo.gov/link/uscode/26/42" class="usc external" target="_blank" rel="noopener noreferrer">26 U.S.C. 42</a>).</p>
+</div>
+<div id="p-1291.1(Loan%20pool)">
+<p class="indent-1" data-title="1291.1 “Loan pool”" data-term="true"><em class="paragraph-hierarchy">Loan pool</em>   means a group of mortgage or other loans meeting the requirements of this part that are purchased, pooled, and held in trust.</p>
+</div>
+<div id="p-1291.1(Low-%20or%20moderate-income%20household)">
+<p class="indent-1" data-title="1291.1 “Low- or moderate-income household”" data-term="true"><em class="paragraph-hierarchy">Low- or moderate-income household</em>   means a household that has an income of 80 percent or less of the median income for the area, with the income limit adjusted for household size in accordance with the methodology of the applicable median income standard selected from those enumerated in the definition of “median income for the area,” unless such median income standard has no household size adjustment methodology.</p>
+</div>
+<div id="p-1291.1(Median%20income%20for%20the%20area)">
+<p class="indent-1" data-title="1291.1 “Median income for the area”" data-term="true"><em class="paragraph-hierarchy">Median income for the area</em>   means one or more of the following median income standards as determined by a Bank, after consultation with its Advisory Council, in its AHP Implementation Plan:</p>
+<div id="p-1291.1(Median%20income%20for%20the%20area)(1)">
+<p class="indent-2" data-title="1291.1 “Median income for the area” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The median income for the area, as published annually by HUD;</p>
+</div>
+<div id="p-1291.1(Median%20income%20for%20the%20area)(2)">
+<p class="indent-2" data-title="1291.1 “Median income for the area” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The median income for the area obtained from the Federal Financial Institutions Examination Council;</p>
+</div>
+<div id="p-1291.1(Median%20income%20for%20the%20area)(3)">
+<p class="indent-2" data-title="1291.1 “Median income for the area” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> The applicable median family income, as determined under <a href="https://www.govinfo.gov/link/uscode/26/143" class="usc external" target="_blank" rel="noopener noreferrer">26 U.S.C. 143(f)</a> (Mortgage Revenue Bonds) and published by a state agency or instrumentality;</p>
+</div>
+<div id="p-1291.1(Median%20income%20for%20the%20area)(4)">
+<p class="indent-2" data-title="1291.1 “Median income for the area” (4)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> The median income for the area, as published by the United States Department of Agriculture; or</p>
+</div>
+<div id="p-1291.1(Median%20income%20for%20the%20area)(5)">
+<p class="indent-2" data-title="1291.1 “Median income for the area” (5)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> The median income for an applicable definable geographic area, as published by a federal, state, or local government entity, and approved by FHFA, at the request of a Bank, for use under the AHP.</p>
+</div>
+</div>
+<div id="p-1291.1(Multifamily%20building)">
+<p class="indent-1" data-title="1291.1 “Multifamily building”" data-term="true"><em class="paragraph-hierarchy">Multifamily building</em>   means a structure with five or more dwelling units.</p>
+</div>
+<div id="p-1291.1(Net%20earnings%20of%20a%20Bank)">
+<p class="indent-1" data-title="1291.1 “Net earnings of a Bank”" data-term="true"><em class="paragraph-hierarchy">Net earnings of a Bank</em>   means the net earnings of a Bank for a calendar year before declaring or paying any dividend under section 16 of the Bank Act (<a href="https://www.govinfo.gov/link/uscode/12/1436" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1436</a>). For purposes of this part, “dividend” includes any dividends on capital stock subject to a redemption request even if under GAAP those dividends are treated as an “interest expense.”</p>
+</div>
+<div id="p-1291.1(Net%20proceeds)">
+<p class="indent-1" data-title="1291.1 “Net proceeds”" data-term="true"><em class="paragraph-hierarchy">Net proceeds</em>   means:</p>
+<div id="p-1291.1(Net%20proceeds)(1)">
+<p class="indent-2" data-title="1291.1 “Net proceeds” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> In the case of a sale, transfer, or assignment of title or deed of an AHP-assisted unit by a household during the AHP five-year retention period, the sales price minus reasonable and customary costs paid by the household in connection with the transaction (including real estate broker's commission, attorney's fees, and title search fees) and outstanding debt superior to the AHP subsidy lien or other legally enforceable AHP subsidy repayment obligation;</p>
+</div>
+<div id="p-1291.1(Net%20proceeds)(2)">
+<p class="indent-2" data-title="1291.1 “Net proceeds” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> In the case of a refinancing of an AHP-assisted unit by a household during the AHP five-year retention period, the principal amount of the new mortgage minus reasonable and customary costs paid by the household in connection with the transaction (including attorney's fees and title search fees) and the principal amount of the refinanced mortgage.</p>
+</div>
+</div>
+<div id="p-1291.1(Owner-occupied%20project)">
+<p class="indent-1" data-title="1291.1 “Owner-occupied project”" data-term="true"><em class="paragraph-hierarchy">Owner-occupied project</em>   means, for purposes of a Bank's General Fund and any Targeted Funds, one or more owner-occupied units in a single-family or multifamily building, including condominiums, cooperative housing, and manufactured housing.</p>
+</div>
+<div id="p-1291.1(Owner-occupied%20unit)">
+<p class="indent-1" data-title="1291.1 “Owner-occupied unit”" data-term="true"><em class="paragraph-hierarchy">Owner-occupied unit</em>   means a dwelling unit occupied by the owner of the unit. Housing with two to four dwelling units consisting of one owner-occupied unit and one or more rental units is considered a single owner-occupied unit.</p>
+</div>
+<div id="p-1291.1(Program)">
+<p class="indent-1" data-title="1291.1 “Program”" data-term="true"><em class="paragraph-hierarchy">Program</em>   means the Affordable Housing Program established pursuant to this part.</p>
+</div>
+<div id="p-1291.1(Rental%20project)">
+<p class="indent-1" data-title="1291.1 “Rental project”" data-term="true"><em class="paragraph-hierarchy">Rental project</em>   means, for purposes of a Bank's General Fund and any Targeted Funds, one or more dwelling units for occupancy by households that are not owner-occupants, including overnight and emergency shelters, transitional housing for homeless households, mutual housing, single-room occupancy housing, and manufactured housing communities.</p>
+</div>
+<div id="p-1291.1(Retention%20period)">
+<p class="indent-1" data-title="1291.1 “Retention period”" data-term="true"><em class="paragraph-hierarchy">Retention period</em>   means:</p>
+<div id="p-1291.1(Retention%20period)(1)">
+<p class="indent-2" data-title="1291.1 “Retention period” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Five years from closing for an AHP-assisted owner-occupied unit where the AHP subsidy is used for purchase of the unit, for purchase in conjunction with rehabilitation of the unit, or for construction of the unit; and</p>
+</div>
+<div id="p-1291.1(Retention%20period)(2)">
+<p class="indent-2" data-title="1291.1 “Retention period” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Fifteen years from the date of completion for a rental project.</p>
+</div>
+</div>
+<div id="p-1291.1(Revolving%20loan%20fund)">
+<p class="indent-1" data-title="1291.1 “Revolving loan fund”" data-term="true"><em class="paragraph-hierarchy">Revolving loan fund</em>   means a capital fund established to make mortgage or other loans whereby loan principal is repaid into the fund and re-lent to other borrowers.</p>
+</div>
+<div id="p-1291.1(Single-family%20building)">
+<p class="indent-1" data-title="1291.1 “Single-family building”" data-term="true"><em class="paragraph-hierarchy">Single-family building</em>   means a structure with one to four dwelling units.</p>
+</div>
+<div id="p-1291.1(Sponsor)">
+<p class="indent-1" data-title="1291.1 “Sponsor”" data-term="true"><em class="paragraph-hierarchy">Sponsor</em>   means a not-for-profit or for-profit organization or public entity that:</p>
+<div id="p-1291.1(Sponsor)(1)">
+<p class="indent-2" data-title="1291.1 “Sponsor” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Has an ownership interest (including any partnership interest), as defined by the Bank in its AHP Implementation Plan, in a rental project;</p>
+</div>
+<div id="p-1291.1(Sponsor)(2)">
+<p class="indent-2" data-title="1291.1 “Sponsor” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Is integrally involved, as defined by the Bank in its AHP Implementation Plan, in an owner-occupied project, such as by exercising control over the planning, development, or management of the project, or by qualifying borrowers and providing or arranging financing for the owners of the units;</p>
+</div>
+<div id="p-1291.1(Sponsor)(3)">
+<p class="indent-2" data-title="1291.1 “Sponsor” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(<

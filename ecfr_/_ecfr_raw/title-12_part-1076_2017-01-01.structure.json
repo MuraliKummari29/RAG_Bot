@@ -1,0 +1,51 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X - Bureau of Consumer Financial Protection",
+      "label_level": " Chapter X",
+      "label_description": "Bureau of Consumer Financial Protection",
+      "reserved": false,
+      "type": "chapter",
+      "size": 6371290,
+      "children": [
+        {
+          "identifier": "1076",
+          "label": "Part 1076 - Claims Against the United States",
+          "label_level": "Part 1076",
+          "label_description": "Claims Against the United States",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "9"
+          ],
+          "size": 2006,
+          "children": [
+            {
+              "identifier": "1076.101",
+              "label": "\u00a7 1076.101 Claims against a Bureau employee based on negligence, wrongful act or omission.",
+              "label_level": "\u00a7 1076.101",
+              "label_description": "Claims against a Bureau employee based on negligence, wrongful act or omission.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2006
+            }
+          ],
+          "descendant_range": "1076.101"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

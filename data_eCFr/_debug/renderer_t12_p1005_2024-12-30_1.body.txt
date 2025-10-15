@@ -1,0 +1,149 @@
+
+<div class="part" id="part-1005"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-12-30/title-12/part-1005&quot;,&quot;citation&quot;:&quot;12 CFR Part 1005&quot;}">PART 1005—ELECTRONIC FUND TRANSFERS (REGULATION E)
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/5512" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5512</a>, <a href="https://www.govinfo.gov/link/uscode/12/5581" class="usc external" target="_blank" rel="noopener noreferrer">5581</a>; <a href="https://www.govinfo.gov/link/uscode/15/1693b" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 1693b</a>. Subpart B is also issued under <a href="https://www.govinfo.gov/link/uscode/12/5601" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5601</a> and <a href="https://www.govinfo.gov/link/uscode/15/1693o-1" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 1693o-1</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/76-FR-81023" class="fr-reference" data-reference="76 FR 81023">76 FR 81023</a>, Dec. 27, 2011, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-12-30/title-12/part-1005/subpart-A&quot;,&quot;citation&quot;:&quot;12 CFR Part 1005 Subpart A&quot;}">Subpart A—General</h2>
+<div class="section" id="1005.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-12-30/title-12/section-1005.1","citation":"12 CFR 1005.1"}'>§ 1005.1 Authority and purpose.</h4>
+<div id="p-1005.1(a)">
+<p class="indent-1" data-title="1005.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Authority.</em>  The regulation in this part, known as Regulation E, is issued by the Bureau of Consumer Financial Protection (Bureau) pursuant to the Electronic Fund Transfer Act (<a href="https://www.govinfo.gov/link/uscode/15/1693" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 1693</a> <em>et seq.</em>). The information-collection requirements have been approved by the Office of Management and Budget under <a href="https://www.govinfo.gov/link/uscode/44/3501" class="usc external" target="_blank" rel="noopener noreferrer">44 U.S.C. 3501</a> <em>et seq.</em> and have been assigned OMB No. 3170-0014.</p>
+</div>
+<div id="p-1005.1(b)"><p class="indent-1" data-title="1005.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Purpose.</em>  This part carries out the purposes of the Electronic Fund Transfer Act, which establishes the basic rights, liabilities, and responsibilities of consumers who use electronic fund transfer and remittance transfer services and of financial institutions or other persons that offer these services. The primary objective of the act and this part is the protection of individual consumers engaging in electronic fund transfers and remittance transfers.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/76-FR-81023" class="fr-reference" data-reference="76 FR 81023">76 FR 81023</a>, Dec. 27, 2011, as amended at <a href="https://www.federalregister.gov/citation/77-FR-6285" class="fr-reference" data-reference="77 FR 6285">77 FR 6285</a>, Feb. 7, 2012]
+</p>
+</div>
+
+<div class="section" id="1005.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-12-30/title-12/section-1005.2","citation":"12 CFR 1005.2"}'>§ 1005.2 Definitions.</h4>
+<p>Except as otherwise provided in subpart B, for purposes of this part, the following definitions apply:</p>
+<div id="p-1005.2(a)">
+<p class="indent-1" data-title="1005.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> </p>
+<div id="p-1005.2(a)(1)">
+<p class="indent-2" data-title="1005.2(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> “Access device” means a card, code, or other means of access to a consumer's account, or any combination thereof, that may be used by the consumer to initiate electronic fund transfers.</p>
+</div>
+<div id="p-1005.2(a)(2)">
+<p class="indent-2" data-title="1005.2(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> An access device becomes an “accepted access device” when the consumer:</p>
+<div id="p-1005.2(a)(2)(i)">
+<p class="indent-3" data-title="1005.2(a)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Requests and receives, or signs, or uses (or authorizes another to use) the access device to transfer money between accounts or to obtain money, property, or services;</p>
+</div>
+<div id="p-1005.2(a)(2)(ii)">
+<p class="indent-3" data-title="1005.2(a)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Requests validation of an access device issued on an unsolicited basis; or</p>
+</div>
+<div id="p-1005.2(a)(2)(iii)">
+<p class="indent-3" data-title="1005.2(a)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Receives an access device in renewal of, or in substitution for, an accepted access device from either the financial institution that initially issued the device or a successor.</p>
+</div>
+</div>
+</div>
+<div id="p-1005.2(b)">
+<p class="indent-1" data-title="1005.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> </p>
+<div id="p-1005.2(b)(1)">
+<p class="indent-2" data-title="1005.2(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> “Account” means a demand deposit (checking), savings, or other consumer asset account (other than an occasional or incidental credit balance in a credit plan) held directly or indirectly by a financial institution and established primarily for personal, family, or household purposes.</p>
+</div>
+<div id="p-1005.2(b)(2)">
+<p class="indent-2" data-title="1005.2(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The term does not include an account held by a financial institution under a bona fide trust agreement.</p>
+</div>
+<div id="p-1005.2(b)(3)">
+<p class="indent-2" data-title="1005.2(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> The term includes a prepaid account.</p>
+<div id="p-1005.2(b)(3)(i)">
+<p class="indent-3" data-title="1005.2(b)(3)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> “Prepaid account” means:</p>
+<div id="p-1005.2(b)(3)(i)(A)">
+<p class="indent-4" data-title="1005.2(b)(3)(i)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> A “payroll card account,” which is an account that is directly or indirectly established through an employer and to which electronic fund transfers of the consumer's wages, salary, or other employee compensation (such as commissions) are made on a recurring basis, whether the account is operated or managed by the employer, a third-party payroll processor, a depository institution, or any other person; or</p>
+</div>
+<div id="p-1005.2(b)(3)(i)(B)">
+<p class="indent-4" data-title="1005.2(b)(3)(i)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> A “government benefit account,” as defined in <a href="/on/2024-12-30/title-12/section-1005.15#p-1005.15(a)(2)" class="cfr external">§ 1005.15(a)(2)</a>; or</p>
+</div>
+<div id="p-1005.2(b)(3)(i)(C)">
+<p class="indent-4" data-title="1005.2(b)(3)(i)(C)"><span class="paragraph-hierarchy"><span class="paren">(</span>C<span class="paren">)</span></span> An account that is marketed or labeled as “prepaid” and that is redeemable upon presentation at multiple, unaffiliated merchants for goods or services or usable at automated teller machines; or</p>
+</div>
+<div id="p-1005.2(b)(3)(i)(D)">
+<p class="indent-4" data-title="1005.2(b)(3)(i)(D)"><span class="paragraph-hierarchy"><span class="paren">(</span>D<span class="paren">)</span></span> An account:</p>
+<div id="p-1005.2(b)(3)(i)(D)(1)">
+<p class="indent-5" data-title="1005.2(b)(3)(i)(D)(&lt;em&gt;1&lt;/em&gt;)"><span class="paragraph-hierarchy"><span class="paren">(</span><em>1</em><span class="paren">)</span></span> That is issued on a prepaid basis in a specified amount or not issued on a prepaid basis but capable of being loaded with funds thereafter,</p>
+</div>
+<div id="p-1005.2(b)(3)(i)(D)(2)">
+<p class="indent-5" data-title="1005.2(b)(3)(i)(D)(&lt;em&gt;2&lt;/em&gt;)"><span class="paragraph-hierarchy"><span class="paren">(</span><em>2</em><span class="paren">)</span></span> Whose primary function is to conduct transactions with multiple, unaffiliated merchants for goods or services, or at automated teller machines, or to conduct person-to-person transfers, and</p>
+</div>
+<div id="p-1005.2(b)(3)(i)(D)(3)">
+<p class="indent-5" data-title="1005.2(b)(3)(i)(D)(&lt;em&gt;3&lt;/em&gt;)"><span class="paragraph-hierarchy"><span class="paren">(</span><em>3</em><span class="paren">)</span></span> That is not a checking account, share draft account, or negotiable order of withdrawal account.</p>
+</div>
+</div>
+</div>
+<div id="p-1005.2(b)(3)(ii)">
+<p class="indent-3" data-title="1005.2(b)(3)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> For purposes of <a href="/on/2024-12-30/title-12/section-1005.2#p-1005.2(b)(3)(i)(C)" class="cfr external">paragraphs (b)(3)(i)(C)</a> and <a href="/on/2024-12-30/title-12/section-1005.2#p-1005.2(b)(3)(i)(D)" class="cfr external">(D)</a> of this section, the term “prepaid account” does not include:</p>
+<div id="p-1005.2(b)(3)(ii)(A)">
+<p class="indent-4" data-title="1005.2(b)(3)(ii)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> An account that is loaded only with funds from a health savings account, flexible spending arrangement, medical savings account, health reimbursement arrangement, dependent care assistance program, or transit or parking reimbursement arrangement;</p>
+</div>
+<div id="p-1005.2(b)(3)(ii)(B)">
+<p class="indent-4" data-title="1005.2(b)(3)(ii)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> An account that is directly or indirectly established through a third party and loaded only with qualified disaster relief payments;</p>
+</div>
+<div id="p-1005.2(b)(3)(ii)(C)">
+<p class="indent-4" data-title="1005.2(b)(3)(ii)(C)"><span class="paragraph-hierarchy"><span class="paren">(</span>C<span class="paren">)</span></span> The person-to-person functionality of an account established by or through the United States government whose primary function is to conduct closed-loop transactions on U.S. military installations or vessels, or similar government facilities;</p>
+</div>
+<div id="p-1005.2(b)(3)(ii)(D)">
+<p class="indent-4" data-title="1005.2(b)(3)(ii)(D)"><span class="paragraph-hierarchy"><span class="paren">(</span>D<span class="paren">)</span></span> </p>
+<div id="p-1005.2(b)(3)(ii)(D)(1)">
+<p class="indent-5" data-title="1005.2(b)(3)(ii)(D)(&lt;em&gt;1&lt;/em&gt;)"><span class="paragraph-hierarchy"><span class="paren">(</span><em>1</em><span class="paren">)</span></span> A gift certificate as defined in <a href="/on/2024-12-30/title-12/section-1005.20#p-1005.20(a)(1)" class="cfr external">§ 1005.20(a)(1)</a> and <a href="/on/2024-12-30/title-12/section-1005.20#p-1005.20(b)" class="cfr external">(b)</a>;</p>
+</div>
+<div id="p-1005.2(b)(3)(ii)(D)(2)">
+<p class="indent-5" data-title="1005.2(b)(3)(ii)(D)(&lt;em&gt;2&lt;/em&gt;)"><span class="paragraph-hierarchy"><span class="paren">(</span><em>2</em><span class="paren">)</span></span> A store gift card as defined in <a href="/on/2024-12-30/title-12/section-1005.20#p-1005.20(a)(2)" class="cfr external">§ 1005.20(a)(2)</a> and <a href="/on/2024-12-30/title-12/section-1005.20#p-1005.20(b)" class="cfr external">(b)</a>;</p>
+</div>
+<div id="p-1005.2(b)(3)(ii)(D)(3)">
+<p class="indent-5" data-title="1005.2(b)(3)(ii)(D)(&lt;em&gt;3&lt;/em&gt;)"><span class="paragraph-hierarchy"><span class="paren">(</span><em>3</em><span class="paren">)</span></span> A loyalty, award, or promotional gift card as defined in <a href="/on/2024-12-30/title-12/section-1005.20#p-1005.20(a)(4)" class="cfr external">§ 1005.20(a)(4)</a>, or that satisfies the criteria in <a href="/on/2024-12-30/title-12/section-1005.20#p-1005.20(a)(4)(i)" class="cfr external">§ 1005.20(a)(4)(i)</a> and <a href="/on/2024-12-30/title-12/section-1005.20#p-1005.20(a)(4)(ii)" class="cfr external">(ii)</a> and is excluded from <a href="/on/2024-12-30/title-12/section-1005.20" class="cfr external">§ 1005.20</a> pursuant to <a href="/on/2024-12-30/title-12/section-1005.20#p-1005.20(b)(4)" class="cfr external">§ 1005.20(b)(4)</a>; or</p>
+</div>
+<div id="p-1005.2(b)(3)(ii)(D)(4)">
+<p class="indent-5" data-title="1005.2(b)(3)(ii)(D)(&lt;em&gt;4&lt;/em&gt;)"><span class="paragraph-hierarchy"><span class="paren">(</span><em>4</em><span class="paren">)</span></span> A general-use prepaid card as defined in <a href="/on/2024-12-30/title-12/section-1005.20#p-1005.20(a)(3)" class="cfr external">§ 1005.20(a)(3)</a> and <a href="/on/2024-12-30/title-12/section-1005.20#p-1005.20(b)" class="cfr external">(b)</a> that is both marketed and labeled as a gift card or gift certificate; or</p>
+</div>
+</div>
+<div id="p-1005.2(b)(3)(ii)(E)">
+<p class="indent-4" data-title="1005.2(b)(3)(ii)(E)"><span class="paragraph-hierarchy"><span class="paren">(</span>E<span class="paren">)</span></span> An account established for distributing needs-tested benefits in a program established under state or local law or administered by a state or local agency, as set forth in <a href="/on/2024-12-30/title-12/section-1005.15#p-1005.15(a)(2)" class="cfr external">§ 1005.15(a)(2)</a>.</p>
+</div>
+</div>
+</div>
+</div>
+<div id="p-1005.2(c)">
+<p class="indent-1" data-title="1005.2(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> “Act” means the Electronic Fund Transfer Act (Title IX of the Consumer Credit Protection Act, <a href="https://www.govinfo.gov/link/uscode/15/1693" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 1693</a> <em>et seq.</em>).</p>
+</div>
+<div id="p-1005.2(d)">
+<p class="indent-1" data-title="1005.2(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> “Business day” means any day on which the offices of the consumer's financial institution are open to the public for carrying on substantially all business functions.</p>
+</div>
+<div id="p-1005.2(e)">
+<p class="indent-1" data-title="1005.2(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> “Consumer” means a natural person.</p>
+</div>
+<div id="p-1005.2(f)">
+<p class="indent-1" data-title="1005.2(f)"><span class="paragraph-hierarchy"><span class="paren">(</span>f<span class="paren">)</span></span> “Credit” means the right granted by a financial institution to a consumer to defer payment of debt, incur debt and defer its payment, or purchase property or services and defer payment therefor.</p>
+</div>
+<div id="p-1005.2(g)">
+<p class="indent-1" data-title="1005.2(g)"><span class="paragraph-hierarchy"><span class="paren">(</span>g<span class="paren">)</span></span> “Electronic fund transfer” is defined in <a href="/on/2024-12-30/title-12/section-1005.3" class="cfr external">§ 1005.3</a>.</p>
+</div>
+<div id="p-1005.2(h)">
+<p class="indent-1" data-title="1005.2(h)"><span class="paragraph-hierarchy"><span class="paren">(</span>h<span class="paren">)</span></span> “Electronic terminal” means an electronic device, other than a telephone operated by a consumer, through which a consumer may initiate an electronic fund transfer. The term includes, but is not limited to, point-of-sale terminals, automated teller machines (ATMs), and cash dispensing machines.</p>
+</div>
+<div id="p-1005.2(i)">
+<p class="indent-1" data-title="1005.2(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> “Financial institution” means a bank, savings association, credit union, or any other person that directly or indirectly holds an account belonging to a consumer, or that issues an access device and agrees with a consumer to provide electronic fund transfer services, other than a person excluded from coverage of this part by section 1029 of the Consumer Financial Protection Act of 2010, title X of the Dodd-Frank Wall Street Reform and Consumer Protection Act, <a href="https://www.govinfo.gov/link/plaw/111/public/203" class="publ external" target="_blank" rel="noopener noreferrer">Public Law 111-203</a>, 124 Stat. 1376.</p>
+</div>
+<div id="p-1005.2(j)">
+<p class="indent-1" data-title="1005.2(j)"><span class="paragraph-hierarchy"><span class="paren">(</span>j<span class="paren">)</span></span> “Person” means a natural person or an organization, including a corporation, government agency, estate, trust, partnership, proprietorship, cooperative, or association.</p>
+</div>
+<div id="p-1005.2(k)">
+<p class="indent-1" data-title="1005.2(k)"><span class="paragraph-hierarchy"><span class="paren">(</span>k<span class="paren">)</span></span> “Preauthorized electronic fund transfer” means an electronic fund transfer authorized in advance to recur at substantially regular intervals.</p>
+</div>
+<div id="p-1005.2(l)">
+<p class="indent-1" data-title="1005.2(l)"><span class="paragraph-hierarchy"><span class="paren">(</span>l<span class="paren">)</span></span> “State” means any state, territory, or possession of the United States; the District of Columbia; the Commonwealth of Puerto Rico; or any political subdivision of the thereof in this <a href="/on/2024-12-30/title-12/section-1005.2#p-1005.2(l)" class="cfr external">paragraph (l)</a>.</p>
+</div>
+<div id="p-1005.2(m)">
+<p class="indent-1" data-title="1005.2(m)"><span class="paragraph-hierarchy"><span class="paren">(</span>m<span class="paren">)</span></span> “Unauthorized electronic fund transfer” means an electronic fund transfer from a consumer's account initiated by a person other than the consumer without actual authority to initiate the transfer and from which the consumer receives no benefit. The term does not include an electronic fund transfer initiated:</p>
+<div id="p-1005.2(m)(1)">
+<p class="indent-2" data-title="1005.2(m)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> By a person who was furnished the access device to the consumer's account by the consumer, unless the consumer has notified the financial institution that transfers by that person are no longer authorized;</p>
+</div>
+<div id="p-1005.2(m)(2)">
+<p class="indent-2" data-title="1005.2(m)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> With fraudulent intent by the consumer or any person acting in concert with the consumer; or</p>
+</div>
+<div id="p-1005.2(m)(3)"><p class="indent-2" data-title="1005.2(m)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> By the financial institution or its employee.</p></div>
+</div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/76-FR-81023" class="fr-reference" data-reference="76 FR 81023">76 FR 81023</a>, Dec. 27, 2011, as amend

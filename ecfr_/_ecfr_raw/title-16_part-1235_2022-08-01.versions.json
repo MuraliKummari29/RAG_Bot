@@ -1,0 +1,115 @@
+{
+  "content_versions": [
+    {
+      "date": "2018-06-26",
+      "amendment_date": "2018-06-26",
+      "issue_date": "2018-06-26",
+      "identifier": "1235.1",
+      "name": "\u00a7 1235.1   Scope.",
+      "part": "1235",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2018-06-26",
+      "amendment_date": "2018-06-26",
+      "issue_date": "2018-06-26",
+      "identifier": "1235.2",
+      "name": "\u00a7 1235.2   Requirements for baby changing products.",
+      "part": "1235",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2019-05-14",
+      "amendment_date": "2019-05-14",
+      "issue_date": "2019-05-14",
+      "identifier": "1235.1",
+      "name": "\u00a7 1235.1   Scope.",
+      "part": "1235",
+      "substantive": true,
+      "removed": true,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2019-05-14",
+      "amendment_date": "2019-05-14",
+      "issue_date": "2019-05-14",
+      "identifier": "1235.2",
+      "name": "\u00a7 1235.2   Requirements for baby changing products.",
+      "part": "1235",
+      "substantive": true,
+      "removed": true,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2019-06-26",
+      "amendment_date": "2019-06-26",
+      "issue_date": "2019-06-28",
+      "identifier": "1235.1",
+      "name": "\u00a7 1235.1   Scope.",
+      "part": "1235",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2019-06-26",
+      "amendment_date": "2019-06-26",
+      "issue_date": "2019-06-28",
+      "identifier": "1235.2",
+      "name": "\u00a7 1235.2   Requirements for baby changing products.",
+      "part": "1235",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2022-04-26",
+      "amendment_date": "2022-04-26",
+      "issue_date": "2022-04-26",
+      "identifier": "1235.2",
+      "name": "\u00a7 1235.2   Requirements for baby changing products.",
+      "part": "1235",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2022-08-01",
+      "amendment_date": "2022-08-01",
+      "issue_date": "2022-08-01",
+      "identifier": "1235.2",
+      "name": "\u00a7 1235.2   Requirements for baby changing products.",
+      "part": "1235",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "16",
+    "part": "1235",
+    "result_count": "8",
+    "latest_amendment_date": "2022-08-01",
+    "latest_issue_date": "2022-08-01"
+  }
+}

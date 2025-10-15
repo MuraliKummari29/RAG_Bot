@@ -1,0 +1,1615 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39785242,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII\u2014National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2902864,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2643858,
+          "children": [
+            {
+              "identifier": "747",
+              "label": "Part 747\u2014Administrative Actions, Adjudicative Hearings, Rules of Practice and Procedure, and Investigations",
+              "label_level": "Part 747",
+              "label_description": "Administrative Actions, Adjudicative Hearings, Rules of Practice and Procedure, and Investigations",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 210078,
+              "children": [
+                {
+                  "identifier": "747.0",
+                  "label": "\u00a7 747.0 Scope of this part.",
+                  "label_level": "\u00a7 747.0",
+                  "label_description": "Scope of this part.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2323
+                },
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014Uniform Rules of Practice and Procedure",
+                  "label_level": "Subpart A",
+                  "label_description": "Uniform Rules of Practice and Procedure",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 83139,
+                  "children": [
+                    {
+                      "identifier": "747.1",
+                      "label": "\u00a7 747.1 Scope.",
+                      "label_level": "\u00a7 747.1",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1967
+                    },
+                    {
+                      "identifier": "747.2",
+                      "label": "\u00a7 747.2 Rules of construction.",
+                      "label_level": "\u00a7 747.2",
+                      "label_description": "Rules of construction.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 638
+                    },
+                    {
+                      "identifier": "747.3",
+                      "label": "\u00a7 747.3 Definitions.",
+                      "label_level": "\u00a7 747.3",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 3351
+                    },
+                    {
+                      "identifier": "747.4",
+                      "label": "\u00a7 747.4 Authority of the NCUA Board.",
+                      "label_level": "\u00a7 747.4",
+                      "label_description": "Authority of the NCUA Board.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 422
+                    },
+                    {
+                      "identifier": "747.5",
+                      "label": "\u00a7 747.5 Authority of the administrative law judge (ALJ).",
+                      "label_level": "\u00a7 747.5",
+                      "label_description": "Authority of the administrative law judge (ALJ).",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 2014
+                    },
+                    {
+                      "identifier": "747.6",
+                      "label": "\u00a7 747.6 Appearance and practice in adjudicatory proceedings.",
+                      "label_level": "\u00a7 747.6",
+                      "label_description": "Appearance and practice in adjudicatory proceedings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 2130
+                    },
+                    {
+                      "identifier": "747.7",
+                      "label": "\u00a7 747.7 Good faith certification.",
+                      "label_level": "\u00a7 747.7",
+                      "label_description": "Good faith certification.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 2275
+                    },
+                    {
+                      "identifier": "747.8",
+                      "label": "\u00a7 747.8 Conflicts of interest.",
+                      "label_level": "\u00a7 747.8",
+                      "label_description": "Conflicts of interest.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1523
+                    },
+                    {
+                      "identifier": "747.9",
+                      "label": "\u00a7 747.9 Ex parte communications.",
+                      "label_level": "\u00a7 747.9",
+                      "label_description": "Ex parte communications.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 3508
+                    },
+                    {
+                      "identifier": "747.10",
+                      "label": "\u00a7 747.10 Filing of papers.",
+                      "label_level": "\u00a7 747.10",
+                      "label_description": "Filing of papers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1655
+                    },
+                    {
+                      "identifier": "747.11",
+                      "label": "\u00a7 747.11 Service of papers.",
+                      "label_level": "\u00a7 747.11",
+                      "label_description": "Service of papers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 3675
+                    },
+                    {
+                      "identifier": "747.12",
+                      "label": "\u00a7 747.12 Construction of time limits.",
+                      "label_level": "\u00a7 747.12",
+                      "label_description": "Construction of time limits.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 2356
+                    },
+                    {
+                      "identifier": "747.13",
+                      "label": "\u00a7 747.13 Change of time limits.",
+                      "label_level": "\u00a7 747.13",
+                      "label_description": "Change of time limits.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 742
+                    },
+                    {
+                      "identifier": "747.14",
+                      "label": "\u00a7 747.14 Witness fees and expenses.",
+                      "label_level": "\u00a7 747.14",
+                      "label_description": "Witness fees and expenses.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1094
+                    },
+                    {
+                      "identifier": "747.15",
+                      "label": "\u00a7 747.15 Opportunity for informal settlement.",
+                      "label_level": "\u00a7 747.15",
+                      "label_description": "Opportunity for informal settlement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 808
+                    },
+                    {
+                      "identifier": "747.16",
+                      "label": "\u00a7 747.16 The NCUA's right to conduct examination.",
+                      "label_level": "\u00a7 747.16",
+                      "label_description": "The NCUA's right to conduct examination.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 533
+                    },
+                    {
+                      "identifier": "747.17",
+                      "label": "\u00a7 747.17 Collateral attacks on adjudicatory proceeding.",
+                      "label_level": "\u00a7 747.17",
+                      "label_description": "Collateral attacks on adjudicatory proceeding.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 730
+                    },
+                    {
+                      "identifier": "747.18",
+                      "label": "\u00a7 747.18 Commencement of proceeding and contents of notice.",
+                      "label_level": "\u00a7 747.18",
+                      "label_description": "Commencement of proceeding and contents of notice.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1589
+                    },
+                    {
+                      "identifier": "747.19",
+                      "label": "\u00a7 747.19 Answer.",
+                      "label_level": "\u00a7 747.19",
+                      "label_description": "Answer.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 2352
+                    },
+                    {
+                      "identifier": "747.20",
+                      "label": "\u00a7 747.20 Amended pleadings",
+                      "label_level": "\u00a7 747.20",
+                      "label_description": "Amended pleadings",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1384
+                    },
+                    {
+                      "identifier": "747.21",
+                      "label": "\u00a7 747.21 Failure to appear.",
+                      "label_level": "\u00a7 747.21",
+                      "label_description": "Failure to appear.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 660
+                    },
+                    {
+                      "identifier": "747.22",
+                      "label": "\u00a7 747.22 Consolidation and severance of actions.",
+                      "label_level": "\u00a7 747.22",
+                      "label_description": "Consolidation and severance of actions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1358
+                    },
+                    {
+                      "identifier": "747.23",
+                      "label": "\u00a7 747.23 Motions.",
+                      "label_level": "\u00a7 747.23",
+                      "label_description": "Motions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1913
+                    },
+                    {
+                      "identifier": "747.24",
+                      "label": "\u00a7 747.24 Scope of document discovery.",
+                      "label_level": "\u00a7 747.24",
+                      "label_description": "Scope of document discovery.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 2594
+                    },
+                    {
+                      "identifier": "747.25",
+                      "label": "\u00a7 747.25 Request for document discovery from parties.",
+                      "label_level": "\u00a7 747.25",
+                      "label_description": "Request for document discovery from parties.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 5685
+                    },
+                    {
+                      "identifier": "747.26",
+                      "label": "\u00a7 747.26 Document subpoenas to nonparties.",
+                      "label_level": "\u00a7 747.26",
+                      "label_description": "Document subpoenas to nonparties.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 3027
+                    },
+                    {
+                      "identifier": "747.27",
+                      "label": "\u00a7 747.27 Deposition of witness unavailable for hearing.",
+                      "label_level": "\u00a7 747.27",
+                      "label_description": "Deposition of witness unavailable for hearing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 4887
+                    },
+                    {
+                      "identifier": "747.28",
+                      "label": "\u00a7 747.28 Interlocutory review.",
+                      "label_level": "\u00a7 747.28",
+                      "label_description": "Interlocutory review.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1689
+                    },
+                    {
+                      "identifier": "747.29",
+                      "label": "\u00a7 747.29 Summary disposition.",
+                      "label_level": "\u00a7 747.29",
+                      "label_description": "Summary disposition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 2858
+                    },
+                    {
+                      "identifier": "747.30",
+                      "label": "\u00a7 747.30 Partial summary disposition.",
+                      "label_level": "\u00a7 747.30",
+                      "label_description": "Partial summary disposition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 636
+                    },
+                    {
+                      "identifier": "747.31",
+                      "label": "\u00a7 747.31 Scheduling and prehearing conferences.",
+                      "label_level": "\u00a7 747.31",
+                      "label_description": "Scheduling and prehearing conferences.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 2294
+                    },
+                    {
+                      "identifier": "747.32",
+                      "label": "\u00a7 747.32 Prehearing submissions.",
+                      "label_level": "\u00a7 747.32",
+                      "label_description": "Prehearing submissions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1437
+                    },
+                    {
+                      "identifier": "747.33",
+                      "label": "\u00a7 747.33 Public hearings.",
+                      "label_level": "\u00a7 747.33",
+                      "label_description": "Public hearings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1327
+                    },
+                    {
+                      "identifier": "747.34",
+                      "label": "\u00a7 747.34 Hearing subpoenas.",
+                      "label_level": "\u00a7 747.34",
+                      "label_description": "Hearing subpoenas.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 2755
+                    },
+                    {
+                      "identifier": "747.35",
+                      "label": "\u00a7 747.35 Conduct of hearings.",
+                      "label_level": "\u00a7 747.35",
+                      "label_description": "Conduct of hearings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 2768
+                    },
+                    {
+                      "identifier": "747.36",
+                      "label": "\u00a7 747.36 Evidence.",
+                      "label_level": "\u00a7 747.36",
+                      "label_description": "Evidence.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 4149
+                    },
+                    {
+                      "identifier": "747.37",
+                      "label": "\u00a7 747.37 Post-hearing filings.",
+                      "label_level": "\u00a7 747.37",
+                      "label_description": "Post-hearing filings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1917
+                    },
+                    {
+                      "identifier": "747.38",
+                      "label": "\u00a7 747.38 Recommended decision and filing of record.",
+                      "label_level": "\u00a7 747.38",
+                      "label_description": "Recommended decision and filing of record.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1825
+                    },
+                    {
+                      "identifier": "747.39",
+                      "label": "\u00a7 747.39 Exceptions to recommended decision.",
+                      "label_level": "\u00a7 747.39",
+                      "label_description": "Exceptions to recommended decision.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1774
+                    },
+                    {
+                      "identifier": "747.40",
+                      "label": "\u00a7 747.40 Review by the NCUA Board.",
+                      "label_level": "\u00a7 747.40",
+                      "label_description": "Review by the NCUA Board.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 2140
+                    },
+                    {
+                      "identifier": "747.41",
+                      "label": "\u00a7 747.41 Stays pending judicial review.",
+                      "label_level": "\u00a7 747.41",
+                      "label_description": "Stays pending judicial review.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 700
+                    }
+                  ],
+                  "descendant_range": "747.1 \u2013 747.41"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Local Rules of Practice and Procedure",
+                  "label_level": "Subpart B",
+                  "label_description": "Local Rules of Practice and Procedure",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 822,
+                  "children": [
+                    {
+                      "identifier": "747.100",
+                      "label": "\u00a7 747.100 Discovery limitations.",
+                      "label_level": "\u00a7 747.100",
+                      "label_description": "Discovery limitations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 822
+                    }
+                  ],
+                  "descendant_range": "747.100"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Local Rules and Procedures Applicable to Proceedings for the Involuntary Termination of Insured Status",
+                  "label_level": "Subpart C",
+                  "label_description": "Local Rules and Procedures Applicable to Proceedings for the Involuntary Termination of Insured Status",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 8931,
+                  "children": [
+                    {
+                      "identifier": "747.201",
+                      "label": "\u00a7 747.201 Scope.",
+                      "label_level": "\u00a7 747.201",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 922
+                    },
+                    {
+                      "identifier": "747.202",
+                      "label": "\u00a7 747.202 Grounds for termination of insurance.",
+                      "label_level": "\u00a7 747.202",
+                      "label_description": "Grounds for termination of insurance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 995
+                    },
+                    {
+                      "identifier": "747.203",
+                      "label": "\u00a7 747.203 Notice of charges.",
+                      "label_level": "\u00a7 747.203",
+                      "label_description": "Notice of charges.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 896
+                    },
+                    {
+                      "identifier": "747.204",
+                      "label": "\u00a7 747.204 Notice of intention to terminate insured status.",
+                      "label_level": "\u00a7 747.204",
+                      "label_description": "Notice of intention to terminate insured status.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1377
+                    },
+                    {
+                      "identifier": "747.205",
+                      "label": "\u00a7 747.205 Order terminating insured status.",
+                      "label_level": "\u00a7 747.205",
+                      "label_description": "Order terminating insured status.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 753
+                    },
+                    {
+                      "identifier": "747.206",
+                      "label": "\u00a7 747.206 Consent to termination of insured status.",
+                      "label_level": "\u00a7 747.206",
+                      "label_description": "Consent to termination of insured status.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 721
+                    },
+                    {
+                      "identifier": "747.207",
+                      "label": "\u00a7 747.207 Notice of termination of insured status.",
+                      "label_level": "\u00a7 747.207",
+                      "label_description": "Notice of termination of insured status.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-05-31T22:10:09-0400",
+                      "size": 1871
+                    },
+                    {
+                      "identifier": "747.208",
+                      "label": "\u00a7 747.208 Duties after termination.",
+                      "label_level": "\u00a7 747.208",
+                      "label_description": "Duties after termination.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1396
+                    }
+                  ],
+                  "descendant_range": "747.201 \u2013 747.208"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014Local Rules and Procedures Applicable to Suspensions and Prohibitions Where Felony Charged",
+                  "label_level": "Subpart D",
+                  "label_description": "Local Rules and Procedures Applicable to Suspensions and Prohibitions Where Felony Charged",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 21608,
+                  "children": [
+                    {
+                      "identifier": "747.301",
+                      "label": "\u00a7 747.301 Scope.",
+                      "label_level": "\u00a7 747.301",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1263
+                    },
+                    {
+                      "identifier": "747.302",
+                      "label": "\u00a7 747.302 Rules of practice; remainder of board of directors.",
+                      "label_level": "\u00a7 747.302",
+                      "label_description": "Rules of practice; remainder of board of directors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5736
+                    },
+                    {
+                      "identifier": "747.303",
+                      "label": "\u00a7 747.303 Notice of suspension or prohibition.",
+                      "label_level": "\u00a7 747.303",
+                      "label_description": "Notice of suspension or prohibition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1236
+                    },
+                    {
+                      "identifier": "747.304",
+                      "label": "\u00a7 747.304 Removal or permanent prohibition.",
+                      "label_level": "\u00a7 747.304",
+                      "label_description": "Removal or permanent prohibition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2078
+                    },
+                    {
+                      "identifier": "747.305",
+                      "label": "\u00a7 747.305 Effectiveness of suspension or removal until completion of hearing.",
+                      "label_level": "\u00a7 747.305",
+                      "label_description": "Effectiveness of suspension or removal until completion of hearing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 801
+                    },
+                    {
+                      "identifier": "747.306",
+                      "label": "\u00a7 747.306 Notice of opportunity for hearing.",
+                      "label_level": "\u00a7 747.306",
+                      "label_description": "Notice of opportunity for hearing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2020-10-05T22:00:08-0400",
+                      "size": 1583
+                    },
+                    {
+                      "identifier": "747.307",
+                      "label": "\u00a7 747.307 Hearing.",
+                      "label_level": "\u00a7 747.307",
+                      "label_description": "Hearing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3670
+                    },
+                    {
+                      "identifier": "747.308",
+                      "label": "\u00a7 747.308 Waiver of hearing; failure to request hearing or review based on written submissions; failure to appear.",
+                      "label_level": "\u00a7 747.308",
+                      "label_description": "Waiver of hearing; failure to request hearing or review based on written submissions; failure to appear.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 949
+                    },
+                    {
+                      "identifier": "747.309",
+                      "label": "\u00a7 747.309 Decision of the NCUA Board.",
+                      "label_level": "\u00a7 747.309",
+                      "label_description": "Decision of the NCUA Board.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1007
+                    },
+                    {
+                      "identifier": "747.310",
+                      "label": "\u00a7 747.310 Reconsideration by the NCUA Board.",
+                      "label_level": "\u00a7 747.310",
+                      "label_description": "Reconsideration by the NCUA Board.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1259
+                    },
+                    {
+                      "identifier": "747.311",
+                      "label": "\u00a7 747.311 Relevant considerations.",
+                      "label_level": "\u00a7 747.311",
+                      "label_description": "Relevant considerations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2026
+                    }
+                  ],
+                  "descendant_range": "747.301 \u2013 747.311"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E\u2014Local Rules and Procedures Applicable to Proceedings Relating to the Suspension or Revocation of Charters and to Involuntary Liquidations Under Title I",
+                  "label_level": "Subpart E",
+                  "label_description": "Local Rules and Procedures Applicable to Proceedings Relating to the Suspension or Revocation of Charters and to Involuntary Liquidations Under Title I",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 7737,
+                  "children": [
+                    {
+                      "identifier": "747.401",
+                      "label": "\u00a7 747.401 Scope.",
+                      "label_level": "\u00a7 747.401",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 800
+                    },
+                    {
+                      "identifier": "747.402",
+                      "label": "\u00a7 747.402 Grounds for suspension or revocation of charter and for involuntary liquidation.",
+                      "label_level": "\u00a7 747.402",
+                      "label_description": "Grounds for suspension or revocation of charter and for involuntary liquidation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2020-10-05T22:00:08-0400",
+                      "size": 1421
+                    },
+                    {
+                      "identifier": "747.403",
+                      "label": "\u00a7 747.403 Notice of intent to suspend or revoke charter; notice of suspension.",
+                      "label_level": "\u00a7 747.403",
+                      "label_description": "Notice of intent to suspend or revoke charter; notice of suspension.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2009
+                    },
+                    {
+                      "identifier": "747.404",
+                      "label": "\u00a7 747.404 Notice of hearing.",
+                      "label_level": "\u00a7 747.404",
+                      "label_description": "Notice of hearing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1128
+                    },
+                    {
+                      "identifier": "747.405",
+                      "label": "\u00a7 747.405 Issuance of order.",
+                      "label_level": "\u00a7 747.405",
+                      "label_description": "Issuance of order.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1875
+                    },
+                    {
+                      "identifier": "747.406",
+                      "label": "\u00a7 747.406 Cancellation of charter.",
+                      "label_level": "\u00a7 747.406",
+                      "label_description": "Cancellation of charter.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 504
+                    }
+                  ],
+                  "descendant_range": "747.401 \u2013 747.406"
+                },
+                {
+                  "identifier": "F",
+                  "label": "Subpart F\u2014Local Rules and Procedures Applicable to Proceedings Relating to the Termination of Membership in the Central Liquidity Facility [Reserved]",
+                  "label_level": "Subpart F\u2014Local Rules and Procedures Applicable to Proceedings Relating to the Termination of Membership in the Central Liquidity Facility",
+                  "label_description": "Subpart F\u2014Local Rules and Procedures Applicable to Proceedings Relating to the Termination of Membership in the Central Liquidity Facility [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "G",
+                  "label": "Subpart G\u2014Local Rules and Procedures Applicable to Recovery of Attorneys Fees and Other Expenses Under the Equal Access to Justice Act in NCUA Board Adjudications",
+                  "label_level": "Subpart G",
+                  "label_description": "Local Rules and Procedures Applicable to Recovery of Attorneys Fees and Other Expenses Under the Equal Access to Justice Act in NCUA Board Adjudications",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 24491,
+                  "children": [
+                    {
+                      "identifier": "747.601",
+                      "label": "\u00a7 747.601 Purpose and scope.",
+                      "label_level": "\u00a7 747.601",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1135
+                    },
+                    {
+                      "identifier": "747.602",
+                      "label": "\u00a7 747.602 Eligibility of applicants.",
+                      "label_level": "\u00a7 747.602",
+                      "label_description": "Eligibility of applicants.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3403
+                    },
+                    {
+                      "identifier": "747.603",
+                      "label": "\u00a7 747.603 Prevailing party.",
+                      "label_level": "\u00a7 747.603",
+                      "label_description": "Prevailing party.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 765
+                    },
+                    {
+                      "identifier": "747.604",
+                      "label": "\u00a7 747.604 Standards for award.",
+                      "label_level": "\u00a7 747.604",
+                      "label_description": "Standards for award.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1775
+                    },
+                    {
+                      "identifier": "747.605",
+                      "label": "\u00a7 747.605 Allowable fees and expenses.",
+                      "label_level": "\u00a7 747.605",
+                      "label_description": "Allowable fees and expenses.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2030
+                    },
+                    {
+                      "identifier": "747.606",
+                      "label": "\u00a7 747.606 Contents of application.",
+                      "label_level": "\u00a7 747.606",
+                      "label_description": "Contents of application.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2691
+                    },
+                    {
+                      "identifier": "747.607",
+                      "label": "\u00a7 747.607 Statement of net worth.",
+                      "label_level": "\u00a7 747.607",
+                      "label_description": "Statement of net worth.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1815
+                    },
+                    {
+                      "identifier": "747.608",
+                      "label": "\u00a7 747.608 Documentation of fees and expenses.",
+                      "label_level": "\u00a7 747.608",
+                      "label_description": "Documentation of fees and expenses.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1103
+                    },
+                    {
+                      "identifier": "747.609",
+                      "label": "\u00a7 747.609 Filing and service of applications.",
+                      "label_level": "\u00a7 747.609",
+                      "label_description": "Filing and service of applications.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1472
+                    },
+                    {
+                      "identifier": "747.610",
+                      "label": "\u00a7 747.610 Answer to application.",
+                      "label_level": "\u00a7 747.610",
+                      "label_description": "Answer to application.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1959
+                    },
+                    {
+                      "identifier": "747.611",
+                      "label": "\u00a7 747.611 Comments by other parties.",
+                      "label_level": "\u00a7 747.611",
+                      "label_description": "Comments by other parties.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 826
+                    },
+                    {
+                      "identifier": "747.612",
+                      "label": "\u00a7 747.612 Settlement.",
+                      "label_level": "\u00a7 747.612",
+                      "label_description": "Settlement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 721
+                    },
+                    {
+                      "identifier": "747.613",
+                      "label": "\u00a7 747.613 Further proceedings.",
+                      "label_level": "\u00a7 747.613",
+                      "label_description": "Further proceedings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1324
+                    },
+                    {
+                      "identifier": "747.614",
+                      "label": "\u00a7 747.614 Recommended decision.",
+                      "label_level": "\u00a7 747.614",
+                      "label_description": "Recommended decision.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1620
+                    },
+                    {
+                      "identifier": "747.615",
+                      "label": "\u00a7 747.615 Decision of the NCUA Board.",
+                      "label_level": "\u00a7 747.615",
+                      "label_description": "Decision of the NCUA Board.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 761
+                    },
+                    {
+                      "identifier": "747.616",
+                      "label": "\u00a7 747.616 Payment of award.",
+                      "label_level": "\u00a7 747.616",
+                      "label_description": "Payment of award.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1091
+                    }
+                  ],
+                  "descendant_range": "747.601 \u2013 747.616"
+                },
+                {
+                  "identifier": "H",
+                  "label": "Subpart H\u2014Local Rules and Procedures Applicable to Investigations",
+                  "label_level": "Subpart H",
+                  "label_description": "Local Rules and Procedures Applicable to Investigations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 4124,
+                  "children": [
+                    {
+                      "identifier": "747.701",
+                      "label": "\u00a7 747.701 Applicability.",
+                      "label_level": "\u00a7 747.701",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 508
+                    },
+                    {
+                      "identifier": "747.702",
+                      "label": "\u00a7 747.702 Information obtained in investigations.",
+                      "label_level": "\u00a7 747.702",
+                      "label_description": "Information obtained in investigations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1082
+                    },
+                    {
+                      "identifier": "747.703",
+                      "label": "\u00a7 747.703 Authority to conduct investigations.",
+                      "label_level": "\u00a7 747.703",
+                      "label_description": "Authority to conduct investigations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2534
+                    }
+                  ],
+                  "descendant_range": "747.701 \u2013 747.703"
+                },
+                {
+                  "identifier": "I",
+                  "label": "Subpart I\u2014Local Rules Applicable to Formal Investigative Proceedings",
+                  "label_level": "Subpart I",
+                  "label_description": "Local Rules Applicable to Formal Investigative Proceedings",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 11585,
+                  "children": [
+                    {
+                      "identifier": "747.801",
+                      "label": "\u00a7 747.801 Applicability.",
+                      "label_level": "\u00a7 747.801",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 845
+                    },
+                    {
+                      "identifier": "747.802",
+                      "label": "\u00a7 747.802 Non-public formal investigative proceedings.",
+                      "label_level": "\u00a7 747.802",
+                      "label_description": "Non-public formal investigative proceedings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 367
+                    },
+                    {
+                      "identifier": "747.803",
+                      "label": "\u00a7 747.803 Subpoenas.",
+                      "label_level": "\u00a7 747.803",
+                      "label_description": "Subpoenas.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2775
+                    },
+                    {
+                      "identifier": "747.804",
+                      "label": "\u00a7 747.804 Oath; false statements.",
+                      "label_level": "\u00a7 747.804",
+                      "label_description": "Oath; false statements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 889
+                    },
+                    {
+                      "identifier": "747.805",
+                      "label": "\u00a7 747.805 Self-incrimination; immunity.",
+                      "label_level": "\u00a7 747.805",
+                      "label_description": "Self-incrimination; immunity.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2199
+                    },
+                    {
+                      "identifier": "747.806",
+                      "label": "\u00a7 747.806 Transcripts.",
+                      "label_level": "\u00a7 747.806",
+                      "label_description": "Transcripts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1071
+                    },
+                    {
+                      "identifier": "747.807",
+                      "label": "\u00a7 747.807 Rights of witnesses.",
+                      "label_level": "\u00a7 747.807",
+                      "label_description": "Rights of witnesses.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3439
+                    }
+                  ],
+                  "descendant_range": "747.801 \u2013 747.807"
+                },
+                {
+                  "identifier": "J",
+                  "label": "Subpart J [Reserved]",
+                  "label_level": "Subpart J",
+                  "label_description": "Subpart J [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "K",
+                  "label": "Subpart K\u2014Inflation Adjustment of Civil Monetary Penalties",
+                  "label_level": "Subpart K",
+                  "label_description": "Inflation Adjustment of Civil Monetary Penalties",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 5601,
+                  "children": [
+                    {
+                      "identifier": "747.1001",
+                      "label": "\u00a7 747.1001 Adjustment of civil monetary penalties by the rate of inflation.",
+                      "label_level": "\u00a7 747.1001",
+                      "label_description": "Adjustment of civil monetary penalties by the rate of inflation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2025-01-16T19:50:52-0500",
+                      "size": 5601
+                    }
+                  ],
+                  "descendant_range": "747.1001"
+                },
+                {
+                  "identifier": "L",
+                  "label": "Subpart L\u2014Issuance, Review and Enforcement of Orders Imposing Prompt Corrective Action",
+                  "label_level": "Subpart L",
+                  "label_description": "Issuance, Review and Enforcement of Orders Imposing Prompt Corrective Action",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 20494,
+                  "children": [
+                    {
+                      "identifier": "747.2001",
+                      "label": "\u00a7 747.2001 Scope.",
+                      "label_level": "\u00a7 747.2001",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 1902
+                    },
+                    {
+                      "identifier": "747.2002",
+                      "label": "\u00a7 747.2002 Review of orders imposing discretionary supervisory action.",
+                      "label_level": "\u00a7 747.2002",
+                      "label_description": "Review of orders imposing discretionary supervisory action.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5198
+                    },
+                    {
+                      "identifier": "747.2003",
+                      "label": "\u00a7 747.2003 Review of order reclassifying a credit union on safety and soundness criteria.",
+                      "label_level": "\u00a7 747.2003",
+                      "label_description": "Review of order reclassifying a credit union on safety and soundness criteria.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5884
+                    },
+                    {
+                      "identifier": "747.2004",
+                      "label": "\u00a7 747.2004 Review of order to dismiss a director or senior executive officer.",
+                      "label_level": "\u00a7 747.2004",
+                      "label_description": "Review of order to dismiss a director or senior executive officer.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5741
+                    },
+                    {
+                      "identifier": "747.2005",
+                      "label": "\u00a7 747.2005 Enforcement of orders.",
+                      "label_level": "\u00a7 747.2005",
+                      "label_description": "Enforcement of orders.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 1769
+                    }
+                  ],
+                  "descendant_range": "747.2001 \u2013 747.2005"
+                },
+                {
+                  "identifier": "M",
+                  "label": "Subpart M\u2014Issuance, Review and Enforcement of Orders Imposing Prompt Corrective Action on Corporate Credit Unions",
+                  "label_level": "Subpart M",
+                  "label_description": "Issuance, Review and Enforcement of Orders Imposing Prompt Corrective Action on Corporate Credit Unions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 19223,
+                  "children": [
+                    {
+                      "identifier": "747.3001",
+                      "label": "\u00a7 747.3001 Scope.",
+                      "label_level": "\u00a7 747.3001",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1519
+                    },
+                    {
+                      "identifier": "747.3002",
+                      "label": "\u00a7 747.3002 Review of orders imposing discretionary supervisory action.",
+                      "label_level": "\u00a7 747.3002",
+                      "label_description": "Review of orders imposing discretionary supervisory action.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4291
+                    },
+                    {
+                      "identifier": "747.3003",
+                      "label": "\u00a7 747.3003 Review of order reclassifying a corporate credit union on safety and soundness criteria.",
+                      "label_level": "\u00a7 747.3003",
+                      "label_description": "Review of order reclassifying a corporate credit union on safety and soundness criteria.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5592
+                    },
+                    {
+                      "identifier": "747.3004",
+                      "label": "\u00a7 747.3004 Review of order to dismiss a director or senior executive officer.",
+                      "label_level": "\u00a7 747.3004",
+                      "label_description": "Review of order to dismiss a director or senior executive officer.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5629
+                    },
+                    {
+                      "identifier": "747.3005",
+                      "label": "\u00a7 747.3005 Enforcement of directives.",
+                      "label_level": "\u00a7 747.3005",
+                      "label_description": "Enforcement of directives.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 1638
+                    },
+                    {
+                      "identifier": "747.3006",
+                      "label": "\u00a7 747.3006 Conservatorship or liquidation of critically undercapitalized corporate credit union.",
+                      "label_level": "\u00a7 747.3006",
+                      "label_description": "Conservatorship or liquidation of critically undercapitalized corporate credit union.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 554
+                    }
+                  ],
+                  "descendant_range": "747.3001 \u2013 747.3006"
+                }
+              ],
+              "descendant_range": "747.0 \u2013 747.3006"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

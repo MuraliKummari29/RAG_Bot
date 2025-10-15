@@ -1,0 +1,136 @@
+
+<div class="part" id="part-1041"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2020-10-20/title-12/part-1041&quot;,&quot;citation&quot;:&quot;12 CFR Part 1041&quot;}">PART 1041 - PAYDAY, VEHICLE TITLE, AND CERTAIN HIGH-COST INSTALLMENT LOANS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/5511" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5511</a>, <a href="https://www.govinfo.gov/link/uscode/12/5512" class="usc external" target="_blank" rel="noopener noreferrer">5512</a>, <a href="https://www.govinfo.gov/link/uscode/12/5514" class="usc external" target="_blank" rel="noopener noreferrer">5514(b)</a>, <a href="https://www.govinfo.gov/link/uscode/12/5531" class="usc external" target="_blank" rel="noopener noreferrer">5531(b)</a>, (c), and (d), 5532.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/82-FR-54871" class="fr-reference" data-reference="82 FR 54871">82 FR 54871</a>, Nov. 17, 2017, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2020-10-20/title-12/part-1041/subpart-A&quot;,&quot;citation&quot;:&quot;12 CFR Part 1041 Subpart A&quot;}">Subpart A - General</h2>
+<div class="section" id="1041.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2020-10-20/title-12/section-1041.1","citation":"12 CFR 1041.1"}'>§ 1041.1 Authority and purpose.</h4>
+<div id="p-1041.1(a)">
+<p class="indent-1" data-title="1041.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Authority.</em>  The regulation in this part is issued by the Bureau of Consumer Financial Protection (Bureau) pursuant to Title X of the Dodd-Frank Wall Street Reform and Consumer Protection Act (<a href="https://www.govinfo.gov/link/uscode/12/5481" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5481</a>, <em>et seq.</em>).</p>
+</div>
+<div id="p-1041.1(b)"><p class="indent-1" data-title="1041.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Purpose.</em>  The purpose of this part is to identify certain unfair and abusive acts or practices in connection with certain consumer credit transactions and to set forth requirements for preventing such acts or practices. This part also prescribes requirements to ensure that the features of those consumer credit transactions are fully, accurately, and effectively disclosed to consumers.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/82-FR-54871" class="fr-reference" data-reference="82 FR 54871">82 FR 54871</a>, Nov. 17, 2017, as amended at <a href="https://www.federalregister.gov/citation/85-FR-44444" class="fr-reference" data-reference="85 FR 44444">85 FR 44444</a>, July 22, 2020]
+</p>
+</div>
+
+<div class="section" id="1041.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2020-10-20/title-12/section-1041.2","citation":"12 CFR 1041.2"}'>§ 1041.2 Definitions.</h4>
+<div id="p-1041.2(a)">
+<p class="indent-1" data-title="1041.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Definitions.</em>  For the purposes of this part, the following definitions apply:</p>
+<div id="p-1041.2(a)(1)">
+<p class="indent-2" data-title="1041.2(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Account</em>  has the same meaning as in Regulation E, <a href="/on/2020-10-20/title-12/section-1005.2#p-1005.2(b)" class="cfr external">12 CFR 1005.2(b)</a>.</p>
+</div>
+<div id="p-1041.2(a)(2)">
+<p class="indent-2" data-title="1041.2(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Affiliate</em>  has the same meaning as in <a href="https://www.govinfo.gov/link/uscode/12/5481" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5481(1)</a>.</p>
+</div>
+<div id="p-1041.2(a)(3)">
+<p class="indent-2" data-title="1041.2(a)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> <em class="paragraph-heading">Closed-end credit</em>  means an extension of credit to a consumer that is not open-end credit under <a href="/on/2020-10-20/title-12/section-1041.2#p-1041.2(a)(16)" class="cfr external">paragraph (a)(16)</a> of this section.</p>
+</div>
+<div id="p-1041.2(a)(4)">
+<p class="indent-2" data-title="1041.2(a)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> <em class="paragraph-heading">Consumer</em>  has the same meaning as in <a href="https://www.govinfo.gov/link/uscode/12/5481" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5481(4)</a>.</p>
+</div>
+<div id="p-1041.2(a)(5)">
+<p class="indent-2" data-title="1041.2(a)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> <em class="paragraph-heading">Consummation</em>  means the time that a consumer becomes contractually obligated on a new loan or a modification that increases the amount of an existing loan.</p>
+</div>
+<div id="p-1041.2(a)(6)">
+<p class="indent-2" data-title="1041.2(a)(6)"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> <em class="paragraph-heading">Cost of credit</em>  means the cost of consumer credit as expressed as a per annum rate and is determined as follows:</p>
+<div id="p-1041.2(a)(6)(i)">
+<p class="indent-3" data-title="1041.2(a)(6)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> <em class="paragraph-heading">Charges included in the cost of credit.</em>  The cost of credit includes all finance charges as set forth by Regulation Z, <a href="/on/2020-10-20/title-12/section-1026.4" class="cfr external">12 CFR 1026.4</a>, but without regard to whether the credit is consumer credit, as that term is defined in <a href="/on/2020-10-20/title-12/section-1026.2#p-1026.2(a)(12)" class="cfr external">12 CFR 1026.2(a)(12)</a>, or is extended to a consumer, as that term is defined in <a href="/on/2020-10-20/title-12/section-1026.2#p-1026.2(a)(11)" class="cfr external">12 CFR 1026.2(a)(11)</a>.</p>
+</div>
+<div id="p-1041.2(a)(6)(ii)">
+<p class="indent-3" data-title="1041.2(a)(6)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> <em class="paragraph-heading">Calculation of the cost of credit</em> —</p>
+<div id="p-1041.2(a)(6)(ii)(A)">
+<p class="indent-4" data-title="1041.2(a)(6)(ii)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> <em class="paragraph-heading">Closed-end credit.</em>  For closed-end credit, the cost of credit must be calculated according to the requirements of Regulation Z, <a href="/on/2020-10-20/title-12/section-1026.22" class="cfr external">12 CFR 1026.22</a>.</p>
+</div>
+<div id="p-1041.2(a)(6)(ii)(B)">
+<p class="indent-4" data-title="1041.2(a)(6)(ii)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> <em class="paragraph-heading">Open-end credit.</em>  For open-end credit, the cost of credit must be calculated according to the rules for calculating the effective annual percentage rate for a billing cycle as set forth in Regulation Z, <a href="/on/2020-10-20/title-12/section-1026.14#p-1026.14(c)" class="cfr external">12 CFR 1026.14(c)</a> and <a href="/on/2020-10-20/title-12/section-1026.14#p-1026.14(d)" class="cfr external">(d)</a>.</p>
+</div>
+</div>
+</div>
+<div id="p-1041.2(a)(7)">
+<p class="indent-2" data-title="1041.2(a)(7)"><span class="paragraph-hierarchy"><span class="paren">(</span>7<span class="paren">)</span></span> <em class="paragraph-heading">Covered longer-term balloon-payment loan</em>  means a loan described in <a href="/on/2020-10-20/title-12/section-1041.3#p-1041.3(b)(2)" class="cfr external">§ 1041.3(b)(2)</a>.</p>
+</div>
+<div id="p-1041.2(a)(8)">
+<p class="indent-2" data-title="1041.2(a)(8)"><span class="paragraph-hierarchy"><span class="paren">(</span>8<span class="paren">)</span></span> <em class="paragraph-heading">Covered longer-term loan</em>  means a loan described in <a href="/on/2020-10-20/title-12/section-1041.3#p-1041.3(b)(3)" class="cfr external">§ 1041.3(b)(3)</a>.</p>
+</div>
+<div id="p-1041.2(a)(9)">
+<p class="indent-2" data-title="1041.2(a)(9)"><span class="paragraph-hierarchy"><span class="paren">(</span>9<span class="paren">)</span></span> [Reserved]</p>
+</div>
+<div id="p-1041.2(a)(10)">
+<p class="indent-2" data-title="1041.2(a)(10)"><span class="paragraph-hierarchy"><span class="paren">(</span>10<span class="paren">)</span></span> <em class="paragraph-heading">Covered short-term loan</em>  means a loan described in <a href="/on/2020-10-20/title-12/section-1041.3#p-1041.3(b)(1)" class="cfr external">§ 1041.3(b)(1)</a>.</p>
+</div>
+<div id="p-1041.2(a)(11)">
+<p class="indent-2" data-title="1041.2(a)(11)"><span class="paragraph-hierarchy"><span class="paren">(</span>11<span class="paren">)</span></span> <em class="paragraph-heading">Credit</em>  has the same meaning as in Regulation Z, <a href="/on/2020-10-20/title-12/section-1026.2#p-1026.2(a)(14)" class="cfr external">12 CFR 1026.2(a)(14)</a>.</p>
+</div>
+<div id="p-1041.2(a)(12)">
+<p class="indent-2" data-title="1041.2(a)(12)"><span class="paragraph-hierarchy"><span class="paren">(</span>12<span class="paren">)</span></span> <em class="paragraph-heading">Electronic fund transfer</em>  has the same meaning as in Regulation E, <a href="/on/2020-10-20/title-12/section-1005.3#p-1005.3(b)" class="cfr external">12 CFR 1005.3(b)</a>.</p>
+</div>
+<div id="p-1041.2(a)(13)">
+<p class="indent-2" data-title="1041.2(a)(13)"><span class="paragraph-hierarchy"><span class="paren">(</span>13<span class="paren">)</span></span> <em class="paragraph-heading">Lender</em>  means a person who regularly extends credit to a consumer primarily for personal, family, or household purposes.</p>
+</div>
+<div id="p-1041.2(a)(14)">
+<p class="indent-2" data-title="1041.2(a)(14)"><span class="paragraph-hierarchy"><span class="paren">(</span>14<span class="paren">)</span></span> [Reserved]</p>
+</div>
+<div id="p-1041.2(a)(15)">
+<p class="indent-2" data-title="1041.2(a)(15)"><span class="paragraph-hierarchy"><span class="paren">(</span>15<span class="paren">)</span></span> <em class="paragraph-heading">Motor vehicle</em>  means any self-propelled vehicle primarily used for on-road transportation. The term does not include motor homes, recreational vehicles, golf carts, and motor scooters.</p>
+</div>
+<div id="p-1041.2(a)(16)">
+<p class="indent-2" data-title="1041.2(a)(16)"><span class="paragraph-hierarchy"><span class="paren">(</span>16<span class="paren">)</span></span> <em class="paragraph-heading">Open-end credit</em>  means an extension of credit to a consumer that is an open-end credit plan as defined in Regulation Z, <a href="/on/2020-10-20/title-12/section-1026.2#p-1026.2(a)(20)" class="cfr external">12 CFR 1026.2(a)(20)</a>, but without regard to whether the credit is consumer credit, as defined in <a href="/on/2020-10-20/title-12/section-1026.2#p-1026.2(a)(12)" class="cfr external">12 CFR 1026.2(a)(12)</a>, is extended by a creditor, as defined in <a href="/on/2020-10-20/title-12/section-1026.2#p-1026.2(a)(17)" class="cfr external">12 CFR 1026.2(a)(17)</a>, is extended to a consumer, as defined in <a href="/on/2020-10-20/title-12/section-1026.2#p-1026.2(a)(11)" class="cfr external">12 CFR 1026.2(a)(11)</a>, or permits a finance charge to be imposed from time to time on an outstanding balance as defined in <a href="/on/2020-10-20/title-12/section-1026.4" class="cfr external">12 CFR 1026.4</a>.</p>
+</div>
+<div id="p-1041.2(a)(17)">
+<p class="indent-2" data-title="1041.2(a)(17)"><span class="paragraph-hierarchy"><span class="paren">(</span>17<span class="paren">)</span></span> <em class="paragraph-heading">Outstanding loan</em>  means a loan that the consumer is legally obligated to repay, regardless of whether the loan is delinquent or is subject to a repayment plan or other workout arrangement, except that a loan ceases to be an outstanding loan if the consumer has not made at least one payment on the loan within the previous 180 days.</p>
+</div>
+<div id="p-1041.2(a)(18)">
+<p class="indent-2" data-title="1041.2(a)(18)"><span class="paragraph-hierarchy"><span class="paren">(</span>18<span class="paren">)</span></span> <em class="paragraph-heading">Service provider</em>  has the same meaning as in the Dodd-Frank Wall Street Reform and Consumer Protection Act, <a href="https://www.govinfo.gov/link/uscode/12/5481" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5481(26)</a>.</p>
+</div>
+<div id="p-1041.2(a)(19)">
+<p class="indent-2" data-title="1041.2(a)(19)"><span class="paragraph-hierarchy"><span class="paren">(</span>19<span class="paren">)</span></span> [Reserved]</p>
+</div>
+</div>
+<div id="p-1041.2(b)"><p class="indent-1" data-title="1041.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Rule of construction.</em>  For purposes of this part, where definitions are incorporated from other statutes or regulations, the terms have the meaning and incorporate the embedded definitions, appendices, and commentary from those other laws except to the extent that this part provides a different definition for a parallel term.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/82-FR-54871" class="fr-reference" data-reference="82 FR 54871">82 FR 54871</a>, Nov. 17, 2017, as amended at <a href="https://www.federalregister.gov/citation/84-FR-27929" class="fr-reference" data-reference="84 FR 27929">84 FR 27929</a>, June 17, 2019; <a href="https://www.federalregister.gov/citation/85-FR-44444" class="fr-reference" data-reference="85 FR 44444">85 FR 44444</a>, July 22, 2020]
+</p>
+</div>
+
+<div class="section" id="1041.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2020-10-20/title-12/section-1041.3","citation":"12 CFR 1041.3"}'>§ 1041.3 Scope of coverage; exclusions; exemptions.</h4>
+<div id="p-1041.3(a)">
+<p class="indent-1" data-title="1041.3(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">General.</em>  This part applies to a lender that extends credit by making covered loans.</p>
+</div>
+<div id="p-1041.3(b)">
+<p class="indent-1" data-title="1041.3(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Covered loan.</em>  Covered loan means closed-end or open-end credit that is extended to a consumer primarily for personal, family, or household purposes that is not excluded under <a href="/on/2020-10-20/title-12/section-1041.3#p-1041.3(d)" class="cfr external">paragraph (d)</a> of this section or conditionally exempted under <a href="/on/2020-10-20/title-12/section-1041.3#p-1041.3(e)" class="cfr external">paragraph (e)</a> or <a href="/on/2020-10-20/title-12/section-1041.3#p-1041.3(f)" class="cfr external">(f)</a> of this section; and:</p>
+<div id="p-1041.3(b)(1)">
+<p class="indent-2" data-title="1041.3(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> For closed-end credit that does not provide for multiple advances to consumers, the consumer is required to repay substantially the entire amount of the loan within 45 days of consummation, or for all other loans, the consumer is required to repay substantially the entire amount of any advance within 45 days of the advance;</p>
+</div>
+<div id="p-1041.3(b)(2)">
+<p class="indent-2" data-title="1041.3(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> For loans not otherwise covered by <a href="/on/2020-10-20/title-12/section-1041.3#p-1041.3(b)(1)" class="cfr external">paragraph (b)(1)</a> of this section:</p>
+<div id="p-1041.3(b)(2)(i)">
+<p class="indent-3" data-title="1041.3(b)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> For closed-end credit that does not provide for multiple advances to consumers, the consumer is required to repay substantially the entire balance of the loan in a single payment more than 45 days after consummation or to repay such loan through at least one payment that is more than twice as large as any other payment(s).</p>
+</div>
+<div id="p-1041.3(b)(2)(ii)">
+<p class="indent-3" data-title="1041.3(b)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> For all other loans, either:</p>
+<div id="p-1041.3(b)(2)(ii)(A)">
+<p class="indent-4" data-title="1041.3(b)(2)(ii)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> The consumer is required to repay substantially the entire amount of an advance in a single payment more than 45 days after the advance is made or is required to make at least one payment on the advance that is more than twice as large as any other payment(s); or</p>
+</div>
+<div id="p-1041.3(b)(2)(ii)(B)">
+<p class="indent-4" data-title="1041.3(b)(2)(ii)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> A loan with multiple advances is structured such that paying the required minimum payments may not fully amortize the outstanding balance by a specified date or time, and the amount of the final payment to repay the outstanding balance at such time could be more than twice the amount of other minimum payments under the plan; or</p>
+</div>
+</div>
+</div>
+<div id="p-1041.3(b)(3)">
+<p class="indent-2" data-title="1041.3(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> For loans not otherwise covered by <a href="/on/2020-10-20/title-12/section-1041.3#p-1041.3(b)(1)" class="cfr external">paragraph (b)(1)</a> or <a href="/on/2020-10-20/title-12/section-1041.3#p-1041.3(b)(2)" class="cfr external">(2)</a> of this section, if both of the following conditions are satisfied:</p>
+<div id="p-1041.3(b)(3)(i)">
+<p class="indent-3" data-title="1041.3(b)(3)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> The cost of credit for the loan exceeds 36 percent per annum, as measured:</p>
+<div id="p-1041.3(b)(3)(i)(A)">
+<p class="indent-4" data-title="1041.3(b)(3)(i)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> At the time of consummation for closed-end credit; or</p>
+</div>
+<div id="p-1041.3(b)(3)(i)(B)">
+<p class="indent-4" data-title="1041.3(b)(3)(i)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> At the time of consummation and, if the cost of credit at consummation is not more than 36 percent per annum, again at the end of each billing cycle for open-end credit, except that:</p>
+<div id="p-1041.3(b)(3)(i)(B)(1)">
+<p class="indent-5" data-title="1041.3(b)(3)(i)(B)(&lt;em&gt;1&lt;/em&gt;)"><span class="paragraph-hierarchy"><span class="paren">(</span><em>1</em><span class="paren">)</span></span> Open-end credit meets the condition set forth in this <a href="/on/2020-10-20/title-12/section-1041.3#p-1041.3(b)(3)(i)(B)" class="cfr external">paragraph (b)(3)(i)(B)</a> in any billing cycle in which a lender imposes a fi

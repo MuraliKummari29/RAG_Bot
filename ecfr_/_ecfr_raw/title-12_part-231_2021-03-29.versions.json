@@ -1,0 +1,115 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2017-01-01",
+      "identifier": "231.1",
+      "name": "\u00a7 231.1   Authority, purpose, and scope.",
+      "part": "231",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2017-01-01",
+      "identifier": "231.2",
+      "name": "\u00a7 231.2   Definitions.",
+      "part": "231",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2017-01-01",
+      "identifier": "231.3",
+      "name": "\u00a7 231.3   Qualification as a financial institution.",
+      "part": "231",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-02-26",
+      "amendment_date": "2021-02-26",
+      "issue_date": "2021-02-26",
+      "identifier": "231.2",
+      "name": "\u00a7 231.2   Definitions.",
+      "part": "231",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-02-26",
+      "amendment_date": "2021-02-26",
+      "issue_date": "2021-02-26",
+      "identifier": "231.3",
+      "name": "\u00a7 231.3   Qualification as a financial institution.",
+      "part": "231",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-03-29",
+      "amendment_date": "2021-03-29",
+      "issue_date": "2021-03-29",
+      "identifier": "231.2",
+      "name": "\u00a7 231.2   Definitions.",
+      "part": "231",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-03-29",
+      "amendment_date": "2021-03-29",
+      "issue_date": "2021-03-29",
+      "identifier": "231.3",
+      "name": "\u00a7 231.3   Qualification as a financial institution.",
+      "part": "231",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-03-29",
+      "amendment_date": "2021-03-29",
+      "issue_date": "2023-03-29",
+      "identifier": "231.3",
+      "name": "\u00a7 231.3   Qualification as a financial institution.",
+      "part": "231",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "231",
+    "result_count": "8",
+    "latest_amendment_date": "2021-03-29",
+    "latest_issue_date": "2023-03-29"
+  }
+}

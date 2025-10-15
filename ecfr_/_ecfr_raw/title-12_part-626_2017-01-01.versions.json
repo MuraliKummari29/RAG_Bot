@@ -1,0 +1,102 @@
+{
+  "content_versions": [
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "626.6000",
+      "name": "\u00a7 626.6000   Definitions.",
+      "part": "626",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "626.6005",
+      "name": "\u00a7 626.6005   Nondiscrimination in lending and other services.",
+      "part": "626",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "626.6010",
+      "name": "\u00a7 626.6010   Nondiscrimination in applications.",
+      "part": "626",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "626.6015",
+      "name": "\u00a7 626.6015   Nondiscriminatory appraisal.",
+      "part": "626",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "626.6020",
+      "name": "\u00a7 626.6020   Nondiscriminatory advertising.",
+      "part": "626",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "626.6025",
+      "name": "\u00a7 626.6025   Equal housing lender poster.",
+      "part": "626",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "626.6030",
+      "name": "\u00a7 626.6030   Complaints.",
+      "part": "626",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "626",
+    "result_count": "7",
+    "latest_amendment_date": "2017-01-01",
+    "latest_issue_date": "2017-01-01"
+  }
+}

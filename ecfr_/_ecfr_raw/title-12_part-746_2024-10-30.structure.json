@@ -1,0 +1,340 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39747785,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII\u2014National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2902314,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2643308,
+          "children": [
+            {
+              "identifier": "746",
+              "label": "Part 746\u2014Appeals Procedures",
+              "label_level": "Part 746",
+              "label_description": "Appeals Procedures",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 56225,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014Procedures for Appealing Material Supervisory Determinations",
+                  "label_level": "Subpart A",
+                  "label_description": "Procedures for Appealing Material Supervisory Determinations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 36745,
+                  "children": [
+                    {
+                      "identifier": "746.101",
+                      "label": "\u00a7 746.101 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 746.101",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 1720
+                    },
+                    {
+                      "identifier": "746.102",
+                      "label": "\u00a7 746.102 Definitions.",
+                      "label_level": "\u00a7 746.102",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 1193
+                    },
+                    {
+                      "identifier": "746.103",
+                      "label": "\u00a7 746.103 Material supervisory determinations.",
+                      "label_level": "\u00a7 746.103",
+                      "label_description": "Material supervisory determinations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 2757
+                    },
+                    {
+                      "identifier": "746.104",
+                      "label": "\u00a7 746.104 General provisions.",
+                      "label_level": "\u00a7 746.104",
+                      "label_description": "General provisions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 3625
+                    },
+                    {
+                      "identifier": "746.105",
+                      "label": "\u00a7 746.105 Procedures for reconsideration from the appropriate program office.",
+                      "label_level": "\u00a7 746.105",
+                      "label_description": "Procedures for reconsideration from the appropriate program office.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 2407
+                    },
+                    {
+                      "identifier": "746.106",
+                      "label": "\u00a7 746.106 Procedures for requesting review by the Director of the Office of Examination and Insurance.",
+                      "label_level": "\u00a7 746.106",
+                      "label_description": "Procedures for requesting review by the Director of the Office of Examination and Insurance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-27T21:00:07-0500",
+                      "size": 3877
+                    },
+                    {
+                      "identifier": "746.107",
+                      "label": "\u00a7 746.107 Procedures for appealing to the Supervisory Review Committee.",
+                      "label_level": "\u00a7 746.107",
+                      "label_description": "Procedures for appealing to the Supervisory Review Committee.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 5596
+                    },
+                    {
+                      "identifier": "746.108",
+                      "label": "\u00a7 746.108 Composition of Supervisory Review Committee.",
+                      "label_level": "\u00a7 746.108",
+                      "label_description": "Composition of Supervisory Review Committee.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 2698
+                    },
+                    {
+                      "identifier": "746.109",
+                      "label": "\u00a7 746.109 Procedures for appealing to the NCUA Board.",
+                      "label_level": "\u00a7 746.109",
+                      "label_description": "Procedures for appealing to the NCUA Board.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 2634
+                    },
+                    {
+                      "identifier": "746.110",
+                      "label": "\u00a7 746.110 Administration of the appeal.",
+                      "label_level": "\u00a7 746.110",
+                      "label_description": "Administration of the appeal.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 2091
+                    },
+                    {
+                      "identifier": "746.111",
+                      "label": "\u00a7 746.111 Oral hearing.",
+                      "label_level": "\u00a7 746.111",
+                      "label_description": "Oral hearing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 4049
+                    },
+                    {
+                      "identifier": "746.112",
+                      "label": "\u00a7 746.112 Retaliation prohibited.",
+                      "label_level": "\u00a7 746.112",
+                      "label_description": "Retaliation prohibited.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 1501
+                    },
+                    {
+                      "identifier": "746.113",
+                      "label": "\u00a7 746.113 Coordination with State supervisory authority.",
+                      "label_level": "\u00a7 746.113",
+                      "label_description": "Coordination with State supervisory authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 2597
+                    }
+                  ],
+                  "descendant_range": "746.101 \u2013 746.113"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Appeals Procedures That Do Not by Law Require a Board Hearing",
+                  "label_level": "Subpart B",
+                  "label_description": "Appeals Procedures That Do Not by Law Require a Board Hearing",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 19480,
+                  "children": [
+                    {
+                      "identifier": "746.201",
+                      "label": "\u00a7 746.201 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 746.201",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-10-31T18:50:34-0400",
+                      "size": 2142
+                    },
+                    {
+                      "identifier": "746.202",
+                      "label": "\u00a7 746.202 Definitions.",
+                      "label_level": "\u00a7 746.202",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 1849
+                    },
+                    {
+                      "identifier": "746.203",
+                      "label": "\u00a7 746.203 Request for reconsideration.",
+                      "label_level": "\u00a7 746.203",
+                      "label_description": "Request for reconsideration.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 4683
+                    },
+                    {
+                      "identifier": "746.204",
+                      "label": "\u00a7 746.204 Appeal to the Board.",
+                      "label_level": "\u00a7 746.204",
+                      "label_description": "Appeal to the Board.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 2643
+                    },
+                    {
+                      "identifier": "746.205",
+                      "label": "\u00a7 746.205 Preliminary considerations regarding the appeal.",
+                      "label_level": "\u00a7 746.205",
+                      "label_description": "Preliminary considerations regarding the appeal.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 1644
+                    },
+                    {
+                      "identifier": "746.206",
+                      "label": "\u00a7 746.206 Administration of the appeal.",
+                      "label_level": "\u00a7 746.206",
+                      "label_description": "Administration of the appeal.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 2199
+                    },
+                    {
+                      "identifier": "746.207",
+                      "label": "\u00a7 746.207 Procedures for oral hearing.",
+                      "label_level": "\u00a7 746.207",
+                      "label_description": "Procedures for oral hearing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 4320
+                    }
+                  ],
+                  "descendant_range": "746.201 \u2013 746.207"
+                }
+              ],
+              "descendant_range": "746.101 \u2013 746.207"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

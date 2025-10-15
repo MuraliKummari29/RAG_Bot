@@ -1,0 +1,141 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36971687,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5165373,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4381765,
+          "children": [
+            {
+              "identifier": "333",
+              "label": "Part 333 - Extension of Corporate Powers",
+              "label_level": "Part 333",
+              "label_description": "Extension of Corporate Powers",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 9450,
+              "children": [
+                {
+                  "generated_id": true,
+                  "identifier": "ECFRa3ad12e1540abbd",
+                  "label": "Regulations",
+                  "label_level": "Regulations",
+                  "label_description": "Regulations",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 7287,
+                  "children": [
+                    {
+                      "identifier": "333.1",
+                      "label": "\u00a7 333.1 Classification of general character of business.",
+                      "label_level": "\u00a7 333.1",
+                      "label_description": "Classification of general character of business.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2020-05-07T20:30:05-0400",
+                      "size": 718
+                    },
+                    {
+                      "identifier": "333.2",
+                      "label": "\u00a7 333.2 Change in general character of business.",
+                      "label_level": "\u00a7 333.2",
+                      "label_description": "Change in general character of business.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 585
+                    },
+                    {
+                      "identifier": "333.3",
+                      "label": "\u00a7 333.3 Consent required for exercise of trust powers.",
+                      "label_level": "\u00a7 333.3",
+                      "label_description": "Consent required for exercise of trust powers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 577
+                    },
+                    {
+                      "identifier": "333.4",
+                      "label": "\u00a7 333.4 Conversions from mutual to stock form.",
+                      "label_level": "\u00a7 333.4",
+                      "label_description": "Conversions from mutual to stock form.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2018-04-26T01:00:00-0400",
+                      "size": 5407
+                    }
+                  ],
+                  "descendant_range": "333.1 \u2013 333.4"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR79de3c6f1891729",
+                  "label": "Interpretations",
+                  "label_level": "Interpretations",
+                  "label_description": "Interpretations",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 2163,
+                  "children": [
+                    {
+                      "identifier": "333.101",
+                      "label": "\u00a7 333.101 Prior consent not required.",
+                      "label_level": "\u00a7 333.101",
+                      "label_description": "Prior consent not required.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 2163
+                    }
+                  ],
+                  "descendant_range": "333.101"
+                }
+              ],
+              "descendant_range": "333.1 \u2013 333.101"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+
+<div class="part" id="part-335"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/current/title-12/part-335&quot;,&quot;citation&quot;:&quot;12 CFR Part 335&quot;}">PART 335—SECURITIES OF STATE NONMEMBER BANKS AND STATE SAVINGS ASSOCIATIONS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/1819" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1819</a>; <a href="https://www.govinfo.gov/link/uscode/15/78j-1" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78j-1</a>, <a href="https://www.govinfo.gov/link/uscode/15/78l" class="usc external" target="_blank" rel="noopener noreferrer">78l(i)</a>, <a href="https://www.govinfo.gov/link/uscode/15/78m" class="usc external" target="_blank" rel="noopener noreferrer">78m</a>, <a href="https://www.govinfo.gov/link/uscode/15/78n" class="usc external" target="_blank" rel="noopener noreferrer">78n</a>, <a href="https://www.govinfo.gov/link/uscode/15/78p" class="usc external" target="_blank" rel="noopener noreferrer">78p</a>, <a href="https://www.govinfo.gov/link/uscode/15/78w" class="usc external" target="_blank" rel="noopener noreferrer">78w</a>, <a href="https://www.govinfo.gov/link/uscode/15/5412" class="usc external" target="_blank" rel="noopener noreferrer">5412</a>, <a href="https://www.govinfo.gov/link/uscode/15/5414" class="usc external" target="_blank" rel="noopener noreferrer">5414</a>, <a href="https://www.govinfo.gov/link/uscode/15/5415" class="usc external" target="_blank" rel="noopener noreferrer">5415</a>, <a href="https://www.govinfo.gov/link/uscode/15/7241" class="usc external" target="_blank" rel="noopener noreferrer">7241</a>, <a href="https://www.govinfo.gov/link/uscode/15/7242" class="usc external" target="_blank" rel="noopener noreferrer">7242</a>, <a href="https://www.govinfo.gov/link/uscode/15/7243" class="usc external" target="_blank" rel="noopener noreferrer">7243</a>, <a href="https://www.govinfo.gov/link/uscode/15/7244" class="usc external" target="_blank" rel="noopener noreferrer">7244</a>, <a href="https://www.govinfo.gov/link/uscode/15/7261" class="usc external" target="_blank" rel="noopener noreferrer">7261</a>, <a href="https://www.govinfo.gov/link/uscode/15/7262" class="usc external" target="_blank" rel="noopener noreferrer">7262</a>, <a href="https://www.govinfo.gov/link/uscode/15/7264" class="usc external" target="_blank" rel="noopener noreferrer">7264</a>, and <a href="https://www.govinfo.gov/link/uscode/15/7265" class="usc external" target="_blank" rel="noopener noreferrer">7265</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/62-FR-6856" class="fr-reference" data-reference="62 FR 6856">62 FR 6856</a>, Feb. 14, 1997, unless otherwise noted.
+</p></div>
+<div class="section" id="335.101">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-335.101","citation":"12 CFR 335.101"}'>§ 335.101 Scope of part, authority and OMB control number.</h4>
+<div id="p-335.101(a)">
+<p class="indent-1" data-title="335.101(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> This part is issued by the Federal Deposit Insurance Corporation (the FDIC) under section 12(i) of the Securities Exchange Act of 1934, <a href="https://www.govinfo.gov/link/uscode/15/78" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78</a> <em>et seq.</em> (the Exchange Act), and applies to all securities of FDIC-insured State nonmember banks (including foreign banks having an insured branch) and State savings associations that are subject to the registration requirements of section 12(b) or section 12(g) of the Exchange Act). The FDIC is vested with the powers, functions, and duties of the Securities and Exchange Commission (SEC) to administer and enforce sections 10A(m), 12, 13, 14(a), 14(c), 14(d), 14(f), and 16 of the Exchange Act) (<a href="https://www.govinfo.gov/link/uscode/15/78j-1" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78j-1</a>, <a href="https://www.govinfo.gov/link/uscode/15/78l" class="usc external" target="_blank" rel="noopener noreferrer">78<em>l,</em></a> <a href="https://www.govinfo.gov/link/uscode/15/78m" class="usc external" target="_blank" rel="noopener noreferrer">78m</a>, <a href="https://www.govinfo.gov/link/uscode/15/78n" class="usc external" target="_blank" rel="noopener noreferrer">78n(a)</a>, <a href="https://www.govinfo.gov/link/uscode/15/78n" class="usc external" target="_blank" rel="noopener noreferrer">78n(c)</a>, <a href="https://www.govinfo.gov/link/uscode/15/78n" class="usc external" target="_blank" rel="noopener noreferrer">78n(d)</a>, <a href="https://www.govinfo.gov/link/uscode/15/78n" class="usc external" target="_blank" rel="noopener noreferrer">78n(f)</a>, and <a href="https://www.govinfo.gov/link/uscode/15/78p" class="usc external" target="_blank" rel="noopener noreferrer">78p</a>), and sections 302, 303, 304, 306, 401(b), 404, 406, and 407 of the Sarbanes-Oxley Act of 2002 (<a href="https://www.govinfo.gov/link/uscode/15/7241" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 7241</a>, <a href="https://www.govinfo.gov/link/uscode/15/7242" class="usc external" target="_blank" rel="noopener noreferrer">7242</a>, <a href="https://www.govinfo.gov/link/uscode/15/7243" class="usc external" target="_blank" rel="noopener noreferrer">7243</a>, <a href="https://www.govinfo.gov/link/uscode/15/7244" class="usc external" target="_blank" rel="noopener noreferrer">7244</a>, <a href="https://www.govinfo.gov/link/uscode/15/7261" class="usc external" target="_blank" rel="noopener noreferrer">7261</a>, <a href="https://www.govinfo.gov/link/uscode/15/7262" class="usc external" target="_blank" rel="noopener noreferrer">7262</a>, <a href="https://www.govinfo.gov/link/uscode/15/7264" class="usc external" target="_blank" rel="noopener noreferrer">7264</a>, and <a href="https://www.govinfo.gov/link/uscode/15/7265" class="usc external" target="_blank" rel="noopener noreferrer">7265</a>) regarding State nonmember banks and State savings associations with one or more classes of securities subject to the registration provisions of sections 12(b) or 12(g) of the Exchange Act.</p>
+</div>
+<div id="p-335.101(b)"><p class="indent-1" data-title="335.101(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> Part 335 generally incorporates through cross reference the regulations of the SEC as these regulations are issued, revised, or updated from time to time under sections 10A(m), 12, 13, 14(a), 14(c), 14(d), 14(f), and 16 of the Exchange Act and sections 302, 303, 304, 306, 401(b), 404, 406, and 407 of the Sarbanes-Oxley Act of 2002 (Sarbanes-Oxley Act), except as provided at <a href="/current/title-12/part-335/section-335.801" class="cfr external">§ 335.801 of this part</a>. References to the Commission in the regulations of the SEC are deemed to refer to the FDIC unless the context otherwise requires.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/62-FR-6856" class="fr-reference" data-reference="62 FR 6856">62 FR 6856</a>, Feb. 14, 1997, as amended at <a href="https://www.federalregister.gov/citation/69-FR-19088" class="fr-reference" data-reference="69 FR 19088">69 FR 19088</a>, Apr. 12, 2004; <a href="https://www.federalregister.gov/citation/69-FR-59783" class="fr-reference" data-reference="69 FR 59783">69 FR 59783</a>, Oct. 6, 2004; <a href="https://www.federalregister.gov/citation/70-FR-16400" class="fr-reference" data-reference="70 FR 16400">70 FR 16400</a>, Mar. 31, 2005; <a href="https://www.federalregister.gov/citation/70-FR-44272" class="fr-reference" data-reference="70 FR 44272">70 FR 44272</a>, Aug. 2, 2005; <a href="https://www.federalregister.gov/citation/79-FR-63501" class="fr-reference" data-reference="79 FR 63501">79 FR 63501</a>, Oct. 24, 2014]
+</p>
+</div>
+
+<div class="section" id="335.111">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-335.111","citation":"12 CFR 335.111"}'>§ 335.111 Forms and schedules.</h4>
+<p>The Exchange Act regulations of the SEC, which are cross referenced under this part, require the filing of forms and schedules as applicable. Reference is made to SEC Exchange Act regulation <a href="/current/title-17/part-249" class="cfr external">17 CFR part 249</a> regarding the availability of all applicable SEC Exchange Act forms. Required schedules are codified and are found within the context of the SEC's regulations. All forms and schedules shall be titled with the name of the FDIC in substitution for the name of the SEC. The filing of forms and schedules shall be made with the FDIC at the address in <a href="/current/title-12/section-335.701" class="cfr external">§ 335.701</a> or may be filed electronically at FDIC<em>connect</em> at <em><a href="https://www2.fdicconnect.gov/index.asp" class="external" target="_blank" rel="noopener noreferrer">https://www2.fdicconnect.gov/index.asp</a>.</em> However, electronic filing of Beneficial Ownership Forms 3, 4 and 5 is required. Copies of Forms 3 (<a href="/current/title-12/section-335.611" class="cfr external">§ 335.611</a>), 4 (<a href="/current/title-12/section-335.612" class="cfr external">§ 335.612</a>) and 5 (<a href="/current/title-12/section-335.613" class="cfr external">§ 335.613</a>) and the instructions thereto may be printed and downloaded from <em><a href="https://www.fdic.gov/regulations/laws/forms" class="external" target="_blank" rel="noopener noreferrer">https://www.fdic.gov/regulations/laws/forms</a>.</em></p>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/75-FR-73949" class="fr-reference" data-reference="75 FR 73949">75 FR 73949</a>, Nov. 30, 2010]
+</p>
+</div>
+
+<div class="section" id="335.121">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-335.121","citation":"12 CFR 335.121"}'>§ 335.121 Listing standards related to audit committees.</h4>
+<p>The provisions of the applicable SEC regulation under section 10(A)(m) of the Exchange Act shall be followed as codified at <a href="/current/title-17/part-240" class="cfr external">17 CFR part 240</a>.</p>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/75-FR-73949" class="fr-reference" data-reference="75 FR 73949">75 FR 73949</a>, Nov. 30, 2010]
+</p>
+</div>
+
+<div class="section" id="335.201">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-335.201","citation":"12 CFR 335.201"}'>§ 335.201 Securities exempted from registration.</h4>
+<p>Persons subject to registration requirements under Exchange Act section 12 and subject to this part shall follow the applicable and currently effective SEC regulations relative to exemptions from registration issued under sections 3 and 12 of the Exchange Act as codified at <a href="/current/title-17/part-240" class="cfr external">17 CFR part 240</a>.</p>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/75-FR-73949" class="fr-reference" data-reference="75 FR 73949">75 FR 73949</a>, Nov. 30, 2010]
+</p>
+</div>
+
+<div class="section" id="335.211">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-335.211","citation":"12 CFR 335.211"}'>§ 335.211 Registration and reporting.</h4>
+<p>Persons with securities subject to registration under Exchange Act sections 12(b) and 12(g), required to report under Exchange Act section 13, and subject to this part shall follow the applicable and currently effective SEC regulations issued under section 12(b) of the Exchange Act as codified at <a href="/current/title-17/part-240" class="cfr external">17 CFR part 240</a>.</p>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/75-FR-73949" class="fr-reference" data-reference="75 FR 73949">75 FR 73949</a>, Nov. 30, 2010]
+</p>
+</div>
+
+<div class="section" id="335.221">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-335.221","citation":"12 CFR 335.221"}'>§ 335.221 Forms for registration of securities and cross reference to Regulation FD (Fair Disclosure).</h4>
+<div id="p-335.221(a)">
+<p class="indent-1" data-title="335.221(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> The applicable forms for registration of securities and similar matters are codified in <a href="/current/title-17/part-249" class="cfr external">17 CFR part 249</a>. All forms shall be filed with the FDIC as appropriate and shall be titled with the name of the FDIC instead of the SEC.</p>
+</div>
+<div id="p-335.221(b)">
+<p class="indent-1" data-title="335.221(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> The requirements for Financial Statements can generally be found in Regulation S-X (<a href="/current/title-17/part-210" class="cfr external">17 CFR part 210</a>). Banks and State savings associations may also refer to the instructions for Federal Financial Institutions Examination Council (FFIEC) Consolidated Reports of Condition and Income when preparing unaudited interim statements. The requirements for Management's Discussion and Analysis of Financial Condition and Results of Operations can be found at <a href="/current/title-17/part-229" class="cfr external">17 CFR part 229</a>. Additional requirements are provided at Industry Guide 3, Statistical Disclosure by Bank Holding Companies, which is found at <a href="/current/title-17/part-229" class="cfr external">17 CFR part 229</a>.</p>
+</div>
+<div id="p-335.221(c)"><p class="indent-1" data-title="335.221(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> The provisions of the applicable and currently effective SEC regulation FD shall be followed as codified at <a href="/current/title-17/part-243" class="cfr external">17 CFR part 243</a>.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/75-FR-73949" class="fr-reference" data-reference="75 FR 73949">75 FR 73949</a>, Nov. 30, 2010; <a href="https://www.federalregister.gov/citation/79-FR-63501" class="fr-reference" data-reference="79 FR 63501">79 FR 63501</a>, Oct. 24, 2014]
+</p>
+</div>
+
+<div class="section" id="335.231">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-335.231","citation":"12 CFR 335.231"}'>§ 335.231 Certification, suspension of trading, and removal from listing by exchanges.</h4>
+<p>The provisions of the applicable and currently effective SEC regulations under section 12(d) of the Exchange Act shall be followed as codified at 17 part CFR 240.</p>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/75-FR-73949" class="fr-reference" data-reference="75 FR 73949">75 FR 73949</a>, Nov. 30, 2010]
+</p>
+</div>
+
+<div class="section" id="335.241">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-335.241","citation":"12 CFR 335.241"}'>§ 335.241 Unlisted trading.</h4>
+<p>The provisions of the applicable and currently effective SEC regulations under section 12(f) of the Exchange Act shall be followed as codified at <a href="/current/title-17/part-240" class="cfr external">17 CFR part 240</a>.</p>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/75-FR-73949" class="fr-reference" data-reference="75 FR 73949">75 FR 73949</a>, Nov. 30, 2010]
+</p>
+</div>
+
+<div class="section" id="335.251">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-335.251","citation":"12 CFR 335.251"}'>§ 335.251 Forms for notification of action taken by national securities exchanges.</h4>
+<p>The applicable forms for notification of action taken by national securities exchanges are codified in <a href="/current/title-17/part-249" class="cfr external">17 CFR part 249</a>. All forms shall be filed with the FDIC as appropriate and shall be titled with the name of the FDIC instead of the SEC.</p>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/75-FR-73949" class="fr-reference" data-reference="75 FR 73949">75 FR 73949</a>, Nov. 30, 2010]
+</p>
+</div>
+
+<div class="section" id="335.261">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-335.261","citation":"12 CFR 335.261"}'>§ 335.261 Exemptions, terminations, and definitions.</h4>
+<p>The provisions of the applicable and currently effective SEC regulations under sections 12(g) and 12(h) of the Exchange Act shall be followed as codified in <a href="/current/title-17/part-240" class="cfr external">17 CFR part 240</a>.</p>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/75-FR-73949" class="fr-reference" data-reference="75 FR 73949">75 FR 73949</a>, Nov. 30, 2010]
+</p>
+</div>
+
+<div class="section" id="335.301">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-335.301","citation":"12 CFR 335.301"}'>§ 335.301 Reports of issuers of securities registered pursuant to section 12.</h4>
+<p>The provisions of the applicable and currently effective SEC regulations under section 13(a) of the Exchange Act shall be followed as codified at <a href="/current/title-17/part-240" class="cfr external">17 CFR part 240</a>.</p>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/75-FR-73949" class="fr-reference" data-reference="75 FR 73949">75 FR 73949</a>, Nov. 30, 2010]
+</p>
+</div>
+
+<div class="section" id="335.311">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-335.311","citation":"12 CFR 335.311"}'>§ 335.311 Forms for annual, quarterly, current, and other reports of issuers.</h4>
+<div id="p-335.311(a)">
+<p class="indent-1" data-title="335.311(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> The applicable forms for annual, quarterly, current, and other reports are codified in <a href="/current/title-17/part-249" class="cfr external">17 CFR part 249</a>. All forms shall be filed with the FDIC as appropriate and shall be titled with the name of the FDIC instead of the SEC.</p>
+</div>
+<div id="p-335.311(b)"><p class="indent-1" data-title="335.311(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> The requirements for Financial Statements can generally be found in Regulation S-X (<a href="/current/title-17/part-210" class="cfr external">17 CFR part 210</a>). Banks and State savings associations may also refer to the instructions for FFIEC Consolidated Reports of Condition and Income when preparing unaudited interim reports. The requirements for Management's Discussion and Analysis of Financial Condition and Results of Operations can be found at <a href="/current/title-17/part-229" class="cfr external">17 CFR part 229</a>. Additional requirements are included in Industry Guide 3, Statistical Disclosure by Bank Holding Companies, which is found at <a href="/current/title-17/part-229" class="cfr external">17 CFR part 229</a>.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/75-FR-73949" class="fr-reference" data-reference="75 FR 73949">75 FR 73949</a>, Nov. 30, 2010, as amended at <a href="https://www.federalregister.gov/citation/79-FR-63501" class="fr-reference" data-reference="79 FR 63501">79 FR 63501</a>, Oct. 24, 2014]
+</p>
+</div>
+
+<div class="section" id="335.321">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-335.321","citation":"12 CFR 335.321"}'>§ 335.321 Maintenance of records and issuer's representations in connection with required reports.</h4>
+<p>The provisions of the applicable and currently effective SEC regulations under 13(b) of the Exchange Act shall be followed as codified at <a href="/current/title-17/part-240" class="cfr external">17 CFR part 240</a>.</p>
+<p class="citation">[<a href="https://www.

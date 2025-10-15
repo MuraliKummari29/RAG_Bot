@@ -1,0 +1,130 @@
+
+<div class="part" id="part-233"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/current/title-12/part-233&quot;,&quot;citation&quot;:&quot;12 CFR Part 233&quot;}">PART 233—PROHIBITION ON FUNDING OF UNLAWFUL INTERNET GAMBLING (REGULATION GG)
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/31/5364" class="usc external" target="_blank" rel="noopener noreferrer">31 U.S.C. 5364</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph">Reg. GG, <a href="https://www.federalregister.gov/citation/73-FR-69405" class="fr-reference" data-reference="73 FR 69405">73 FR 69405</a>, Nov. 18, 2008, unless otherwise noted.
+</p></div>
+<div class="section" id="233.1">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-233.1","citation":"12 CFR 233.1"}'>§ 233.1 Authority, purpose, collection of information, and incorporation by reference.</h4>
+<div id="p-233.1(a)">
+<p class="indent-1" data-title="233.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Authority.</em>  This part is issued jointly by the Board of Governors of the Federal Reserve System (Board) and the Secretary of the Department of the Treasury (Treasury) under section 802 of the Unlawful Internet Gambling Enforcement Act of 2006 (Act) (enacted as title VIII of the Security and Accountability For Every Port Act of 2006, Pub. L. No. 109-347, 120 Stat. 1884, and codified at <a href="https://www.govinfo.gov/link/uscode/31/5361" class="usc external" target="_blank" rel="noopener noreferrer">31 U.S.C. 5361-5367</a>). The Act states that none of its provisions shall be construed as altering, limiting, or extending any Federal or State law or Tribal-State compact prohibiting, permitting, or regulating gambling within the United States. <em>See</em> <a href="https://www.govinfo.gov/link/uscode/31/5361" class="usc external" target="_blank" rel="noopener noreferrer">31 U.S.C. 5361(b)</a>. In addition, the Act states that its provisions are not intended to change which activities related to horseracing may or may not be allowed under Federal law, are not intended to change the existing relationship between the Interstate Horseracing Act of 1978 (IHA) (<a href="https://www.govinfo.gov/link/uscode/15/3001" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 3001</a> <em>et seq.</em>) and other Federal statutes in effect on October 13, 2006, the date of the Act's enactment, and are not intended to resolve any existing disagreements over how to interpret the relationship between the IHA and other Federal statutes. <em>See</em> <a href="https://www.govinfo.gov/link/uscode/31/5362" class="usc external" target="_blank" rel="noopener noreferrer">31 U.S.C. 5362(10)(D)(iii)</a>. This part is intended to be consistent with these provisions.</p>
+</div>
+<div id="p-233.1(b)">
+<p class="indent-1" data-title="233.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Purpose.</em>  The purpose of this part is to issue implementing regulations as required by the Act. The part sets out necessary definitions, designates payment systems subject to the requirements of this part, exempts certain participants in designated payment systems from certain requirements of this part, provides nonexclusive examples of policies and procedures reasonably designed to identify and block, or otherwise prevent and prohibit, restricted transactions, and sets out the Federal entities that have exclusive regulatory enforcement authority with respect to the designated payments systems and non-exempt participants therein.</p>
+</div>
+<div id="p-233.1(c)">
+<p class="indent-1" data-title="233.1(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Collection of information.</em>  The Office of Management and Budget (OMB) has approved the collection of information requirements in this part for the Department of the Treasury and assigned OMB control number 1505-0204. The Board has approved the collection of information requirements in this part under the authority delegated to the Board by OMB, and assigned OMB control number 7100-0317.</p>
+</div>
+<div id="p-233.1(d)">
+<p class="indent-1" data-title="233.1(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Incorporation by reference—relevant definitions from ACH rules.</em> </p>
+<div id="p-233.1(d)(1)">
+<p class="indent-2" data-title="233.1(d)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> This part incorporates by reference the relevant definitions of ACH terms as published in the “2008 ACH Rules: A Complete Guide to Rules &amp; Regulations Governing the ACH Network” (the “ACH Rules”). The Director of the Federal Register approves this incorporation by reference in accordance with <a href="https://www.govinfo.gov/link/uscode/5/552" class="usc external" target="_blank" rel="noopener noreferrer">5 U.S.C. 552(a)</a> and <a href="/current/title-1/part-51" class="cfr external">1 CFR part 51</a>. Copies of the “2008 ACH Rules” are available from the National Automated Clearing House Association, Suite 100, 13450 Sunrise Valley Drive, Herndon, Virginia 20171, <em><a href="http://nacha.org" class="external" target="_blank" rel="noopener noreferrer">http://nacha.org</a></em>, (703) 561-1100. Copies also are available for public inspection at the Department of Treasury Library, Room 1428, Main Treasury Building, 1500 Pennsylvania Avenue, NW., Washington, DC 20220, and the National Archives and Records Administration (NARA). Before visiting the Treasury library, you must call (202) 622-0990 for an appointment. For information on the availability of this material at NARA, call (202) 741-6030, or go to: <em><a href="http://www.archives.gov/federal_register/code_of_federal_regulations/ibr_locations.html" class="external" target="_blank" rel="noopener noreferrer">http://www.archives.gov/federal_register/code_of_federal_regulations/ibr_locations.html</a> 20002.</em></p>
+</div>
+<div id="p-233.1(d)(2)"><p class="indent-2" data-title="233.1(d)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Any amendment to definitions of the relevant ACH terms in the ACH Rules shall not apply to this part unless the Treasury and the Board jointly accept such amendment by publishing notice of acceptance of the amendment to this part in the <span class="minor-caps">Federal Register.</span> An amendment to the definition of a relevant ACH term in the ACH Rules that is accepted by the Treasury and the Board shall apply to this part on the effective date of the rulemaking specified by the Treasury and the Board in the joint <span class="minor-caps">Federal Register</span> notice expressly accepting such amendment.</p></div>
+</div>
+</div>
+
+<div class="section" id="233.2">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-233.2","citation":"12 CFR 233.2"}'>§ 233.2 Definitions.</h4>
+<p>The following definitions apply solely for purposes of this part:</p>
+<div id="p-233.2(a)">
+<p class="indent-1" data-title="233.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Actual knowledge</em>  with respect to a transaction or commercial customer means when a particular fact with respect to that transaction or commercial customer is known by or brought to the attention of:</p>
+<div id="p-233.2(a)(1)">
+<p class="indent-2" data-title="233.2(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> An individual in the organization responsible for the organization's compliance function with respect to that transaction or commercial customer; or</p>
+</div>
+<div id="p-233.2(a)(2)">
+<p class="indent-2" data-title="233.2(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> An officer of the organization.</p>
+</div>
+</div>
+<div id="p-233.2(b)">
+<p class="indent-1" data-title="233.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <span class="paragraph-heading"><em>Automated clearing house system</em> or <em>ACH system</em></span>  means a funds transfer system, primarily governed by the ACH Rules, which provides for the clearing and settlement of batched electronic entries for participating financial institutions. When referring to ACH systems, the terms in this regulation (such as “originating depository financial institution,” “operator,” “originating gateway operator,” “receiving depository financial institution,” “receiving gateway operator,” and “third-party sender”) are defined as those terms are defined in the ACH Rules.</p>
+</div>
+<div id="p-233.2(c)">
+<p class="indent-1" data-title="233.2(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Bet or wager:</em> </p>
+<div id="p-233.2(c)(1)">
+<p class="indent-2" data-title="233.2(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Means the staking or risking by any person of something of value upon the outcome of a contest of others, a sporting event, or a game subject to chance, upon an agreement or understanding that the person or another person will receive something of value in the event of a certain outcome;</p>
+</div>
+<div id="p-233.2(c)(2)">
+<p class="indent-2" data-title="233.2(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Includes the purchase of a chance or opportunity to win a lottery or other prize (which opportunity to win is predominantly subject to chance);</p>
+</div>
+<div id="p-233.2(c)(3)">
+<p class="indent-2" data-title="233.2(c)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Includes any scheme of a type described in <a href="https://www.govinfo.gov/link/uscode/28/3702" class="usc external" target="_blank" rel="noopener noreferrer">28 U.S.C. 3702</a>;</p>
+</div>
+<div id="p-233.2(c)(4)">
+<p class="indent-2" data-title="233.2(c)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Includes any instructions or information pertaining to the establishment or movement of funds by the bettor or customer in, to, or from an account with the business of betting or wagering (which does not include the activities of a financial transaction provider, or any interactive computer service or telecommunications service); and</p>
+</div>
+<div id="p-233.2(c)(5)">
+<p class="indent-2" data-title="233.2(c)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> Does not include—</p>
+<div id="p-233.2(c)(5)(i)">
+<p class="indent-3" data-title="233.2(c)(5)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Any activity governed by the securities laws (as that term is defined in section 3(a)(47) of the Securities Exchange Act of 1934 (<a href="https://www.govinfo.gov/link/uscode/15/78c" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78c(a)(47)</a>) for the purchase or sale of securities (as that term is defined in section 3(a)(10) of that act (<a href="https://www.govinfo.gov/link/uscode/15/78c" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78c(a)(10)</a>);</p>
+</div>
+<div id="p-233.2(c)(5)(ii)">
+<p class="indent-3" data-title="233.2(c)(5)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Any transaction conducted on or subject to the rules of a registered entity or exempt board of trade under the Commodity Exchange Act (<a href="https://www.govinfo.gov/link/uscode/7/1" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 1</a> <em>et seq.</em>);</p>
+</div>
+<div id="p-233.2(c)(5)(iii)">
+<p class="indent-3" data-title="233.2(c)(5)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Any over-the-counter derivative instrument;</p>
+</div>
+<div id="p-233.2(c)(5)(iv)">
+<p class="indent-3" data-title="233.2(c)(5)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> Any other transaction that—</p>
+<div id="p-233.2(c)(5)(iv)(A)">
+<p class="indent-4" data-title="233.2(c)(5)(iv)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> Is excluded or exempt from regulation under the Commodity Exchange Act (<a href="https://www.govinfo.gov/link/uscode/7/1" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 1</a> <em>et seq.</em>); or</p>
+</div>
+<div id="p-233.2(c)(5)(iv)(B)">
+<p class="indent-4" data-title="233.2(c)(5)(iv)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> Is exempt from State gaming or bucket shop laws under section 12(e) of the Commodity Exchange Act (<a href="https://www.govinfo.gov/link/uscode/7/16" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 16(e)</a>) or section 28(a) of the Securities Exchange Act of 1934 (<a href="https://www.govinfo.gov/link/uscode/15/78bb" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78bb(a)</a>);</p>
+</div>
+</div>
+<div id="p-233.2(c)(5)(v)">
+<p class="indent-3" data-title="233.2(c)(5)(v)"><span class="paragraph-hierarchy"><span class="paren">(</span>v<span class="paren">)</span></span> Any contract of indemnity or guarantee;</p>
+</div>
+<div id="p-233.2(c)(5)(vi)">
+<p class="indent-3" data-title="233.2(c)(5)(vi)"><span class="paragraph-hierarchy"><span class="paren">(</span>vi<span class="paren">)</span></span> Any contract for insurance;</p>
+</div>
+<div id="p-233.2(c)(5)(vii)">
+<p class="indent-3" data-title="233.2(c)(5)(vii)"><span class="paragraph-hierarchy"><span class="paren">(</span>vii<span class="paren">)</span></span> Any deposit or other transaction with an insured depository institution;</p>
+</div>
+<div id="p-233.2(c)(5)(viii)">
+<p class="indent-3" data-title="233.2(c)(5)(viii)"><span class="paragraph-hierarchy"><span class="paren">(</span>viii<span class="paren">)</span></span> Participation in any game or contest in which participants do not stake or risk anything of value other than—</p>
+<div id="p-233.2(c)(5)(viii)(A)">
+<p class="indent-4" data-title="233.2(c)(5)(viii)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> Personal efforts of the participants in playing the game or contest or obtaining access to the Internet; or</p>
+</div>
+<div id="p-233.2(c)(5)(viii)(B)">
+<p class="indent-4" data-title="233.2(c)(5)(viii)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> Points or credits that the sponsor of the game or contest provides to participants free of charge and that can be used or redeemed only for participation in games or contests offered by the sponsor; or</p>
+</div>
+</div>
+<div id="p-233.2(c)(5)(ix)">
+<p class="indent-3" data-title="233.2(c)(5)(ix)"><span class="paragraph-hierarchy"><span class="paren">(</span>ix<span class="paren">)</span></span> Participation in any fantasy or simulation sports game or educational game or contest in which (if the game or contest involves a team or teams) no fantasy or simulation sports team is based on the current membership of an actual team that is a member of an amateur or professional sports organization (as those terms are defined in <a href="https://www.govinfo.gov/link/uscode/28/3701" class="usc external" target="_blank" rel="noopener noreferrer">28 U.S.C. 3701</a>) and that meets the following conditions:</p>
+<div id="p-233.2(c)(5)(ix)(A)">
+<p class="indent-4" data-title="233.2(c)(5)(ix)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> All prizes and awards offered to winning participants are established and made known to the participants in advance of the game or contest and their value is not determined by the number of participants or the amount of any fees paid by those participants.</p>
+</div>
+<div id="p-233.2(c)(5)(ix)(B)">
+<p class="indent-4" data-title="233.2(c)(5)(ix)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> All winning outcomes reflect the relative knowledge and skill of the participants and are determined predominantly by accumulated statistical results of the performance of individuals (athletes in the case of sports events) in multiple real-world sporting or other events.</p>
+</div>
+<div id="p-233.2(c)(5)(ix)(C)">
+<p class="indent-4" data-title="233.2(c)(5)(ix)(C)"><span class="paragraph-hierarchy"><span class="paren">(</span>C<span class="paren">)</span></span> No winning outcome is based—</p>
+<div id="p-233.2(c)(5)(ix)(C)(1)">
+<p class="indent-5" data-title="233.2(c)(5)(ix)(C)(&lt;em&gt;1&lt;/em&gt;)"><span class="paragraph-hierarchy"><span class="paren">(</span><em>1</em><span class="paren">)</span></span> On the score, point-spread, or any performance or performances of any single real-world team or any combination of such teams, or</p>
+</div>
+<div id="p-233.2(c)(5)(ix)(C)(2)">
+<p class="indent-5" data-title="233.2(c)(5)(ix)(C)(&lt;em&gt;2&lt;/em&gt;)"><span class="paragraph-hierarchy"><span class="paren">(</span><em>2</em><span class="paren">)</span></span> Solely on any single performance of an individual athlete in any single real-world sporting or other event.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="p-233.2(d)">
+<p class="indent-1" data-title="233.2(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Block</em>  means to reject a particular transaction before or during processing, but it does not require freezing or otherwise prohibiting subsequent transfers or transactions regarding the proceeds or account.</p>
+</div>
+<div id="p-233.2(e)">
+<p class="indent-1" data-title="233.2(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <em class="paragraph-heading">Card issuer</em>  means any person who issues a credit card, debit card, pre-paid card, or stored value card, or the agent of such person with respect to such card.</p>
+</div>
+<div id="p-233.2(f)">
+<p class="indent-1" data-title="233.2(f)"><span class="paragraph-hierarchy"><span class="paren">(</span>f<span class="paren">)</span></span> <em class="paragraph-heading">Card system</em>  means a system for authorizing, clearing and settling transactions in which credit cards, debit cards, pre-paid cards, or stored value cards (such cards being issued or authorized by the operator of the system), are used to purchase goods or services or to obtain a cash advance. The term includes systems both in which the merchant acquirer, card issuer, and system operator are separate entities and in which more than one of these roles are performed by the same entity.</p>
+</div>
+<div id="p-233.2(g)">
+<p class="indent-1" data-title="233.2(g)"><span class="paragraph-hierarchy"><span class="paren">(</span>g<span class="paren">)</span></span> <em class="paragraph-heading">Check clearing house</em>  means an association of banks or other payors that regularly exchange checks for collection or return.</p>
+</div>
+<div id="p-233.2(h)">
+<p cla

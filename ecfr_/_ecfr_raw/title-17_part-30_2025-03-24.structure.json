@@ -1,0 +1,285 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17293405,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 6020533,
+      "children": [
+        {
+          "identifier": "30",
+          "label": "Part 30\u2014Foreign Futures and Foreign Options Transactions",
+          "label_level": "Part 30",
+          "label_description": "Foreign Futures and Foreign Options Transactions",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 150381,
+          "children": [
+            {
+              "identifier": "30.1",
+              "label": "\u00a7 30.1 Definitions.",
+              "label_level": "\u00a7 30.1",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2018-02-28T00:00:00-0500",
+              "size": 3260
+            },
+            {
+              "identifier": "30.2",
+              "label": "\u00a7 30.2 Applicability of the Act and rules.",
+              "label_level": "\u00a7 30.2",
+              "label_description": "Applicability of the Act and rules.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2025-03-25T17:40:10-0400",
+              "size": 1322
+            },
+            {
+              "identifier": "30.3",
+              "label": "\u00a7 30.3 Prohibited transactions.",
+              "label_level": "\u00a7 30.3",
+              "label_description": "Prohibited transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1476
+            },
+            {
+              "identifier": "30.4",
+              "label": "\u00a7 30.4 Registration required.",
+              "label_level": "\u00a7 30.4",
+              "label_description": "Registration required.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2018-02-28T00:00:00-0500",
+              "size": 6037
+            },
+            {
+              "identifier": "30.5",
+              "label": "\u00a7 30.5 Alternative procedures for non-domestic persons.",
+              "label_level": "\u00a7 30.5",
+              "label_description": "Alternative procedures for non-domestic persons.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 5116
+            },
+            {
+              "identifier": "30.6",
+              "label": "\u00a7 30.6 Disclosure.",
+              "label_level": "\u00a7 30.6",
+              "label_description": "Disclosure.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-11-26T18:40:44-0500",
+              "size": 4782
+            },
+            {
+              "identifier": "30.7",
+              "label": "\u00a7 30.7 Treatment of foreign futures or foreign options secured amount.",
+              "label_level": "\u00a7 30.7",
+              "label_description": "Treatment of foreign futures or foreign options secured amount.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2025-03-25T17:40:10-0400",
+              "size": 40437
+            },
+            {
+              "identifier": "30.8",
+              "label": "\u00a7 30.8 [Reserved]",
+              "label_level": "\u00a7 30.8",
+              "label_description": "\u00a7 30.8 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 212
+            },
+            {
+              "identifier": "30.9",
+              "label": "\u00a7 30.9 Fraudulent transactions prohibited.",
+              "label_level": "\u00a7 30.9",
+              "label_description": "Fraudulent transactions prohibited.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1383
+            },
+            {
+              "identifier": "30.10",
+              "label": "\u00a7 30.10 Petitions for exemption.",
+              "label_level": "\u00a7 30.10",
+              "label_description": "Petitions for exemption.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-03-19T20:30:06-0400",
+              "size": 5824
+            },
+            {
+              "identifier": "30.11",
+              "label": "\u00a7 30.11 Applicability of state law.",
+              "label_level": "\u00a7 30.11",
+              "label_description": "Applicability of state law.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 682
+            },
+            {
+              "identifier": "30.12",
+              "label": "\u00a7 30.12 Direct foreign order transmittal.",
+              "label_level": "\u00a7 30.12",
+              "label_description": "Direct foreign order transmittal.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2018-05-03T01:00:00-0400",
+              "size": 8867
+            },
+            {
+              "identifier": "30.13",
+              "label": "\u00a7 30.13 Commission certification.",
+              "label_level": "\u00a7 30.13",
+              "label_description": "Commission certification.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 15195
+            },
+            {
+              "identifier": "Appendix A to Part 30",
+              "label": "Appendix A to Part 30\u2014Interpretative Statement With Respect to the Commission's Exemptive Authority Under \u00a7 30.10 of Its Rules\n",
+              "label_level": "Appendix A to Part 30",
+              "label_description": "Interpretative Statement With Respect to the Commission's Exemptive Authority Under \u00a7 30.10 of Its Rules\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 14476
+            },
+            {
+              "identifier": "Appendix B to Part 30",
+              "label": "Appendix B to Part 30\u2014Interpretative Statement With Respect to the Secured Amount Requirement Set Forth in \u00a7 30.7\n",
+              "label_level": "Appendix B to Part 30",
+              "label_description": "Interpretative Statement With Respect to the Secured Amount Requirement Set Forth in \u00a7 30.7\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 14715
+            },
+            {
+              "identifier": "Appendix C to Part 30",
+              "label": "Appendix C to Part 30\u2014Foreign Petitioners Granted Relief From the Application of Certain of the Part 30 Rules Pursuant to \u00a7 30.10\n",
+              "label_level": "Appendix C to Part 30",
+              "label_description": "Foreign Petitioners Granted Relief From the Application of Certain of the Part 30 Rules Pursuant to \u00a7 30.10\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 3487
+            },
+            {
+              "identifier": "Appendix D to Part 30",
+              "label": "Appendix D to Part 30\u2014Commission Certification With Respect to Foreign Futures and Options Contracts on a Non-Narrow-Based Security Index\n",
+              "label_level": "Appendix D to Part 30",
+              "label_description": "Commission Certification With Respect to Foreign Futures and Options Contracts on a Non-Narrow-Based Security Index\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 2920
+            },
+            {
+              "identifier": "Appendix E to Part 30",
+              "label": "Appendix E to Part 30\u2014\nAcknowledgment Letter for CFTC Regulation 30.7 Customer Secured Account\n",
+              "label_level": "Appendix E to Part 30",
+              "label_description": "\nAcknowledgment Letter for CFTC Regulation 30.7 Customer Secured Account\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2025-02-24T18:30:36-0500",
+              "size": 9631
+            },
+            {
+              "identifier": "Appendix F to Part 30",
+              "label": "Appendix F to Part 30\u2014\nAcknowledgment Letter for CFTC Regulation 30.7 Customer Secured Government Money Market Fund Account\n",
+              "label_level": "Appendix F to Part 30",
+              "label_description": "\nAcknowledgment Letter for CFTC Regulation 30.7 Customer Secured Government Money Market Fund Account\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2025-02-24T18:30:36-0500",
+              "size": 10559
+            }
+          ],
+          "descendant_range": "30.1 \u2013 30.13"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

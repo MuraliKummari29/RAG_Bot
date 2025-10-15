@@ -1,0 +1,233 @@
+{
+  "identifier": "17",
+  "label": "Title 17 - Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 15167929,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 9421247,
+      "children": [
+        {
+          "identifier": "247",
+          "label": "Part 247 - Regulation R - Exemptions and Definitions Related to the Exceptions for Banks from the Definition of Broker",
+          "label_level": "Part 247",
+          "label_description": "Regulation R - Exemptions and Definitions Related to the Exceptions for Banks from the Definition of Broker",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "4"
+          ],
+          "size": 60587,
+          "children": [
+            {
+              "identifier": "247.100",
+              "label": "\u00a7 247.100 Definition.",
+              "label_level": "\u00a7 247.100",
+              "label_description": "Definition.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 381
+            },
+            {
+              "identifier": "247.700",
+              "label": "\u00a7 247.700 Defined terms relating to the networking exception from the definition of \u201cbroker.\u201d",
+              "label_level": "\u00a7 247.700",
+              "label_description": "Defined terms relating to the networking exception from the definition of \u201cbroker.\u201d",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 6166
+            },
+            {
+              "identifier": "247.701",
+              "label": "\u00a7 247.701 Exemption from the definition of \u201cbroker\u201d for certain institutional referrals.",
+              "label_level": "\u00a7 247.701",
+              "label_description": "Exemption from the definition of \u201cbroker\u201d for certain institutional referrals.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 12928
+            },
+            {
+              "identifier": "247.721",
+              "label": "\u00a7 247.721 Defined terms relating to the trust and fiduciary activities exception from the definition of \u201cbroker.\u201d",
+              "label_level": "\u00a7 247.721",
+              "label_description": "Defined terms relating to the trust and fiduciary activities exception from the definition of \u201cbroker.\u201d",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 6319
+            },
+            {
+              "identifier": "247.722",
+              "label": "\u00a7 247.722 Exemption allowing banks to calculate trust and fiduciary compensation on a bank-wide basis.",
+              "label_level": "\u00a7 247.722",
+              "label_description": "Exemption allowing banks to calculate trust and fiduciary compensation on a bank-wide basis.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2944
+            },
+            {
+              "identifier": "247.723",
+              "label": "\u00a7 247.723 Exemptions for special accounts, transferred accounts, foreign branches and a de minimis number of accounts.",
+              "label_level": "\u00a7 247.723",
+              "label_description": "Exemptions for special accounts, transferred accounts, foreign branches and a de minimis number of accounts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4549
+            },
+            {
+              "identifier": "247.740",
+              "label": "\u00a7 247.740 Defined terms relating to the sweep accounts exception from the definition of \u201cbroker.\u201d",
+              "label_level": "\u00a7 247.740",
+              "label_description": "Defined terms relating to the sweep accounts exception from the definition of \u201cbroker.\u201d",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2721
+            },
+            {
+              "identifier": "247.741",
+              "label": "\u00a7 247.741 Exemption for banks effecting transactions in money market funds.",
+              "label_level": "\u00a7 247.741",
+              "label_description": "Exemption for banks effecting transactions in money market funds.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1835
+            },
+            {
+              "identifier": "247.760",
+              "label": "\u00a7 247.760 Exemption from definition of \u201cbroker\u201d for banks accepting orders to effect transactions in securities from or on behalf of custody accounts.",
+              "label_level": "\u00a7 247.760",
+              "label_description": "Exemption from definition of \u201cbroker\u201d for banks accepting orders to effect transactions in securities from or on behalf of custody accounts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 12404
+            },
+            {
+              "identifier": "247.771",
+              "label": "\u00a7 247.771 Exemption from the definition of \u201cbroker\u201d for banks effecting transactions in securities issued pursuant to Regulation S.",
+              "label_level": "\u00a7 247.771",
+              "label_description": "Exemption from the definition of \u201cbroker\u201d for banks effecting transactions in securities issued pursuant to Regulation S.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2564
+            },
+            {
+              "identifier": "247.772",
+              "label": "\u00a7 247.772 Exemption from the definition of \u201cbroker\u201d for banks engaging in securities lending transactions.",
+              "label_level": "\u00a7 247.772",
+              "label_description": "Exemption from the definition of \u201cbroker\u201d for banks engaging in securities lending transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1984
+            },
+            {
+              "identifier": "247.775",
+              "label": "\u00a7 247.775 Exemption from the definition of \u201cbroker\u201d for banks effecting certain excepted or exempted transactions in investment company securities.",
+              "label_level": "\u00a7 247.775",
+              "label_description": "Exemption from the definition of \u201cbroker\u201d for banks effecting certain excepted or exempted transactions in investment company securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2304
+            },
+            {
+              "identifier": "247.776",
+              "label": "\u00a7 247.776 Exemption from the definition of \u201cbroker\u201d for banks effecting certain excepted or exempted transactions in a company's securities for its employee benefit plans.",
+              "label_level": "\u00a7 247.776",
+              "label_description": "Exemption from the definition of \u201cbroker\u201d for banks effecting certain excepted or exempted transactions in a company's securities for its employee benefit plans.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1363
+            },
+            {
+              "identifier": "247.780",
+              "label": "\u00a7 247.780 Exemption for banks from liability under section 29 of the Securities Exchange Act of 1934.",
+              "label_level": "\u00a7 247.780",
+              "label_description": "Exemption for banks from liability under section 29 of the Securities Exchange Act of 1934.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1620
+            },
+            {
+              "identifier": "247.781",
+              "label": "\u00a7 247.781 Exemption from the definition of \u201cbroker\u201d for banks for a limited period of time.",
+              "label_level": "\u00a7 247.781",
+              "label_description": "Exemption from the definition of \u201cbroker\u201d for banks for a limited period of time.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 505
+            }
+          ],
+          "descendant_range": "247.100 \u2013 247.781"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36896845,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII - Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2386688,
+      "children": [
+        {
+          "identifier": "E",
+          "label": "Subchapter E - Housing Goals and Mission",
+          "label_level": "Subchapter E",
+          "label_description": "Housing Goals and Mission",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 329390,
+          "children": [
+            {
+              "identifier": "1291",
+              "label": "Part 1291 - Federal Home Loan Banks' Affordable Housing Program",
+              "label_level": "Part 1291",
+              "label_description": "Federal Home Loan Banks' Affordable Housing Program",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 123509,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - General",
+                  "label_level": "Subpart A",
+                  "label_description": "General",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 12762,
+                  "children": [
+                    {
+                      "identifier": "1291.1",
+                      "label": "\u00a7 1291.1 Definitions.",
+                      "label_level": "\u00a7 1291.1",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2022-07-05T22:10:21-0400",
+                      "size": 11682
+                    },
+                    {
+                      "identifier": "1291.2",
+                      "label": "\u00a7 1291.2 Compliance dates.",
+                      "label_level": "\u00a7 1291.2",
+                      "label_description": "Compliance dates.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 1080
+                    }
+                  ],
+                  "descendant_range": "1291.1 \u2013 1291.2"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Program Administration and Governance",
+                  "label_level": "Subpart B",
+                  "label_description": "Program Administration and Governance",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 31993,
+                  "children": [
+                    {
+                      "identifier": "1291.10",
+                      "label": "\u00a7 1291.10 Required annual AHP contribution.",
+                      "label_level": "\u00a7 1291.10",
+                      "label_description": "Required annual AHP contribution.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 718
+                    },
+                    {
+                      "identifier": "1291.11",
+                      "label": "\u00a7 1291.11 Temporary suspension of AHP contributions.",
+                      "label_level": "\u00a7 1291.11",
+                      "label_description": "Temporary suspension of AHP contributions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 1235
+                    },
+                    {
+                      "identifier": "1291.12",
+                      "label": "\u00a7 1291.12 Allocation of required annual AHP contribution.",
+                      "label_level": "\u00a7 1291.12",
+                      "label_description": "Allocation of required annual AHP contribution.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 2971
+                    },
+                    {
+                      "identifier": "1291.13",
+                      "label": "\u00a7 1291.13 Targeted Community Lending Plan; AHP Implementation Plan.",
+                      "label_level": "\u00a7 1291.13",
+                      "label_description": "Targeted Community Lending Plan; AHP Implementation Plan.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2022-07-05T22:10:21-0400",
+                      "size": 6178
+                    },
+                    {
+                      "identifier": "1291.14",
+                      "label": "\u00a7 1291.14 Advisory Councils.",
+                      "label_level": "\u00a7 1291.14",
+                      "label_description": "Advisory Councils.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 4839
+                    },
+                    {
+                      "identifier": "1291.15",
+                      "label": "\u00a7 1291.15 Agreements.",
+                      "label_level": "\u00a7 1291.15",
+                      "label_description": "Agreements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2022-07-05T22:10:21-0400",
+                      "size": 13685
+                    },
+                    {
+                      "identifier": "1291.16",
+                      "label": "\u00a7 1291.16 Conflicts of interest.",
+                      "label_level": "\u00a7 1291.16",
+                      "label_description": "Conflicts of interest.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 2367
+                    }
+                  ],
+                  "descendant_range": "1291.10 \u2013 1291.16"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - General Fund and Targeted Funds",
+                  "label_level": "Subpart C",
+                  "label_description": "General Fund and Targeted Funds",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 49671,
+                  "children": [
+                    {
+                      "identifier": "1291.20",
+                      "label": "\u00a7 1291.20 Establishment of programs.",
+                      "label_level": "\u00a7 1291.20",
+                      "label_description": "Establishment of programs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 1885
+                    },
+                    {
+                      "identifier": "1291.21",
+                      "label": "\u00a7 1291.21 Eligible applicants.",
+                      "label_level": "\u00a7 1291.21",
+                      "label_description": "Eligible applicants.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 1608
+                    },
+                    {
+                      "identifier": "1291.22",
+                      "label": "\u00a7 1291.22 Funding rounds; application process.",
+                      "label_level": "\u00a7 1291.22",
+                      "label_description": "Funding rounds; application process.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 1309
+                    },
+                    {
+                      "identifier": "1291.23",
+                      "label": "\u00a7 1291.23 Eligible projects.",
+                      "label_level": "\u00a7 1291.23",
+                      "label_description": "Eligible projects.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2022-07-05T22:10:21-0400",
+                      "size": 4267
+                    },
+                    {
+                      "identifier": "1291.24",
+                      "label": "\u00a7 1291.24 Eligible uses.",
+                      "label_level": "\u00a7 1291.24",
+                      "label_description": "Eligible uses.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2022-07-05T22:10:21-0400",
+                      "size": 9248
+                    },
+                    {
+                      "identifier": "1291.25",
+                      "label": "\u00a7 1291.25 Scoring methodologies.",
+                      "label_level": "\u00a7 1291.25",
+                      "label_description": "Scoring methodologies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2022-07-05T22:10:21-0400",
+                      "size": 5222
+                    },
+                    {
+                      "identifier": "1291.26",
+                      "label": "\u00a7 1291.26 Scoring criteria for the General Fund.",
+                      "label_level": "\u00a7 1291.26",
+                      "label_description": "Scoring criteria for the General Fund.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 8128
+                    },
+                    {
+                      "identifier": "1291.27",
+                      "label": "\u00a7 1291.27 Scoring criteria for Targeted Funds.",
+                      "label_level": "\u00a7 1291.27",
+                      "label_description": "Scoring criteria for Targeted Funds.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 575
+                    },
+                    {
+                      "identifier": "1291.28",
+                      "label": "\u00a7 1291.28 Approval of AHP applications under the General Fund and Targeted Funds.",
+                      "label_level": "\u00a7 1291.28",
+                      "label_description": "Approval of AHP applications under the General Fund and Targeted Funds.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 3215
+                    },
+                    {
+                      "identifier": "1291.29",
+                      "label": "\u00a7 1291.29 Modifications of approved AHP applications.",
+                      "label_level": "\u00a7 1291.29",
+                      "label_description": "Modifications of approved AHP applications.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 2318
+                    },
+                    {
+                      "identifier": "1291.30",
+                      "label": "\u00a7 1291.30 Procedures for funding.",
+                      "label_level": "\u00a7 1291.30",
+                      "label_description": "Procedures for funding.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 3778
+                    },
+                    {
+                      "identifier": "1291.31",
+                      "label": "\u00a7 1291.31 Lending and re-lending of AHP direct subsidy by revolving loan funds.",
+                      "label_level": "\u00a7 1291.31",
+                      "label_description": "Lending and re-lending of AHP direct subsidy by revolving loan funds.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 4927
+                    },
+                    {
+                      "identifier": "1291.32",
+                      "label": "\u00a7 1291.32 Use of AHP subsidy in loan pools.",
+                      "label_level": "\u00a7 1291.32",
+                      "label_description": "Use of AHP subsidy in loan pools.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 3191
+                    }
+                  ],
+                  "descendant_range": "1291.20 \u2013 1291.32"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D - Homeownership Set-Aside Programs",
+                  "label_level": "Subpart D",
+                  "label_description": "Homeownership Set-Aside Programs",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 8369,
+                  "children": [
+                    {
+                      "identifier": "1291.40",
+                      "label": "\u00a7 1291.40 Establishment of programs.",
+                      "label_level": "\u00a7 1291.40",
+                      "label_description": "Establishment of programs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 376
+                    },
+                    {
+                      "identifier": "1291.41",
+                      "label": "\u00a7 1291.41 Eligible applicants.",
+                      "label_level": "\u00a7 1291.41",
+                      "label_description": "Eligible applicants.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 446
+                    },
+                    {
+                      "identifier": "1291.42",
+                      "label": "\u00a7 1291.42 Eligibility requirements.",
+                      "label_level": "\u00a7 1291.42",
+                      "label_description": "Eligibility requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 4994
+                    },
+                    {
+                      "identifier": "1291.43",
+                      "label": "\u00a7 1291.43 Approval of AHP applications.",
+                      "label_level": "\u00a7 1291.43",
+                      "label_description": "Approval of AHP applications.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 424
+                    },
+                    {
+                      "identifier": "1291.44",
+                      "label": "\u00a7 1291.44 Procedures for funding.",
+                      "label_level": "\u00a7 1291.44",
+                      "label_description": "Procedures for funding.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 2129
+                    }
+                  ],
+                  "descendant_range": "1291.40 \u2013 1291.44"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E - Monitoring",
+                  "label_level": "Subpart E",
+                  "label_description": "Monitoring",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 9721,
+                  "children": [
+                    {
+                      "identifier": "1291.50",
+                      "label": "\u00a7 1291.50 Monitoring under the General Fund and Targeted Funds.",
+                      "label_level": "\u00a7 1291.50",
+                      "label_description": "Monitoring under the General Fund and Targeted Funds.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2022-07-05T22:10:21-0400",
+                      "size": 7780
+                    },
+                    {
+                      "identifier": "1291.51",
+                      "label": "\u00a7 1291.51 Monitoring under Homeownership Set-Aside Programs.",
+                      "label_level": "\u00a7 1291.51",
+                      "label_description": "Monitoring under Homeownership Set-Aside Programs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 1941
+                    }
+                  ],
+                  "descendant_range": "1291.50 \u2013 1291.51"
+                },
+                {
+                  "identifier": "F",
+                  "label": "Subpart F - Remedial Actions for Noncompliance",
+                  "label_level": "Subpart F",
+                  "label_description": "Remedial Actions for Noncompliance",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 9007,
+                  "children": [
+                    {
+                      "identifier": "1291.60",
+                      "label": "\u00a7 1291.60 Remedial actions for project noncompliance.",
+                      "label_level": "\u00a7 1291.60",
+                      "label_description": "Remedial actions for project noncompliance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 3670
+                    },
+                    {
+                      "identifier": "1291.61",
+                      "label": "\u00a7 1291.61 Recovery of subsidy for member noncompliance.",
+                      "label_level": "\u00a7 1291.61",
+                      "label_description": "Recovery of subsidy for member noncompliance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 527
+                    },
+                    {
+                      "identifier": "1291.62",
+                      "label": "\u00a7 1291.62 Bank reimbursement of AHP fund.",
+                      "label_level": "\u00a7 1291.62",
+                      "label_description": "Bank reimbursement of AHP fund.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 1072
+                    },
+                    {
+                      "identifier": "1291.63",
+                      "label": "\u00a7 1291.63 Suspension and debarment.",
+                      "label_level": "\u00a7 1291.63",
+                      "label_description": "Suspension and debarment.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 945
+                    },
+                    {
+                      "identifier": "1291.64",
+                      "label": "\u00a7 1291.64 Use of repaid AHP subsidies.",
+                      "label_level": "\u00a7 1291.64",
+                      "label_description": "Use of repaid AHP subsidies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2022-07-05T22:10:21-0400",
+                      "size": 2216
+                    },
+                    {
+                      "identifier": "1291.65",
+                      "label": "\u00a7 1291.65 Transfer of Program administration.",
+                      "label_level": "\u00a7 1291.65",
+                      "label_description": "Transfer of Program administration.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 577
+                    }
+                  ],
+                  "descendant_range": "1291.60 \u2013 1291.65"
+                },
+                {
+                  "identifier": "G",
+                  "label": "Subpart G - Affordable Housing Reserve Fund",
+                  "label_level": "Subpart G",
+                  "label_description": "Affordable Housing Reserve Fund",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 1986,
+                  "children": [
+                    {
+                      "identifier": "1291.70",
+                      "label": "\u00a7 1291.70 Affordable Housing Reserve Fund.",
+                      "label_level": "\u00a7 1291.70",
+                      "label_description": "Affordable Housing Reserve Fund.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 1986
+                    }
+                  ],
+                  "descendant_range": "1291.70"
+                }
+              ],
+              "descendant_range": "1291.1 \u2013 1291.70"
+            }
+          ],
+          "descendant_range": "1281 \u2013 1299"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-16",
+      "amendment_date": "2016-12-16",
+      "issue_date": "2016-12-31",
+      "identifier": "44.00",
+      "name": "\u00a7 44.00   Definition of terms used in part 44 of this chapter.",
+      "part": "44",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-16",
+      "amendment_date": "2016-12-16",
+      "issue_date": "2016-12-31",
+      "identifier": "44.01",
+      "name": "\u00a7 44.01   Effective date.",
+      "part": "44",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-16",
+      "amendment_date": "2016-12-16",
+      "issue_date": "2016-12-31",
+      "identifier": "44.02",
+      "name": "\u00a7 44.02   Reporting pre-enactment swaps to a swap data repository or the Commission.",
+      "part": "44",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-16",
+      "amendment_date": "2016-12-16",
+      "issue_date": "2016-12-31",
+      "identifier": "44.03",
+      "name": "\u00a7 44.03   Reporting transition swaps to a swap data repository or to the Commission.",
+      "part": "44",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2024-06-17",
+      "amendment_date": "2024-06-17",
+      "issue_date": "2024-06-17",
+      "identifier": "44.03",
+      "name": "\u00a7 44.03   Reporting transition swaps to a swap data repository or to the Commission.",
+      "part": "44",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "17",
+    "part": "44",
+    "result_count": "5",
+    "latest_amendment_date": "2024-06-17",
+    "latest_issue_date": "2024-06-17"
+  }
+}

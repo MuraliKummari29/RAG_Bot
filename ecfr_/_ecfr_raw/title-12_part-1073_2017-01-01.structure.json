@@ -1,0 +1,464 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X - Bureau of Consumer Financial Protection",
+      "label_level": " Chapter X",
+      "label_description": "Bureau of Consumer Financial Protection",
+      "reserved": false,
+      "type": "chapter",
+      "size": 6371290,
+      "children": [
+        {
+          "identifier": "1073",
+          "label": "Part 1073 - Procedures for Bureau Debt Collection",
+          "label_level": "Part 1073",
+          "label_description": "Procedures for Bureau Debt Collection",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "9"
+          ],
+          "size": 43522,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A - Scope, Purpose, and Definitions",
+              "label_level": "Subpart A",
+              "label_description": "Scope, Purpose, and Definitions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 8452,
+              "children": [
+                {
+                  "identifier": "1073.101",
+                  "label": "\u00a7 1073.101 Scope.",
+                  "label_level": "\u00a7 1073.101",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2059
+                },
+                {
+                  "identifier": "1073.102",
+                  "label": "\u00a7 1073.102 Purpose.",
+                  "label_level": "\u00a7 1073.102",
+                  "label_description": "Purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1107
+                },
+                {
+                  "identifier": "1073.103",
+                  "label": "\u00a7 1073.103 Definitions.",
+                  "label_level": "\u00a7 1073.103",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5286
+                }
+              ],
+              "descendant_range": "1073.101 \u2013 1073.103"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B - Administrative Offset",
+              "label_level": "Subpart B",
+              "label_description": "Administrative Offset",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 11733,
+              "children": [
+                {
+                  "identifier": "1073.201",
+                  "label": "\u00a7 1073.201 Applicability and scope.",
+                  "label_level": "\u00a7 1073.201",
+                  "label_description": "Applicability and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1919
+                },
+                {
+                  "identifier": "1073.202",
+                  "label": "\u00a7 1073.202 Collection.",
+                  "label_level": "\u00a7 1073.202",
+                  "label_description": "Collection.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 993
+                },
+                {
+                  "identifier": "1073.203",
+                  "label": "\u00a7 1073.203 Omission of procedures.",
+                  "label_level": "\u00a7 1073.203",
+                  "label_description": "Omission of procedures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1066
+                },
+                {
+                  "identifier": "1073.204",
+                  "label": "\u00a7 1073.204 Debtor's rights.",
+                  "label_level": "\u00a7 1073.204",
+                  "label_description": "Debtor's rights.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2126
+                },
+                {
+                  "identifier": "1073.205",
+                  "label": "\u00a7 1073.205 No requirement for duplicate notice.",
+                  "label_level": "\u00a7 1073.205",
+                  "label_description": "No requirement for duplicate notice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 519
+                },
+                {
+                  "identifier": "1073.206",
+                  "label": "\u00a7 1073.206 Interest, penalties, and administrative costs.",
+                  "label_level": "\u00a7 1073.206",
+                  "label_description": "Interest, penalties, and administrative costs.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2076
+                },
+                {
+                  "identifier": "1073.207",
+                  "label": "\u00a7 1073.207 Termination or suspension of collection action.",
+                  "label_level": "\u00a7 1073.207",
+                  "label_description": "Termination or suspension of collection action.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 715
+                },
+                {
+                  "identifier": "1073.208",
+                  "label": "\u00a7 1073.208 Refunds.",
+                  "label_level": "\u00a7 1073.208",
+                  "label_description": "Refunds.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 427
+                },
+                {
+                  "identifier": "1073.209",
+                  "label": "\u00a7 1073.209 Request for offset to other Federal agencies.",
+                  "label_level": "\u00a7 1073.209",
+                  "label_description": "Request for offset to other Federal agencies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 851
+                },
+                {
+                  "identifier": "1073.210",
+                  "label": "\u00a7 1073.210 Request for offset from other Federal agencies.",
+                  "label_level": "\u00a7 1073.210",
+                  "label_description": "Request for offset from other Federal agencies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1041
+                }
+              ],
+              "descendant_range": "1073.201 \u2013 1073.210"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C - Salary Offset",
+              "label_level": "Subpart C",
+              "label_description": "Salary Offset",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 22296,
+              "children": [
+                {
+                  "identifier": "1073.301",
+                  "label": "\u00a7 1073.301 Scope.",
+                  "label_level": "\u00a7 1073.301",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1420
+                },
+                {
+                  "identifier": "1073.302",
+                  "label": "\u00a7 1073.302 Notice requirement where CFPB is creditor agency.",
+                  "label_level": "\u00a7 1073.302",
+                  "label_description": "Notice requirement where CFPB is creditor agency.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4732
+                },
+                {
+                  "identifier": "1073.303",
+                  "label": "\u00a7 1073.303 Procedures to request a hearing.",
+                  "label_level": "\u00a7 1073.303",
+                  "label_description": "Procedures to request a hearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1073
+                },
+                {
+                  "identifier": "1073.304",
+                  "label": "\u00a7 1073.304 Failure to timely submit request for a hearing.",
+                  "label_level": "\u00a7 1073.304",
+                  "label_description": "Failure to timely submit request for a hearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 721
+                },
+                {
+                  "identifier": "1073.305",
+                  "label": "\u00a7 1073.305 Procedures for hearing.",
+                  "label_level": "\u00a7 1073.305",
+                  "label_description": "Procedures for hearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4386
+                },
+                {
+                  "identifier": "1073.306",
+                  "label": "\u00a7 1073.306 Salary offset process.",
+                  "label_level": "\u00a7 1073.306",
+                  "label_description": "Salary offset process.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2932
+                },
+                {
+                  "identifier": "1073.307",
+                  "label": "\u00a7 1073.307 Voluntary repayment agreements as alternative to salary offset where the CFPB is the creditor agency.",
+                  "label_level": "\u00a7 1073.307",
+                  "label_description": "Voluntary repayment agreements as alternative to salary offset where the CFPB is the creditor agency.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1615
+                },
+                {
+                  "identifier": "1073.308",
+                  "label": "\u00a7 1073.308 Special review of repayment agreement or salary offset due to changed circumstances.",
+                  "label_level": "\u00a7 1073.308",
+                  "label_description": "Special review of repayment agreement or salary offset due to changed circumstances.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2033
+                },
+                {
+                  "identifier": "1073.309",
+                  "label": "\u00a7 1073.309 Interest, penalties, and administrative costs.",
+                  "label_level": "\u00a7 1073.309",
+                  "label_description": "Interest, penalties, and administrative costs.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 498
+                },
+                {
+                  "identifier": "1073.310",
+                  "label": "\u00a7 1073.310 Refunds.",
+                  "label_level": "\u00a7 1073.310",
+                  "label_description": "Refunds.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 704
+                },
+                {
+                  "identifier": "1073.311",
+                  "label": "\u00a7 1073.311 Non-waiver of rights by payment.",
+                  "label_level": "\u00a7 1073.311",
+                  "label_description": "Non-waiver of rights by payment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 569
+                },
+                {
+                  "identifier": "1073.312",
+                  "label": "\u00a7 1073.312 Exception to procedures.",
+                  "label_level": "\u00a7 1073.312",
+                  "label_description": "Exception to procedures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1613
+                }
+              ],
+              "descendant_range": "1073.301 \u2013 1073.312"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D - Administrative Wage Garnishment",
+              "label_level": "Subpart D",
+              "label_description": "Administrative Wage Garnishment",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 460,
+              "children": [
+                {
+                  "identifier": "1073.401",
+                  "label": "\u00a7 1073.401 Administrative wage garnishment.",
+                  "label_level": "\u00a7 1073.401",
+                  "label_description": "Administrative wage garnishment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 460
+                }
+              ],
+              "descendant_range": "1073.401"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E - Tax Refund Offset",
+              "label_level": "Subpart E",
+              "label_description": "Tax Refund Offset",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 581,
+              "children": [
+                {
+                  "identifier": "1073.501",
+                  "label": "\u00a7 1073.501 Tax refund offset.",
+                  "label_level": "\u00a7 1073.501",
+                  "label_description": "Tax refund offset.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 581
+                }
+              ],
+              "descendant_range": "1073.501"
+            }
+          ],
+          "descendant_range": "1073.101 \u2013 1073.501"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

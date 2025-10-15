@@ -1,0 +1,141 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36883003,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2871397,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2612519,
+          "children": [
+            {
+              "identifier": "713",
+              "label": "Part 713 - Fidelity Bond and Insurance Coverage for Federally Insured Credit Unions",
+              "label_level": "Part 713",
+              "label_description": "Fidelity Bond and Insurance Coverage for Federally Insured Credit Unions",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 12642,
+              "children": [
+                {
+                  "identifier": "713.1",
+                  "label": "\u00a7 713.1 What is the scope of this section?",
+                  "label_level": "\u00a7 713.1",
+                  "label_description": "What is the scope of this section?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-10-24T11:30:08-0400",
+                  "size": 794
+                },
+                {
+                  "identifier": "713.2",
+                  "label": "\u00a7 713.2 What are the responsibilities of a federally insured credit union's board of directors under this section?",
+                  "label_level": "\u00a7 713.2",
+                  "label_description": "What are the responsibilities of a federally insured credit union's board of directors under this section?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-10-24T11:30:08-0400",
+                  "size": 1282
+                },
+                {
+                  "identifier": "713.3",
+                  "label": "\u00a7 713.3 What bond coverage must a federally insured credit union have?",
+                  "label_level": "\u00a7 713.3",
+                  "label_description": "What bond coverage must a federally insured credit union have?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-10-24T11:30:08-0400",
+                  "size": 1585
+                },
+                {
+                  "identifier": "713.4",
+                  "label": "\u00a7 713.4 What bond forms may a federally insured credit union use?",
+                  "label_level": "\u00a7 713.4",
+                  "label_description": "What bond forms may a federally insured credit union use?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-10-24T11:30:08-0400",
+                  "size": 1594
+                },
+                {
+                  "identifier": "713.5",
+                  "label": "\u00a7 713.5 What is the required minimum dollar amount of coverage?",
+                  "label_level": "\u00a7 713.5",
+                  "label_description": "What is the required minimum dollar amount of coverage?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-10-24T11:30:08-0400",
+                  "size": 3316
+                },
+                {
+                  "identifier": "713.6",
+                  "label": "\u00a7 713.6 What is the permissible deductible?",
+                  "label_level": "\u00a7 713.6",
+                  "label_description": "What is the permissible deductible?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2022-04-04T22:10:09-0400",
+                  "size": 3466
+                },
+                {
+                  "identifier": "713.7",
+                  "label": "\u00a7 713.7 May the NCUA Board require a federally insured credit union to secure additional insurance coverage?",
+                  "label_level": "\u00a7 713.7",
+                  "label_description": "May the NCUA Board require a federally insured credit union to secure additional insurance coverage?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-10-24T11:30:08-0400",
+                  "size": 605
+                }
+              ],
+              "descendant_range": "713.1 \u2013 713.7"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

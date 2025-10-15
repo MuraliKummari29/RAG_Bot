@@ -1,0 +1,198 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39784952,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8210104,
+      "children": [
+        {
+          "identifier": "1090",
+          "label": "Part 1090\u2014Defining Larger Participants of Certain Consumer Financial Product and Service Markets",
+          "label_level": "Part 1090",
+          "label_description": "Defining Larger Participants of Certain Consumer Financial Product and Service Markets",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "9"
+          ],
+          "size": 39368,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General",
+              "label_level": "Subpart A",
+              "label_description": "General",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 8277,
+              "children": [
+                {
+                  "identifier": "1090.100",
+                  "label": "\u00a7 1090.100 Scope and purpose.",
+                  "label_level": "\u00a7 1090.100",
+                  "label_description": "Scope and purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 702
+                },
+                {
+                  "identifier": "1090.101",
+                  "label": "\u00a7 1090.101 Definitions.",
+                  "label_level": "\u00a7 1090.101",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-12-02T18:40:36-0500",
+                  "size": 4280
+                },
+                {
+                  "identifier": "1090.102",
+                  "label": "\u00a7 1090.102 Status as larger participant subject to supervision.",
+                  "label_level": "\u00a7 1090.102",
+                  "label_description": "Status as larger participant subject to supervision.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 526
+                },
+                {
+                  "identifier": "1090.103",
+                  "label": "\u00a7 1090.103 Assessing status as a larger participant.",
+                  "label_level": "\u00a7 1090.103",
+                  "label_description": "Assessing status as a larger participant.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-12-02T18:40:36-0500",
+                  "size": 2769
+                }
+              ],
+              "descendant_range": "1090.100 \u2013 1090.103"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Markets",
+              "label_level": "Subpart B",
+              "label_description": "Markets",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 31091,
+              "children": [
+                {
+                  "identifier": "1090.104",
+                  "label": "\u00a7 1090.104 Consumer Reporting Market.",
+                  "label_level": "\u00a7 1090.104",
+                  "label_description": "Consumer Reporting Market.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6122
+                },
+                {
+                  "identifier": "1090.105",
+                  "label": "\u00a7 1090.105 Consumer debt collection market.",
+                  "label_level": "\u00a7 1090.105",
+                  "label_description": "Consumer debt collection market.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6621
+                },
+                {
+                  "identifier": "1090.106",
+                  "label": "\u00a7 1090.106 Student loan servicing market.",
+                  "label_level": "\u00a7 1090.106",
+                  "label_description": "Student loan servicing market.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3620
+                },
+                {
+                  "identifier": "1090.107",
+                  "label": "\u00a7 1090.107 International Money Transfer Market.",
+                  "label_level": "\u00a7 1090.107",
+                  "label_description": "International Money Transfer Market.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4198
+                },
+                {
+                  "identifier": "1090.108",
+                  "label": "\u00a7 1090.108 Automobile financing market.",
+                  "label_level": "\u00a7 1090.108",
+                  "label_description": "Automobile financing market.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3769
+                },
+                {
+                  "identifier": "1090.109",
+                  "label": "\u00a7 1090.109 General-use digital consumer payment applications market.",
+                  "label_level": "\u00a7 1090.109",
+                  "label_description": "General-use digital consumer payment applications market.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-13T18:50:35-0500",
+                  "size": 6761
+                }
+              ],
+              "descendant_range": "1090.104 \u2013 1090.109"
+            }
+          ],
+          "descendant_range": "1090.100 \u2013 1090.109"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

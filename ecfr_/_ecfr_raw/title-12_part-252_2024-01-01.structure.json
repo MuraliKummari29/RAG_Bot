@@ -1,0 +1,1623 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37834201,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 11377287,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 11313715,
+          "children": [
+            {
+              "identifier": "252",
+              "label": "Part 252\u2014Enhanced Prudential Standards (Regulation YY)",
+              "label_level": "Part 252",
+              "label_description": "Enhanced Prudential Standards (Regulation YY)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "4"
+              ],
+              "size": 615352,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014General Provisions",
+                  "label_level": "Subpart A",
+                  "label_description": "General Provisions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 30204,
+                  "children": [
+                    {
+                      "identifier": "252.1",
+                      "label": "\u00a7 252.1 Authority and purpose.",
+                      "label_level": "\u00a7 252.1",
+                      "label_description": "Authority and purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 1337
+                    },
+                    {
+                      "identifier": "252.2",
+                      "label": "\u00a7 252.2 Definitions.",
+                      "label_level": "\u00a7 252.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 17531
+                    },
+                    {
+                      "identifier": "252.3",
+                      "label": "\u00a7 252.3 Reservation of authority.",
+                      "label_level": "\u00a7 252.3",
+                      "label_description": "Reservation of authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 2146
+                    },
+                    {
+                      "identifier": "252.4",
+                      "label": "\u00a7 252.4 Nonbank financial companies supervised by the Board.",
+                      "label_level": "\u00a7 252.4",
+                      "label_description": "Nonbank financial companies supervised by the Board.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2035
+                    },
+                    {
+                      "identifier": "252.5",
+                      "label": "\u00a7 252.5 Categorization of banking organizations.",
+                      "label_level": "\u00a7 252.5",
+                      "label_description": "Categorization of banking organizations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 7155
+                    }
+                  ],
+                  "descendant_range": "252.1 \u2013 252.5"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Company-Run Stress Test Requirements for State Member Banks With Total Consolidated Assets Over $250 Billion",
+                  "label_level": "Subpart B",
+                  "label_description": "Company-Run Stress Test Requirements for State Member Banks With Total Consolidated Assets Over $250 Billion",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 21128,
+                  "children": [
+                    {
+                      "identifier": "252.10",
+                      "label": "\u00a7 252.10 [Reserved]",
+                      "label_level": "\u00a7 252.10",
+                      "label_description": "\u00a7 252.10 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 220
+                    },
+                    {
+                      "identifier": "252.11",
+                      "label": "\u00a7 252.11 Authority and purpose.",
+                      "label_level": "\u00a7 252.11",
+                      "label_description": "Authority and purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 761
+                    },
+                    {
+                      "identifier": "252.12",
+                      "label": "\u00a7 252.12 Definitions.",
+                      "label_level": "\u00a7 252.12",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 3433
+                    },
+                    {
+                      "identifier": "252.13",
+                      "label": "\u00a7 252.13 Applicability.",
+                      "label_level": "\u00a7 252.13",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 1564
+                    },
+                    {
+                      "identifier": "252.14",
+                      "label": "\u00a7 252.14 Stress test.",
+                      "label_level": "\u00a7 252.14",
+                      "label_description": "Stress test.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 7007
+                    },
+                    {
+                      "identifier": "252.15",
+                      "label": "\u00a7 252.15 Methodologies and practices.",
+                      "label_level": "\u00a7 252.15",
+                      "label_description": "Methodologies and practices.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2584
+                    },
+                    {
+                      "identifier": "252.16",
+                      "label": "\u00a7 252.16 Reports of stress test results.",
+                      "label_level": "\u00a7 252.16",
+                      "label_description": "Reports of stress test results.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2091
+                    },
+                    {
+                      "identifier": "252.17",
+                      "label": "\u00a7 252.17 Disclosure of stress test results.",
+                      "label_level": "\u00a7 252.17",
+                      "label_description": "Disclosure of stress test results.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3468
+                    }
+                  ],
+                  "descendant_range": "252.10 \u2013 252.17"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Risk Committee Requirement for Bank Holding Companies With Total Consolidated Assets of $50 Billion or More and Less Than $100 Billion",
+                  "label_level": "Subpart C",
+                  "label_description": "Risk Committee Requirement for Bank Holding Companies With Total Consolidated Assets of $50 Billion or More and Less Than $100 Billion",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 6830,
+                  "children": [
+                    {
+                      "identifier": "252.20",
+                      "label": "\u00a7 252.20 [Reserved]",
+                      "label_level": "\u00a7 252.20",
+                      "label_description": "\u00a7 252.20 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 220
+                    },
+                    {
+                      "identifier": "252.21",
+                      "label": "\u00a7 252.21 Applicability.",
+                      "label_level": "\u00a7 252.21",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 913
+                    },
+                    {
+                      "identifier": "252.22",
+                      "label": "\u00a7 252.22 Risk committee requirement for bank holding companies with total consolidated assets of $50 billion or more.",
+                      "label_level": "\u00a7 252.22",
+                      "label_description": "Risk committee requirement for bank holding companies with total consolidated assets of $50 billion or more.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5697
+                    }
+                  ],
+                  "descendant_range": "252.20 \u2013 252.22"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014Enhanced Prudential Standards for Bank Holding Companies With Total Consolidated Assets of $100 Billion or More",
+                  "label_level": "Subpart D",
+                  "label_description": "Enhanced Prudential Standards for Bank Holding Companies With Total Consolidated Assets of $100 Billion or More",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 35240,
+                  "children": [
+                    {
+                      "identifier": "252.30",
+                      "label": "\u00a7 252.30 Scope.",
+                      "label_level": "\u00a7 252.30",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 385
+                    },
+                    {
+                      "identifier": "252.31",
+                      "label": "\u00a7 252.31 Applicability.",
+                      "label_level": "\u00a7 252.31",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2201
+                    },
+                    {
+                      "identifier": "252.32",
+                      "label": "\u00a7 252.32 Risk-based and leverage capital and stress test requirements.",
+                      "label_level": "\u00a7 252.32",
+                      "label_description": "Risk-based and leverage capital and stress test requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 601
+                    },
+                    {
+                      "identifier": "252.33",
+                      "label": "\u00a7 252.33 Risk-management and risk committee requirements.",
+                      "label_level": "\u00a7 252.33",
+                      "label_description": "Risk-management and risk committee requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5888
+                    },
+                    {
+                      "identifier": "252.34",
+                      "label": "\u00a7 252.34 Liquidity risk-management requirements.",
+                      "label_level": "\u00a7 252.34",
+                      "label_description": "Liquidity risk-management requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 15931
+                    },
+                    {
+                      "identifier": "252.35",
+                      "label": "\u00a7 252.35 Liquidity stress testing and buffer requirements.",
+                      "label_level": "\u00a7 252.35",
+                      "label_description": "Liquidity stress testing and buffer requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 10234
+                    }
+                  ],
+                  "descendant_range": "252.30 \u2013 252.35"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E\u2014Supervisory Stress Test Requirements for Certain U.S. Banking Organizations With $100 Billion or More in Total Consolidated Assets and Nonbank Financial Companies Supervised by the Board",
+                  "label_level": "Subpart E",
+                  "label_description": "Supervisory Stress Test Requirements for Certain U.S. Banking Organizations With $100 Billion or More in Total Consolidated Assets and Nonbank Financial Companies Supervised by the Board",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 17127,
+                  "children": [
+                    {
+                      "identifier": "252.40",
+                      "label": "\u00a7 252.40 [Reserved]",
+                      "label_level": "\u00a7 252.40",
+                      "label_description": "\u00a7 252.40 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 220
+                    },
+                    {
+                      "identifier": "252.41",
+                      "label": "\u00a7 252.41 Authority and purpose.",
+                      "label_level": "\u00a7 252.41",
+                      "label_description": "Authority and purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 966
+                    },
+                    {
+                      "identifier": "252.42",
+                      "label": "\u00a7 252.42 Definitions",
+                      "label_level": "\u00a7 252.42",
+                      "label_description": "Definitions",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 3195
+                    },
+                    {
+                      "identifier": "252.43",
+                      "label": "\u00a7 252.43 Applicability.",
+                      "label_level": "\u00a7 252.43",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 1915
+                    },
+                    {
+                      "identifier": "252.44",
+                      "label": "\u00a7 252.44 Analysis conducted by the Board.",
+                      "label_level": "\u00a7 252.44",
+                      "label_description": "Analysis conducted by the Board.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 6697
+                    },
+                    {
+                      "identifier": "252.45",
+                      "label": "\u00a7 252.45 Data and information required to be submitted in support of the Board's analyses.",
+                      "label_level": "\u00a7 252.45",
+                      "label_description": "Data and information required to be submitted in support of the Board's analyses.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2019-07-03T06:30:05-0400",
+                      "size": 1653
+                    },
+                    {
+                      "identifier": "252.46",
+                      "label": "\u00a7 252.46 Review of the Board's analysis; publication of summary results.",
+                      "label_level": "\u00a7 252.46",
+                      "label_description": "Review of the Board's analysis; publication of summary results.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-03-15T01:00:00-0400",
+                      "size": 1392
+                    },
+                    {
+                      "identifier": "252.47",
+                      "label": "\u00a7 252.47 Corporate use of stress test results.",
+                      "label_level": "\u00a7 252.47",
+                      "label_description": "Corporate use of stress test results.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1089
+                    }
+                  ],
+                  "descendant_range": "252.40 \u2013 252.47"
+                },
+                {
+                  "identifier": "F",
+                  "label": "Subpart F\u2014Company-Run Stress Test Requirements for Certain U.S. Bank Holding Companies and Nonbank Financial Companies Supervised by the Board",
+                  "label_level": "Subpart F",
+                  "label_description": "Company-Run Stress Test Requirements for Certain U.S. Bank Holding Companies and Nonbank Financial Companies Supervised by the Board",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 24095,
+                  "children": [
+                    {
+                      "identifier": "252.50",
+                      "label": "\u00a7 252.50 [Reserved]",
+                      "label_level": "\u00a7 252.50",
+                      "label_description": "\u00a7 252.50 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 220
+                    },
+                    {
+                      "identifier": "252.51",
+                      "label": "\u00a7 252.51 Authority and purpose.",
+                      "label_level": "\u00a7 252.51",
+                      "label_description": "Authority and purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 660
+                    },
+                    {
+                      "identifier": "252.52",
+                      "label": "\u00a7 252.52 Definitions.",
+                      "label_level": "\u00a7 252.52",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 3777
+                    },
+                    {
+                      "identifier": "252.53",
+                      "label": "\u00a7 252.53 Applicability.",
+                      "label_level": "\u00a7 252.53",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2024-01-03T18:50:10-0500",
+                      "size": 2670
+                    },
+                    {
+                      "identifier": "252.54",
+                      "label": "\u00a7 252.54 Stress test.",
+                      "label_level": "\u00a7 252.54",
+                      "label_description": "Stress test.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 7835
+                    },
+                    {
+                      "identifier": "252.55",
+                      "label": "\u00a7 252.55 [Reserved]",
+                      "label_level": "\u00a7 252.55",
+                      "label_description": "\u00a7 252.55 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 220
+                    },
+                    {
+                      "identifier": "252.56",
+                      "label": "\u00a7 252.56 Methodologies and practices.",
+                      "label_level": "\u00a7 252.56",
+                      "label_description": "Methodologies and practices.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3975
+                    },
+                    {
+                      "identifier": "252.57",
+                      "label": "\u00a7 252.57 Reports of stress test results.",
+                      "label_level": "\u00a7 252.57",
+                      "label_description": "Reports of stress test results.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 1118
+                    },
+                    {
+                      "identifier": "252.58",
+                      "label": "\u00a7 252.58 Disclosure of stress test results.",
+                      "label_level": "\u00a7 252.58",
+                      "label_description": "Disclosure of stress test results.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3620
+                    }
+                  ],
+                  "descendant_range": "252.50 \u2013 252.58"
+                },
+                {
+                  "identifier": "G",
+                  "label": "Subpart G\u2014External Long-term Debt Requirement, External Total Loss-absorbing Capacity Requirement and Buffer, and Restrictions on Corporate Practices for U.S. Global Systemically Important Banking Organizations",
+                  "label_level": "Subpart G",
+                  "label_description": "External Long-term Debt Requirement, External Total Loss-absorbing Capacity Requirement and Buffer, and Restrictions on Corporate Practices for U.S. Global Systemically Important Banking Organizations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 30621,
+                  "children": [
+                    {
+                      "identifier": "252.60",
+                      "label": "\u00a7 252.60 Applicability.",
+                      "label_level": "\u00a7 252.60",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-03-29T01:00:00-0400",
+                      "size": 682
+                    },
+                    {
+                      "identifier": "252.61",
+                      "label": "\u00a7 252.61 Definitions.",
+                      "label_level": "\u00a7 252.61",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2021-04-02T22:00:08-0400",
+                      "size": 8331
+                    },
+                    {
+                      "identifier": "252.62",
+                      "label": "\u00a7 252.62 External long-term debt requirement.",
+                      "label_level": "\u00a7 252.62",
+                      "label_description": "External long-term debt requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-03-29T01:00:00-0400",
+                      "size": 3512
+                    },
+                    {
+                      "identifier": "252.63",
+                      "label": "\u00a7 252.63 External total loss-absorbing capacity requirement and buffer.",
+                      "label_level": "\u00a7 252.63",
+                      "label_description": "External total loss-absorbing capacity requirement and buffer.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 13136
+                    },
+                    {
+                      "identifier": "252.64",
+                      "label": "\u00a7 252.64 Restrictions on corporate practices of U.S. global systemically important banking organizations.",
+                      "label_level": "\u00a7 252.64",
+                      "label_description": "Restrictions on corporate practices of U.S. global systemically important banking organizations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-03-29T01:00:00-0400",
+                      "size": 3869
+                    },
+                    {
+                      "identifier": "252.65",
+                      "label": "\u00a7 252.65 Disclosure requirements.",
+                      "label_level": "\u00a7 252.65",
+                      "label_description": "Disclosure requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-03-29T01:00:00-0400",
+                      "size": 1091
+                    }
+                  ],
+                  "descendant_range": "252.60 \u2013 252.65"
+                },
+                {
+                  "identifier": "H",
+                  "label": "Subpart H\u2014Single-Counterparty Credit Limits",
+                  "label_level": "Subpart H",
+                  "label_description": "Single-Counterparty Credit Limits",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 60798,
+                  "children": [
+                    {
+                      "identifier": "252.70",
+                      "label": "\u00a7 252.70 Applicability and general provisions.",
+                      "label_level": "\u00a7 252.70",
+                      "label_description": "Applicability and general provisions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 2886
+                    },
+                    {
+                      "identifier": "252.71",
+                      "label": "\u00a7 252.71 Definitions.",
+                      "label_level": "\u00a7 252.71",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2018-10-16T01:00:00-0400",
+                      "size": 19710
+                    },
+                    {
+                      "identifier": "252.72",
+                      "label": "\u00a7 252.72 Credit exposure limits.",
+                      "label_level": "\u00a7 252.72",
+                      "label_description": "Credit exposure limits.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2018-10-16T01:00:00-0400",
+                      "size": 725
+                    },
+                    {
+                      "identifier": "252.73",
+                      "label": "\u00a7 252.73 Gross credit exposure.",
+                      "label_level": "\u00a7 252.73",
+                      "label_description": "Gross credit exposure.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2018-10-16T01:00:00-0400",
+                      "size": 6072
+                    },
+                    {
+                      "identifier": "252.74",
+                      "label": "\u00a7 252.74 Net credit exposure.",
+                      "label_level": "\u00a7 252.74",
+                      "label_description": "Net credit exposure.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2018-10-16T01:00:00-0400",
+                      "size": 10199
+                    },
+                    {
+                      "identifier": "252.75",
+                      "label": "\u00a7 252.75 Investments in and exposures to securitization vehicles, investment funds, and other special purpose vehicles that are not subsidiaries of the covered company.",
+                      "label_level": "\u00a7 252.75",
+                      "label_description": "Investments in and exposures to securitization vehicles, investment funds, and other special purpose vehicles that are not subsidiaries of the covered company.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2018-10-16T01:00:00-0400",
+                      "size": 7068
+                    },
+                    {
+                      "identifier": "252.76",
+                      "label": "\u00a7 252.76 Aggregation of exposures to more than one counterparty due to economic interdependence or control relationships.",
+                      "label_level": "\u00a7 252.76",
+                      "label_description": "Aggregation of exposures to more than one counterparty due to economic interdependence or control relationships.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2018-12-15T00:00:00-0500",
+                      "size": 8143
+                    },
+                    {
+                      "identifier": "252.77",
+                      "label": "\u00a7 252.77 Exemptions.",
+                      "label_level": "\u00a7 252.77",
+                      "label_description": "Exemptions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2018-10-16T01:00:00-0400",
+                      "size": 2225
+                    },
+                    {
+                      "identifier": "252.78",
+                      "label": "\u00a7 252.78 Compliance.",
+                      "label_level": "\u00a7 252.78",
+                      "label_description": "Compliance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2018-10-16T01:00:00-0400",
+                      "size": 3770
+                    }
+                  ],
+                  "descendant_range": "252.70 \u2013 252.78"
+                },
+                {
+                  "identifier": "I",
+                  "label": "Subpart I\u2014Requirements for Qualified Financial Contracts of Global Systemically Important Banking Organizations",
+                  "label_level": "Subpart I",
+                  "label_description": "Requirements for Qualified Financial Contracts of Global Systemically Important Banking Organizations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 48389,
+                  "children": [
+                    {
+                      "identifier": "252.81",
+                      "label": "\u00a7 252.81 Definitions.",
+                      "label_level": "\u00a7 252.81",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-11-15T00:00:00-0500",
+                      "size": 14327
+                    },
+                    {
+                      "identifier": "252.82",
+                      "label": "\u00a7 252.82 Applicability.",
+                      "label_level": "\u00a7 252.82",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-11-15T00:00:00-0500",
+                      "size": 7025
+                    },
+                    {
+                      "identifier": "252.83",
+                      "label": "\u00a7 252.83 U.S. Special Resolution Regimes.",
+                      "label_level": "\u00a7 252.83",
+                      "label_description": "U.S. Special Resolution Regimes.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-11-15T00:00:00-0500",
+                      "size": 2822
+                    },
+                    {
+                      "identifier": "252.84",
+                      "label": "\u00a7 252.84 Insolvency proceedings.",
+                      "label_level": "\u00a7 252.84",
+                      "label_description": "Insolvency proceedings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 9995
+                    },
+                    {
+                      "identifier": "252.85",
+                      "label": "\u00a7 252.85 Approval of enhanced creditor protection conditions.",
+                      "label_level": "\u00a7 252.85",
+                      "label_description": "Approval of enhanced creditor protection conditions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-11-15T00:00:00-0500",
+                      "size": 7364
+                    },
+                    {
+                      "identifier": "252.86",
+                      "label": "\u00a7 252.86 Foreign bank multi-branch master agreements.",
+                      "label_level": "\u00a7 252.86",
+                      "label_description": "Foreign bank multi-branch master agreements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-11-15T00:00:00-0500",
+                      "size": 1200
+                    },
+                    {
+                      "identifier": "252.87",
+                      "label": "\u00a7 252.87 Identification of global systemically important foreign banking organizations.",
+                      "label_level": "\u00a7 252.87",
+                      "label_description": "Identification of global systemically important foreign banking organizations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-11-15T00:00:00-0500",
+                      "size": 2640
+                    },
+                    {
+                      "identifier": "252.88",
+                      "label": "\u00a7 252.88 Exclusion of certain QFCs.",
+                      "label_level": "\u00a7 252.88",
+                      "label_description": "Exclusion of certain QFCs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-11-15T00:00:00-0500",
+                      "size": 3016
+                    }
+                  ],
+                  "descendant_range": "252.81 \u2013 252.88"
+                },
+                {
+                  "identifier": "J-L",
+                  "label": "Subparts J-L [Reserved]",
+                  "label_level": "Subparts J-L",
+                  "label_description": "Subparts J-L [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "M",
+                  "label": "Subpart M\u2014Risk Committee Requirement for Foreign Banking Organizations With Total Consolidated Assets of at Least $50 Billion but Less Than $100 Billion",
+                  "label_level": "Subpart M",
+                  "label_description": "Risk Committee Requirement for Foreign Banking Organizations With Total Consolidated Assets of at Least $50 Billion but Less Than $100 Billion",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 4077,
+                  "children": [
+                    {
+                      "identifier": "252.130",
+                      "label": "\u00a7 252.130 [Reserved]",
+                      "label_level": "\u00a7 252.130",
+                      "label_description": "\u00a7 252.130 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 224
+                    },
+                    {
+                      "identifier": "252.131",
+                      "label": "\u00a7 252.131 Applicability.",
+                      "label_level": "\u00a7 252.131",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 1051
+                    },
+                    {
+                      "identifier": "252.132",
+                      "label": "\u00a7 252.132 Risk-committee requirements for foreign banking organizations with total consolidated assets of $50 billion or more but less than $100 billion.",
+                      "label_level": "\u00a7 252.132",
+                      "label_description": "Risk-committee requirements for foreign banking organizations with total consolidated assets of $50 billion or more but less than $100 billion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 2802
+                    }
+                  ],
+                  "descendant_range": "252.130 \u2013 252.132"
+                },
+                {
+                  "identifier": "N",
+                  "label": "Subpart N\u2014Enhanced Prudential Standards for Foreign Banking Organizations With Total Consolidated Assets of $100 Billion or More and Combined U.S. Assets of Less Than $100 Billion",
+                  "label_level": "Subpart N",
+                  "label_description": "Enhanced Prudential Standards for Foreign Banking Organizations With Total Consolidated Assets of $100 Billion or More and Combined U.S. Assets of Less Than $100 Billion",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 38262,
+                  "children": [
+                    {
+                      "identifier": "252.140",
+                      "label": "\u00a7 252.140 Scope.",
+                      "label_level": "\u00a7 252.140",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 456
+                    },
+                    {
+                      "identifier": "252.142",
+                      "label": "\u00a7 252.142 Applicability.",
+                      "label_level": "\u00a7 252.142",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2566
+                    },
+                    {
+                      "identifier": "252.143",
+                      "label": "\u00a7 252.143 Risk-based and leverage capital requirements for foreign banking organizations with total consolidated assets of $250 billion or more and combined U.S. assets of less than $100 billion.",
+                      "label_level": "\u00a7 252.143",
+                      "label_description": "Risk-based and leverage capital requirements for foreign banking organizations with total consolidated assets of $250 billion or more and combined U.S. assets of less than $100 billion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 3400
+                    },
+                    {
+                      "identifier": "252.144",
+                      "label": "\u00a7 252.144 Risk-management and risk-committee requirements for foreign banking organizations with total consolidated assets of $100 billion or more but combined U.S. assets of less than $100 billion.",
+                      "label_level": "\u00a7 252.144",
+                      "label_description": "Risk-management and risk-committee requirements for foreign banking organizations with total consolidated assets of $100 billion or more but combined U.S. assets of less than $100 billion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 9894
+                    },
+                    {
+                      "identifier": "252.145",
+                      "label": "\u00a7 252.145 Liquidity risk-management requirements for foreign banking organizations with total consolidated assets of $250 billion or more and combined U.S. assets of less than $100 billion.",
+                      "label_level": "\u00a7 252.145",
+                      "label_description": "Liquidity risk-management requirements for foreign banking organizations with total consolidated assets of $250 billion or more and combined U.S. assets of less than $100 billion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 1699
+                    },
+                    {
+                      "identifier": "252.146",
+                      "label": "\u00a7 252.146 Capital stress testing requirements for foreign banking organizations with total consolidated assets of $100 billion or more and combined U.S. assets of less than $100 billion.",
+                      "label_level": "\u00a7 252.146",
+                      "label_description": "Capital stress testing requirements for foreign banking organizations with total consolidated assets of $100 billion or more and combined U.S. assets of less than $100 billion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 7484
+                    },
+                    {
+                      "identifier": "252.147",
+                      "label": "\u00a7 252.147 U.S. intermediate holding company requirement for foreign banking organizations with combined U.S. assets of less than $100 billion and U.S. non-branch assets of $50 billion or more.",
+                      "label_level": "\u00a7 252.147",
+                      "label_description": "U.S. intermediate holding company requirement for foreign banking organizations with combined U.S. assets of less than $100 billion and U.S. non-branch assets of $50 billion or more.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 12763
+                    }
+                  ],
+                  "descendant_range": "252.140 \u2013 252.147"
+                },
+                {
+                  "identifier": "O",
+                  "label": "Subpart O\u2014Enhanced Prudential Standards for Foreign Banking Organizations With Total Consolidated Assets of $100 Billion or More and Combined U.S. Assets of $100 Billion or More",
+                  "label_level": "Subpart O",
+                  "label_description": "Enhanced Prudential Standards for Foreign Banking Organizations With Total Consolidated Assets of $100 Billion or More and Combined U.S. Assets of $100 Billion or More",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 78250,
+                  "children": [
+                    {
+                      "identifier": "252.150",
+                      "label": "\u00a7 252.150 Scope.",
+                      "label_level": "\u00a7 252.150",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 453
+                    },
+                    {
+                      "identifier": "252.151",
+                      "label": "\u00a7 252.151 [Reserved]",
+                      "label_level": "\u00a7 252.151",
+                      "label_description": "\u00a7 252.151 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 224
+                    },
+                    {
+                      "identifier": "252.152",
+                      "label": "\u00a7 252.152 Applicability.",
+                      "label_level": "\u00a7 252.152",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2643
+                    },
+                    {
+                      "identifier": "252.153",
+                      "label": "\u00a7 252.153 U.S. intermediate holding company requirement for foreign banking organizations with combined U.S. assets of $100 billion or more and U.S. non-branch assets of $50 billion or more.",
+                      "label_level": "\u00a7 252.153",
+                      "label_description": "U.S. intermediate holding company requirement for foreign banking organizations with combined U.S. assets of $100 billion or more and U.S. non-branch assets of $50 billion or more.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 15314
+                    },
+                    {
+                      "identifier": "252.154",
+                      "label": "\u00a7 252.154 Risk-based and leverage capital requirements for foreign banking organizations with combined U.S. assets of $100 billion or more.",
+                      "label_level": "\u00a7 252.154",
+                      "label_description": "Risk-based and leverage capital requirements for foreign banking organizations with combined U.S. assets of $100 billion or more.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 2628
+                    },
+                    {
+                      "identifier": "252.155",
+                      "label": "\u00a7 252.155 Risk-management and risk-committee requirements for foreign banking organizations with combined U.S. assets of $100 billion or more.",
+                      "label_level": "\u00a7 252.155",
+                      "label_description": "Risk-management and risk-committee requirements for foreign banking organizations with combined U.S. assets of $100 billion or more.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 8300
+                    },
+                    {
+                      "identifier": "252.156",
+                      "label": "\u00a7 252.156 Liquidity risk-management requirements for foreign banking organizations with combined U.S. assets of $100 billion or more.",
+                      "label_level": "\u00a7 252.156",
+                      "label_description": "Liquidity risk-management requirements for foreign banking organizations with combined U.S. assets of $100 billion or more.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 18098
+                    },
+                    {
+                      "identifier": "252.157",
+                      "label": "\u00a7 252.157 Liquidity stress testing and buffer requirements for foreign banking organizations with combined U.S. assets of $100 billion or more.",
+                      "label_level": "\u00a7 252.157",
+                      "label_description": "Liquidity stress testing and buffer requirements for foreign banking organizations with combined U.S. assets of $100 billion or more.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 20585
+                    },
+                    {
+                      "identifier": "252.158",
+                      "label": "\u00a7 252.158 Capital stress testing requirements for foreign banking organizations with combined U.S. assets of $100 billion or more.",
+                      "label_level": "\u00a7 252.158",
+                      "label_description": "Capital stress testing requirements for foreign banking organizations with combined U.S. assets of $100 billion or more.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 10005
+                    }
+                  ],
+                  "descendant_range": "252.150 \u2013 252.158"
+                },
+                {
+                  "identifier": "P",
+                  "label": "Subpart P\u2014Covered IHC Long-Term Debt Requirement, Covered IHC Total Loss absorbing Capacity Requirement and Buffer, and Restrictions on Corporate Practices for Intermediate Holding Companies of Global Systemically Important Foreign Banking Organizations",
+                  "label_level": "Subpart P",
+                  "label_description": "Covered IHC Long-Term Debt Requirement, Covered IHC Total Loss absorbing Capacity Requirement and Buffer, and Restrictions on Corporate Practices for Intermediate Holding Companies of Global Systemically Important Foreign Banking Organizations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 37263,
+                  "children": [
+                    {
+                      "identifier": "252.160",
+                      "label": "\u00a7 252.160 Applicability.",
+                      "label_level": "\u00a7 252.160",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2021-04-02T22:00:08-0400",
+                      "size": 1360
+                    },
+                    {
+                      "identifier": "252.161",
+                      "label": "\u00a7 252.161 Definitions.",
+                      "label_level": "\u00a7 252.161",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-03-29T01:00:00-0400",
+                      "size": 11174
+                    },
+                    {
+                      "identifier": "252.162",
+                      "label": "\u00a7 252.162 Covered IHC long-term debt requirement.",
+                      "label_level": "\u00a7 252.162",
+                      "label_description": "Covered IHC long-term debt requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2021-04-02T22:00:08-0400",
+                      "size": 3449
+                    },
+                    {
+                      "identifier": "252.163",
+                      "label": "\u00a7 252.163 Internal debt conversion order.",
+                      "label_level": "\u00a7 252.163",
+                      "label_description": "Internal debt conversion order.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-03-29T01:00:00-0400",
+                      "size": 2234
+                    },
+                    {
+                      "identifier": "252.164",
+                      "label": "\u00a7 252.164 Identification as a resolution Covered IHC or a non-resolution Covered IHC.",
+                      "label_level": "\u00a7 252.164",
+                      "label_description": "Identification as a resolution Covered IHC or a non-resolution Covered IHC.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-03-29T01:00:00-0400",
+                      "size": 3349
+                    },
+                    {
+                      "identifier": "252.165",
+                      "label": "\u00a7 252.165 Covered IHC total loss-absorbing capacity requirement and buffer.",
+                      "label_level": "\u00a7 252.165",
+                      "label_description": "Covered IHC total loss-absorbing capacity requirement and buffer.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 10536
+                    },
+                    {
+                      "identifier": "252.166",
+                      "label": "\u00a7 252.166 Restrictions on corporate practices of intermediate holding companies of global systemically important foreign banking organizations.",
+                      "label_level": "\u00a7 252.166",
+                      "label_description": "Restrictions on corporate practices of intermediate holding companies of global systemically important foreign banking organizations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-03-29T01:00:00-0400",
+                      "size": 4015
+                    },
+                    {
+                      "identifier": "252.167",
+                      "label": "\u00a7 252.167 Disclosure requirements for resolution Covered IHCs.",
+                      "label_level": "\u00a7 252.167",
+                      "label_description": "Disclosure requirements for resolution Covered IHCs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-03-29T01:00:00-0400",
+                      "size": 1146
+                    }
+                  ],
+                  "descendant_range": "252.160 \u2013 252.167"
+                },
+                {
+                  "identifier": "Q",
+                  "label": "Subpart Q\u2014Single-Counterparty Credit Limits",
+                  "label_level": "Subpart Q",
+                  "label_description": "Single-Counterparty Credit Limits",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 75619,
+                  "children": [
+                    {
+                      "identifier": "252.170",
+                      "label": "\u00a7 252.170 Applicability and general provisions.",
+                      "label_level": "\u00a7 252.170",
+                      "label_description": "Applicability and general provisions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4489
+                    },
+                    {
+                      "identifier": "252.171",
+                      "label": "\u00a7 252.171 Definitions.",
+                      "label_level": "\u00a7 252.171",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 22776
+                    },
+                    {
+                      "identifier": "252.172",
+                      "label": "\u00a7 252.172 Credit exposure limits.",
+                      "label_level": "\u00a7 252.172",
+                      "label_description": "Credit exposure limits.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 6103
+                    },
+                    {
+                      "identifier": "252.173",
+                      "label": "\u00a7 252.173 Gross credit exposure.",
+                      "label_level": "\u00a7 252.173",
+                      "label_description": "Gross credit exposure.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 7690
+                    },
+                    {
+                      "identifier": "252.174",
+                      "label": "\u00a7 252.174 Net credit exposure.",
+                      "label_level": "\u00a7 252.174",
+                      "label_description": "Net credit exposure.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2018-12-15T00:00:00-0500",
+                      "size": 10470
+                    },
+                    {
+                      "identifier": "252.175",
+                      "label": "\u00a7 252.175 Investments in and exposures to securitization vehicles, investment funds, and other special purpose vehicles that are not affiliates of the covered foreign entity.",
+                      "label_level": "\u00a7 252.175",
+                      "label_description": "Investments in and exposures to securitization vehicles, investment funds, and other special purpose vehicles that are not affiliates of the covered foreign entity.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 8691
+                    },
+                    {
+                      "identifier": "252.176",
+                      "label": "\u00a7 252.176 Aggregation of exposures to more than one counterparty due to economic interdependence or control relationships.",
+                      "label_level": "\u00a7 252.176",
+                      "label_description": "Aggregation of exposures to more than one counterparty due to economic interdependence or control relationships.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 8727
+                    },
+                    {
+                      "identifier": "252.177",
+                      "label": "\u00a7 252.177 Exemptions.",
+                      "label_level": "\u00a7 252.177",
+                      "label_description": "Exemptions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2018-10-16T01:00:00-0400",
+                      "size": 2086
+                    },
+                    {
+                      "identifier": "252.178",
+                      "label": "\u00a7 252.178 Compliance.",
+                      "label_level": "\u00a7 252.178",
+                      "label_description": "Compliance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 4587
+                    }
+                  ],
+                  "descendant_range": "252.170 \u2013 252.178"
+                },
+                {
+                  "identifier": "R-T",
+                  "label": "Subparts R-T [Reserved]",
+                  "label_level": "Subparts R-T",
+                  "label_description": "Subparts R-T [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "U",
+                  "label": "Subpart U\u2014Debt-to-Equity Limits for U.S. Bank Holding Companies and Foreign Banking Organizations",
+                  "label_level": "Subpart U",
+                  "label_description": "Debt-to-Equity Limits for U.S. Bank Holding Companies and Foreign Banking Organizations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 5994,
+                  "children": [
+                    {
+                      "identifier": "252.220",
+                      "label": "\u00a7 252.220 Debt-to-equity limits for U.S. bank holding companies.",
+                      "label_level": "\u00a7 252.220",
+                      "label_description": "Debt-to-equity limits for U.S. bank holding companies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2608
+                    },
+                    {
+                      "identifier": "252.221",
+                      "label": "\u00a7 252.221 Debt-to-equity limits for foreign banking organizations.",
+                      "label_level": "\u00a7 252.221",
+                      "label_description": "Debt-to-equity limits for foreign banking organizations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3386
+                    }
+                  ],
+                  "descendant_range": "252.220 \u2013 252.221"
+                },
+                {
+                  "identifier": "Appendix A to Part 252",
+                  "label": "Appendix A to Part 252\u2014Policy Statement on the Scenario Design Framework for Stress Testing\n",
+                  "label_level": "Appendix A to Part 252",
+                  "label_description": "Policy Statement on the Scenario Design Framework for Stress Testing\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 69529
+                },
+                {
+                  "identifier": "Appendix B to Part 252",
+                  "label": "Appendix B to Part 252\u2014Stress Testing Policy Statement\n",
+                  "label_level": "Appendix B to Part 252",
+                  "label_description": "Stress Testing Policy Statement\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 31926
+                }
+              ],
+              "descendant_range": "252.1 \u2013 252.221"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

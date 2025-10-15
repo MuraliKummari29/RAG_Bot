@@ -1,0 +1,131 @@
+
+<div class="part" id="part-715"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2020-01-14/title-12/part-715&quot;,&quot;citation&quot;:&quot;12 CFR Part 715&quot;}">PART 715 - SUPERVISORY COMMITTEE AUDITS AND VERIFICATIONS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/1761" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1761(b)</a>, <a href="https://www.govinfo.gov/link/uscode/12/1761d" class="usc external" target="_blank" rel="noopener noreferrer">1761d</a>, <a href="https://www.govinfo.gov/link/uscode/12/1782" class="usc external" target="_blank" rel="noopener noreferrer">1782(a)(6)</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/64-FR-41035" class="fr-reference" data-reference="64 FR 41035">64 FR 41035</a>, July 29, 1999, unless otherwise noted.
+</p></div>
+<div class="section" id="715.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2020-01-14/title-12/section-715.1","citation":"12 CFR 715.1"}'>§ 715.1 Scope of this part.</h4>
+<p>This part implements section 202(a)(6)(D) of the Federal Credit Union Act, <a href="https://www.govinfo.gov/link/uscode/12/1782" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1782(a)(6)(D)</a>, as added by section 201(a) of the Credit Union Membership Access Act, Pub. L. No. 105-219, 112 Stat. 918 (1998). This part prescribes the responsibilities of the Supervisory Committee to obtain an annual audit of the credit union according to its charter type and asset size, and to conduct a verification of members' accounts.</p>
+</div>
+
+<div class="section" id="715.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2020-01-14/title-12/section-715.2","citation":"12 CFR 715.2"}'>§ 715.2 Definitions used in this part.</h4>
+<p>As used in this part:</p>
+<div id="p-715.2(a)">
+<p class="indent-1" data-title="715.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> [Reserved]</p>
+</div>
+<div id="p-715.2(b)">
+<p class="indent-1" data-title="715.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Compensated person</em>  refers to any accounting/auditing professional, excluding a credit union employee, who is compensated for performing more than one supervisory committee audit and/or verification of members' accounts per calendar year.</p>
+</div>
+<div id="p-715.2(c)">
+<p class="indent-1" data-title="715.2(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Financial statements</em>  refers to a presentation of financial data, including accompanying notes, derived from accounting records of the credit union, and intended to disclose a credit union's economic resources or obligations at a point in time, or the changes therein for a period of time, in conformity with GAAP, as defined herein, or regulatory accounting procedures. Each of the following is considered to be a financial statement: a balance sheet or statement of financial condition; statement of income or statement of operations; statement of undivided earnings; statement of cash flows; statement of changes in members' equity; statement of revenue and expenses; and statement of cash receipts and disbursements.</p>
+</div>
+<div id="p-715.2(d)">
+<p class="indent-1" data-title="715.2(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Financial statement audit</em>  (also known as an “opinion audit”) refers to an audit of the financial statements of a credit union performed in accordance with GAAS by an independent person who is licensed by the appropriate State or jurisdiction. The objective of a financial statement audit is to express an opinion as to whether those financial statements of the credit union present fairly, in all material respects, the financial position and the results of its operations and its cash flows in conformity with GAAP, as defined herein, or regulatory accounting practices.</p>
+</div>
+<div id="p-715.2(e)">
+<p class="indent-1" data-title="715.2(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <em class="paragraph-heading">GAAP</em>  is an acronym for “generally accepted accounting principles” which refers to the conventions, rules, and procedures which define accepted accounting practice. GAAP includes both broad general guidelines and detailed practices and procedures, provides a standard by which to measure financial statement presentations, and encompasses not only accounting principles and practices but also the methods of applying them.</p>
+</div>
+<div id="p-715.2(f)">
+<p class="indent-1" data-title="715.2(f)"><span class="paragraph-hierarchy"><span class="paren">(</span>f<span class="paren">)</span></span> <em class="paragraph-heading">GAAS</em>  is an acronym for “generally accepted auditing standards” which refers to the standards approved and adopted by the American Institute of Certified Public Accountants which apply when an “independent, licensed certified public accountant” audits financial statements. Auditing standards differ from auditing procedures in that “procedures” address acts to be performed, whereas “standards” measure the quality of the performance of those acts and the objectives to be achieved by use of the procedures undertaken. In addition, auditing standards address the auditor's professional qualifications as well as the judgment exercised in performing the audit and in preparing the report of the audit.</p>
+</div>
+<div id="p-715.2(g)">
+<p class="indent-1" data-title="715.2(g)"><span class="paragraph-hierarchy"><span class="paren">(</span>g<span class="paren">)</span></span> <em class="paragraph-heading">Independent</em>  means the impartiality necessary for the dependability of the compensated auditor's findings. Independence requires the exercise of fairness toward credit union officials, members, creditors and others who may rely upon the report of a supervisory committee audit report.</p>
+</div>
+<div id="p-715.2(h)">
+<p class="indent-1" data-title="715.2(h)"><span class="paragraph-hierarchy"><span class="paren">(</span>h<span class="paren">)</span></span> <em class="paragraph-heading">Internal control</em>  refers to the process, established by the credit union's board of directors, officers and employees, designed to provide reasonable assurance of reliable financial reporting and safeguarding of assets against unauthorized acquisition, use, or disposition. A credit union's internal control structure consists of five components: control environment; risk assessment; control activities; information and communication; and monitoring. Reliable financial reporting refers to preparation of Call Reports (NCUA Forms 5300 and 5310) that meet management's financial reporting objectives. Internal control over safeguarding of assets against unauthorized acquisition, use, or disposition refers to prevention or timely detection of transactions involving such unauthorized access, use, or disposition of assets which could result in a loss that is material to the financial statements.</p>
+</div>
+<div id="p-715.2(i)">
+<p class="indent-1" data-title="715.2(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> <em class="paragraph-heading">Reportable conditions</em>  refers to a matter coming to the attention of the independent, compensated auditor which, in his or her judgment, represents a significant deficiency in the design or operation of the internal control structure of the credit union, which could adversely affect its ability to record, process, summarize, and report financial data consistent with the representations of management in the financial statements.</p>
+</div>
+<div id="p-715.2(j)">
+<p class="indent-1" data-title="715.2(j)"><span class="paragraph-hierarchy"><span class="paren">(</span>j<span class="paren">)</span></span> [Reserved]</p>
+</div>
+<div id="p-715.2(k)">
+<p class="indent-1" data-title="715.2(k)"><span class="paragraph-hierarchy"><span class="paren">(</span>k<span class="paren">)</span></span> <em class="paragraph-heading">State-licensed person</em>  refers to a certified public accountant or public accountant who is licensed by the State or jurisdiction where the credit union is principally located to perform accounting or auditing services for that credit union.</p>
+</div>
+<div id="p-715.2(l)">
+<p class="indent-1" data-title="715.2(l)"><span class="paragraph-hierarchy"><span class="paren">(</span>l<span class="paren">)</span></span> <em class="paragraph-heading">Supervisory committee</em>  refers to a supervisory committee as defined in Section 111(b) of the Federal Credit Union Act, <a href="https://www.govinfo.gov/link/uscode/12/1761" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1761(b)</a>. For some federally-insured state chartered credit unions, the “audit committee” designated by state statute or regulation is the equivalent of a supervisory committee.</p>
+</div>
+<div id="p-715.2(m)">
+<p class="indent-1" data-title="715.2(m)"><span class="paragraph-hierarchy"><span class="paren">(</span>m<span class="paren">)</span></span> <em class="paragraph-heading">Supervisory committee audit</em>  refers to an engagement under either <a href="/on/2020-01-14/title-12/section-715.5" class="cfr external">§ 715.5</a> or <a href="/on/2020-01-14/title-12/part-715/section-715.6" class="cfr external">§ 715.6 of this part</a>.</p>
+</div>
+<div id="p-715.2(n)"><p class="indent-1" data-title="715.2(n)"><span class="paragraph-hierarchy"><span class="paren">(</span>n<span class="paren">)</span></span> <em class="paragraph-heading">Working papers</em>  refers to the principal record, in any form, of the work performed by the auditor and/or supervisory committee to support its findings and/or conclusions concerning significant matters. Examples include the written record of procedures applied, tests performed, information obtained, and pertinent conclusions reached in the engagement, proprietary audit programs, analyses, memoranda, letters of confirmation and representation, abstracts of credit union documents, reviewer's notes, if retained, and schedules or commentaries prepared or obtained in the course of the engagement.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/64-FR-41035" class="fr-reference" data-reference="64 FR 41035">64 FR 41035</a>, July 29, 1999, as amended at <a href="https://www.federalregister.gov/citation/66-FR-65624" class="fr-reference" data-reference="66 FR 65624">66 FR 65624</a>, Dec. 20, 2001; <a href="https://www.federalregister.gov/citation/84-FR-53307" class="fr-reference" data-reference="84 FR 53307">84 FR 53307</a>, Oct. 7, 2019]
+</p>
+</div>
+
+<div class="section" id="715.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2020-01-14/title-12/section-715.3","citation":"12 CFR 715.3"}'>§ 715.3 General responsibilities of the Supervisory Committee.</h4>
+<div id="p-715.3(a)">
+<p class="indent-1" data-title="715.3(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Basic.</em>  The supervisory committee is responsible for ensuring that the board of directors and management of the credit union—</p>
+<div id="p-715.3(a)(1)">
+<p class="indent-2" data-title="715.3(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Meet required financial reporting objectives and</p>
+</div>
+<div id="p-715.3(a)(2)">
+<p class="indent-2" data-title="715.3(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Establish practices and procedures sufficient to safeguard members' assets.</p>
+</div>
+</div>
+<div id="p-715.3(b)">
+<p class="indent-1" data-title="715.3(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Specific.</em>  To carry out the responsibilities set forth in <a href="/on/2020-01-14/title-12/section-715.3#p-715.3(a)" class="cfr external">paragraph (a)</a> of this section, the supervisory committee must determine whether:</p>
+<div id="p-715.3(b)(1)">
+<p class="indent-2" data-title="715.3(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Internal controls are established and effectively maintained to achieve the credit union's financial reporting objectives which must be sufficient to satisfy the requirements of the supervisory committee audit, verification of members' accounts and its additional responsibilities;</p>
+</div>
+<div id="p-715.3(b)(2)">
+<p class="indent-2" data-title="715.3(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The credit union's accounting records and financial reports are promptly prepared and accurately reflect operations and results;</p>
+</div>
+<div id="p-715.3(b)(3)">
+<p class="indent-2" data-title="715.3(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> The relevant plans, policies, and control procedures established by the board of directors are properly administered; and</p>
+</div>
+<div id="p-715.3(b)(4)">
+<p class="indent-2" data-title="715.3(b)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Policies and control procedures are sufficient to safeguard against error, conflict of interest, self-dealing and fraud.</p>
+</div>
+</div>
+<div id="p-715.3(c)">
+<p class="indent-1" data-title="715.3(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Mandates.</em>  In carrying out the responsibilities set forth in <a href="/on/2020-01-14/title-12/section-715.3#p-715.3(a)" class="cfr external">paragraphs (a)</a> and <a href="/on/2020-01-14/title-12/section-715.3#p-715.3(b)" class="cfr external">(b)</a> of this section, the Supervisory Committee must:</p>
+<div id="p-715.3(c)(1)">
+<p class="indent-2" data-title="715.3(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Ensure that the credit union adheres to the measurement and filing requirements for reports filed with the NCUA Board under <a href="/on/2020-01-14/title-12/section-741.6" class="cfr external">§ 741.6 of this chapter</a>;</p>
+</div>
+<div id="p-715.3(c)(2)">
+<p class="indent-2" data-title="715.3(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Perform or obtain a supervisory committee audit, as prescribed in <a href="/on/2020-01-14/title-12/part-715/section-715.4" class="cfr external">§ 715.4 of this part</a>;</p>
+</div>
+<div id="p-715.3(c)(3)">
+<p class="indent-2" data-title="715.3(c)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Verify or cause the verification of members' passbooks and accounts against the records of the credit union, as prescribed in <a href="/on/2020-01-14/title-12/part-715/section-715.8" class="cfr external">§ 715.8 of this part</a>;</p>
+</div>
+<div id="p-715.3(c)(4)"><p class="indent-2" data-title="715.3(c)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Act to avoid imposition of sanctions for failure to comply with the requirements of this part, as prescribed in <a href="/on/2020-01-14/title-12/part-715/section-715.11" class="cfr external">§§ 715.11</a> and <a href="/on/2020-01-14/title-12/part-715/section-715.12" class="cfr external">715.12 of this part</a>.</p></div>
+</div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/64-FR-41035" class="fr-reference" data-reference="64 FR 41035">64 FR 41035</a>, July 29, 1999, as amended at <a href="https://www.federalregister.gov/citation/69-FR-27828" class="fr-reference" data-reference="69 FR 27828">69 FR 27828</a>, May 17, 2004]
+</p>
+</div>
+
+<div class="section" id="715.4">
+<h4 data-hierarchy-metadata='{"path":"/on/2020-01-14/title-12/section-715.4","citation":"12 CFR 715.4"}'>§ 715.4 Audit responsibility of the Supervisory Committee.</h4>
+<div id="p-715.4(a)">
+<p class="indent-1" data-title="715.4(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Annual audit requirement.</em>  A federally-insured credit union is required to obtain an annual supervisory committee audit which occurs at least once every calendar year (period of performance) and must cover the period elapsed since the last audit period (period effectively covered).</p>
+</div>
+<div id="p-715.4(b)">
+<p class="indent-1" data-title="715.4(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Financial statement audit option.</em>  Any federally-insured credit union, whether Federal or State chartered and regardless of asset size, may choose to fulfill its Supervisory Committee audit responsibility by obtaining an annual audit of its financial statements performed in accordance with GAAS by an independent person who is licensed to do so by the State or jurisdiction in which the credit union is principally located. (A “financial statement audit” is distinct from a “supervisory committee audit,” although a financial statement audit is included among the options for fulfilling the supervisory committee audit requirement in this section. <em>Compare</em> <a href="/on/2020-01-14/title-12/section-715.2#p-715.2(c)" class="cfr external">§ 715.2(c)</a>.)</p>
+</div>
+<div id="p-715.4(c)"><p class="indent-1" data-title="715.4(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Other audit options.</em>  A federally insured credit union which does not choose to obtain a financial statement audit as permitted by subsection (b) must fulfill its supervisory audit responsibility under either of <a href="/on/2020-01-14/title-12/section-715.5" class="cfr external">§ 715.5</a> or <a href="/on/2020-01-14/title-12/part-715/section-715.6" class="cfr external">§ 715.6 of this part</a>, whichever is applicable. <em>See</em> Table 1. For purposes of this part, a credit union's asset size is the amount of total assets reported in the year-end Call Report (NCUA Form 5300) filed for the calendar year-end immediately preceding the period under audit.</p></div>
+<div class="table-wrapper">
+<div class="gpotbl_div"><table border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<caption><p class="title">Table 1 to <a href="/on/2020-01-14/title-12/section-715.4" class="cfr external">§ 715.4</a></p></caption>
+<thead>
+<tr>
+<th class="center border-top-single border-bottom-single border-right-single">Type of charter</th>
+<th class="center border-top-single border-bottom-single border-right-single">Asset size</th>
+<th class="center border-top-single border-bottom-single border-right-single">Minimum audit required to fulfill supervisory committee audit responsibility <sup>1</sup>
+</th>
+<th class="center border-top-single border-bottom-single">Part 715<br>section</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="left border-right-single">Federal Charter</td>
+<td class="left border-right-single">$500 Million or more</td>
+<td class="left border-right-single">Financial statement audit per GAAS by independent, State-licensed person</td>
+<td class="righ

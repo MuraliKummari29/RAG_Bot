@@ -1,0 +1,867 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36340529,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5017867,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4207928,
+          "children": [
+            {
+              "identifier": "390",
+              "label": "Part 390 - Regulations Transferred from the Office of Thrift Supervision",
+              "label_level": "Part 390",
+              "label_description": "Regulations Transferred from the Office of Thrift Supervision",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 71145,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subparts A - P [Reserved]",
+                  "label_level": "Subparts A - P",
+                  "label_description": "Subparts A - P [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "Q",
+                  "label": "Subpart Q - Definitions for Regulations Affecting All State Savings Associations",
+                  "label_level": "Subpart Q",
+                  "label_description": "Definitions for Regulations Affecting All State Savings Associations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 29337,
+                  "children": [
+                    {
+                      "identifier": "390.280",
+                      "label": "\u00a7 390.280 When do the definitions in this subpart apply?",
+                      "label_level": "\u00a7 390.280",
+                      "label_description": "When do the definitions in this subpart apply?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 387
+                    },
+                    {
+                      "identifier": "390.281",
+                      "label": "\u00a7 390.281 Account.",
+                      "label_level": "\u00a7 390.281",
+                      "label_description": "Account.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 547
+                    },
+                    {
+                      "identifier": "390.282",
+                      "label": "\u00a7 390.282 Accountholder.",
+                      "label_level": "\u00a7 390.282",
+                      "label_description": "Accountholder.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 518
+                    },
+                    {
+                      "identifier": "390.283",
+                      "label": "\u00a7 390.283 Affiliate.",
+                      "label_level": "\u00a7 390.283",
+                      "label_description": "Affiliate.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1475
+                    },
+                    {
+                      "identifier": "390.284",
+                      "label": "\u00a7 390.284 Affiliated person.",
+                      "label_level": "\u00a7 390.284",
+                      "label_description": "Affiliated person.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2507
+                    },
+                    {
+                      "identifier": "390.285",
+                      "label": "\u00a7 390.285 Audit period.",
+                      "label_level": "\u00a7 390.285",
+                      "label_description": "Audit period.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 438
+                    },
+                    {
+                      "identifier": "390.286",
+                      "label": "\u00a7 390.286 Certificate account.",
+                      "label_level": "\u00a7 390.286",
+                      "label_description": "Certificate account.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 375
+                    },
+                    {
+                      "identifier": "390.287",
+                      "label": "\u00a7 390.287 Consumer credit.",
+                      "label_level": "\u00a7 390.287",
+                      "label_description": "Consumer credit.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1241
+                    },
+                    {
+                      "identifier": "390.288",
+                      "label": "\u00a7 390.288 Controlling person.",
+                      "label_level": "\u00a7 390.288",
+                      "label_description": "Controlling person.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1382
+                    },
+                    {
+                      "identifier": "390.289",
+                      "label": "\u00a7 390.289 Corporation.",
+                      "label_level": "\u00a7 390.289",
+                      "label_description": "Corporation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 326
+                    },
+                    {
+                      "identifier": "390.290",
+                      "label": "\u00a7 390.290 Demand accounts.",
+                      "label_level": "\u00a7 390.290",
+                      "label_description": "Demand accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 536
+                    },
+                    {
+                      "identifier": "390.291",
+                      "label": "\u00a7 390.291 Director.",
+                      "label_level": "\u00a7 390.291",
+                      "label_description": "Director.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 592
+                    },
+                    {
+                      "identifier": "390.292",
+                      "label": "\u00a7 390.292 Financial institution.",
+                      "label_level": "\u00a7 390.292",
+                      "label_description": "Financial institution.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 379
+                    },
+                    {
+                      "identifier": "390.293",
+                      "label": "\u00a7 390.293 Immediate family.",
+                      "label_level": "\u00a7 390.293",
+                      "label_description": "Immediate family.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 613
+                    },
+                    {
+                      "identifier": "390.294",
+                      "label": "\u00a7 390.294 Land loan.",
+                      "label_level": "\u00a7 390.294",
+                      "label_description": "Land loan.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 693
+                    },
+                    {
+                      "identifier": "390.295",
+                      "label": "\u00a7 390.295 Low-rent housing.",
+                      "label_level": "\u00a7 390.295",
+                      "label_description": "Low-rent housing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 532
+                    },
+                    {
+                      "identifier": "390.296",
+                      "label": "\u00a7 390.296 Money Market Deposit Accounts.",
+                      "label_level": "\u00a7 390.296",
+                      "label_description": "Money Market Deposit Accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2810
+                    },
+                    {
+                      "identifier": "390.297",
+                      "label": "\u00a7 390.297 Negotiable Order of Withdrawal Accounts.",
+                      "label_level": "\u00a7 390.297",
+                      "label_description": "Negotiable Order of Withdrawal Accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1027
+                    },
+                    {
+                      "identifier": "390.298",
+                      "label": "\u00a7 390.298 Nonresidential construction loan.",
+                      "label_level": "\u00a7 390.298",
+                      "label_description": "Nonresidential construction loan.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 375
+                    },
+                    {
+                      "identifier": "390.299",
+                      "label": "\u00a7 390.299 Nonwithdrawable account.",
+                      "label_level": "\u00a7 390.299",
+                      "label_description": "Nonwithdrawable account.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 699
+                    },
+                    {
+                      "identifier": "390.300",
+                      "label": "\u00a7 390.300 Note account.",
+                      "label_level": "\u00a7 390.300",
+                      "label_description": "Note account.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 504
+                    },
+                    {
+                      "identifier": "390.301",
+                      "label": "\u00a7 390.301 [Reserved]",
+                      "label_level": "\u00a7 390.301",
+                      "label_description": "\u00a7 390.301 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 224
+                    },
+                    {
+                      "identifier": "390.302",
+                      "label": "\u00a7 390.302 Officer.",
+                      "label_level": "\u00a7 390.302",
+                      "label_description": "Officer.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 872
+                    },
+                    {
+                      "identifier": "390.303",
+                      "label": "\u00a7 390.303 Parent company; subsidiary.",
+                      "label_level": "\u00a7 390.303",
+                      "label_description": "Parent company; subsidiary.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 597
+                    },
+                    {
+                      "identifier": "390.304",
+                      "label": "\u00a7 390.304 Political subdivision.",
+                      "label_level": "\u00a7 390.304",
+                      "label_description": "Political subdivision.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1012
+                    },
+                    {
+                      "identifier": "390.305",
+                      "label": "\u00a7 390.305 Principal office.",
+                      "label_level": "\u00a7 390.305",
+                      "label_description": "Principal office.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 428
+                    },
+                    {
+                      "identifier": "390.306",
+                      "label": "\u00a7 390.306 Public unit.",
+                      "label_level": "\u00a7 390.306",
+                      "label_description": "Public unit.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 480
+                    },
+                    {
+                      "identifier": "390.307",
+                      "label": "\u00a7 390.307 Savings account.",
+                      "label_level": "\u00a7 390.307",
+                      "label_description": "Savings account.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 488
+                    },
+                    {
+                      "identifier": "390.308",
+                      "label": "\u00a7 390.308 State savings association.",
+                      "label_level": "\u00a7 390.308",
+                      "label_description": "State savings association.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1025
+                    },
+                    {
+                      "identifier": "390.309",
+                      "label": "\u00a7 390.309 Security.",
+                      "label_level": "\u00a7 390.309",
+                      "label_description": "Security.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 971
+                    },
+                    {
+                      "identifier": "390.310",
+                      "label": "\u00a7 390.310 Service corporation.",
+                      "label_level": "\u00a7 390.310",
+                      "label_description": "Service corporation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 571
+                    },
+                    {
+                      "identifier": "390.311",
+                      "label": "\u00a7 390.311 State.",
+                      "label_level": "\u00a7 390.311",
+                      "label_description": "State.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 354
+                    },
+                    {
+                      "identifier": "390.312",
+                      "label": "\u00a7 390.312 Subordinated debt security.",
+                      "label_level": "\u00a7 390.312",
+                      "label_description": "Subordinated debt security.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 503
+                    },
+                    {
+                      "identifier": "390.313",
+                      "label": "\u00a7 390.313 Tax and loan account.",
+                      "label_level": "\u00a7 390.313",
+                      "label_description": "Tax and loan account.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 519
+                    },
+                    {
+                      "identifier": "390.314",
+                      "label": "\u00a7 390.314 United States Treasury General Account.",
+                      "label_level": "\u00a7 390.314",
+                      "label_description": "United States Treasury General Account.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 611
+                    },
+                    {
+                      "identifier": "390.315",
+                      "label": "\u00a7 390.315 United States Treasury Time Deposit Open Account.",
+                      "label_level": "\u00a7 390.315",
+                      "label_description": "United States Treasury Time Deposit Open Account.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 656
+                    },
+                    {
+                      "identifier": "390.316",
+                      "label": "\u00a7 390.316 With recourse.",
+                      "label_level": "\u00a7 390.316",
+                      "label_description": "With recourse.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2018-04-26T01:00:00-0400",
+                      "size": 2070
+                    }
+                  ],
+                  "descendant_range": "390.280 \u2013 390.316"
+                },
+                {
+                  "identifier": "R-V",
+                  "label": "Subparts R-V [Reserved]",
+                  "label_level": "Subparts R-V",
+                  "label_description": "Subparts R-V [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "W",
+                  "label": "Subpart W - Securities Offerings",
+                  "label_level": "Subpart W",
+                  "label_description": "Securities Offerings",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 41808,
+                  "children": [
+                    {
+                      "identifier": "390.410",
+                      "label": "\u00a7 390.410 Definitions.",
+                      "label_level": "\u00a7 390.410",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 9401
+                    },
+                    {
+                      "identifier": "390.411",
+                      "label": "\u00a7 390.411 Offering circular requirement.",
+                      "label_level": "\u00a7 390.411",
+                      "label_description": "Offering circular requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2115
+                    },
+                    {
+                      "identifier": "390.412",
+                      "label": "\u00a7 390.412 Exemptions.",
+                      "label_level": "\u00a7 390.412",
+                      "label_description": "Exemptions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2133
+                    },
+                    {
+                      "identifier": "390.413",
+                      "label": "\u00a7 390.413 Non-public offering.",
+                      "label_level": "\u00a7 390.413",
+                      "label_description": "Non-public offering.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4410
+                    },
+                    {
+                      "identifier": "390.414",
+                      "label": "\u00a7 390.414 Filing and signature requirements.",
+                      "label_level": "\u00a7 390.414",
+                      "label_description": "Filing and signature requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3069
+                    },
+                    {
+                      "identifier": "390.415",
+                      "label": "\u00a7 390.415 Effective date.",
+                      "label_level": "\u00a7 390.415",
+                      "label_description": "Effective date.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1749
+                    },
+                    {
+                      "identifier": "390.416",
+                      "label": "\u00a7 390.416 Form, content, and accounting.",
+                      "label_level": "\u00a7 390.416",
+                      "label_description": "Form, content, and accounting.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3339
+                    },
+                    {
+                      "identifier": "390.417",
+                      "label": "\u00a7 390.417 Use of the offering circular.",
+                      "label_level": "\u00a7 390.417",
+                      "label_description": "Use of the offering circular.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1268
+                    },
+                    {
+                      "identifier": "390.418",
+                      "label": "\u00a7 390.418 Escrow requirement.",
+                      "label_level": "\u00a7 390.418",
+                      "label_description": "Escrow requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1099
+                    },
+                    {
+                      "identifier": "390.419",
+                      "label": "\u00a7 390.419 Unsafe or unsound practices.",
+                      "label_level": "\u00a7 390.419",
+                      "label_description": "Unsafe or unsound practices.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1154
+                    },
+                    {
+                      "identifier": "390.420",
+                      "label": "\u00a7 390.420 Withdrawal or abandonment.",
+                      "label_level": "\u00a7 390.420",
+                      "label_description": "Withdrawal or abandonment.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1145
+                    },
+                    {
+                      "identifier": "390.421",
+                      "label": "\u00a7 390.421 Securities sale report.",
+                      "label_level": "\u00a7 390.421",
+                      "label_description": "Securities sale report.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2000
+                    },
+                    {
+                      "identifier": "390.422",
+                      "label": "\u00a7 390.422 Public disclosure and confidential treatment.",
+                      "label_level": "\u00a7 390.422",
+                      "label_description": "Public disclosure and confidential treatment.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 815
+                    },
+                    {
+                      "identifier": "390.423",
+                      "label": "\u00a7 390.423 Waiver.",
+                      "label_level": "\u00a7 390.423",
+                      "label_description": "Waiver.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 798
+                    },
+                    {
+                      "identifier": "390.424",
+                      "label": "\u00a7 390.424 Requests for interpretive advice or waiver.",
+                      "label_level": "\u00a7 390.424",
+                      "label_description": "Requests for interpretive advice or waiver.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 851
+                    },
+                    {
+                      "identifier": "390.425",
+                      "label": "\u00a7 390.425 Delayed or continuous offering and sale of securities.",
+                      "label_level": "\u00a7 390.425",
+                      "label_description": "Delayed or continuous offering and sale of securities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 667
+                    },
+                    {
+                      "identifier": "390.426",
+                      "label": "\u00a7 390.426 Sales of securities at an office of a State savings association.",
+                      "label_level": "\u00a7 390.426",
+                      "label_description": "Sales of securities at an office of a State savings association.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 464
+                    },
+                    {
+                      "identifier": "390.427",
+                      "label": "\u00a7 390.427 Current and periodic reports.",
+                      "label_level": "\u00a7 390.427",
+                      "label_description": "Current and periodic reports.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1596
+                    },
+                    {
+                      "identifier": "390.428",
+                      "label": "\u00a7 390.428 Approval of the security.",
+                      "label_level": "\u00a7 390.428",
+                      "label_description": "Approval of the security.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 510
+                    },
+                    {
+                      "identifier": "390.429",
+                      "label": "\u00a7 390.429 Form for securities sale report.",
+                      "label_level": "\u00a7 390.429",
+                      "label_description": "Form for securities sale report.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2291
+                    },
+                    {
+                      "identifier": "390.430",
+                      "label": "\u00a7 390.430 Filing of copies of offering circulars in certain exempt offerings.",
+                      "label_level": "\u00a7 390.430",
+                      "label_description": "Filing of copies of offering circulars in certain exempt offerings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 934
+                    }
+                  ],
+                  "descendant_range": "390.410 \u2013 390.430"
+                },
+                {
+                  "identifier": "X-Z",
+                  "label": "Subpart X-Z [Reserved]",
+                  "label_level": "Subpart X-Z",
+                  "label_description": "Subpart X-Z [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                }
+              ],
+              "descendant_range": "390.280 \u2013 390.430"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

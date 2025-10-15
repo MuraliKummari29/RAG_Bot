@@ -1,0 +1,154 @@
+
+<div class="part" id="part-725"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2023-01-01/title-12/part-725&quot;,&quot;citation&quot;:&quot;12 CFR Part 725&quot;}">PART 725 - NATIONAL CREDIT UNION ADMINISTRATION CENTRAL LIQUIDITY FACILITY
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/1795f" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1795f(a)(2)</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/44-FR-49437" class="fr-reference" data-reference="44 FR 49437">44 FR 49437</a>, Aug. 23, 1979, unless otherwise noted.
+</p></div>
+<div class="editorial-note"><div class="box box-published no-footer"><div class="seal-block seal-block-header"><div class="seal-content"><h6>Editorial Note</h6></div></div><div class="content-block "><h4 class="inline-header">Editorial Note:</h4>
+<p class="inline-paragraph">Nomenclature changes to part 725 appear at <a href="https://www.federalregister.gov/citation/84-FR-1608" class="fr-reference" data-reference="84 FR 1608">84 FR 1608</a>, Feb. 5, 2019.</p></div></div></div>
+<div class="section" id="725.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2023-01-01/title-12/section-725.1","citation":"12 CFR 725.1"}'>§ 725.1 Scope.</h4>
+<p>This part contains the regulations implementing the National Credit Union Central Liquidity Facility Act, subchapter III of the Federal Credit Union Act. The National Credit Union Administration Central Liquidity Facility is a mixed-ownership Government corporation within the National Credit Union Administration. It is managed by the National Credit Union Administration Board and is owned by its member credit unions. The purpose of the Facility is to improve the general financial stability of credit unions by meeting their liquidity needs and thereby encourage savings, support consumer and mortgage lending and provide basic financial resources to all segments of the economy.</p>
+</div>
+
+<div class="section" id="725.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2023-01-01/title-12/section-725.2","citation":"12 CFR 725.2"}'>§ 725.2 Definitions.</h4>
+<p>As used in this part:</p>
+<div id="p-725.2(a)">
+<p class="indent-1" data-title="725.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Agent</em>  means an Agent member of the Facility.</p>
+</div>
+<div id="p-725.2(b)">
+<p class="indent-1" data-title="725.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Agent group</em>  means an Agent member of the Facility consisting of a group of corporate credit unions, one of which is designated as the group's <em>Agent group representative</em> and authorized to transact business with the Facility on behalf of the group or any member of the group.</p>
+</div>
+<div id="p-725.2(c)">
+<p class="indent-1" data-title="725.2(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Agent loan</em>  means an advance of funds by an Agent to a member natural person credit union to meet liquidity needs which have been the basis for a Facility advance.</p>
+</div>
+<div id="p-725.2(d)">
+<p class="indent-1" data-title="725.2(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Corporate credit union</em>  means a Federal or state-chartered credit union primarily serving other credit unions. A credit union is primarily serving other credit unions when the total dollar amount of the shares and deposits received from other credit unions plus loans to other credit unions exceeds 50 percent of the total dollar amount of all shares and deposits plus loans during the qualifying period, as defined in <a href="/on/2023-01-01/title-12/section-725.2#p-725.2(o)" class="cfr external">paragraph (o)</a> of this section.</p>
+</div>
+<div id="p-725.2(e)">
+<p class="indent-1" data-title="725.2(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <span class="paragraph-heading"><em>Facility</em> or <em>Central Liquidity Facility</em></span>  means the National Credit Union Administration Central Liquidity Facility.</p>
+</div>
+<div id="p-725.2(f)">
+<p class="indent-1" data-title="725.2(f)"><span class="paragraph-hierarchy"><span class="paren">(</span>f<span class="paren">)</span></span> <em class="paragraph-heading">Facility advance</em>  means an advance of funds by the Facility to a Regular or Agent member.</p>
+</div>
+<div id="p-725.2(g)">
+<p class="indent-1" data-title="725.2(g)"><span class="paragraph-hierarchy"><span class="paren">(</span>g<span class="paren">)</span></span> <em class="paragraph-heading">Facility lending officer</em>  means any employee of the Facility or the National Credit Union Administration who has been designated by the NCUA Board as a Facility lending officer.</p>
+</div>
+<div id="p-725.2(h)">
+<p class="indent-1" data-title="725.2(h)"><span class="paragraph-hierarchy"><span class="paren">(</span>h<span class="paren">)</span></span> <em class="paragraph-heading">Liquid assets</em>  means the following unpledged assets:</p>
+<div id="p-725.2(h)(1)">
+<p class="indent-2" data-title="725.2(h)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Cash on hand;</p>
+</div>
+<div id="p-725.2(h)(2)">
+<p class="indent-2" data-title="725.2(h)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Share or deposit accounts with remaining maturities of one year or less maintained in corporate credit unions or institutions insured by the Federal Deposit Insurance Corporation;</p>
+</div>
+<div id="p-725.2(h)(3)">
+<p class="indent-2" data-title="725.2(h)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Investments in obligations of the United States or any agency thereof, or securities fully guaranteed as to principal and interest thereby, which are authorized under <a href="https://www.govinfo.gov/link/uscode/12/1757" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1757(7)</a> and which have a remaining maturity of one year or less;</p>
+</div>
+<div id="p-725.2(h)(4)">
+<p class="indent-2" data-title="725.2(h)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Common trust investments and similar investments in funds or securities authorized for Federal credit unions, the objectives of which are to provide daily liquidity for participating credit unions;</p>
+</div>
+<div id="p-725.2(h)(5)">
+<p class="indent-2" data-title="725.2(h)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> Shares in the National Credit Union Administration Central Liquidity Facility or in special share accounts authorized by <a href="/on/2023-01-01/title-12/part-725/section-725.7" class="cfr external">§ 725.7 of this part</a>;</p>
+</div>
+<div id="p-725.2(h)(6)">
+<p class="indent-2" data-title="725.2(h)(6)"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> In the case of a federally insured state-chartered credit union, any asset held in satisfaction of liquidity requirements imposed by applicable state law or regulation; and</p>
+</div>
+<div id="p-725.2(h)(7)">
+<p class="indent-2" data-title="725.2(h)(7)"><span class="paragraph-hierarchy"><span class="paren">(</span>7<span class="paren">)</span></span> Balances maintained by federally insured credit unions in a Federal Reserve bank, or in a pass-through account to a Federal Reserve bank, pursuant to the requirements of section 19(b) of the Federal Reserve Act (<a href="https://www.govinfo.gov/link/uscode/12/461" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 461(b)</a>).</p>
+</div>
+</div>
+<div id="p-725.2(i)">
+<p class="indent-1" data-title="725.2(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> <em class="paragraph-heading">Liquidity needs</em>  means:</p>
+<div id="p-725.2(i)(1)">
+<p class="indent-2" data-title="725.2(i)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> From April 29, 2020 to December 31, 2021, the needs of credit unions for:</p>
+<div id="p-725.2(i)(1)(i)">
+<p class="indent-3" data-title="725.2(i)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Short-term adjustment credit available to assist in meeting temporary requirements for funds or to cushion more persistent outflows of funds pending an orderly adjustment of credit union assets and liabilities;</p>
+</div>
+<div id="p-725.2(i)(1)(ii)">
+<p class="indent-3" data-title="725.2(i)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Seasonal credit available for longer periods to assist in meeting seasonal needs for funds arising from a combination of expected patterns of movement in share and deposit accounts and loans; and</p>
+</div>
+<div id="p-725.2(i)(1)(iii)">
+<p class="indent-3" data-title="725.2(i)(1)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Protracted adjustment credit available in the event of unusual or emergency circumstances of a longer-term nature resulting from national, regional or local difficulties.</p>
+</div>
+</div>
+<div id="p-725.2(i)(2)">
+<p class="indent-2" data-title="725.2(i)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> After December 31, 2021, the needs of credit unions primarily serving natural persons for:</p>
+<div id="p-725.2(i)(2)(i)">
+<p class="indent-3" data-title="725.2(i)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Short-term adjustment credit available to assist in meeting temporary requirements for funds or to cushion more persistent outflows of funds pending an orderly adjustment of credit union assets and liabilities;</p>
+</div>
+<div id="p-725.2(i)(2)(ii)">
+<p class="indent-3" data-title="725.2(i)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Seasonal credit available for longer periods to assist in meeting seasonal needs for funds arising from a combination of expected patterns of movement in share and deposit accounts and loans; and</p>
+</div>
+<div id="p-725.2(i)(2)(iii)">
+<p class="indent-3" data-title="725.2(i)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Protracted adjustment credit available in the event of unusual or emergency circumstances of a longer-term nature resulting from national, regional or local difficulties.</p>
+</div>
+</div>
+</div>
+<div id="p-725.2(j)">
+<p class="indent-1" data-title="725.2(j)"><span class="paragraph-hierarchy"><span class="paren">(</span>j<span class="paren">)</span></span> <em class="paragraph-heading">Management policies</em>  means policies of a credit union with respect to membership, shares, deposits, dividends, interest rates, lending, investing, borrowing, safeguarding of assets, hiring, training and supervision of employees, and general operating and control practices and procedures.</p>
+</div>
+<div id="p-725.2(k)">
+<p class="indent-1" data-title="725.2(k)"><span class="paragraph-hierarchy"><span class="paren">(</span>k<span class="paren">)</span></span> <em class="paragraph-heading">Member</em>  means a Regular or Agent member of the Facility, unless the context indicates otherwise.</p>
+</div>
+<div id="p-725.2(l)">
+<p class="indent-1" data-title="725.2(l)"><span class="paragraph-hierarchy"><span class="paren">(</span>l<span class="paren">)</span></span> <em class="paragraph-heading">Member natural person credit union</em>  means a natural person credit union which is a member of an Agent or of any corporate credit union in an Agent group. Member natural person credit unions are not members of the Facility unless they are also Regular members of the Facility.</p>
+</div>
+<div id="p-725.2(m)">
+<p class="indent-1" data-title="725.2(m)"><span class="paragraph-hierarchy"><span class="paren">(</span>m<span class="paren">)</span></span> <em class="paragraph-heading">Natural person credit union</em>  means a Federal or state-chartered credit union primarily serving natural persons. A credit union is primarily serving natural persons if it is not a corporate credit union as defined in <a href="/on/2023-01-01/title-12/section-725.2#p-725.2(d)" class="cfr external">paragraph (d)</a> of this section.</p>
+</div>
+<div id="p-725.2(n)">
+<p class="indent-1" data-title="725.2(n)"><span class="paragraph-hierarchy"><span class="paren">(</span>n<span class="paren">)</span></span> <em class="paragraph-heading">Paid-in and unimpaired capital and surplus</em>  means shares and deposits plus post-closing, undivided earnings. This does not include regular reserves or special reserves required by law, regulation or special agreement between the credit union and its regulator or share insurer.</p>
+</div>
+<div id="p-725.2(o)">
+<p class="indent-1" data-title="725.2(o)"><span class="paragraph-hierarchy"><span class="paren">(</span>o<span class="paren">)</span></span> <em class="paragraph-heading">Qualifying Period</em>  means:</p>
+<div id="p-725.2(o)(1)">
+<p class="indent-2" data-title="725.2(o)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> For initial qualification, any 7 months out of the 12 months immediately preceding the month in which application is made to become a member of the Facility; and</p>
+</div>
+<div id="p-725.2(o)(2)">
+<p class="indent-2" data-title="725.2(o)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> For qualification during each subsequent calendar year, any 7 months out of the previous calendar year.</p>
+</div>
+</div>
+<div id="p-725.2(p)"><p class="indent-1" data-title="725.2(p)"><span class="paragraph-hierarchy"><span class="paren">(</span>p<span class="paren">)</span></span> <em class="paragraph-heading">Stock subscription</em>  means the stock subscription required for membership in the Facility. “Total subscribed Facility stock” is the sum of all members' stock subscriptions.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/44-FR-49437" class="fr-reference" data-reference="44 FR 49437">44 FR 49437</a>, Aug. 23, 1979, as amended at <a href="https://www.federalregister.gov/citation/53-FR-22472" class="fr-reference" data-reference="53 FR 22472">53 FR 22472</a>, June 16, 1988; <a href="https://www.federalregister.gov/citation/66-FR-65624" class="fr-reference" data-reference="66 FR 65624">66 FR 65624</a>, Dec. 20, 2001; <a href="https://www.federalregister.gov/citation/78-FR-32545" class="fr-reference" data-reference="78 FR 32545">78 FR 32545</a>, May 31, 2013; <a href="https://www.federalregister.gov/citation/84-FR-1608" class="fr-reference" data-reference="84 FR 1608">84 FR 1608</a>, Feb. 5, 2019; <a href="https://www.federalregister.gov/citation/85-FR-23735" class="fr-reference" data-reference="85 FR 23735">85 FR 23735</a>, Apr. 29, 2020; <a href="https://www.federalregister.gov/citation/86-FR-15571" class="fr-reference" data-reference="86 FR 15571">86 FR 15571</a>, Mar. 24, 2021]
+</p>
+</div>
+
+<div class="section" id="725.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2023-01-01/title-12/section-725.3","citation":"12 CFR 725.3"}'>§ 725.3 Regular membership.</h4>
+<div id="p-725.3(a)">
+<p class="indent-1" data-title="725.3(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> A natural person credit union may become a Regular member of the Facility by:</p>
+<div id="p-725.3(a)(1)">
+<p class="indent-2" data-title="725.3(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Making application on a form approved by the Facility;</p>
+</div>
+<div id="p-725.3(a)(2)">
+<p class="indent-2" data-title="725.3(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Subscribing to capital stock of the Facility in an amount equal to one-half of 1 percent of the credit union's paid-in and unimpaired capital and surplus, as determined in accordance with <a href="/on/2023-01-01/title-12/part-725/section-725.5#p-725.5(b)" class="cfr external">§ 725.5(b) of this part</a>, and forwarding with its completed application funds equal to one-half of this stock subscription; and</p>
+</div>
+<div id="p-725.3(a)(3)">
+<p class="indent-2" data-title="725.3(a)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Furnishing the following reports and documents with the completed membership application:</p>
+<div id="p-725.3(a)(3)(i)">
+<p class="indent-3" data-title="725.3(a)(3)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> A copy of the credit union's financial and statistical report for the most recent calendar month; and</p>
+</div>
+<div id="p-725.3(a)(3)(ii)">
+<p class="indent-3" data-title="725.3(a)(3)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Copies of the credit union's charter and bylaws, unless the credit union is federally chartered.</p>
+</div>
+</div>
+</div>
+<div id="p-725.3(b)"><p class="indent-1" data-title="725.3(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> [Reserved]</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/44-FR-49437" class="fr-reference" data-reference="44 FR 49437">44 FR 49437</a>, Aug. 23, 1979, as amended at <a href="https://www.federalregister.gov/citation/47-FR-1371" class="fr-reference" data-reference="47 FR 1371">47 FR 1371</a>, Jan. 13, 1982; <a href="https://www.federalregister.gov/citation/84-FR-1608" class="fr-reference" data-reference="84 FR 1608">84 FR 1608</a>, Feb. 5, 2019; <a href="https://www.federalregister.gov/citation/85-FR-23735" class="fr-reference" data-reference="85 FR 23735">85 FR 23735</a>, Apr. 29, 2020]
+</p>
+</div>
+
+<div class="section" id="725.4">
+<h4 data-hierarchy-metadata='{"path":"/on/2023-01-01/title-12/section-725.4","citation":"12 CFR 725.4"}'>§ 725.4 Agent membership.</h4>
+<div id="p-725.4(a)">
+<p class="indent-1" data-title="725.4(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> A corporate credit union or a group of corporate credit unions may become an Agent member of the Facility by (in the case of a group of corporate credit unions, each corporate credit union in the group must do each of the following except for <a href="/on/2023-01-01/title-12/section-725.4#p-725.4(a)(2)" class="cfr external">paragraph (a)(2)</a> of this section, which shall be done by the Agent group representative):</p>
+<div id="p-725.4(a)(1)">
+<p class="indent-2" data-title="725.4(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Making application on a form approved by the Facility;</p>
+</div>
+<div id="p-725.4(a)(2)">
+<p class="indent-2" data-title="725.4(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Subscribing to the capital stock of the Facility in an amo

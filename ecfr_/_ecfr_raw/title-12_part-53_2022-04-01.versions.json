@@ -1,0 +1,76 @@
+{
+  "content_versions": [
+    {
+      "date": "2022-04-01",
+      "amendment_date": "2022-04-01",
+      "issue_date": "2022-04-01",
+      "identifier": "53.1",
+      "name": "\u00a7 53.1   Authority, purpose, and scope.",
+      "part": "53",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2022-04-01",
+      "amendment_date": "2022-04-01",
+      "issue_date": "2022-04-01",
+      "identifier": "53.2",
+      "name": "\u00a7 53.2   Definitions.",
+      "part": "53",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2022-04-01",
+      "amendment_date": "2022-04-01",
+      "issue_date": "2022-04-01",
+      "identifier": "53.3",
+      "name": "\u00a7 53.3   Notification.",
+      "part": "53",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2022-04-01",
+      "amendment_date": "2022-04-01",
+      "issue_date": "2022-04-01",
+      "identifier": "53.4",
+      "name": "\u00a7 53.4   Bank service provider notification.",
+      "part": "53",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2022-04-01",
+      "amendment_date": "2022-04-01",
+      "issue_date": "2023-03-29",
+      "identifier": "53.2",
+      "name": "\u00a7 53.2   Definitions.",
+      "part": "53",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "53",
+    "result_count": "5",
+    "latest_amendment_date": "2022-04-01",
+    "latest_issue_date": "2023-03-29"
+  }
+}

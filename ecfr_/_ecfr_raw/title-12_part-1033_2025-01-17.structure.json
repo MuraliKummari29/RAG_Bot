@@ -1,0 +1,358 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39845089,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8270598,
+      "children": [
+        {
+          "identifier": "1033",
+          "label": "Part 1033\u2014Personal Financial Data Rights",
+          "label_level": "Part 1033",
+          "label_description": "Personal Financial Data Rights",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "9"
+          ],
+          "size": 69260,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General",
+              "label_level": "Subpart A",
+              "label_description": "General",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 15192,
+              "children": [
+                {
+                  "identifier": "1033.101",
+                  "label": "\u00a7 1033.101 Authority, purpose, and organization.",
+                  "label_level": "\u00a7 1033.101",
+                  "label_description": "Authority, purpose, and organization.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 2112
+                },
+                {
+                  "identifier": "1033.111",
+                  "label": "\u00a7 1033.111 Coverage of data providers.",
+                  "label_level": "\u00a7 1033.111",
+                  "label_description": "Coverage of data providers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 4445
+                },
+                {
+                  "identifier": "1033.121",
+                  "label": "\u00a7 1033.121 Compliance dates.",
+                  "label_level": "\u00a7 1033.121",
+                  "label_description": "Compliance dates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 3448
+                },
+                {
+                  "identifier": "1033.131",
+                  "label": "\u00a7 1033.131 Definitions.",
+                  "label_level": "\u00a7 1033.131",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 2495
+                },
+                {
+                  "identifier": "1033.141",
+                  "label": "\u00a7 1033.141 Standard-setting bodies.",
+                  "label_level": "\u00a7 1033.141",
+                  "label_description": "Standard-setting bodies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 2692
+                }
+              ],
+              "descendant_range": "1033.101 \u2013 1033.141"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Making Covered Data Available",
+              "label_level": "Subpart B",
+              "label_description": "Making Covered Data Available",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 6330,
+              "children": [
+                {
+                  "identifier": "1033.201",
+                  "label": "\u00a7 1033.201 Availability and prohibition against evasion.",
+                  "label_level": "\u00a7 1033.201",
+                  "label_description": "Availability and prohibition against evasion.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 1542
+                },
+                {
+                  "identifier": "1033.211",
+                  "label": "\u00a7 1033.211 Covered data.",
+                  "label_level": "\u00a7 1033.211",
+                  "label_description": "Covered data.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 3100
+                },
+                {
+                  "identifier": "1033.221",
+                  "label": "\u00a7 1033.221 Exceptions.",
+                  "label_level": "\u00a7 1033.221",
+                  "label_description": "Exceptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 1688
+                }
+              ],
+              "descendant_range": "1033.201 \u2013 1033.221"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Data Provider Interfaces; Responding to Requests",
+              "label_level": "Subpart C",
+              "label_description": "Data Provider Interfaces; Responding to Requests",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 25761,
+              "children": [
+                {
+                  "identifier": "1033.301",
+                  "label": "\u00a7 1033.301 General requirements.",
+                  "label_level": "\u00a7 1033.301",
+                  "label_description": "General requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 2296
+                },
+                {
+                  "identifier": "1033.311",
+                  "label": "\u00a7 1033.311 Requirements applicable to developer interface.",
+                  "label_level": "\u00a7 1033.311",
+                  "label_description": "Requirements applicable to developer interface.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 6368
+                },
+                {
+                  "identifier": "1033.321",
+                  "label": "\u00a7 1033.321 Interface access.",
+                  "label_level": "\u00a7 1033.321",
+                  "label_description": "Interface access.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 3111
+                },
+                {
+                  "identifier": "1033.331",
+                  "label": "\u00a7 1033.331 Responding to requests for information.",
+                  "label_level": "\u00a7 1033.331",
+                  "label_description": "Responding to requests for information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 4708
+                },
+                {
+                  "identifier": "1033.341",
+                  "label": "\u00a7 1033.341 Information about the data provider.",
+                  "label_level": "\u00a7 1033.341",
+                  "label_description": "Information about the data provider.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 3298
+                },
+                {
+                  "identifier": "1033.351",
+                  "label": "\u00a7 1033.351 Policies and procedures.",
+                  "label_level": "\u00a7 1033.351",
+                  "label_description": "Policies and procedures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 5980
+                }
+              ],
+              "descendant_range": "1033.301 \u2013 1033.351"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Authorized Third Parties",
+              "label_level": "Subpart D",
+              "label_description": "Authorized Third Parties",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 16977,
+              "children": [
+                {
+                  "identifier": "1033.401",
+                  "label": "\u00a7 1033.401 Third party authorization; general.",
+                  "label_level": "\u00a7 1033.401",
+                  "label_description": "Third party authorization; general.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 956
+                },
+                {
+                  "identifier": "1033.411",
+                  "label": "\u00a7 1033.411 Authorization disclosure.",
+                  "label_level": "\u00a7 1033.411",
+                  "label_description": "Authorization disclosure.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 2583
+                },
+                {
+                  "identifier": "1033.421",
+                  "label": "\u00a7 1033.421 Third party obligations.",
+                  "label_level": "\u00a7 1033.421",
+                  "label_description": "Third party obligations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 8895
+                },
+                {
+                  "identifier": "1033.431",
+                  "label": "\u00a7 1033.431 Use of data aggregator.",
+                  "label_level": "\u00a7 1033.431",
+                  "label_description": "Use of data aggregator.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 2441
+                },
+                {
+                  "identifier": "1033.441",
+                  "label": "\u00a7 1033.441 Policies and procedures for third party record retention.",
+                  "label_level": "\u00a7 1033.441",
+                  "label_description": "Policies and procedures for third party record retention.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-21T19:52:00-0500",
+                  "size": 2102
+                }
+              ],
+              "descendant_range": "1033.401 \u2013 1033.441"
+            },
+            {
+              "identifier": "Appendix A to Part 1033",
+              "label": "Appendix A to Part 1033\u2014Personal Financial Data Rights Rule: How to Apply for Recognition as a Standard Setter\n",
+              "label_level": "Appendix A to Part 1033",
+              "label_description": "Personal Financial Data Rights Rule: How to Apply for Recognition as a Standard Setter\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2025-01-21T19:52:00-0500",
+              "size": 5000
+            }
+          ],
+          "descendant_range": "1033.101 \u2013 1033.441"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10152348,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 10096527,
+          "children": [
+            {
+              "identifier": "224",
+              "label": "Part 224 - Borrowers of Securities Credit (Regulation X)",
+              "label_level": "Part 224",
+              "label_description": "Borrowers of Securities Credit (Regulation X)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "3"
+              ],
+              "size": 4921,
+              "children": [
+                {
+                  "identifier": "224.1",
+                  "label": "\u00a7 224.1 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 224.1",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1904
+                },
+                {
+                  "identifier": "224.2",
+                  "label": "\u00a7 224.2 Definitions.",
+                  "label_level": "\u00a7 224.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1610
+                },
+                {
+                  "identifier": "224.3",
+                  "label": "\u00a7 224.3 Margin regulations to be applied by nonexempted borrowers.",
+                  "label_level": "\u00a7 224.3",
+                  "label_description": "Margin regulations to be applied by nonexempted borrowers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1407
+                }
+              ],
+              "descendant_range": "224.1 \u2013 224.3"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

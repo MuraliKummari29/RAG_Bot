@@ -1,0 +1,101 @@
+
+<div class="part" id="part-382"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2018-01-01/title-12/part-382&quot;,&quot;citation&quot;:&quot;12 CFR Part 382&quot;}">PART 382 - RESTRICTIONS ON QUALIFIED FINANCIAL CONTRACTS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/1816" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1816</a>, <a href="https://www.govinfo.gov/link/uscode/12/1818" class="usc external" target="_blank" rel="noopener noreferrer">1818</a>, <a href="https://www.govinfo.gov/link/uscode/12/1819" class="usc external" target="_blank" rel="noopener noreferrer">1819</a>, <a href="https://www.govinfo.gov/link/uscode/12/1820" class="usc external" target="_blank" rel="noopener noreferrer">1820(g)</a> <a href="https://www.govinfo.gov/link/uscode/12/1828" class="usc external" target="_blank" rel="noopener noreferrer">1828</a>, <a href="https://www.govinfo.gov/link/uscode/12/1828" class="usc external" target="_blank" rel="noopener noreferrer">1828(m)</a>, <a href="https://www.govinfo.gov/link/uscode/12/1831n" class="usc external" target="_blank" rel="noopener noreferrer">1831n</a>, <a href="https://www.govinfo.gov/link/uscode/12/1831o" class="usc external" target="_blank" rel="noopener noreferrer">1831o</a>,<a href="https://www.govinfo.gov/link/uscode/12/1831p" class="usc external" target="_blank" rel="noopener noreferrer">1831p</a>-l, 1831(u), 1831w.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/82-FR-50262" class="fr-reference" data-reference="82 FR 50262">82 FR 50262</a>, Oct. 30, 2017, unless otherwise noted.
+</p></div>
+<div class="section" id="382.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2018-01-01/title-12/section-382.1","citation":"12 CFR 382.1"}'>§ 382.1 Definitions.</h4>
+<div id="p-382.1(Affiliate)">
+<p class="indent-1" data-title="382.1 “Affiliate”" data-term="true"><em class="paragraph-hierarchy">Affiliate</em>   has the same meaning as in section <a href="https://www.govinfo.gov/link/uscode/12/1813" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1813(w)</a>.</p>
+</div>
+<div id="p-382.1(Central%20counterparty%20(CCP))">
+<p class="indent-1" data-title="382.1 “Central counterparty (CCP)”" data-term="true"><em class="paragraph-hierarchy">Central counterparty (CCP)</em>   has the same meaning as in <a href="/on/2018-01-01/title-12/section-324.2" class="cfr external">§ 324.2 of this chapter</a>.</p>
+</div>
+<div id="p-382.1(Chapter%2011%20proceeding)">
+<p class="indent-1" data-title="382.1 “Chapter 11 proceeding”" data-term="true"><em class="paragraph-hierarchy">Chapter 11 proceeding</em>   means a proceeding under <a href="https://www.govinfo.gov/link/uscode/11/1101" class="usc external" target="_blank" rel="noopener noreferrer">Chapter 11 of Title 11, United States Code</a> (<a href="https://www.govinfo.gov/link/uscode/11/1101" class="usc external" target="_blank" rel="noopener noreferrer">11 U.S.C. 1101</a>-74).</p>
+</div>
+<div id="p-382.1(Consolidated%20affiliate)">
+<p class="indent-1" data-title="382.1 “Consolidated affiliate”" data-term="true"><em class="paragraph-hierarchy">Consolidated affiliate</em>   means an affiliate of another company that:</p>
+<div id="p-382.1(Consolidated%20affiliate)(1)">
+<p class="indent-2" data-title="382.1 “Consolidated affiliate” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Either consolidates the other company, or is consolidated by the other company, on financial statements prepared in accordance with U.S. Generally Accepted Accounting Principles, the International Financial Reporting Standards, or other similar standards;</p>
+</div>
+<div id="p-382.1(Consolidated%20affiliate)(2)">
+<p class="indent-2" data-title="382.1 “Consolidated affiliate” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Is, along with the other company, consolidated with a third company on a financial statement prepared in accordance with principles or standards referenced in paragraph (1) of this definition; or</p>
+</div>
+<div id="p-382.1(Consolidated%20affiliate)(3)">
+<p class="indent-2" data-title="382.1 “Consolidated affiliate” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> For a company that is not subject to principles or standards referenced in paragraph (1), if consolidation as described in paragraph (1) or (2) of this definition would have occurred if such principles or standards had applied.</p>
+</div>
+</div>
+<div id="p-382.1(Control)">
+<p class="indent-1" data-title="382.1 “Control”" data-term="true"><em class="paragraph-hierarchy">Control</em>   has the same meaning as in section 3(w) of the Federal Deposit Insurance Act (<a href="https://www.govinfo.gov/link/uscode/12/1813" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1813(w)</a>).</p>
+</div>
+<div id="p-382.1(Covered%20bank)">
+<p class="indent-1" data-title="382.1 “Covered bank”" data-term="true"><em class="paragraph-hierarchy">Covered bank</em>   means a covered bank as defined by the Office of the Comptroller of the Currency in <a href="/on/2018-01-01/title-12/part-47" class="cfr external">12 CFR part 47</a>.</p>
+</div>
+<div id="p-382.1(Covered%20entity)">
+<p class="indent-1" data-title="382.1 “Covered entity”" data-term="true"><em class="paragraph-hierarchy">Covered entity</em>   means a covered entity as defined by the Federal Reserve Board in <a href="/on/2018-01-01/title-12/section-252.82" class="cfr external">12 CFR 252.82</a>.</p>
+</div>
+<div id="p-382.1(Covered%20QFC)">
+<p class="indent-1" data-title="382.1 “Covered QFC”" data-term="true"><em class="paragraph-hierarchy">Covered QFC</em>   means a QFC as defined in <a href="/on/2018-01-01/title-12/part-382/section-382.2" class="cfr external">§ 382.2 of this part</a>.</p>
+</div>
+<div id="p-382.1(Credit%20enhancement)">
+<p class="indent-1" data-title="382.1 “Credit enhancement”" data-term="true"><em class="paragraph-hierarchy">Credit enhancement</em>   means a QFC of the type set forth in sections 210(c)(8)(D)(ii)(XII), (iii)(X), (iv)(V), (v)(VI), or (vi)(VI) of Title II of the Dodd-Frank Wall Street Reform and Consumer Protection Act (<a href="https://www.govinfo.gov/link/uscode/12/5390" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5390(c)(8)(D)(ii)(XII)</a>, (iii)(X), (iv)(V), (v)(VI), or (vi)(VI)) or a credit enhancement that the Federal Deposit Insurance Corporation determines is a QFC pursuant to section 210(c)(8)(D)(i) of Title II of the act (<a href="https://www.govinfo.gov/link/uscode/12/5390" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5390(c)(8)(D)(i)</a>).</p>
+</div>
+<div id="p-382.1(Default%20right)">
+<p class="indent-1" data-title="382.1 “Default right”" data-term="true"><em class="paragraph-hierarchy">Default right</em>   means:</p>
+<div id="p-382.1(Default%20right)(1)">
+<p class="indent-2" data-title="382.1 “Default right” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> With respect to a QFC, any</p>
+<div id="p-382.1(Default%20right)(1)(i)">
+<p class="indent-3" data-title="382.1 “Default right” (1)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Right of a party, whether contractual or otherwise (including, without limitation, rights incorporated by reference to any other contract, agreement, or document, and rights afforded by statute, civil code, regulation, and common law), to liquidate, terminate, cancel, rescind, or accelerate such agreement or transactions thereunder, set off or net amounts owing in respect thereto (except rights related to same-day payment netting), exercise remedies in respect of collateral or other credit support or property related thereto (including the purchase and sale of property), demand payment or delivery thereunder or in respect thereof (other than a right or operation of a contractual provision arising solely from a change in the value of collateral or margin or a change in the amount of an economic exposure), suspend, delay, or defer payment or performance thereunder, or modify the obligations of a party thereunder, or any similar rights; and</p>
+</div>
+<div id="p-382.1(Default%20right)(1)(ii)">
+<p class="indent-3" data-title="382.1 “Default right” (1)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Right or contractual provision that alters the amount of collateral or margin that must be provided with respect to an exposure thereunder, including by altering any initial amount, threshold amount, variation margin, minimum transfer amount, the margin value of collateral, or any similar amount, that entitles a party to demand the return of any collateral or margin transferred by it to the other party or a custodian or that modifies a transferee's right to reuse collateral or margin (if such right previously existed), or any similar rights, in each case, other than a right or operation of a contractual provision arising solely from a change in the value of collateral or margin or a change in the amount of an economic exposure;</p>
+</div>
+</div>
+<div id="p-382.1(Default%20right)(2)">
+<p class="indent-2" data-title="382.1 “Default right” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> With respect to <a href="/on/2018-01-01/title-12/section-382.4" class="cfr external">§ 382.4</a>, does not include any right under a contract that allows a party to terminate the contract on demand or at its option at a specified time, or from time to time, without the need to show cause.</p>
+</div>
+</div>
+<div id="p-382.1(FDI%20Act%20proceeding)">
+<p class="indent-1" data-title="382.1 “FDI Act proceeding”" data-term="true"><em class="paragraph-hierarchy">FDI Act proceeding</em>   means a proceeding in which the Federal Deposit Insurance Corporation is appointed as conservator or receiver under section 11 of the Federal Deposit Insurance Act (<a href="https://www.govinfo.gov/link/uscode/12/1821" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1821</a>).</p>
+</div>
+<div id="p-382.1(FDI%20Act%20stay%20period)">
+<p class="indent-1" data-title="382.1 “FDI Act stay period”" data-term="true"><em class="paragraph-hierarchy">FDI Act stay period</em>   means, in connection with an FDI Act proceeding, the period of time during which a party to a QFC with a party that is subject to an FDI Act proceeding may not exercise any right that the party that is not subject to an FDI Act proceeding has to terminate, liquidate, or net such QFC, in accordance with section 11(e) of the Federal Deposit Insurance Act (<a href="https://www.govinfo.gov/link/uscode/12/1821" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1821(e)</a>) and any implementing regulations.</p>
+</div>
+<div id="p-382.1(Financial%20counterparty)">
+<p class="indent-1" data-title="382.1 “Financial counterparty”" data-term="true"><em class="paragraph-hierarchy">Financial counterparty</em>   means a person that is:</p>
+<div id="p-382.1(Financial%20counterparty)(1)">
+<p class="indent-2" data-title="382.1 “Financial counterparty” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> </p>
+<div id="p-382.1(Financial%20counterparty)(1)(i)">
+<p class="indent-3" data-title="382.1 “Financial counterparty” (1)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> A bank holding company or an affiliate thereof; a savings and loan holding company as defined in section 10(n) of the Home Owners' Loan Act (<a href="https://www.govinfo.gov/link/uscode/12/1467a" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1467a(n)</a>); a U.S. intermediate holding company that is established or designated for purposes of compliance with <a href="/on/2018-01-01/title-12/section-252.153" class="cfr external">12 CFR 252.153</a>; or a nonbank financial institution supervised by the Board of Governors of the Federal Reserve System under Title I of the Dodd-Frank Wall Street Reform and Consumer Protection Act (<a href="https://www.govinfo.gov/link/uscode/12/5323" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5323</a>);</p>
+</div>
+<div id="p-382.1(Financial%20counterparty)(1)(ii)">
+<p class="indent-3" data-title="382.1 “Financial counterparty” (1)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> A depository institution as defined, in section 3(c) of the Federal Deposit Insurance Act (<a href="https://www.govinfo.gov/link/uscode/12/1813" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1813(c)</a>); an organization that is organized under the laws of a foreign country and that engages directly in the business of banking outside the United States; a Federal credit union or State credit union as defined in section 2 of the Federal Credit Union Act (<a href="https://www.govinfo.gov/link/uscode/12/1752" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1752(1)</a> and <a href="https://www.govinfo.gov/link/uscode/12/1752" class="usc external" target="_blank" rel="noopener noreferrer">(6)</a>); an institution that functions solely in a trust or fiduciary capacity as described in section 2(c)(2)(D) of the Bank Holding Company Act (<a href="https://www.govinfo.gov/link/uscode/12/1841" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1841</a> (c)(2)(D)); an industrial loan company, an industrial bank, or other similar institution described in section 2(c)(2)(H) of the Bank Holding Company Act (<a href="https://www.govinfo.gov/link/uscode/12/1841" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1841(c)(2)(H)</a>);</p>
+</div>
+<div id="p-382.1(Financial%20counterparty)(1)(iii)">
+<p class="indent-3" data-title="382.1 “Financial counterparty” (1)(iii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> An entity that is State-licensed or registered as;</p>
+<div id="p-382.1(Financial%20counterparty)(1)(iii)(A)">
+<p class="indent-4" data-title="382.1 “Financial counterparty” (1)(iii)(A)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> A credit or lending entity, including a finance company; money lender; installment lender; consumer lender or lending company; mortgage lender, broker, or bank; motor vehicle title pledge lender; payday or deferred deposit lender; premium finance company; commercial finance or lending company; or commercial mortgage company; except entities registered or licensed solely on account of financing the entity's direct sales of goods or services to customers;</p>
+</div>
+<div id="p-382.1(Financial%20counterparty)(1)(iii)(B)">
+<p class="indent-4" data-title="382.1 “Financial counterparty” (1)(iii)(B)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> A money services business, including a check casher; money transmitter; currency dealer or exchange; or money order or traveler's check issuer;</p>
+</div>
+</div>
+<div id="p-382.1(Financial%20counterparty)(1)(iv)">
+<p class="indent-3" data-title="382.1 “Financial counterparty” (1)(iv)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> A regulated entity as defined in section 1303(20) of the Federal Housing Enterprises Financial Safety and Soundness Act of 1992, as amended (<a href="https://www.govinfo.gov/link/uscode/12/4502" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 4502(20)</a>) or any entity for which the Federal Housing Finance Agency or its successor is the primary Federal regulator;</p>
+</div>
+<div id="p-382.1(Financial%20counterparty)(1)(v)">
+<p class="indent-3" data-title="382.1 “Financial counterparty” (1)(v)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>v<span class="paren">)</span></span> Any institution chartered in accordance with the Farm Credit Act of 1971, as amended, <a href="https://www.govinfo.gov/link/uscode/12/2001" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 2001</a> <em>et seq.</em> that is regulated by the Farm Credit Administration;</p>
+</div>
+<div id="p-382.1(Financial%20counterparty)(1)(vi)">
+<p class="indent-3" data-title="382.1 “Financial counterparty” (1)(vi)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>vi<span class="paren">)</span></span> Any entity registered with the Commodity Futures Trading Commission as a swap dealer or major swap participant pursuant to the Commodity Exchange Act of 1936 (<a href="https://www.govinfo.gov/link/uscode/7/1" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 1</a> <em>et seq.</em>), or an entity that is registered with the U.S. Securities and Exchange Commission as a security-based swap dealer or a major security-based swap participant pursuant to the Securities Exchange Act of 1934 (<a href="https://www.govinfo.gov/link/uscode/15/78a" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78a</a> <em>et seq.</em>);</p>
+</div>
+<div id="p-382.1(Financial%20counterparty)(1)(vii)">
+<p class="indent-3" data-title="382.1 “Financial counterparty” (1)(vii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>vii<span class="paren">)</span></span> A securities holding company within the meaning specified in section 618 of the Dodd-Frank Wall Street Reform and Consumer Protection act (<a href="https://www.govinfo.gov/link/uscode/12/1850a" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1850a</a>); a broker or dealer as defined in sections 3(a)(4) and 3(a)(5) of the Securities Exchange Act of 1934 (<a href="https://www.govinfo.gov/link/uscode/15/78c" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78c(a)(45)</a>; an investment adviser as defined in section 202(a) of the Investment Advisers Act of 1940 (<a href="https://www.govinfo.gov/link/uscode/15/80b-2" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 80b-2(a)</a>); an investment company registered with the U.S. Securities and Exchange Commission under the Investment Company Act of 1940 (<a href="https://www.govinfo.gov/link/uscode/15/80a-1" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 80a-1</a> <em>et seq.</em>); or a company that has elected to be regulated as a business development company pursuant to section 54(a) of the Investment Company Act of 1940 (<a href="https://www.govinfo.gov/link/uscode/15/80a-53" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 80a-53(a)</a>);</p>
+</div>
+<div id="p-382.1(Financial%20counterparty)(1)(viii)">
+<p class="indent-3" data-title="382.1 “Financial counterparty” (1)(viii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>viii<span class="paren">)</span></span> A private fund as defined in section 202(a) of the Investment Advisers Act of 1940 (<a href="https://www.govinfo.gov/link/uscode/15/80b-2" class="usc external" target="_blank" rel="

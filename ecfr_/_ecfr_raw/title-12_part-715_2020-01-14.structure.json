@@ -1,0 +1,219 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36866087,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2742645,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2490163,
+          "children": [
+            {
+              "identifier": "715",
+              "label": "Part 715 - Supervisory Committee Audits and Verifications",
+              "label_level": "Part 715",
+              "label_description": "Supervisory Committee Audits and Verifications",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 33107,
+              "children": [
+                {
+                  "identifier": "715.1",
+                  "label": "\u00a7 715.1 Scope of this part.",
+                  "label_level": "\u00a7 715.1",
+                  "label_description": "Scope of this part.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 660
+                },
+                {
+                  "identifier": "715.2",
+                  "label": "\u00a7 715.2 Definitions used in this part.",
+                  "label_level": "\u00a7 715.2",
+                  "label_description": "Definitions used in this part.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-01-16T03:00:06-0500",
+                  "size": 6181
+                },
+                {
+                  "identifier": "715.3",
+                  "label": "\u00a7 715.3 General responsibilities of the Supervisory Committee.",
+                  "label_level": "\u00a7 715.3",
+                  "label_description": "General responsibilities of the Supervisory Committee.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2229
+                },
+                {
+                  "identifier": "715.4",
+                  "label": "\u00a7 715.4 Audit responsibility of the Supervisory Committee.",
+                  "label_level": "\u00a7 715.4",
+                  "label_description": "Audit responsibility of the Supervisory Committee.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-01-16T03:00:06-0500",
+                  "size": 4161
+                },
+                {
+                  "identifier": "715.5",
+                  "label": "\u00a7 715.5 Audit of Federal Credit Unions.",
+                  "label_level": "\u00a7 715.5",
+                  "label_description": "Audit of Federal Credit Unions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1710
+                },
+                {
+                  "identifier": "715.6",
+                  "label": "\u00a7 715.6 Audit of Federally-insured State-chartered credit unions.",
+                  "label_level": "\u00a7 715.6",
+                  "label_description": "Audit of Federally-insured State-chartered credit unions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1400
+                },
+                {
+                  "identifier": "715.7",
+                  "label": "\u00a7 715.7 Supervisory Committee audit alternatives to a financial statement audit.",
+                  "label_level": "\u00a7 715.7",
+                  "label_description": "Supervisory Committee audit alternatives to a financial statement audit.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-01-16T03:00:06-0500",
+                  "size": 965
+                },
+                {
+                  "identifier": "715.8",
+                  "label": "\u00a7 715.8 Requirements for verification of accounts and passbooks.",
+                  "label_level": "\u00a7 715.8",
+                  "label_description": "Requirements for verification of accounts and passbooks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2503
+                },
+                {
+                  "identifier": "715.9",
+                  "label": "\u00a7 715.9 Assistance from outside, compensated person.",
+                  "label_level": "\u00a7 715.9",
+                  "label_description": "Assistance from outside, compensated person.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-01-16T03:00:06-0500",
+                  "size": 3460
+                },
+                {
+                  "identifier": "715.10",
+                  "label": "\u00a7 715.10 Audit report and working paper maintenance and access.",
+                  "label_level": "\u00a7 715.10",
+                  "label_description": "Audit report and working paper maintenance and access.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-02-27T21:00:07-0500",
+                  "size": 1590
+                },
+                {
+                  "identifier": "715.11",
+                  "label": "\u00a7 715.11 Sanctions for failure to comply with this part.",
+                  "label_level": "\u00a7 715.11",
+                  "label_description": "Sanctions for failure to comply with this part.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1345
+                },
+                {
+                  "identifier": "715.12",
+                  "label": "\u00a7 715.12 Statutory audit remedies for Federal credit unions.",
+                  "label_level": "\u00a7 715.12",
+                  "label_description": "Statutory audit remedies for Federal credit unions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2481
+                },
+                {
+                  "identifier": "Appendix A to Part 715",
+                  "label": "Appendix A to Part 715 - Supervisory Committee Audit - Minimum Procedures\n",
+                  "label_level": "Appendix A to Part 715",
+                  "label_description": "Supervisory Committee Audit - Minimum Procedures\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-01-16T03:00:06-0500",
+                  "size": 4422
+                }
+              ],
+              "descendant_range": "715.1 \u2013 715.12"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

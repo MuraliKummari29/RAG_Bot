@@ -1,0 +1,159 @@
+
+<div class="part" id="part-1281"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2020-08-24/title-12/part-1281&quot;,&quot;citation&quot;:&quot;12 CFR Part 1281&quot;}">PART 1281 - FEDERAL HOME LOAN BANK HOUSING GOALS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/1430" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1430</a>, <a href="https://www.govinfo.gov/link/uscode/12/1430b" class="usc external" target="_blank" rel="noopener noreferrer">1430b</a>, <a href="https://www.govinfo.gov/link/uscode/12/1430c" class="usc external" target="_blank" rel="noopener noreferrer">1430c</a>, <a href="https://www.govinfo.gov/link/uscode/12/1431" class="usc external" target="_blank" rel="noopener noreferrer">1431</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/75-FR-81105" class="fr-reference" data-reference="75 FR 81105">75 FR 81105</a>, Dec. 27, 2010, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2020-08-24/title-12/part-1281/subpart-A&quot;,&quot;citation&quot;:&quot;12 CFR Part 1281 Subpart A&quot;}">Subpart A - General</h2>
+<div class="section" id="1281.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2020-08-24/title-12/section-1281.1","citation":"12 CFR 1281.1"}'>§ 1281.1 Definitions.</h4>
+<p>As used in this part:</p>
+<div id="p-1281.1(AMA%20mortgage)">
+<p class="indent-1" data-title="1281.1 “AMA mortgage”" data-term="true"><em class="paragraph-hierarchy">AMA mortgage</em>   means a mortgage that was purchased by a Bank under an AMA program.</p>
+</div>
+<div id="p-1281.1(AMA%20program)">
+<p class="indent-1" data-title="1281.1 “AMA program”" data-term="true"><em class="paragraph-hierarchy">AMA program</em>   has the meaning set forth in <a href="/on/2020-08-24/title-12/section-1268.1" class="cfr external">§ 1268.1 of this chapter</a>.</p>
+</div>
+<div id="p-1281.1(AMA%20user)">
+<p class="indent-1" data-title="1281.1 “AMA user”" data-term="true"><em class="paragraph-hierarchy">AMA user</em>   means any participating financial institution, as defined in <a href="/on/2020-08-24/title-12/section-1268.1" class="cfr external">§ 1268.1 of this chapter</a>, from which the Bank purchased at least one AMA mortgage during the year for which the housing goals are being measured.</p>
+</div>
+<div id="p-1281.1(Balloon%20mortgage)">
+<p class="indent-1" data-title="1281.1 “Balloon mortgage”" data-term="true"><em class="paragraph-hierarchy">Balloon mortgage</em>   means a mortgage providing for payments at regular intervals, with a final payment (balloon payment) that is at least 5 percent more than the periodic payments. The periodic payments may cover some or all of the periodic principal or interest. Typically, the periodic payments are level monthly payments that would fully amortize the mortgage over a stated term and the balloon payment is a single payment due after a specific period (but before the mortgage would fully amortize) and pays off or satisfies the outstanding balance of the mortgage.</p>
+</div>
+<div id="p-1281.1(Borrower%20income)">
+<p class="indent-1" data-title="1281.1 “Borrower income”" data-term="true"><em class="paragraph-hierarchy">Borrower income</em>   means the total gross income relied on in making the credit decision.</p>
+</div>
+<div id="p-1281.1(Community-based%20AMA%20user)">
+<p class="indent-1" data-title="1281.1 “Community-based AMA user”" data-term="true"><em class="paragraph-hierarchy">Community-based AMA user</em>   means any AMA user whose average total assets over the three-year period culminating in the year preceding the one being measured are no greater than the applicable community-based AMA user asset cap.</p>
+</div>
+<div id="p-1281.1(Community-based%20AMA%20user%20asset%20cap)">
+<p class="indent-1" data-title="1281.1 “Community-based AMA user asset cap”" data-term="true"><em class="paragraph-hierarchy">Community-based AMA user asset cap</em>   means $1,224,000,000, subject to annual adjustments by FHFA, beginning in 2021, to reflect any percentage increase in the preceding year's Consumer Price Index (CPI) for all urban consumers, as published by the U.S. Department of Labor.</p>
+</div>
+<div id="p-1281.1(Conventional%20mortgage)">
+<p class="indent-1" data-title="1281.1 “Conventional mortgage”" data-term="true"><em class="paragraph-hierarchy">Conventional mortgage</em>   means a mortgage other than a mortgage as to which a Bank has the benefit of any guaranty, insurance or other obligation by the United States or any of its agencies or instrumentalities.</p>
+</div>
+<div id="p-1281.1(Day)">
+<p class="indent-1" data-title="1281.1 “Day”" data-term="true"><em class="paragraph-hierarchy">Day</em>   means a calendar day.</p>
+</div>
+<div id="p-1281.1(Designated%20disaster%20area)">
+<p class="indent-1" data-title="1281.1 “Designated disaster area”" data-term="true"><em class="paragraph-hierarchy">Designated disaster area</em>   means any census tract that is located in a county designated by the federal government as adversely affected by a declared major disaster administered by FEMA, where individual assistance payments were authorized by FEMA. A census tract shall be treated as a “designated disaster area” for purposes of this part beginning on the January 1 after the FEMA designation of the county, or such earlier date as determined by FHFA, and continuing through December 31 of the third full calendar year following the FEMA designation. This time period may be adjusted for a particular disaster area by notice from FHFA to the Banks.</p>
+</div>
+<div id="p-1281.1(Dwelling%20unit)">
+<p class="indent-1" data-title="1281.1 “Dwelling unit”" data-term="true"><em class="paragraph-hierarchy">Dwelling unit</em>   means a room or unified combination of rooms with plumbing and kitchen facilities intended for use, in whole or in part, as a dwelling by one or more persons, and includes a dwelling unit in a single-family property, multifamily property, or other residential or mixed-use property.</p>
+</div>
+<div id="p-1281.1(Families%20in%20low-income%20areas)">
+<p class="indent-1" data-title="1281.1 “Families in low-income areas”" data-term="true"><em class="paragraph-hierarchy">Families in low-income areas</em>   means:</p>
+<div id="p-1281.1(Families%20in%20low-income%20areas)(1)">
+<p class="indent-2" data-title="1281.1 “Families in low-income areas” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Any family that resides in a census tract in which the median income does not exceed 80 percent of the area median income;</p>
+</div>
+<div id="p-1281.1(Families%20in%20low-income%20areas)(2)">
+<p class="indent-2" data-title="1281.1 “Families in low-income areas” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Any family with an income that does not exceed area median income that resides in a minority census tract; and</p>
+</div>
+<div id="p-1281.1(Families%20in%20low-income%20areas)(3)">
+<p class="indent-2" data-title="1281.1 “Families in low-income areas” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Any family with an income that does not exceed area median income that resides in a designated disaster area.</p>
+</div>
+</div>
+<div id="p-1281.1(Family)">
+<p class="indent-1" data-title="1281.1 “Family”" data-term="true"><em class="paragraph-hierarchy">Family</em>   means one or more individuals who occupy the same dwelling unit.</p>
+</div>
+<div id="p-1281.1(FEMA)">
+<p class="indent-1" data-title="1281.1 “FEMA”" data-term="true"><em class="paragraph-hierarchy">FEMA</em>   means the Federal Emergency Management Agency.</p>
+</div>
+<div id="p-1281.1(Low-income)">
+<p class="indent-1" data-title="1281.1 “Low-income”" data-term="true"><em class="paragraph-hierarchy">Low-income</em>   means income not in excess of 80 percent of area median income.</p>
+</div>
+<div id="p-1281.1(Median%20income)">
+<p class="indent-1" data-title="1281.1 “Median income”" data-term="true"><em class="paragraph-hierarchy">Median income</em>   means, with respect to an area, the unadjusted median family income for the area as determined by FHFA. FHFA will provide the Banks annually with information specifying how the median family income estimates for metropolitan and non-metropolitan areas are to be applied for purposes of determining median income.</p>
+</div>
+<div id="p-1281.1(Metropolitan%20area)">
+<p class="indent-1" data-title="1281.1 “Metropolitan area”" data-term="true"><em class="paragraph-hierarchy">Metropolitan area</em>   means a metropolitan statistical area (MSA), or a portion of such an area, including Metropolitan Divisions, for which median incomes are determined by FHFA.</p>
+</div>
+<div id="p-1281.1(Minority)">
+<p class="indent-1" data-title="1281.1 “Minority”" data-term="true"><em class="paragraph-hierarchy">Minority</em>   means any individual who is included within any one or more of the following racial and ethnic categories:</p>
+<div id="p-1281.1(Minority)(1)">
+<p class="indent-2" data-title="1281.1 “Minority” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> American Indian or Alaskan Native—a person having origins in any of the original peoples of North and South America (including Central America), and who maintains tribal affiliation or community attachment;</p>
+</div>
+<div id="p-1281.1(Minority)(2)">
+<p class="indent-2" data-title="1281.1 “Minority” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Asian—a person having origins in any of the original peoples of the Far East, Southeast Asia, or the Indian subcontinent, including, for example, Cambodia, China, India, Japan, Korea, Malaysia, Pakistan, the Philippine Islands, Thailand, and Vietnam;</p>
+</div>
+<div id="p-1281.1(Minority)(3)">
+<p class="indent-2" data-title="1281.1 “Minority” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Black or African American—a person having origins in any of the black racial groups of Africa;</p>
+</div>
+<div id="p-1281.1(Minority)(4)">
+<p class="indent-2" data-title="1281.1 “Minority” (4)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Hispanic or Latino—a person of Cuban, Mexican, Puerto Rican, South or Central American, or other Spanish culture or origin, regardless of race; and</p>
+</div>
+<div id="p-1281.1(Minority)(5)">
+<p class="indent-2" data-title="1281.1 “Minority” (5)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> Native Hawaiian or Other Pacific Islander—a person having origins in any of the original peoples of Hawaii, Guam, Samoa, or other Pacific Islands.</p>
+</div>
+</div>
+<div id="p-1281.1(Minority%20census%20tract)">
+<p class="indent-1" data-title="1281.1 “Minority census tract”" data-term="true"><em class="paragraph-hierarchy">Minority census tract</em>   means a census tract that has a minority population of at least 30 percent and a median income of less than 100 percent of the area median income.</p>
+</div>
+<div id="p-1281.1(Moderate-income)">
+<p class="indent-1" data-title="1281.1 “Moderate-income”" data-term="true"><em class="paragraph-hierarchy">Moderate-income</em>   means income not in excess of area median income.</p>
+</div>
+<div id="p-1281.1(Mortgage)">
+<p class="indent-1" data-title="1281.1 “Mortgage”" data-term="true"><em class="paragraph-hierarchy">Mortgage</em>   means a member of such classes of liens, including subordinate liens, as are commonly given or are legally effective to secure advances on, or the unpaid purchase price of, real estate under the laws of the State in which the real estate is located, or a manufactured home that is personal property under the laws of the State in which the manufactured home is located, together with the credit instruments, if any, secured thereby, and includes interests in mortgages. <em>Mortgage</em> includes a mortgage, lien, including a subordinate lien, or other security interest on the stock or membership certificate issued to a tenant-stockholder or resident-member by a cooperative housing corporation, as defined in section 216 of the Internal Revenue Code of 1986, and on the proprietary lease, occupancy agreement, or right of tenancy in the dwelling unit of the tenant-stockholder or resident-member in such cooperative housing corporation.</p>
+</div>
+<div id="p-1281.1(Mortgage%20purchase)">
+<p class="indent-1" data-title="1281.1 “Mortgage purchase”" data-term="true"><em class="paragraph-hierarchy">Mortgage purchase</em>   means a transaction in which a Bank bought or otherwise acquired a mortgage.</p>
+</div>
+<div id="p-1281.1(Non-metropolitan%20area)">
+<p class="indent-1" data-title="1281.1 “Non-metropolitan area”" data-term="true"><em class="paragraph-hierarchy">Non-metropolitan area</em>   means a county, or a portion of a county, including those counties that comprise Micropolitan Statistical Areas, located outside any metropolitan area, for which median incomes are determined by FHFA.</p>
+</div>
+<div id="p-1281.1(Purchase%20money%20mortgage)">
+<p class="indent-1" data-title="1281.1 “Purchase money mortgage”" data-term="true"><em class="paragraph-hierarchy">Purchase money mortgage</em>   means a mortgage given to secure a loan used for the purchase of a single-family residential property.</p>
+</div>
+<div id="p-1281.1(Refinancing%20mortgage)">
+<p class="indent-1" data-title="1281.1 “Refinancing mortgage”" data-term="true"><em class="paragraph-hierarchy">Refinancing mortgage</em>   means a mortgage undertaken by a borrower that satisfies or replaces an existing mortgage of such borrower. The term does not include:</p>
+<div id="p-1281.1(Refinancing%20mortgage)(1)">
+<p class="indent-2" data-title="1281.1 “Refinancing mortgage” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A renewal of a single payment obligation with no change in the original terms;</p>
+</div>
+<div id="p-1281.1(Refinancing%20mortgage)(2)">
+<p class="indent-2" data-title="1281.1 “Refinancing mortgage” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> A reduction in the annual percentage rate of the mortgage as computed under the Truth in Lending Act, with a corresponding change in the payment schedule;</p>
+</div>
+<div id="p-1281.1(Refinancing%20mortgage)(3)">
+<p class="indent-2" data-title="1281.1 “Refinancing mortgage” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> An agreement involving a court proceeding;</p>
+</div>
+<div id="p-1281.1(Refinancing%20mortgage)(4)">
+<p class="indent-2" data-title="1281.1 “Refinancing mortgage” (4)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> A workout agreement, in which a change in the payment schedule or collateral requirements is agreed to as a result of the mortgagor's default or delinquency, unless the rate is increased or the new amount financed exceeds the unpaid balance plus earned finance charges and premiums for the continuation of insurance;</p>
+</div>
+<div id="p-1281.1(Refinancing%20mortgage)(5)">
+<p class="indent-2" data-title="1281.1 “Refinancing mortgage” (5)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> The renewal of optional insurance purchased by the mortgagor and added to an existing mortgage; or</p>
+</div>
+<div id="p-1281.1(Refinancing%20mortgage)(6)">
+<p class="indent-2" data-title="1281.1 “Refinancing mortgage” (6)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> A conversion of a balloon mortgage note on a single-family property to a fully amortizing mortgage note where the Bank already owns or has an interest in the balloon note at the time of the conversion.</p>
+</div>
+</div>
+<div id="p-1281.1(Residence)">
+<p class="indent-1" data-title="1281.1 “Residence”" data-term="true"><em class="paragraph-hierarchy">Residence</em>   means a property where one or more families reside.</p>
+</div>
+<div id="p-1281.1(Seasoned%20mortgage)">
+<p class="indent-1" data-title="1281.1 “Seasoned mortgage”" data-term="true"><em class="paragraph-hierarchy">Seasoned mortgage</em>   means a mortgage on which the date of the mortgage note is more than one year before the Bank purchased the mortgage.</p>
+</div>
+<div id="p-1281.1(Secondary%20residence)">
+<p class="indent-1" data-title="1281.1 “Secondary residence”" data-term="true"><em class="paragraph-hierarchy">Secondary residence</em>   means a dwelling where the mortgagor maintains (or will maintain) a part-time place of abode and typically spends (or will spend) less than the majority of the calendar year. A person may have more than one secondary residence at a time.</p>
+</div>
+<div id="p-1281.1(Single-family%20housing)">
+<p class="indent-1" data-title="1281.1 “Single-family housing”" data-term="true"><em class="paragraph-hierarchy">Single-family housing</em>   means a residence consisting of one to four dwelling units. Single-family housing includes condominium dwelling units and dwelling units in cooperative housing projects.</p>
+</div>
+<div id="p-1281.1(Very%20low-income)"><p class="indent-1" data-title="1281.1 “Very low-income”" data-term="true"><em class="paragraph-hierarchy">Very low-income</em>   means income not in excess of 50 percent of area median income.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/75-FR-81105" class="fr-reference" data-reference="75 FR 81105">75 FR 81105</a>, Dec. 27, 2010, as amended at <a href="https://www.federalregister.gov/citation/78-FR-2328" class="fr-reference" data-reference="78 FR 2328">78 FR 2328</a>, Jan. 11, 2013; <a href="https://www.federalregister.gov/citation/81-FR-76300" class="fr-reference" data-reference="81 FR 76300">81 FR 76300</a>, Nov. 2, 2016; <a href="https://www.federalregister.gov/citation/81-FR-91690" class="fr-reference" data-reference="81 FR 91690">81 FR 91690</a>, Dec. 19, 2016; <a href="https://www.federalregister.gov/citation/85-FR-38050" class="fr-reference" data-reference="85 FR 38050">85 FR 38050</a>, June 25, 2020]
+</p>
+</div>
+
+</div>
+
+<div class="subpart" id="subpart-B"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2020-08-24/title-12/part-1281/subpart-B&quot;,&quot;citation&quot;:&quot;12 CFR Part 1281 Subpart B&quot;}">Subpart B - Housing Goals</h2>
+<div class="section" id="1281.10">
+<h4 data-hierarchy-metadata='{"path":"/on/2020-08-24/title-12/section-1281.10","citation":"12 CFR 1281.10"}'>§ 1281.10 General.</h4>
+<p>Pursuant to the requirements of the Bank Act, as amended (<a href="https://www.govinfo.gov/link/uscode/12/1430c" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1430c</a>), this subpart establishes:</p>
+<div id="p-1281.10(a)">
+<p class="indent-1" data-title="1281.10(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> A prospective mortgage purchase housing goal;</p>
+</div>
+<div id="p-1281.10(b)">
+<p class="indent-1" data-title="1281.10(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> A small member participation housing goal;

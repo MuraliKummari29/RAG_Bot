@@ -1,0 +1,212 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37158406,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1942407,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1748191,
+          "children": [
+            {
+              "identifier": "630",
+              "label": "Part 630 - Disclosure to Investors in Systemwide and Consolidated Bank Debt Obligations of the Farm Credit System",
+              "label_level": "Part 630",
+              "label_description": "Disclosure to Investors in Systemwide and Consolidated Bank Debt Obligations of the Farm Credit System",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 64880,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - General",
+                  "label_level": "Subpart A",
+                  "label_description": "General",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 23328,
+                  "children": [
+                    {
+                      "identifier": "630.1",
+                      "label": "\u00a7 630.1 Purpose.",
+                      "label_level": "\u00a7 630.1",
+                      "label_description": "Purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 526
+                    },
+                    {
+                      "identifier": "630.2",
+                      "label": "\u00a7 630.2 Definitions.",
+                      "label_level": "\u00a7 630.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2428
+                    },
+                    {
+                      "identifier": "630.3",
+                      "label": "\u00a7 630.3 Publishing and filing the report to investors.",
+                      "label_level": "\u00a7 630.3",
+                      "label_description": "Publishing and filing the report to investors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3979
+                    },
+                    {
+                      "identifier": "630.4",
+                      "label": "\u00a7 630.4 Responsibilities for preparing the report to investors.",
+                      "label_level": "\u00a7 630.4",
+                      "label_description": "Responsibilities for preparing the report to investors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6648
+                    },
+                    {
+                      "identifier": "630.5",
+                      "label": "\u00a7 630.5 Accuracy of reports and assessment of internal control over financial reporting.",
+                      "label_level": "\u00a7 630.5",
+                      "label_description": "Accuracy of reports and assessment of internal control over financial reporting.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3799
+                    },
+                    {
+                      "identifier": "630.6",
+                      "label": "\u00a7 630.6 Funding Corporation committees.",
+                      "label_level": "\u00a7 630.6",
+                      "label_description": "Funding Corporation committees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5948
+                    }
+                  ],
+                  "descendant_range": "630.1 \u2013 630.6"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Annual Report to Investors",
+                  "label_level": "Subpart B",
+                  "label_description": "Annual Report to Investors",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 23695,
+                  "children": [
+                    {
+                      "identifier": "630.20",
+                      "label": "\u00a7 630.20 Contents of the annual report to investors.",
+                      "label_level": "\u00a7 630.20",
+                      "label_description": "Contents of the annual report to investors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 23695
+                    }
+                  ],
+                  "descendant_range": "630.20"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Quarterly Reports to Investors",
+                  "label_level": "Subpart C",
+                  "label_description": "Quarterly Reports to Investors",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 8658,
+                  "children": [
+                    {
+                      "identifier": "630.40",
+                      "label": "\u00a7 630.40 Contents of the quarterly report to investors.",
+                      "label_level": "\u00a7 630.40",
+                      "label_description": "Contents of the quarterly report to investors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 8658
+                    }
+                  ],
+                  "descendant_range": "630.40"
+                },
+                {
+                  "identifier": "Appendix A to Part 630",
+                  "label": "Appendix A to Part 630 - Supplemental Information Disclosure Guidelines\n",
+                  "label_level": "Appendix A to Part 630",
+                  "label_description": "Supplemental Information Disclosure Guidelines\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-01-04T21:00:09-0500",
+                  "size": 9199
+                }
+              ],
+              "descendant_range": "630.1 \u2013 630.40"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "identifier": "17",
+  "label": "Title 17 - Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 15200515,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 9431093,
+      "children": [
+        {
+          "identifier": "301",
+          "label": "Part 301 - Forms, Securities Investor Protection Corporation",
+          "label_level": "Part 301",
+          "label_description": "Forms, Securities Investor Protection Corporation",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "4"
+          ],
+          "size": 3892,
+          "children": [
+            {
+              "identifier": "301.0-1",
+              "label": "\u00a7 301.0-1 Availability of forms.",
+              "label_level": "\u00a7 301.0-1",
+              "label_description": "Availability of forms.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 698
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR8e46288d04a40c6",
+              "label": "Forms for Closeout or Completion of Open Contractual Commitments",
+              "label_level": "Forms for Closeout or Completion of Open Contractual Commitments",
+              "label_description": "Forms for Closeout or Completion of Open Contractual Commitments",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 3194,
+              "children": [
+                {
+                  "identifier": "301.300a",
+                  "label": "\u00a7 301.300a Form 300-A, for summary of buy-ins or sell-outs of all open contractual commitments.",
+                  "label_level": "\u00a7 301.300a",
+                  "label_description": "Form 300-A, for summary of buy-ins or sell-outs of all open contractual commitments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1051
+                },
+                {
+                  "identifier": "301.300b",
+                  "label": "\u00a7 301.300b Form 300-B, for report of all fails to deliver.",
+                  "label_level": "\u00a7 301.300b",
+                  "label_description": "Form 300-B, for report of all fails to deliver.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1072
+                },
+                {
+                  "identifier": "301.300c",
+                  "label": "\u00a7 301.300c Form 300-C, for report of all fails to receive.",
+                  "label_level": "\u00a7 301.300c",
+                  "label_description": "Form 300-C, for report of all fails to receive.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1071
+                }
+              ],
+              "descendant_range": "301.300a \u2013 301.300c"
+            }
+          ],
+          "descendant_range": "301.0-1 \u2013 301.300c"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-10-02",
+      "amendment_date": "2016-10-02",
+      "issue_date": "2016-12-22",
+      "identifier": "1222.1",
+      "name": "\u00a7 1222.1   Scope.",
+      "part": "1222",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2016-10-02",
+      "amendment_date": "2016-10-02",
+      "issue_date": "2016-12-22",
+      "identifier": "1222.2",
+      "name": "\u00a7 1222.2   Requirements for bedside sleepers.",
+      "part": "1222",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2019-08-01",
+      "amendment_date": "2019-08-01",
+      "issue_date": "2019-08-01",
+      "identifier": "1222.2",
+      "name": "\u00a7 1222.2   Requirements for bedside sleepers.",
+      "part": "1222",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2023-05-09",
+      "amendment_date": "2023-05-09",
+      "issue_date": "2023-05-09",
+      "identifier": "1222.2",
+      "name": "\u00a7 1222.2   Requirements for bedside sleepers.",
+      "part": "1222",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2023-08-07",
+      "amendment_date": "2023-08-07",
+      "issue_date": "2023-08-07",
+      "identifier": "1222.2",
+      "name": "\u00a7 1222.2   Requirements for bedside sleepers.",
+      "part": "1222",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "16",
+    "part": "1222",
+    "result_count": "5",
+    "latest_amendment_date": "2023-08-07",
+    "latest_issue_date": "2023-08-07"
+  }
+}

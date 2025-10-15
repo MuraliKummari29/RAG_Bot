@@ -1,0 +1,2519 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17242019,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10975255,
+      "children": [
+        {
+          "identifier": "200",
+          "label": "Part 200\u2014Organization; Conduct and Ethics; and\nInformation and Requests",
+          "label_level": "Part 200",
+          "label_description": "Organization; Conduct and Ethics; and\nInformation and Requests",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "3"
+          ],
+          "size": 557809,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014Organization and Program Management",
+              "label_level": "Subpart A",
+              "label_description": "Organization and Program Management",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 226544,
+              "children": [
+                {
+                  "identifier": "200.1",
+                  "label": "\u00a7 200.1 General statement and statutory authority.",
+                  "label_level": "\u00a7 200.1",
+                  "label_description": "General statement and statutory authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2580
+                },
+                {
+                  "identifier": "200.2",
+                  "label": "\u00a7 200.2 Statutory functions.",
+                  "label_level": "\u00a7 200.2",
+                  "label_description": "Statutory functions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 7651
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR2584461acf9730e",
+                  "label": "General Organization",
+                  "label_level": "General Organization",
+                  "label_description": "General Organization",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 216313,
+                  "children": [
+                    {
+                      "identifier": "200.10",
+                      "label": "\u00a7 200.10 The Commission.",
+                      "label_level": "\u00a7 200.10",
+                      "label_description": "The Commission.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 978
+                    },
+                    {
+                      "identifier": "200.11",
+                      "label": "\u00a7 200.11 Headquarters Office\u2014Regional Office relationships.",
+                      "label_level": "\u00a7 200.11",
+                      "label_description": "Headquarters Office\u2014Regional Office relationships.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2024-12-17T18:40:43-0500",
+                      "size": 3526
+                    },
+                    {
+                      "identifier": "200.12",
+                      "label": "\u00a7 200.12 Functional responsibilities.",
+                      "label_level": "\u00a7 200.12",
+                      "label_description": "Functional responsibilities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-05T00:00:00-0500",
+                      "size": 966
+                    },
+                    {
+                      "identifier": "200.13",
+                      "label": "\u00a7 200.13 Chief Operating Officer.",
+                      "label_level": "\u00a7 200.13",
+                      "label_description": "Chief Operating Officer.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 1979
+                    },
+                    {
+                      "identifier": "200.13a",
+                      "label": "\u00a7 200.13a The Secretary of the Commission.",
+                      "label_level": "\u00a7 200.13a",
+                      "label_description": "The Secretary of the Commission.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 1095
+                    },
+                    {
+                      "identifier": "200.13b",
+                      "label": "\u00a7 200.13b Director of the Office of Public Affairs.",
+                      "label_level": "\u00a7 200.13b",
+                      "label_description": "Director of the Office of Public Affairs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 941
+                    },
+                    {
+                      "identifier": "200.14",
+                      "label": "\u00a7 200.14 Office of Administrative Law Judges.",
+                      "label_level": "\u00a7 200.14",
+                      "label_description": "Office of Administrative Law Judges.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 1593
+                    },
+                    {
+                      "identifier": "200.15",
+                      "label": "\u00a7 200.15 Office of International Affairs.",
+                      "label_level": "\u00a7 200.15",
+                      "label_description": "Office of International Affairs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-05T00:00:00-0500",
+                      "size": 1382
+                    },
+                    {
+                      "identifier": "200.16",
+                      "label": "\u00a7 200.16 [Reserved]",
+                      "label_level": "\u00a7 200.16",
+                      "label_description": "\u00a7 200.16 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 220
+                    },
+                    {
+                      "identifier": "200.16a",
+                      "label": "\u00a7 200.16a Inspector General.",
+                      "label_level": "\u00a7 200.16a",
+                      "label_description": "Inspector General.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-05T00:00:00-0500",
+                      "size": 2323
+                    },
+                    {
+                      "identifier": "200.17",
+                      "label": "\u00a7 200.17 [Reserved]",
+                      "label_level": "\u00a7 200.17",
+                      "label_description": "\u00a7 200.17 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 220
+                    },
+                    {
+                      "identifier": "200.18",
+                      "label": "\u00a7 200.18 Director of Division of Corporation Finance.",
+                      "label_level": "\u00a7 200.18",
+                      "label_description": "Director of Division of Corporation Finance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-05T00:00:00-0500",
+                      "size": 4359
+                    },
+                    {
+                      "identifier": "200.19a",
+                      "label": "\u00a7 200.19a Director of the Division of Trading and Markets.",
+                      "label_level": "\u00a7 200.19a",
+                      "label_description": "Director of the Division of Trading and Markets.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-05T00:00:00-0500",
+                      "size": 3246
+                    },
+                    {
+                      "identifier": "200.19b",
+                      "label": "\u00a7 200.19b Director of the Division of Enforcement.",
+                      "label_level": "\u00a7 200.19b",
+                      "label_description": "Director of the Division of Enforcement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-05T00:00:00-0500",
+                      "size": 1215
+                    },
+                    {
+                      "identifier": "200.19c",
+                      "label": "\u00a7 200.19c Director of the Division of Examinations.",
+                      "label_level": "\u00a7 200.19c",
+                      "label_description": "Director of the Division of Examinations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 1185
+                    },
+                    {
+                      "identifier": "200.19d",
+                      "label": "\u00a7 200.19d Director of the Office of Municipal Securities.",
+                      "label_level": "\u00a7 200.19d",
+                      "label_description": "Director of the Office of Municipal Securities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 922
+                    },
+                    {
+                      "identifier": "200.19e",
+                      "label": "\u00a7 200.19e Director of the Office of Credit Ratings.",
+                      "label_level": "\u00a7 200.19e",
+                      "label_description": "Director of the Office of Credit Ratings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 825
+                    },
+                    {
+                      "identifier": "200.20a",
+                      "label": "\u00a7 200.20a [Reserved]",
+                      "label_level": "\u00a7 200.20a",
+                      "label_description": "\u00a7 200.20a [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 224
+                    },
+                    {
+                      "identifier": "200.20b",
+                      "label": "\u00a7 200.20b Director of Division of Investment Management.",
+                      "label_level": "\u00a7 200.20b",
+                      "label_description": "Director of Division of Investment Management.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-05T00:00:00-0500",
+                      "size": 3277
+                    },
+                    {
+                      "identifier": "200.21",
+                      "label": "\u00a7 200.21 The General Counsel.",
+                      "label_level": "\u00a7 200.21",
+                      "label_description": "The General Counsel.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 5767
+                    },
+                    {
+                      "identifier": "200.21a",
+                      "label": "\u00a7 200.21a The Ethics Counsel.",
+                      "label_level": "\u00a7 200.21a",
+                      "label_description": "The Ethics Counsel.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 2467
+                    },
+                    {
+                      "identifier": "200.22",
+                      "label": "\u00a7 200.22 The Chief Accountant.",
+                      "label_level": "\u00a7 200.22",
+                      "label_description": "The Chief Accountant.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-05T00:00:00-0500",
+                      "size": 1234
+                    },
+                    {
+                      "identifier": "200.23a",
+                      "label": "\u00a7 200.23a Director of the Division of Economic and Risk Analysis and Chief Economist.",
+                      "label_level": "\u00a7 200.23a",
+                      "label_description": "Director of the Division of Economic and Risk Analysis and Chief Economist.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 1068
+                    },
+                    {
+                      "identifier": "200.23b",
+                      "label": "\u00a7 200.23b [Reserved]",
+                      "label_level": "\u00a7 200.23b",
+                      "label_description": "\u00a7 200.23b [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-05T00:00:00-0500",
+                      "size": 224
+                    },
+                    {
+                      "identifier": "200.24",
+                      "label": "\u00a7 200.24 Office of Financial Management.",
+                      "label_level": "\u00a7 200.24",
+                      "label_description": "Office of Financial Management.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 946
+                    },
+                    {
+                      "identifier": "200.24a",
+                      "label": "\u00a7 200.24a Director of the Office of Investor Education and Advocacy.",
+                      "label_level": "\u00a7 200.24a",
+                      "label_description": "Director of the Office of Investor Education and Advocacy.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 2008
+                    },
+                    {
+                      "identifier": "200.25-200.26",
+                      "label": "\u00a7\u00a7 200.25-200.26 [Reserved]",
+                      "label_level": "\u00a7\u00a7 200.25-200.26",
+                      "label_description": "\u00a7\u00a7 200.25-200.26 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-05T00:00:00-0500",
+                      "size": 250
+                    },
+                    {
+                      "identifier": "200.26a",
+                      "label": "\u00a7 200.26a Office of Information Technology.",
+                      "label_level": "\u00a7 200.26a",
+                      "label_description": "Office of Information Technology.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 1158
+                    },
+                    {
+                      "identifier": "200.27",
+                      "label": "\u00a7 200.27 The Regional Directors.",
+                      "label_level": "\u00a7 200.27",
+                      "label_description": "The Regional Directors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 2598
+                    },
+                    {
+                      "identifier": "200.28",
+                      "label": "\u00a7 200.28 Issuance of instructions.",
+                      "label_level": "\u00a7 200.28",
+                      "label_description": "Issuance of instructions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-05T00:00:00-0500",
+                      "size": 741
+                    },
+                    {
+                      "identifier": "200.29",
+                      "label": "\u00a7 200.29 Rules.",
+                      "label_level": "\u00a7 200.29",
+                      "label_description": "Rules.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-05T00:00:00-0500",
+                      "size": 881
+                    },
+                    {
+                      "identifier": "200.30-1",
+                      "label": "\u00a7 200.30-1 Delegation of authority to Director of Division of Corporation Finance.",
+                      "label_level": "\u00a7 200.30-1",
+                      "label_description": "Delegation of authority to Director of Division of Corporation Finance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2025-02-19T18:40:08-0500",
+                      "size": 19139
+                    },
+                    {
+                      "identifier": "200.30-2",
+                      "label": "\u00a7 200.30-2 Delegation of authority to the Director of the Division of Economic and Risk Analysis and Chief Economist.",
+                      "label_level": "\u00a7 200.30-2",
+                      "label_description": "Delegation of authority to the Director of the Division of Economic and Risk Analysis and Chief Economist.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 1012
+                    },
+                    {
+                      "identifier": "200.30-3",
+                      "label": "\u00a7 200.30-3 Delegation of authority to Director of Division of Trading and Markets.",
+                      "label_level": "\u00a7 200.30-3",
+                      "label_description": "Delegation of authority to Director of Division of Trading and Markets.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2024-02-14T19:40:26-0500",
+                      "size": 49320
+                    },
+                    {
+                      "identifier": "200.30-3a",
+                      "label": "\u00a7 200.30-3a Delegation of authority to Director of the Office of Municipal Securities.",
+                      "label_level": "\u00a7 200.30-3a",
+                      "label_description": "Delegation of authority to Director of the Office of Municipal Securities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 9331
+                    },
+                    {
+                      "identifier": "200.30-3b",
+                      "label": "\u00a7 200.30-3b Delegation of authority to Director of the Office of Credit Ratings.",
+                      "label_level": "\u00a7 200.30-3b",
+                      "label_description": "Delegation of authority to Director of the Office of Credit Ratings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 1646
+                    },
+                    {
+                      "identifier": "200.30-4",
+                      "label": "\u00a7 200.30-4 Delegation of authority to Director of Division of Enforcement.",
+                      "label_level": "\u00a7 200.30-4",
+                      "label_description": "Delegation of authority to Director of Division of Enforcement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2025-03-17T17:50:21-0400",
+                      "size": 10401
+                    },
+                    {
+                      "identifier": "200.30-5",
+                      "label": "\u00a7 200.30-5 Delegation of authority to Director of Division of Investment Management.",
+                      "label_level": "\u00a7 200.30-5",
+                      "label_description": "Delegation of authority to Director of Division of Investment Management.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2024-07-03T18:40:08-0400",
+                      "size": 17354
+                    },
+                    {
+                      "identifier": "200.30-6",
+                      "label": "\u00a7 200.30-6 Delegation of authority to Regional Directors.",
+                      "label_level": "\u00a7 200.30-6",
+                      "label_description": "Delegation of authority to Regional Directors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 4088
+                    },
+                    {
+                      "identifier": "200.30-7",
+                      "label": "\u00a7 200.30-7 Delegation of authority to Secretary of the Commission.",
+                      "label_level": "\u00a7 200.30-7",
+                      "label_description": "Delegation of authority to Secretary of the Commission.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 6933
+                    },
+                    {
+                      "identifier": "200.30-8",
+                      "label": "\u00a7 200.30-8 [Reserved]",
+                      "label_level": "\u00a7 200.30-8",
+                      "label_description": "\u00a7 200.30-8 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-05T00:00:00-0500",
+                      "size": 228
+                    },
+                    {
+                      "identifier": "200.30-9",
+                      "label": "\u00a7 200.30-9 Delegation of authority to hearing officers.",
+                      "label_level": "\u00a7 200.30-9",
+                      "label_description": "Delegation of authority to hearing officers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-05T00:00:00-0500",
+                      "size": 1489
+                    },
+                    {
+                      "identifier": "200.30-10",
+                      "label": "\u00a7 200.30-10 Delegation of authority to Chief Administrative Law Judge.",
+                      "label_level": "\u00a7 200.30-10",
+                      "label_description": "Delegation of authority to Chief Administrative Law Judge.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 4188
+                    },
+                    {
+                      "identifier": "200.30-11",
+                      "label": "\u00a7 200.30-11 Delegation of authority to the Chief Accountant.",
+                      "label_level": "\u00a7 200.30-11",
+                      "label_description": "Delegation of authority to the Chief Accountant.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-05-14T21:50:05-0400",
+                      "size": 6833
+                    },
+                    {
+                      "identifier": "200.30-12",
+                      "label": "\u00a7 200.30-12 [Reserved]",
+                      "label_level": "\u00a7 200.30-12",
+                      "label_description": "\u00a7 200.30-12 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-05T00:00:00-0500",
+                      "size": 232
+                    },
+                    {
+                      "identifier": "200.30-13",
+                      "label": "\u00a7 200.30-13 Delegation of authority to Chief Financial Officer.",
+                      "label_level": "\u00a7 200.30-13",
+                      "label_description": "Delegation of authority to Chief Financial Officer.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 1747
+                    },
+                    {
+                      "identifier": "200.30-14",
+                      "label": "\u00a7 200.30-14 Delegation of authority to the General Counsel.",
+                      "label_level": "\u00a7 200.30-14",
+                      "label_description": "Delegation of authority to the General Counsel.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2024-02-14T19:40:26-0500",
+                      "size": 14348
+                    },
+                    {
+                      "identifier": "200.30-15",
+                      "label": "\u00a7 200.30-15 Delegation of authority to Chief Operating Officer.",
+                      "label_level": "\u00a7 200.30-15",
+                      "label_description": "Delegation of authority to Chief Operating Officer.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 1049
+                    },
+                    {
+                      "identifier": "200.30-16",
+                      "label": "\u00a7 200.30-16 [Reserved]",
+                      "label_level": "\u00a7 200.30-16",
+                      "label_description": "\u00a7 200.30-16 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 232
+                    },
+                    {
+                      "identifier": "200.30-17",
+                      "label": "\u00a7 200.30-17 Delegation of authority to Director of Office of International Affairs.",
+                      "label_level": "\u00a7 200.30-17",
+                      "label_description": "Delegation of authority to Director of Office of International Affairs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-05T00:00:00-0500",
+                      "size": 1222
+                    },
+                    {
+                      "identifier": "200.30-18",
+                      "label": "\u00a7 200.30-18 Delegation of authority to Director of the Division of Examinations.",
+                      "label_level": "\u00a7 200.30-18",
+                      "label_description": "Delegation of authority to Director of the Division of Examinations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-17T21:00:05-0500",
+                      "size": 13196
+                    },
+                    {
+                      "identifier": "200.30-19",
+                      "label": "\u00a7 200.30-19 Delegation of authority to Director of the EDGAR Business Office.",
+                      "label_level": "\u00a7 200.30-19",
+                      "label_description": "Delegation of authority to Director of the EDGAR Business Office.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2021-02-04T20:40:05-0500",
+                      "size": 2507
+                    }
+                  ],
+                  "descendant_range": "200.10 \u2013 200.30-19"
+                }
+              ],
+              "descendant_range": "200.1 \u2013 200.30-19"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Disposition of Commission Business",
+              "label_level": "Subpart B",
+              "label_description": "Disposition of Commission Business",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 8538,
+              "children": [
+                {
+                  "identifier": "200.40",
+                  "label": "\u00a7 200.40 Joint disposition of business by Commission meeting.",
+                  "label_level": "\u00a7 200.40",
+                  "label_description": "Joint disposition of business by Commission meeting.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 620
+                },
+                {
+                  "identifier": "200.41",
+                  "label": "\u00a7 200.41 Quorum of the Commission.",
+                  "label_level": "\u00a7 200.41",
+                  "label_description": "Quorum of the Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 847
+                },
+                {
+                  "identifier": "200.42",
+                  "label": "\u00a7 200.42 Disposition of business by seriatim Commission consideration.",
+                  "label_level": "\u00a7 200.42",
+                  "label_description": "Disposition of business by seriatim Commission consideration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1601
+                },
+                {
+                  "identifier": "200.43",
+                  "label": "\u00a7 200.43 Disposition of business by exercise of authority delegated to individual Commissioner.",
+                  "label_level": "\u00a7 200.43",
+                  "label_description": "Disposition of business by exercise of authority delegated to individual Commissioner.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 5470
+                }
+              ],
+              "descendant_range": "200.40 \u2013 200.43"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Canons of Ethics",
+              "label_level": "Subpart C",
+              "label_description": "Canons of Ethics",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 17843,
+              "children": [
+                {
+                  "identifier": "200.50",
+                  "label": "\u00a7 200.50 Authority.",
+                  "label_level": "\u00a7 200.50",
+                  "label_description": "Authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 352
+                },
+                {
+                  "identifier": "200.51",
+                  "label": "\u00a7 200.51 Policy.",
+                  "label_level": "\u00a7 200.51",
+                  "label_description": "Policy.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 572
+                },
+                {
+                  "identifier": "200.52",
+                  "label": "\u00a7 200.52 Copies of the Canons.",
+                  "label_level": "\u00a7 200.52",
+                  "label_description": "Copies of the Canons.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 408
+                },
+                {
+                  "identifier": "200.53",
+                  "label": "\u00a7 200.53 Preamble.",
+                  "label_level": "\u00a7 200.53",
+                  "label_description": "Preamble.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1763
+                },
+                {
+                  "identifier": "200.54",
+                  "label": "\u00a7 200.54 Constitutional obligations.",
+                  "label_level": "\u00a7 200.54",
+                  "label_description": "Constitutional obligations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 693
+                },
+                {
+                  "identifier": "200.55",
+                  "label": "\u00a7 200.55 Statutory obligations.",
+                  "label_level": "\u00a7 200.55",
+                  "label_description": "Statutory obligations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 780
+                },
+                {
+                  "identifier": "200.56",
+                  "label": "\u00a7 200.56 Personal conduct.",
+                  "label_level": "\u00a7 200.56",
+                  "label_description": "Personal conduct.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 462
+                },
+                {
+                  "identifier": "200.57",
+                  "label": "\u00a7 200.57 Relationships with other members.",
+                  "label_level": "\u00a7 200.57",
+                  "label_description": "Relationships with other members.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 820
+                },
+                {
+                  "identifier": "200.58",
+                  "label": "\u00a7 200.58 Maintenance of independence.",
+                  "label_level": "\u00a7 200.58",
+                  "label_description": "Maintenance of independence.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 969
+                },
+                {
+                  "identifier": "200.59",
+                  "label": "\u00a7 200.59 Relationship with persons subject to regulation.",
+                  "label_level": "\u00a7 200.59",
+                  "label_description": "Relationship with persons subject to regulation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1436
+                },
+                {
+                  "identifier": "200.60",
+                  "label": "\u00a7 200.60 Qualification to participate in particular matters.",
+                  "label_level": "\u00a7 200.60",
+                  "label_description": "Qualification to participate in particular matters.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 988
+                },
+                {
+                  "identifier": "200.61",
+                  "label": "\u00a7 200.61 Impressions of influence.",
+                  "label_level": "\u00a7 200.61",
+                  "label_description": "Impressions of influence.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 493
+                },
+                {
+                  "identifier": "200.62",
+                  "label": "\u00a7 200.62 Ex parte communications.",
+                  "label_level": "\u00a7 200.62",
+                  "label_description": "Ex parte communications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 727
+                },
+                {
+                  "identifier": "200.63",
+                  "label": "\u00a7 200.63 Commission opinions.",
+                  "label_level": "\u00a7 200.63",
+                  "label_description": "Commission opinions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 910
+                },
+                {
+                  "identifier": "200.64",
+                  "label": "\u00a7 200.64 Judicial review.",
+                  "label_level": "\u00a7 200.64",
+                  "label_description": "Judicial review.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 639
+                },
+                {
+                  "identifier": "200.65",
+                  "label": "\u00a7 200.65 Legislative proposals.",
+                  "label_level": "\u00a7 200.65",
+                  "label_description": "Legislative proposals.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 721
+                },
+                {
+                  "identifier": "200.66",
+                  "label": "\u00a7 200.66 Investigations.",
+                  "label_level": "\u00a7 200.66",
+                  "label_description": "Investigations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 930
+                },
+                {
+                  "identifier": "200.67",
+                  "label": "\u00a7 200.67 Power to adopt rules.",
+                  "label_level": "\u00a7 200.67",
+                  "label_description": "Power to adopt rules.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1097
+                },
+                {
+                  "identifier": "200.68",
+                  "label": "\u00a7 200.68 Promptness.",
+                  "label_level": "\u00a7 200.68",
+                  "label_description": "Promptness.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 870
+                },
+                {
+                  "identifier": "200.69",
+                  "label": "\u00a7 200.69 Conduct toward parties and their counsel.",
+                  "label_level": "\u00a7 200.69",
+                  "label_description": "Conduct toward parties and their counsel.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 609
+                },
+                {
+                  "identifier": "200.70",
+                  "label": "\u00a7 200.70 Business promotions.",
+                  "label_level": "\u00a7 200.70",
+                  "label_description": "Business promotions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 443
+                },
+                {
+                  "identifier": "200.71",
+                  "label": "\u00a7 200.71 Fiduciary relationships.",
+                  "label_level": "\u00a7 200.71",
+                  "label_description": "Fiduciary relationships.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 594
+                },
+                {
+                  "identifier": "200.72",
+                  "label": "\u00a7 200.72 Supervision of internal organization.",
+                  "label_level": "\u00a7 200.72",
+                  "label_description": "Supervision of internal organization.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 567
+                }
+              ],
+              "descendant_range": "200.50 \u2013 200.72"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Information and Requests",
+              "label_level": "Subpart D",
+              "label_description": "Information and Requests",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 70346,
+              "children": [
+                {
+                  "identifier": "200.80",
+                  "label": "\u00a7 200.80 Securities and Exchange Commission records and information.",
+                  "label_level": "\u00a7 200.80",
+                  "label_description": "Securities and Exchange Commission records and information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 48619
+                },
+                {
+                  "identifier": "200.81",
+                  "label": "\u00a7 200.81 Publication of interpretative, no-action and certain exemption letters and other written communications.",
+                  "label_level": "\u00a7 200.81",
+                  "label_description": "Publication of interpretative, no-action and certain exemption letters and other written communications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3675
+                },
+                {
+                  "identifier": "200.82",
+                  "label": "\u00a7 200.82 Public availability of materials filed pursuant to \u00a7 240.14a-8(d) and related materials.",
+                  "label_level": "\u00a7 200.82",
+                  "label_description": "Public availability of materials filed pursuant to \u00a7 240.14a-8(d) and related materials.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 733
+                },
+                {
+                  "identifier": "200.83",
+                  "label": "\u00a7 200.83 Confidential treatment procedures under the Freedom of Information Act.",
+                  "label_level": "\u00a7 200.83",
+                  "label_description": "Confidential treatment procedures under the Freedom of Information Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2019-09-27T20:00:12-0400",
+                  "size": 17319
+                }
+              ],
+              "descendant_range": "200.80 \u2013 200.83"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E [Reserved]",
+              "label_level": "Subpart E",
+              "label_description": "Subpart E [Reserved]",
+              "reserved": true,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "F",
+              "label": "Subpart F\u2014Code of Behavior Governing Ex Parte Communications Between Persons Outside the Commission and Decisional Employees",
+              "label_level": "Subpart F",
+              "label_description": "Code of Behavior Governing Ex Parte Communications Between Persons Outside the Commission and Decisional Employees",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 11261,
+              "children": [
+                {
+                  "identifier": "200.110",
+                  "label": "\u00a7 200.110 Purpose.",
+                  "label_level": "\u00a7 200.110",
+                  "label_description": "Purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 466
+                },
+                {
+                  "identifier": "200.111",
+                  "label": "\u00a7 200.111 Prohibitions; application; definitions.",
+                  "label_level": "\u00a7 200.111",
+                  "label_description": "Prohibitions; application; definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 5582
+                },
+                {
+                  "identifier": "200.112",
+                  "label": "\u00a7 200.112 Duties of recipient; notice to participants.",
+                  "label_level": "\u00a7 200.112",
+                  "label_description": "Duties of recipient; notice to participants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2505
+                },
+                {
+                  "identifier": "200.113",
+                  "label": "\u00a7 200.113 Opportunity to respond; interception.",
+                  "label_level": "\u00a7 200.113",
+                  "label_description": "Opportunity to respond; interception.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1386
+                },
+                {
+                  "identifier": "200.114",
+                  "label": "\u00a7 200.114 Sanctions.",
+                  "label_level": "\u00a7 200.114",
+                  "label_description": "Sanctions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1322
+                }
+              ],
+              "descendant_range": "200.110 \u2013 200.114"
+            },
+            {
+              "identifier": "G",
+              "label": "Subpart G\u2014Plan of Organization and Operation Effective During Emergency Conditions",
+              "label_level": "Subpart G",
+              "label_description": "Plan of Organization and Operation Effective During Emergency Conditions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 9035,
+              "children": [
+                {
+                  "identifier": "200.200",
+                  "label": "\u00a7 200.200 Purpose.",
+                  "label_level": "\u00a7 200.200",
+                  "label_description": "Purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 596
+                },
+                {
+                  "identifier": "200.201",
+                  "label": "\u00a7 200.201 General provisions.",
+                  "label_level": "\u00a7 200.201",
+                  "label_description": "General provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1328
+                },
+                {
+                  "identifier": "200.202",
+                  "label": "\u00a7 200.202 Offices, and information and submittals.",
+                  "label_level": "\u00a7 200.202",
+                  "label_description": "Offices, and information and submittals.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1385
+                },
+                {
+                  "identifier": "200.203",
+                  "label": "\u00a7 200.203 Organization, and delegations of authority.",
+                  "label_level": "\u00a7 200.203",
+                  "label_description": "Organization, and delegations of authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4040
+                },
+                {
+                  "identifier": "200.204",
+                  "label": "\u00a7 200.204 Personnel, fiscal, and service functions.",
+                  "label_level": "\u00a7 200.204",
+                  "label_description": "Personnel, fiscal, and service functions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 970
+                },
+                {
+                  "identifier": "200.205",
+                  "label": "\u00a7 200.205 Effect upon existing Commission organization, delegations, and rules.",
+                  "label_level": "\u00a7 200.205",
+                  "label_description": "Effect upon existing Commission organization, delegations, and rules.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 716
+                }
+              ],
+              "descendant_range": "200.200 \u2013 200.205"
+            },
+            {
+              "identifier": "H",
+              "label": "Subpart H\u2014Regulations Pertaining to the Privacy of Individuals and Systems of Records Maintained by the Commission",
+              "label_level": "Subpart H",
+              "label_description": "Regulations Pertaining to the Privacy of Individuals and Systems of Records Maintained by the Commission",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 30346,
+              "children": [
+                {
+                  "identifier": "200.301",
+                  "label": "\u00a7 200.301 Purpose and scope.",
+                  "label_level": "\u00a7 200.301",
+                  "label_description": "Purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-10-27T20:10:22-0400",
+                  "size": 973
+                },
+                {
+                  "identifier": "200.302",
+                  "label": "\u00a7 200.302 Definitions.",
+                  "label_level": "\u00a7 200.302",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-10-27T20:10:22-0400",
+                  "size": 1050
+                },
+                {
+                  "identifier": "200.303",
+                  "label": "\u00a7 200.303 Procedures for making inquiries and requests for access.",
+                  "label_level": "\u00a7 200.303",
+                  "label_description": "Procedures for making inquiries and requests for access.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-10-27T20:10:22-0400",
+                  "size": 4540
+                },
+                {
+                  "identifier": "200.304",
+                  "label": "\u00a7 200.304 Responses to inquiries and requests for access.",
+                  "label_level": "\u00a7 200.304",
+                  "label_description": "Responses to inquiries and requests for access.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-10-27T20:10:22-0400",
+                  "size": 3371
+                },
+                {
+                  "identifier": "200.305",
+                  "label": "\u00a7 200.305 Requests for amendment or correction of records.",
+                  "label_level": "\u00a7 200.305",
+                  "label_description": "Requests for amendment or correction of records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-10-27T20:10:22-0400",
+                  "size": 2824
+                },
+                {
+                  "identifier": "200.306",
+                  "label": "\u00a7 200.306 Review of requests for amendment or correction.",
+                  "label_level": "\u00a7 200.306",
+                  "label_description": "Review of requests for amendment or correction.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-10-27T20:10:22-0400",
+                  "size": 2337
+                },
+                {
+                  "identifier": "200.307",
+                  "label": "\u00a7 200.307 Requests for an accounting of record disclosures.",
+                  "label_level": "\u00a7 200.307",
+                  "label_description": "Requests for an accounting of record disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-10-27T20:10:22-0400",
+                  "size": 4130
+                },
+                {
+                  "identifier": "200.308",
+                  "label": "\u00a7 200.308 Administrative appeals.",
+                  "label_level": "\u00a7 200.308",
+                  "label_description": "Administrative appeals.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-10-27T20:10:22-0400",
+                  "size": 6861
+                },
+                {
+                  "identifier": "200.309",
+                  "label": "\u00a7 200.309 Fees.",
+                  "label_level": "\u00a7 200.309",
+                  "label_description": "Fees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-10-27T20:10:22-0400",
+                  "size": 1197
+                },
+                {
+                  "identifier": "200.310",
+                  "label": "\u00a7 200.310 Specific exemptions.",
+                  "label_level": "\u00a7 200.310",
+                  "label_description": "Specific exemptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-10-27T20:10:22-0400",
+                  "size": 1731
+                },
+                {
+                  "identifier": "200.311",
+                  "label": "\u00a7 200.311 Inspector General exemptions.",
+                  "label_level": "\u00a7 200.311",
+                  "label_description": "Inspector General exemptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-10-27T20:10:22-0400",
+                  "size": 1108
+                },
+                {
+                  "identifier": "200.312",
+                  "label": "\u00a7 200.312 [Reserved]",
+                  "label_level": "\u00a7 200.312",
+                  "label_description": "\u00a7 200.312 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-10-27T20:10:22-0400",
+                  "size": 224
+                }
+              ],
+              "descendant_range": "200.301 \u2013 200.312"
+            },
+            {
+              "identifier": "I",
+              "label": "Subpart I\u2014Regulations Pertaining to Public Observation of Commission Meetings",
+              "label_level": "Subpart I",
+              "label_description": "Regulations Pertaining to Public Observation of Commission Meetings",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 36338,
+              "children": [
+                {
+                  "identifier": "200.400",
+                  "label": "\u00a7 200.400 Open meetings.",
+                  "label_level": "\u00a7 200.400",
+                  "label_description": "Open meetings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 345
+                },
+                {
+                  "identifier": "200.401",
+                  "label": "\u00a7 200.401 Definitions.",
+                  "label_level": "\u00a7 200.401",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3633
+                },
+                {
+                  "identifier": "200.402",
+                  "label": "\u00a7 200.402 Closed meetings.",
+                  "label_level": "\u00a7 200.402",
+                  "label_description": "Closed meetings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 12932
+                },
+                {
+                  "identifier": "200.403",
+                  "label": "\u00a7 200.403 Notice of Commission meetings.",
+                  "label_level": "\u00a7 200.403",
+                  "label_description": "Notice of Commission meetings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 5076
+                },
+                {
+                  "identifier": "200.404",
+                  "label": "\u00a7 200.404 General procedure for determination to close meeting.",
+                  "label_level": "\u00a7 200.404",
+                  "label_description": "General procedure for determination to close meeting.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2051
+                },
+                {
+                  "identifier": "200.405",
+                  "label": "\u00a7 200.405 Special procedure for determination to close meeting.",
+                  "label_level": "\u00a7 200.405",
+                  "label_description": "Special procedure for determination to close meeting.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1687
+                },
+                {
+                  "identifier": "200.406",
+                  "label": "\u00a7 200.406 Certification by the General Counsel.",
+                  "label_level": "\u00a7 200.406",
+                  "label_description": "Certification by the General Counsel.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 613
+                },
+                {
+                  "identifier": "200.407",
+                  "label": "\u00a7 200.407 Transcripts, minutes, and other documents concerning closed Commission meetings.",
+                  "label_level": "\u00a7 200.407",
+                  "label_description": "Transcripts, minutes, and other documents concerning closed Commission meetings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1975
+                },
+                {
+                  "identifier": "200.408",
+                  "label": "\u00a7 200.408 Public access to transcripts and minutes of closed Commission meetings; record retention.",
+                  "label_level": "\u00a7 200.408",
+                  "label_description": "Public access to transcripts and minutes of closed Commission meetings; record retention.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2019-09-27T20:00:12-0400",
+                  "size": 3303
+                },
+                {
+                  "identifier": "200.409",
+                  "label": "\u00a7 200.409 Administrative appeals.",
+                  "label_level": "\u00a7 200.409",
+                  "label_description": "Administrative appeals.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1833
+                },
+                {
+                  "identifier": "200.410",
+                  "label": "\u00a7 200.410 Miscellaneous.",
+                  "label_level": "\u00a7 200.410",
+                  "label_description": "Miscellaneous.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2890
+                }
+              ],
+              "descendant_range": "200.400 \u2013 200.410"
+            },
+            {
+              "identifier": "J",
+              "label": "Subpart J\u2014Classification and Declassification of National Security Information and Material",
+              "label_level": "Subpart J",
+              "label_description": "Classification and Declassification of National Security Information and Material",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 13479,
+              "children": [
+                {
+                  "identifier": "200.500",
+                  "label": "\u00a7 200.500 Purpose.",
+                  "label_level": "\u00a7 200.500",
+                  "label_description": "Purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 645
+                },
+                {
+                  "identifier": "200.501",
+                  "label": "\u00a7 200.501 Applicability.",
+                  "label_level": "\u00a7 200.501",
+                  "label_description": "Applicability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 566
+                },
+                {
+                  "identifier": "200.502",
+                  "label": "\u00a7 200.502 Definition.",
+                  "label_level": "\u00a7 200.502",
+                  "label_description": "Definition.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 946
+                },
+                {
+                  "identifier": "200.503",
+                  "label": "\u00a7 200.503 Senior agency official.",
+                  "label_level": "\u00a7 200.503",
+                  "label_description": "Senior agency official.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1311
+                },
+                {
+                  "identifier": "200.504",
+                  "label": "\u00a7 200.504 Oversight Committee.",
+                  "label_level": "\u00a7 200.504",
+                  "label_description": "Oversight Committee.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2690
+                },
+                {
+                  "identifier": "200.505",
+                  "label": "\u00a7 200.505 Original classification.",
+                  "label_level": "\u00a7 200.505",
+                  "label_description": "Original classification.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 889
+                },
+                {
+                  "identifier": "200.506",
+                  "label": "\u00a7 200.506 Derivative classification.",
+                  "label_level": "\u00a7 200.506",
+                  "label_description": "Derivative classification.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 892
+                },
+                {
+                  "identifier": "200.507",
+                  "label": "\u00a7 200.507 Declassification dates on derivative documents.",
+                  "label_level": "\u00a7 200.507",
+                  "label_description": "Declassification dates on derivative documents.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 838
+                },
+                {
+                  "identifier": "200.508",
+                  "label": "\u00a7 200.508 Requests for mandatory review for declassification.",
+                  "label_level": "\u00a7 200.508",
+                  "label_description": "Requests for mandatory review for declassification.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1767
+                },
+                {
+                  "identifier": "200.509",
+                  "label": "\u00a7 200.509 Challenge to classification by Commission employees.",
+                  "label_level": "\u00a7 200.509",
+                  "label_description": "Challenge to classification by Commission employees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 684
+                },
+                {
+                  "identifier": "200.510",
+                  "label": "\u00a7 200.510 Access by historical researchers.",
+                  "label_level": "\u00a7 200.510",
+                  "label_description": "Access by historical researchers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1146
+                },
+                {
+                  "identifier": "200.511",
+                  "label": "\u00a7 200.511 Access by former Presidential appointees.",
+                  "label_level": "\u00a7 200.511",
+                  "label_description": "Access by former Presidential appointees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1105
+                }
+              ],
+              "descendant_range": "200.500 \u2013 200.511"
+            },
+            {
+              "identifier": "K",
+              "label": "Subpart K\u2014Regulations Pertaining to the Protection of the Environment",
+              "label_level": "Subpart K",
+              "label_description": "Regulations Pertaining to the Protection of the Environment",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 4504,
+              "children": [
+                {
+                  "identifier": "200.550",
+                  "label": "\u00a7 200.550 Purpose.",
+                  "label_level": "\u00a7 200.550",
+                  "label_description": "Purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 520
+                },
+                {
+                  "identifier": "200.551",
+                  "label": "\u00a7 200.551 Applicability.",
+                  "label_level": "\u00a7 200.551",
+                  "label_description": "Applicability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 656
+                },
+                {
+                  "identifier": "200.552",
+                  "label": "\u00a7 200.552 NEPA planning.",
+                  "label_level": "\u00a7 200.552",
+                  "label_description": "NEPA planning.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1096
+                },
+                {
+                  "identifier": "200.553",
+                  "label": "\u00a7 200.553 Draft, final and supplemental impact statements.",
+                  "label_level": "\u00a7 200.553",
+                  "label_description": "Draft, final and supplemental impact statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 916
+                },
+                {
+                  "identifier": "200.554",
+                  "label": "\u00a7 200.554 Public availability of information.",
+                  "label_level": "\u00a7 200.554",
+                  "label_description": "Public availability of information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1316
+                }
+              ],
+              "descendant_range": "200.550 \u2013 200.554"
+            },
+            {
+              "identifier": "L",
+              "label": "Subpart L\u2014Enforcement of Nondiscrimination on the Basis of Handicap in Programs or Activities Conducted by the Securities and Exchange Commission",
+              "label_level": "Subpart L",
+              "label_description": "Enforcement of Nondiscrimination on the Basis of Handicap in Programs or Activities Conducted by the Securities and Exchange Commission",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 28883,
+              "children": [
+                {
+                  "identifier": "200.601",
+                  "label": "\u00a7 200.601 Purpose.",
+                  "label_level": "\u00a7 200.601",
+                  "label_description": "Purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 594
+                },
+                {
+                  "identifier": "200.602",
+                  "label": "\u00a7 200.602 Application.",
+                  "label_level": "\u00a7 200.602",
+                  "label_description": "Application.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 474
+                },
+                {
+                  "identifier": "200.603",
+                  "label": "\u00a7 200.603 Definitions.",
+                  "label_level": "\u00a7 200.603",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 6233
+                },
+                {
+                  "identifier": "200.604-200.609",
+                  "label": "\u00a7\u00a7 200.604-200.609 [Reserved]",
+                  "label_level": "\u00a7\u00a7 200.604-200.609",
+                  "label_description": "\u00a7\u00a7 200.604-200.609 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "200.610",
+                  "label": "\u00a7 200.610 Self-evaluation.",
+                  "label_level": "\u00a7 200.610",
+                  "label_description": "Self-evaluation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1106
+                },
+                {
+                  "identifier": "200.611",
+                  "label": "\u00a7 200.611 Notice.",
+                  "label_level": "\u00a7 200.611",
+                  "label_description": "Notice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 698
+                },
+                {
+                  "identifier": "200.612-200.629",
+                  "label": "\u00a7\u00a7 200.612-200.629 [Reserved]",
+                  "label_level": "\u00a7\u00a7 200.612-200.629",
+                  "label_description": "\u00a7\u00a7 200.612-200.629 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "200.630",
+                  "label": "\u00a7 200.630 General prohibitions against discrimination.",
+                  "label_level": "\u00a7 200.630",
+                  "label_description": "General prohibitions against discrimination.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 4298
+                },
+                {
+                  "identifier": "200.631-200.639",
+                  "label": "\u00a7\u00a7 200.631-200.639 [Reserved]",
+                  "label_level": "\u00a7\u00a7 200.631-200.639",
+                  "label_description": "\u00a7\u00a7 200.631-200.639 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "200.640",
+                  "label": "\u00a7 200.640 Employment.",
+                  "label_level": "\u00a7 200.640",
+                  "label_description": "Employment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 670
+                },
+                {
+                  "identifier": "200.641-200.648",
+                  "label": "\u00a7\u00a7 200.641-200.648 [Reserved]",
+                  "label_level": "\u00a7\u00a7 200.641-200.648",
+                  "label_description": "\u00a7\u00a7 200.641-200.648 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "200.649",
+                  "label": "\u00a7 200.649 Program accessibility: Discrimination prohibited.",
+                  "label_level": "\u00a7 200.649",
+                  "label_description": "Program accessibility: Discrimination prohibited.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 616
+                },
+                {
+                  "identifier": "200.650",
+                  "label": "\u00a7 200.650 Program accessibility: Existing facilities.",
+                  "label_level": "\u00a7 200.650",
+                  "label_description": "Program accessibility: Existing facilities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 5437
+                },
+                {
+                  "identifier": "200.651",
+                  "label": "\u00a7 200.651 Program accessibility: New construction and alterations.",
+                  "label_level": "\u00a7 200.651",
+                  "label_description": "Program accessibility: New construction and alterations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 707
+                },
+                {
+                  "identifier": "200.652-200.659",
+                  "label": "\u00a7\u00a7 200.652-200.659 [Reserved]",
+                  "label_level": "\u00a7\u00a7 200.652-200.659",
+                  "label_description": "\u00a7\u00a7 200.652-200.659 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "200.660",
+                  "label": "\u00a7 200.660 Communications.",
+                  "label_level": "\u00a7 200.660",
+                  "label_description": "Communications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2961
+                },
+                {
+                  "identifier": "200.661-200.669",
+                  "label": "\u00a7\u00a7 200.661-200.669 [Reserved]",
+                  "label_level": "\u00a7\u00a7 200.661-200.669",
+                  "label_description": "\u00a7\u00a7 200.661-200.669 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "200.670",
+                  "label": "\u00a7 200.670 Compliance procedures.",
+                  "label_level": "\u00a7 200.670",
+                  "label_description": "Compliance procedures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 3283
+                },
+                {
+                  "identifier": "200.671-200.699",
+                  "label": "\u00a7\u00a7 200.671-200.699 [Reserved]",
+                  "label_level": "\u00a7\u00a7 200.671-200.699",
+                  "label_description": "\u00a7\u00a7 200.671-200.699 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 258
+                }
+              ],
+              "descendant_range": "200.601 \u2013 200.699"
+            },
+            {
+              "identifier": "M",
+              "label": "Subpart M\u2014Regulation Concerning Conduct of Members and Employees and Former Members and Employees of the Commission",
+              "label_level": "Subpart M",
+              "label_description": "Regulation Concerning Conduct of Members and Employees and Former Members and Employees of the Commission",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 41709,
+              "children": [
+                {
+                  "identifier": "200.735-1",
+                  "label": "\u00a7 200.735-1 Purpose.",
+                  "label_level": "\u00a7 200.735-1",
+                  "label_description": "Purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 487
+                },
+                {
+                  "identifier": "200.735-2",
+                  "label": "\u00a7 200.735-2 Policy.",
+                  "label_level": "\u00a7 200.735-2",
+                  "label_description": "Policy.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1688
+                },
+                {
+                  "identifier": "200.735-3",
+                  "label": "\u00a7 200.735-3 General provisions.",
+                  "label_level": "\u00a7 200.735-3",
+                  "label_description": "General provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2022-06-02T21:50:10-0400",
+                  "size": 4687
+                },
+                {
+                  "identifier": "200.735-4",
+                  "label": "\u00a7 200.735-4 Outside employment and activities.",
+                  "label_level": "\u00a7 200.735-4",
+                  "label_description": "Outside employment and activities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2022-06-02T21:50:10-0400",
+                  "size": 9111
+                },
+                {
+                  "identifier": "200.735-5",
+                  "label": "\u00a7 200.735-5 Securities transactions.",
+                  "label_level": "\u00a7 200.735-5",
+                  "label_description": "Securities transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 470
+                },
+                {
+                  "identifier": "200.735-6",
+                  "label": "\u00a7 200.735-6 Action in case of personal interest.",
+                  "label_level": "\u00a7 200.735-6",
+                  "label_description": "Action in case of personal interest.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 506
+                },
+                {
+                  "identifier": "200.735-7",
+                  "label": "\u00a7 200.735-7 Negotiation for employment.",
+                  "label_level": "\u00a7 200.735-7",
+                  "label_description": "Negotiation for employment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 525
+                },
+                {
+                  "identifier": "200.735-8",
+                  "label": "\u00a7 200.735-8 Practice by former members and employees of the Commission.",
+                  "label_level": "\u00a7 200.735-8",
+                  "label_description": "Practice by former members and employees of the Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2022-06-02T21:50:10-0400",
+                  "size": 6915
+                },
+                {
+                  "identifier": "200.735-9",
+                  "label": "\u00a7 200.735-9 Indebtedness.",
+                  "label_level": "\u00a7 200.735-9",
+                  "label_description": "Indebtedness.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 399
+                },
+                {
+                  "identifier": "200.735-10",
+                  "label": "\u00a7 200.735-10 Miscellaneous statutory provisions.",
+                  "label_level": "\u00a7 200.735-10",
+                  "label_description": "Miscellaneous statutory provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 550
+                },
+                {
+                  "identifier": "200.735-11",
+                  "label": "\u00a7 200.735-11 Statement of employment and financial interests.",
+                  "label_level": "\u00a7 200.735-11",
+                  "label_description": "Statement of employment and financial interests.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 5362
+                },
+                {
+                  "identifier": "200.735-12",
+                  "label": "\u00a7 200.735-12 Special Government employees.",
+                  "label_level": "\u00a7 200.735-12",
+                  "label_description": "Special Government employees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3252
+                },
+                {
+                  "identifier": "200.735-13",
+                  "label": "\u00a7 200.735-13 Disciplinary and other remedial action.",
+                  "label_level": "\u00a7 200.735-13",
+                  "label_description": "Disciplinary and other remedial action.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2830
+                },
+                {
+                  "identifier": "200.735-14",
+                  "label": "\u00a7 200.735-14 Employees on leave of absence.",
+                  "label_level": "\u00a7 200.735-14",
+                  "label_description": "Employees on leave of absence.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 463
+                },
+                {
+                  "identifier": "200.735-15",
+                  "label": "\u00a7 200.735-15 Interpretive and advisory service.",
+                  "label_level": "\u00a7 200.735-15",
+                  "label_description": "Interpretive and advisory service.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2328
+                },
+                {
+                  "identifier": "200.735-16",
+                  "label": "\u00a7 200.735-16 Delegation.",
+                  "label_level": "\u00a7 200.735-16",
+                  "label_description": "Delegation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 396
+                },
+                {
+                  "identifier": "200.735-17",
+                  "label": "\u00a7 200.735-17 Administration of the conduct regulation.",
+                  "label_level": "\u00a7 200.735-17",
+                  "label_description": "Administration of the conduct regulation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 542
+                },
+                {
+                  "identifier": "200.735-18",
+                  "label": "\u00a7 200.735-18 Requests for waivers.",
+                  "label_level": "\u00a7 200.735-18",
+                  "label_description": "Requests for waivers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1198
+                }
+              ],
+              "descendant_range": "200.735-1 \u2013 200.735-18"
+            },
+            {
+              "identifier": "N",
+              "label": "Subpart N\u2014Commission Information Collection Requirements Under the Paperwork Reduction Act: OMB Control Numbers",
+              "label_level": "Subpart N",
+              "label_description": "Commission Information Collection Requirements Under the Paperwork Reduction Act: OMB Control Numbers",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 58983,
+              "children": [
+                {
+                  "identifier": "200.800",
+                  "label": "\u00a7 200.800 OMB control numbers assigned pursuant to the Paperwork Reduction Act.",
+                  "label_level": "\u00a7 200.800",
+                  "label_description": "OMB control numbers assigned pursuant to the Paperwork Reduction Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2025-02-26T18:40:35-0500",
+                  "size": 58983
+                }
+              ],
+              "descendant_range": "200.800"
+            }
+          ],
+          "descendant_range": "200.1 \u2013 200.800"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

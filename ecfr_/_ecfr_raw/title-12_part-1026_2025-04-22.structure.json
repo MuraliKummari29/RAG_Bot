@@ -1,0 +1,1144 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39843304,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8269284,
+      "children": [
+        {
+          "identifier": "1026",
+          "label": "Part 1026\u2014Truth in Lending (Regulation Z)",
+          "label_level": "Part 1026",
+          "label_description": "Truth in Lending (Regulation Z)",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "9"
+          ],
+          "size": 3847235,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General",
+              "label_level": "Subpart A",
+              "label_description": "General",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 42826,
+              "children": [
+                {
+                  "identifier": "1026.1",
+                  "label": "\u00a7 1026.1 Authority, purpose, coverage, organization, enforcement, and liability.",
+                  "label_level": "\u00a7 1026.1",
+                  "label_description": "Authority, purpose, coverage, organization, enforcement, and liability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-08-08T18:40:15-0400",
+                  "size": 10338
+                },
+                {
+                  "identifier": "1026.2",
+                  "label": "\u00a7 1026.2 Definitions and rules of construction.",
+                  "label_level": "\u00a7 1026.2",
+                  "label_description": "Definitions and rules of construction.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-12-31T19:51:12-0500",
+                  "size": 13836
+                },
+                {
+                  "identifier": "1026.3",
+                  "label": "\u00a7 1026.3 Exempt transactions.",
+                  "label_level": "\u00a7 1026.3",
+                  "label_description": "Exempt transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-08-08T18:40:15-0400",
+                  "size": 6179
+                },
+                {
+                  "identifier": "1026.4",
+                  "label": "\u00a7 1026.4 Finance charge.",
+                  "label_level": "\u00a7 1026.4",
+                  "label_description": "Finance charge.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-12-31T19:51:12-0500",
+                  "size": 12473
+                }
+              ],
+              "descendant_range": "1026.1 \u2013 1026.4"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Open-End Credit",
+              "label_level": "Subpart B",
+              "label_description": "Open-End Credit",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 160317,
+              "children": [
+                {
+                  "identifier": "1026.5",
+                  "label": "\u00a7 1026.5 General disclosure requirements.",
+                  "label_level": "\u00a7 1026.5",
+                  "label_description": "General disclosure requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 12941
+                },
+                {
+                  "identifier": "1026.6",
+                  "label": "\u00a7 1026.6 Account-opening disclosures.",
+                  "label_level": "\u00a7 1026.6",
+                  "label_description": "Account-opening disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 27538
+                },
+                {
+                  "identifier": "1026.7",
+                  "label": "\u00a7 1026.7 Periodic statement.",
+                  "label_level": "\u00a7 1026.7",
+                  "label_description": "Periodic statement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 20125
+                },
+                {
+                  "identifier": "1026.8",
+                  "label": "\u00a7 1026.8 Identifying transactions on periodic statements.",
+                  "label_level": "\u00a7 1026.8",
+                  "label_description": "Identifying transactions on periodic statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3257
+                },
+                {
+                  "identifier": "1026.9",
+                  "label": "\u00a7 1026.9 Subsequent disclosure requirements.",
+                  "label_level": "\u00a7 1026.9",
+                  "label_description": "Subsequent disclosure requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 37564
+                },
+                {
+                  "identifier": "1026.10",
+                  "label": "\u00a7 1026.10 Payments.",
+                  "label_level": "\u00a7 1026.10",
+                  "label_description": "Payments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5594
+                },
+                {
+                  "identifier": "1026.11",
+                  "label": "\u00a7 1026.11 Treatment of credit balances; account termination.",
+                  "label_level": "\u00a7 1026.11",
+                  "label_description": "Treatment of credit balances; account termination.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 3610
+                },
+                {
+                  "identifier": "1026.12",
+                  "label": "\u00a7 1026.12 Special credit card provisions.",
+                  "label_level": "\u00a7 1026.12",
+                  "label_description": "Special credit card provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 9882
+                },
+                {
+                  "identifier": "1026.13",
+                  "label": "\u00a7 1026.13 Billing error resolution.",
+                  "label_level": "\u00a7 1026.13",
+                  "label_description": "Billing error resolution.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2019-04-02T20:00:07-0400",
+                  "size": 9765
+                },
+                {
+                  "identifier": "1026.14",
+                  "label": "\u00a7 1026.14 Determination of annual percentage rate.",
+                  "label_level": "\u00a7 1026.14",
+                  "label_description": "Determination of annual percentage rate.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5657
+                },
+                {
+                  "identifier": "1026.15",
+                  "label": "\u00a7 1026.15 Right of rescission.",
+                  "label_level": "\u00a7 1026.15",
+                  "label_description": "Right of rescission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6515
+                },
+                {
+                  "identifier": "1026.16",
+                  "label": "\u00a7 1026.16 Advertising.",
+                  "label_level": "\u00a7 1026.16",
+                  "label_description": "Advertising.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 17869
+                }
+              ],
+              "descendant_range": "1026.5 \u2013 1026.16"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Closed-End Credit",
+              "label_level": "Subpart C",
+              "label_description": "Closed-End Credit",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 120170,
+              "children": [
+                {
+                  "identifier": "1026.17",
+                  "label": "\u00a7 1026.17 General disclosure requirements.",
+                  "label_level": "\u00a7 1026.17",
+                  "label_description": "General disclosure requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 10971
+                },
+                {
+                  "identifier": "1026.18",
+                  "label": "\u00a7 1026.18 Content of disclosures.",
+                  "label_level": "\u00a7 1026.18",
+                  "label_description": "Content of disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 19965
+                },
+                {
+                  "identifier": "1026.19",
+                  "label": "\u00a7 1026.19 Certain mortgage and variable-rate transactions.",
+                  "label_level": "\u00a7 1026.19",
+                  "label_description": "Certain mortgage and variable-rate transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 34078
+                },
+                {
+                  "identifier": "1026.20",
+                  "label": "\u00a7 1026.20 Disclosure requirements regarding post-consummation events.",
+                  "label_level": "\u00a7 1026.20",
+                  "label_description": "Disclosure requirements regarding post-consummation events.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 23749
+                },
+                {
+                  "identifier": "1026.21",
+                  "label": "\u00a7 1026.21 Treatment of credit balances.",
+                  "label_level": "\u00a7 1026.21",
+                  "label_description": "Treatment of credit balances.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1186
+                },
+                {
+                  "identifier": "1026.22",
+                  "label": "\u00a7 1026.22 Determination of annual percentage rate.",
+                  "label_level": "\u00a7 1026.22",
+                  "label_description": "Determination of annual percentage rate.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 6082
+                },
+                {
+                  "identifier": "1026.23",
+                  "label": "\u00a7 1026.23 Right of rescission.",
+                  "label_level": "\u00a7 1026.23",
+                  "label_description": "Right of rescission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 10430
+                },
+                {
+                  "identifier": "1026.24",
+                  "label": "\u00a7 1026.24 Advertising.",
+                  "label_level": "\u00a7 1026.24",
+                  "label_description": "Advertising.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 13709
+                }
+              ],
+              "descendant_range": "1026.17 \u2013 1026.24"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Miscellaneous",
+              "label_level": "Subpart D",
+              "label_description": "Miscellaneous",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 12576,
+              "children": [
+                {
+                  "identifier": "1026.25",
+                  "label": "\u00a7 1026.25 Record retention.",
+                  "label_level": "\u00a7 1026.25",
+                  "label_description": "Record retention.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 3819
+                },
+                {
+                  "identifier": "1026.26",
+                  "label": "\u00a7 1026.26 Use of annual percentage rate in oral disclosures.",
+                  "label_level": "\u00a7 1026.26",
+                  "label_description": "Use of annual percentage rate in oral disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1206
+                },
+                {
+                  "identifier": "1026.27",
+                  "label": "\u00a7 1026.27 Language of disclosures.",
+                  "label_level": "\u00a7 1026.27",
+                  "label_description": "Language of disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 546
+                },
+                {
+                  "identifier": "1026.28",
+                  "label": "\u00a7 1026.28 Effect on state laws.",
+                  "label_level": "\u00a7 1026.28",
+                  "label_description": "Effect on state laws.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5047
+                },
+                {
+                  "identifier": "1026.29",
+                  "label": "\u00a7 1026.29 State exemptions.",
+                  "label_level": "\u00a7 1026.29",
+                  "label_description": "State exemptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1307
+                },
+                {
+                  "identifier": "1026.30",
+                  "label": "\u00a7 1026.30 Limitation on rates.",
+                  "label_level": "\u00a7 1026.30",
+                  "label_description": "Limitation on rates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 651
+                }
+              ],
+              "descendant_range": "1026.25 \u2013 1026.30"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E\u2014Special Rules for Certain Home Mortgage Transactions",
+              "label_level": "Subpart E",
+              "label_description": "Special Rules for Certain Home Mortgage Transactions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 369630,
+              "children": [
+                {
+                  "identifier": "1026.31",
+                  "label": "\u00a7 1026.31 General rules.",
+                  "label_level": "\u00a7 1026.31",
+                  "label_description": "General rules.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 7163
+                },
+                {
+                  "identifier": "1026.32",
+                  "label": "\u00a7 1026.32 Requirements for high-cost mortgages.",
+                  "label_level": "\u00a7 1026.32",
+                  "label_description": "Requirements for high-cost mortgages.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 23669
+                },
+                {
+                  "identifier": "1026.33",
+                  "label": "\u00a7 1026.33 Requirements for reverse mortgages.",
+                  "label_level": "\u00a7 1026.33",
+                  "label_description": "Requirements for reverse mortgages.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3917
+                },
+                {
+                  "identifier": "1026.34",
+                  "label": "\u00a7 1026.34 Prohibited acts or practices in connection with high-cost mortgages.",
+                  "label_level": "\u00a7 1026.34",
+                  "label_description": "Prohibited acts or practices in connection with high-cost mortgages.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 15552
+                },
+                {
+                  "identifier": "1026.35",
+                  "label": "\u00a7 1026.35 Requirements for higher-priced mortgage loans.",
+                  "label_level": "\u00a7 1026.35",
+                  "label_description": "Requirements for higher-priced mortgage loans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-13T18:50:35-0500",
+                  "size": 27089
+                },
+                {
+                  "identifier": "1026.36",
+                  "label": "\u00a7 1026.36 Prohibited acts or practices and certain requirements for credit secured by a dwelling.",
+                  "label_level": "\u00a7 1026.36",
+                  "label_description": "Prohibited acts or practices and certain requirements for credit secured by a dwelling.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 32905
+                },
+                {
+                  "identifier": "1026.37",
+                  "label": "\u00a7 1026.37 Content of disclosures for certain mortgage transactions (Loan Estimate).",
+                  "label_level": "\u00a7 1026.37",
+                  "label_description": "Content of disclosures for certain mortgage transactions (Loan Estimate).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-13T18:50:35-0500",
+                  "size": 61199
+                },
+                {
+                  "identifier": "1026.38",
+                  "label": "\u00a7 1026.38 Content of disclosures for certain mortgage transactions (Closing Disclosure).",
+                  "label_level": "\u00a7 1026.38",
+                  "label_description": "Content of disclosures for certain mortgage transactions (Closing Disclosure).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-13T18:50:35-0500",
+                  "size": 74315
+                },
+                {
+                  "identifier": "1026.39",
+                  "label": "\u00a7 1026.39 Mortgage transfer disclosures.",
+                  "label_level": "\u00a7 1026.39",
+                  "label_description": "Mortgage transfer disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-04-23T01:00:00-0400",
+                  "size": 8252
+                },
+                {
+                  "identifier": "1026.40",
+                  "label": "\u00a7 1026.40 Requirements for home equity plans.",
+                  "label_level": "\u00a7 1026.40",
+                  "label_description": "Requirements for home equity plans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-05-16T19:40:09-0400",
+                  "size": 17409
+                },
+                {
+                  "identifier": "1026.41",
+                  "label": "\u00a7 1026.41 Periodic statements for residential mortgage loans.",
+                  "label_level": "\u00a7 1026.41",
+                  "label_description": "Periodic statements for residential mortgage loans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-13T18:50:35-0500",
+                  "size": 23541
+                },
+                {
+                  "identifier": "1026.42",
+                  "label": "\u00a7 1026.42 Valuation independence.",
+                  "label_level": "\u00a7 1026.42",
+                  "label_description": "Valuation independence.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-08-08T18:40:15-0400",
+                  "size": 17897
+                },
+                {
+                  "identifier": "1026.43",
+                  "label": "\u00a7 1026.43 Minimum standards for transactions secured by a dwelling.",
+                  "label_level": "\u00a7 1026.43",
+                  "label_description": "Minimum standards for transactions secured by a dwelling.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2025-01-13T18:50:35-0500",
+                  "size": 56464
+                },
+                {
+                  "identifier": "1026.44-1026.45",
+                  "label": "\u00a7\u00a7 1026.44-1026.45 [Reserved]",
+                  "label_level": "\u00a7\u00a7 1026.44-1026.45",
+                  "label_description": "\u00a7\u00a7 1026.44-1026.45 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 258
+                }
+              ],
+              "descendant_range": "1026.31 \u2013 1026.45"
+            },
+            {
+              "identifier": "F",
+              "label": "Subpart F\u2014Special Rules for Private Education Loans",
+              "label_level": "Subpart F",
+              "label_description": "Special Rules for Private Education Loans",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 26746,
+              "children": [
+                {
+                  "identifier": "1026.46",
+                  "label": "\u00a7 1026.46 Special disclosure requirements for private education loans.",
+                  "label_level": "\u00a7 1026.46",
+                  "label_description": "Special disclosure requirements for private education loans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 9776
+                },
+                {
+                  "identifier": "1026.47",
+                  "label": "\u00a7 1026.47 Content of disclosures.",
+                  "label_level": "\u00a7 1026.47",
+                  "label_description": "Content of disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 10200
+                },
+                {
+                  "identifier": "1026.48",
+                  "label": "\u00a7 1026.48 Limitations on private education loans.",
+                  "label_level": "\u00a7 1026.48",
+                  "label_description": "Limitations on private education loans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2020-03-05T15:00:06-0500",
+                  "size": 6770
+                }
+              ],
+              "descendant_range": "1026.46 \u2013 1026.48"
+            },
+            {
+              "identifier": "G",
+              "label": "Subpart G\u2014Special Rules Applicable to Credit Card Accounts and Open-End Credit Offered to College Students",
+              "label_level": "Subpart G",
+              "label_description": "Special Rules Applicable to Credit Card Accounts and Open-End Credit Offered to College Students",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 111530,
+              "children": [
+                {
+                  "identifier": "1026.51",
+                  "label": "\u00a7 1026.51 Ability to Pay.",
+                  "label_level": "\u00a7 1026.51",
+                  "label_description": "Ability to Pay.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5345
+                },
+                {
+                  "identifier": "1026.52",
+                  "label": "\u00a7 1026.52 Limitations on fees.",
+                  "label_level": "\u00a7 1026.52",
+                  "label_description": "Limitations on fees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-05-15T20:30:24-0400",
+                  "size": 7279
+                },
+                {
+                  "identifier": "1026.53",
+                  "label": "\u00a7 1026.53 Allocation of payments.",
+                  "label_level": "\u00a7 1026.53",
+                  "label_description": "Allocation of payments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2256
+                },
+                {
+                  "identifier": "1026.54",
+                  "label": "\u00a7 1026.54 Limitations on the imposition of finance charges.",
+                  "label_level": "\u00a7 1026.54",
+                  "label_description": "Limitations on the imposition of finance charges.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1328
+                },
+                {
+                  "identifier": "1026.55",
+                  "label": "\u00a7 1026.55 Limitations on increasing annual percentage rates, fees, and charges.",
+                  "label_level": "\u00a7 1026.55",
+                  "label_description": "Limitations on increasing annual percentage rates, fees, and charges.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-05-16T19:40:09-0400",
+                  "size": 12487
+                },
+                {
+                  "identifier": "1026.56",
+                  "label": "\u00a7 1026.56 Requirements for over-the-limit transactions.",
+                  "label_level": "\u00a7 1026.56",
+                  "label_description": "Requirements for over-the-limit transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 8260
+                },
+                {
+                  "identifier": "1026.57",
+                  "label": "\u00a7 1026.57 Reporting and marketing rules for college student open-end credit.",
+                  "label_level": "\u00a7 1026.57",
+                  "label_description": "Reporting and marketing rules for college student open-end credit.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 4297
+                },
+                {
+                  "identifier": "1026.58",
+                  "label": "\u00a7 1026.58 Internet posting of credit card agreements.",
+                  "label_level": "\u00a7 1026.58",
+                  "label_description": "Internet posting of credit card agreements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-05-15T20:30:24-0400",
+                  "size": 18887
+                },
+                {
+                  "identifier": "1026.59",
+                  "label": "\u00a7 1026.59 Reevaluation of rate increases.",
+                  "label_level": "\u00a7 1026.59",
+                  "label_description": "Reevaluation of rate increases.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-05-16T19:40:09-0400",
+                  "size": 8716
+                },
+                {
+                  "identifier": "1026.60",
+                  "label": "\u00a7 1026.60 Credit and charge card applications and solicitations.",
+                  "label_level": "\u00a7 1026.60",
+                  "label_description": "Credit and charge card applications and solicitations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-12-31T19:51:12-0500",
+                  "size": 24327
+                },
+                {
+                  "identifier": "1026.61",
+                  "label": "\u00a7 1026.61 Hybrid prepaid-credit cards.",
+                  "label_level": "\u00a7 1026.61",
+                  "label_description": "Hybrid prepaid-credit cards.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 18017
+                },
+                {
+                  "identifier": "1026.62",
+                  "label": "\u00a7 1026.62 xxx",
+                  "label_level": "\u00a7 1026.62",
+                  "label_description": "xxx",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-12-31T19:51:12-0500",
+                  "size": 331
+                }
+              ],
+              "descendant_range": "1026.51 \u2013 1026.62"
+            },
+            {
+              "identifier": "Appendix A to Part 1026",
+              "label": "Appendix A to Part 1026\u2014Effect on State Laws\n",
+              "label_level": "Appendix A to Part 1026",
+              "label_description": "Effect on State Laws\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-04-20T21:40:13-0400",
+              "size": 2776
+            },
+            {
+              "identifier": "Appendix B to Part 1026",
+              "label": "Appendix B to Part 1026\u2014State Exemptions\n",
+              "label_level": "Appendix B to Part 1026",
+              "label_description": "State Exemptions\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-04-20T21:40:13-0400",
+              "size": 5040
+            },
+            {
+              "identifier": "Appendix C to Part 1026",
+              "label": "Appendix C to Part 1026\u2014Issuance of Official Interpretations\n",
+              "label_level": "Appendix C to Part 1026",
+              "label_description": "Issuance of Official Interpretations\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-04-20T21:40:13-0400",
+              "size": 1531
+            },
+            {
+              "identifier": "Appendix D to Part 1026",
+              "label": "Appendix D to Part 1026\u2014Multiple Advance Construction Loans\n",
+              "label_level": "Appendix D to Part 1026",
+              "label_description": "Multiple Advance Construction Loans\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 5299
+            },
+            {
+              "identifier": "Appendix E to Part 1026",
+              "label": "Appendix E to Part 1026\u2014Rules for Card Issuers That Bill on a Transaction-by-Transaction Basis\n",
+              "label_level": "Appendix E to Part 1026",
+              "label_description": "Rules for Card Issuers That Bill on a Transaction-by-Transaction Basis\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 3838
+            },
+            {
+              "identifier": "Appendix F to Part 1026",
+              "label": "Appendix F to Part 1026\u2014Optional Annual Percentage Rate Computations for Creditors Offering Open-End Credit Plans Secured by a Consumer's Dwelling\n",
+              "label_level": "Appendix F to Part 1026",
+              "label_description": "Optional Annual Percentage Rate Computations for Creditors Offering Open-End Credit Plans Secured by a Consumer's Dwelling\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 5151
+            },
+            {
+              "identifier": "Appendix G to Part 1026",
+              "label": "Appendix G to Part 1026\u2014Open-End Model Forms and Clauses\n",
+              "label_level": "Appendix G to Part 1026",
+              "label_description": "Open-End Model Forms and Clauses\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2025-05-08T17:50:12-0400",
+              "size": 34805
+            },
+            {
+              "identifier": "Appendix H to Part 1026",
+              "label": "Appendix H to Part 1026\u2014Closed-End Model Forms and Clauses\n",
+              "label_level": "Appendix H to Part 1026",
+              "label_description": "Closed-End Model Forms and Clauses\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2025-05-08T17:50:12-0400",
+              "size": 54744
+            },
+            {
+              "identifier": "Appendix I to Part 1026",
+              "label": "Appendix I to Part 1026 [Reserved]\n",
+              "label_level": "Appendix I to Part 1026",
+              "label_description": "Appendix I to Part 1026 [Reserved]\n",
+              "reserved": true,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 301
+            },
+            {
+              "identifier": "Appendix J to Part 1026",
+              "label": "Appendix J to Part 1026\u2014Annual Percentage Rate Computations for Closed-End Credit Transactions\n",
+              "label_level": "Appendix J to Part 1026",
+              "label_description": "Annual Percentage Rate Computations for Closed-End Credit Transactions\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 8419
+            },
+            {
+              "identifier": "Appendix K to Part 1026",
+              "label": "Appendix K to Part 1026\u2014Total Annual Loan Cost Rate Computations for Reverse Mortgage Transactions\n",
+              "label_level": "Appendix K to Part 1026",
+              "label_description": "Total Annual Loan Cost Rate Computations for Reverse Mortgage Transactions\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2024-06-12T18:40:16-0400",
+              "size": 18305
+            },
+            {
+              "identifier": "Appendix L to Part 1026",
+              "label": "Appendix L to Part 1026\u2014Assumed Loan Periods for Computations of Total Annual Loan Cost Rates\n",
+              "label_level": "Appendix L to Part 1026",
+              "label_description": "Assumed Loan Periods for Computations of Total Annual Loan Cost Rates\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2024-06-12T18:40:16-0400",
+              "size": 9674
+            },
+            {
+              "identifier": "Appendix M1 to Part 1026",
+              "label": "Appendix M1 to Part 1026\u2014Repayment Disclosures\n",
+              "label_level": "Appendix M1 to Part 1026",
+              "label_description": "Repayment Disclosures\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 17928
+            },
+            {
+              "identifier": "Appendix M2 to Part 1026",
+              "label": "Appendix M2 to Part 1026\u2014Sample Calculations of Repayment Disclosures\n",
+              "label_level": "Appendix M2 to Part 1026",
+              "label_description": "Sample Calculations of Repayment Disclosures\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 5950
+            },
+            {
+              "identifier": "Appendix N to Part 1026",
+              "label": "Appendix N to Part 1026\u2014Higher-Priced Mortgage Loan Appraisal Safe Harbor Review\n",
+              "label_level": "Appendix N to Part 1026",
+              "label_description": "Higher-Priced Mortgage Loan Appraisal Safe Harbor Review\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 1718
+            },
+            {
+              "identifier": "Appendix O to Part 1026",
+              "label": "Appendix O to Part 1026\u2014Illustrative Written Source Documents for Higher-Priced Mortgage Loan Appraisal Rules\n",
+              "label_level": "Appendix O to Part 1026",
+              "label_description": "Illustrative Written Source Documents for Higher-Priced Mortgage Loan Appraisal Rules\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 1483
+            },
+            {
+              "identifier": "Appendix P to Part 1026",
+              "label": "Appendix P to Part 1026 [Reserved]\n",
+              "label_level": "Appendix P to Part 1026",
+              "label_description": "Appendix P to Part 1026 [Reserved]\n",
+              "reserved": true,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 301
+            },
+            {
+              "identifier": "Supplement I to Part 1026",
+              "label": "Supplement I to Part 1026\u2014Official Interpretations\n",
+              "label_level": "Supplement I to Part 1026",
+              "label_description": "Official Interpretations\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2025-05-08T17:50:12-0400",
+              "size": 2826177
+            }
+          ],
+          "descendant_range": "1026.1 \u2013 1026.62"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

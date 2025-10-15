@@ -1,0 +1,232 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36430105,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1949125,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1754909,
+          "children": [
+            {
+              "identifier": "624",
+              "label": "Part 624 - Margin and Capital Requirements for Covered Swap Entities",
+              "label_level": "Part 624",
+              "label_description": "Margin and Capital Requirements for Covered Swap Entities",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 104385,
+              "children": [
+                {
+                  "identifier": "624.1",
+                  "label": "\u00a7 624.1 Authority, purpose, scope, exemptions and compliance dates.",
+                  "label_level": "\u00a7 624.1",
+                  "label_description": "Authority, purpose, scope, exemptions and compliance dates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2021-03-02T21:20:07-0500",
+                  "size": 18276
+                },
+                {
+                  "identifier": "624.2",
+                  "label": "\u00a7 624.2 Definitions.",
+                  "label_level": "\u00a7 624.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-02-08T00:00:00-0500",
+                  "size": 22860
+                },
+                {
+                  "identifier": "624.3",
+                  "label": "\u00a7 624.3 Initial margin.",
+                  "label_level": "\u00a7 624.3",
+                  "label_description": "Initial margin.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2455
+                },
+                {
+                  "identifier": "624.4",
+                  "label": "\u00a7 624.4 Variation margin.",
+                  "label_level": "\u00a7 624.4",
+                  "label_description": "Variation margin.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1807
+                },
+                {
+                  "identifier": "624.5",
+                  "label": "\u00a7 624.5 Netting arrangements, minimum transfer amount and satisfaction of collecting and posting requirements.",
+                  "label_level": "\u00a7 624.5",
+                  "label_description": "Netting arrangements, minimum transfer amount and satisfaction of collecting and posting requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-07-05T01:00:00-0400",
+                  "size": 4754
+                },
+                {
+                  "identifier": "624.6",
+                  "label": "\u00a7 624.6 Eligible collateral.",
+                  "label_level": "\u00a7 624.6",
+                  "label_description": "Eligible collateral.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 12258
+                },
+                {
+                  "identifier": "624.7",
+                  "label": "\u00a7 624.7 Segregation of collateral.",
+                  "label_level": "\u00a7 624.7",
+                  "label_description": "Segregation of collateral.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2902
+                },
+                {
+                  "identifier": "624.8",
+                  "label": "\u00a7 624.8 Initial margin models and standardized amounts.",
+                  "label_level": "\u00a7 624.8",
+                  "label_description": "Initial margin models and standardized amounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 13163
+                },
+                {
+                  "identifier": "624.9",
+                  "label": "\u00a7 624.9 Cross-border application of margin requirements.",
+                  "label_level": "\u00a7 624.9",
+                  "label_description": "Cross-border application of margin requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-09-03T15:00:08-0400",
+                  "size": 10833
+                },
+                {
+                  "identifier": "624.10",
+                  "label": "\u00a7 624.10 Documentation of margin matters.",
+                  "label_level": "\u00a7 624.10",
+                  "label_description": "Documentation of margin matters.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-09-03T15:00:08-0400",
+                  "size": 1592
+                },
+                {
+                  "identifier": "624.11",
+                  "label": "\u00a7 624.11 Special rules for affiliates.",
+                  "label_level": "\u00a7 624.11",
+                  "label_description": "Special rules for affiliates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-09-03T15:00:08-0400",
+                  "size": 4703
+                },
+                {
+                  "identifier": "624.12",
+                  "label": "\u00a7 624.12 Capital.",
+                  "label_level": "\u00a7 624.12",
+                  "label_description": "Capital.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 700
+                },
+                {
+                  "identifier": "Appendix A to Part 624",
+                  "label": "Appendix A to Part 624 - Standardized Minimum Initial Margin Requirements for Non-Cleared Swaps and Non - Cleared Security-Based Swaps\n",
+                  "label_level": "Appendix A to Part 624",
+                  "label_description": "Standardized Minimum Initial Margin Requirements for Non-Cleared Swaps and Non - Cleared Security-Based Swaps\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-07-05T01:00:00-0400",
+                  "size": 4069
+                },
+                {
+                  "identifier": "Appendix B to Part 624",
+                  "label": "Appendix B to Part 624 - Margin Values for Eligible Noncash Margin Collateral\n",
+                  "label_level": "Appendix B to Part 624",
+                  "label_description": "Margin Values for Eligible Noncash Margin Collateral\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4013
+                }
+              ],
+              "descendant_range": "624.1 \u2013 624.12"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

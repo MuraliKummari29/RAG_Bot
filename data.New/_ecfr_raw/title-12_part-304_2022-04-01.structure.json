@@ -1,0 +1,277 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36883003,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5125234,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Procedure and Rules of Practice",
+          "label_level": "Subchapter A",
+          "label_description": "Procedure and Rules of Practice",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 833829,
+          "children": [
+            {
+              "identifier": "304",
+              "label": "Part 304 - Forms, Instructions, and Reports",
+              "label_level": "Part 304",
+              "label_description": "Forms, Instructions, and Reports",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 17738,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - In General",
+                  "label_level": "Subpart A",
+                  "label_description": "In General",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 5991,
+                  "children": [
+                    {
+                      "identifier": "304.1",
+                      "label": "\u00a7 304.1 Purpose.",
+                      "label_level": "\u00a7 304.1",
+                      "label_description": "Purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-04-04T22:10:09-0400",
+                      "size": 552
+                    },
+                    {
+                      "identifier": "304.2",
+                      "label": "\u00a7 304.2 Where to obtain forms and instructions.",
+                      "label_level": "\u00a7 304.2",
+                      "label_description": "Where to obtain forms and instructions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2019-07-23T21:00:09-0400",
+                      "size": 861
+                    },
+                    {
+                      "identifier": "304.3",
+                      "label": "\u00a7 304.3 Reports.",
+                      "label_level": "\u00a7 304.3",
+                      "label_description": "Reports.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2019-07-23T21:00:09-0400",
+                      "size": 4332
+                    },
+                    {
+                      "identifier": "304.4-304.10",
+                      "label": "\u00a7\u00a7 304.4-304.10 [Reserved]",
+                      "label_level": "\u00a7\u00a7 304.4-304.10",
+                      "label_description": "\u00a7\u00a7 304.4-304.10 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2019-07-23T21:00:09-0400",
+                      "size": 246
+                    }
+                  ],
+                  "descendant_range": "304.1 \u2013 304.10"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Implementation of Reduced Reporting Requirement",
+                  "label_level": "Subpart B",
+                  "label_description": "Implementation of Reduced Reporting Requirement",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 6074,
+                  "children": [
+                    {
+                      "identifier": "304.11",
+                      "label": "\u00a7 304.11 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 304.11",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2019-07-23T21:00:09-0400",
+                      "size": 1116
+                    },
+                    {
+                      "identifier": "304.12",
+                      "label": "\u00a7 304.12 Definitions.",
+                      "label_level": "\u00a7 304.12",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2020-12-03T21:20:07-0500",
+                      "size": 3158
+                    },
+                    {
+                      "identifier": "304.13",
+                      "label": "\u00a7 304.13 Reduced reporting.",
+                      "label_level": "\u00a7 304.13",
+                      "label_description": "Reduced reporting.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2019-07-23T21:00:09-0400",
+                      "size": 478
+                    },
+                    {
+                      "identifier": "304.14",
+                      "label": "\u00a7 304.14 Reservation of authority.",
+                      "label_level": "\u00a7 304.14",
+                      "label_description": "Reservation of authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2019-07-23T21:00:09-0400",
+                      "size": 1072
+                    },
+                    {
+                      "identifier": "304.15-304.20",
+                      "label": "\u00a7\u00a7 304.15-304.20 [Reserved]",
+                      "label_level": "\u00a7\u00a7 304.15-304.20",
+                      "label_description": "\u00a7\u00a7 304.15-304.20 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-11-24T20:50:09-0500",
+                      "size": 250
+                    }
+                  ],
+                  "descendant_range": "304.11 \u2013 304.20"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Computer-Security Incident Notification",
+                  "label_level": "Subpart C",
+                  "label_description": "Computer-Security Incident Notification",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 5673,
+                  "children": [
+                    {
+                      "identifier": "304.21",
+                      "label": "\u00a7 304.21 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 304.21",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-04-04T22:10:09-0400",
+                      "size": 803
+                    },
+                    {
+                      "identifier": "304.22",
+                      "label": "\u00a7 304.22 Definitions.",
+                      "label_level": "\u00a7 304.22",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-04-04T22:10:09-0400",
+                      "size": 2549
+                    },
+                    {
+                      "identifier": "304.23",
+                      "label": "\u00a7 304.23 Notification.",
+                      "label_level": "\u00a7 304.23",
+                      "label_description": "Notification.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-04-04T22:10:09-0400",
+                      "size": 658
+                    },
+                    {
+                      "identifier": "304.24",
+                      "label": "\u00a7 304.24 Bank service provider notification.",
+                      "label_level": "\u00a7 304.24",
+                      "label_description": "Bank service provider notification.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-04-04T22:10:09-0400",
+                      "size": 1413
+                    },
+                    {
+                      "identifier": "304.25-304.30",
+                      "label": "\u00a7\u00a7 304.25-304.30 [Reserved]",
+                      "label_level": "\u00a7\u00a7 304.25-304.30",
+                      "label_description": "\u00a7\u00a7 304.25-304.30 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-04-04T22:10:09-0400",
+                      "size": 250
+                    }
+                  ],
+                  "descendant_range": "304.21 \u2013 304.30"
+                }
+              ],
+              "descendant_range": "304.1 \u2013 304.30"
+            }
+          ],
+          "descendant_range": "300 \u2013 313"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

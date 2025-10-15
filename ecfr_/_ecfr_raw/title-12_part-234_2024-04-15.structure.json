@@ -1,0 +1,128 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39611264,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 11918373,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 11854801,
+          "children": [
+            {
+              "identifier": "234",
+              "label": "Part 234\u2014Designated Financial Market Utilities (Regulation HH)",
+              "label_level": "Part 234",
+              "label_description": "Designated Financial Market Utilities (Regulation HH)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "4"
+              ],
+              "size": 58970,
+              "children": [
+                {
+                  "identifier": "234.1",
+                  "label": "\u00a7 234.1 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 234.1",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2128
+                },
+                {
+                  "identifier": "234.2",
+                  "label": "\u00a7 234.2 Definitions.",
+                  "label_level": "\u00a7 234.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2024-04-16T19:50:14-0400",
+                  "size": 4292
+                },
+                {
+                  "identifier": "234.3",
+                  "label": "\u00a7 234.3 Standards for designated financial market utilities.",
+                  "label_level": "\u00a7 234.3",
+                  "label_description": "Standards for designated financial market utilities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2024-04-16T19:50:14-0400",
+                  "size": 40961
+                },
+                {
+                  "identifier": "234.4",
+                  "label": "\u00a7 234.4 Changes to rules, procedures, or operations.",
+                  "label_level": "\u00a7 234.4",
+                  "label_description": "Changes to rules, procedures, or operations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 6067
+                },
+                {
+                  "identifier": "234.5",
+                  "label": "\u00a7 234.5 Access to Federal Reserve Bank accounts and services.",
+                  "label_level": "\u00a7 234.5",
+                  "label_description": "Access to Federal Reserve Bank accounts and services.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 4527
+                },
+                {
+                  "identifier": "234.6",
+                  "label": "\u00a7 234.6 Interest on balances.",
+                  "label_level": "\u00a7 234.6",
+                  "label_description": "Interest on balances.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 995
+                }
+              ],
+              "descendant_range": "234.1 \u2013 234.6"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

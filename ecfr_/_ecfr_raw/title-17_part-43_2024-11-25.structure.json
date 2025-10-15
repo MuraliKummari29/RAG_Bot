@@ -1,0 +1,207 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17238063,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5973780,
+      "children": [
+        {
+          "identifier": "43",
+          "label": "Part 43\u2014Real-Time Public Reporting",
+          "label_level": "Part 43",
+          "label_description": "Real-Time Public Reporting",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "2"
+          ],
+          "size": 118685,
+          "children": [
+            {
+              "identifier": "43.1",
+              "label": "\u00a7 43.1 Purpose, scope, and rules of construction.",
+              "label_level": "\u00a7 43.1",
+              "label_description": "Purpose, scope, and rules of construction.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 935
+            },
+            {
+              "identifier": "43.2",
+              "label": "\u00a7 43.2 Definitions.",
+              "label_level": "\u00a7 43.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 11301
+            },
+            {
+              "identifier": "43.3",
+              "label": "\u00a7 43.3 Method and timing for real-time public reporting.",
+              "label_level": "\u00a7 43.3",
+              "label_description": "Method and timing for real-time public reporting.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 19898
+            },
+            {
+              "identifier": "43.4",
+              "label": "\u00a7 43.4 Swap transaction and pricing data to be publicly disseminated in real-time.",
+              "label_level": "\u00a7 43.4",
+              "label_description": "Swap transaction and pricing data to be publicly disseminated in real-time.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 11516
+            },
+            {
+              "identifier": "43.5",
+              "label": "\u00a7 43.5 Time delays for public dissemination of swap transaction and pricing data.",
+              "label_level": "\u00a7 43.5",
+              "label_description": "Time delays for public dissemination of swap transaction and pricing data.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 6245
+            },
+            {
+              "identifier": "43.6",
+              "label": "\u00a7 43.6 Block trades and large notional off-facility swaps.",
+              "label_level": "\u00a7 43.6",
+              "label_description": "Block trades and large notional off-facility swaps.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-11-26T18:40:44-0500",
+              "size": 22165
+            },
+            {
+              "identifier": "43.7",
+              "label": "\u00a7 43.7 Delegation of authority.",
+              "label_level": "\u00a7 43.7",
+              "label_description": "Delegation of authority.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 1473
+            },
+            {
+              "identifier": "Appendix A to Part 43",
+              "label": "Appendix A to Part 43\u2014Swap Transaction and Pricing Data Elements\n",
+              "label_level": "Appendix A to Part 43",
+              "label_description": "Swap Transaction and Pricing Data Elements\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 872
+            },
+            {
+              "identifier": "Appendix B to Part 43",
+              "label": "Appendix B to Part 43\u2014Enumerated Physical Commodity Contracts and Other Contracts\n",
+              "label_level": "Appendix B to Part 43",
+              "label_description": "Enumerated Physical Commodity Contracts and Other Contracts\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 2659
+            },
+            {
+              "identifier": "Appendix C to Part 43",
+              "label": "Appendix C to Part 43\u2014Time Delays for Public Dissemination\n",
+              "label_level": "Appendix C to Part 43",
+              "label_description": "Time Delays for Public Dissemination\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-06-04T18:40:25-0400",
+              "size": 5917
+            },
+            {
+              "identifier": "Appendix D to Part 43",
+              "label": "Appendix D to Part 43\u2014Other Commodity Swap Categories\n",
+              "label_level": "Appendix D to Part 43",
+              "label_description": "Other Commodity Swap Categories\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 1076
+            },
+            {
+              "identifier": "Appendix E to Part 43",
+              "label": "Appendix E to Part 43\u2014Other Commodity Geographic Identification for Public Dissemination Pursuant to \u00a7 43.4(<span class=\"standard\">c</span>)(4)(<span class=\"standard\">iii</span>)\n",
+              "label_level": "Appendix E to Part 43",
+              "label_description": "Other Commodity Geographic Identification for Public Dissemination Pursuant to \u00a7 43.4(<span class=\"standard\">c</span>)(4)(<span class=\"standard\">iii</span>)\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 4602
+            },
+            {
+              "identifier": "Appendix F to Part 43",
+              "label": "Appendix F to Part 43\u2014Initial Appropriate Minimum Block Sizes by Asset Class for Block Trades and Large Notional Off-Facility Swaps\n",
+              "label_level": "Appendix F to Part 43",
+              "label_description": "Initial Appropriate Minimum Block Sizes by Asset Class for Block Trades and Large Notional Off-Facility Swaps\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-06-04T18:40:25-0400",
+              "size": 30026
+            }
+          ],
+          "descendant_range": "43.1 \u2013 43.7"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

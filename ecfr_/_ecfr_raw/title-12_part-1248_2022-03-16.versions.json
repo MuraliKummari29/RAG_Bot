@@ -1,0 +1,141 @@
+{
+  "content_versions": [
+    {
+      "date": "2019-05-06",
+      "amendment_date": "2019-05-06",
+      "issue_date": "2019-05-06",
+      "identifier": "1248.1",
+      "name": "\u00a7 1248.1   Definitions.",
+      "part": "1248",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-05-06",
+      "amendment_date": "2019-05-06",
+      "issue_date": "2019-05-06",
+      "identifier": "1248.2",
+      "name": "\u00a7 1248.2   Purpose.",
+      "part": "1248",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-05-06",
+      "amendment_date": "2019-05-06",
+      "issue_date": "2019-05-06",
+      "identifier": "1248.3",
+      "name": "\u00a7 1248.3   General alignment.",
+      "part": "1248",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-05-06",
+      "amendment_date": "2019-05-06",
+      "issue_date": "2019-05-06",
+      "identifier": "1248.4",
+      "name": "\u00a7 1248.4   Enterprise consultation.",
+      "part": "1248",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-05-06",
+      "amendment_date": "2019-05-06",
+      "issue_date": "2019-05-06",
+      "identifier": "1248.5",
+      "name": "\u00a7 1248.5   Misalignment.",
+      "part": "1248",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-05-06",
+      "amendment_date": "2019-05-06",
+      "issue_date": "2019-05-06",
+      "identifier": "1248.6",
+      "name": "\u00a7 1248.6   Covered programs, policies, and practices.",
+      "part": "1248",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-05-06",
+      "amendment_date": "2019-05-06",
+      "issue_date": "2019-05-06",
+      "identifier": "1248.7",
+      "name": "\u00a7 1248.7   Remedial actions.",
+      "part": "1248",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-05-06",
+      "amendment_date": "2019-05-06",
+      "issue_date": "2019-05-06",
+      "identifier": "1248.8",
+      "name": "\u00a7 1248.8   De minimis exception.",
+      "part": "1248",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2022-03-16",
+      "amendment_date": "2022-03-16",
+      "issue_date": "2022-03-16",
+      "identifier": "1248.8",
+      "name": "\u00a7 1248.8   De minimis exception.",
+      "part": "1248",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-05-06",
+      "amendment_date": "2019-05-06",
+      "issue_date": "2023-03-29",
+      "identifier": "1248.5",
+      "name": "\u00a7 1248.5   Misalignment.",
+      "part": "1248",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "1248",
+    "result_count": "10",
+    "latest_amendment_date": "2022-03-16",
+    "latest_issue_date": "2023-03-29"
+  }
+}

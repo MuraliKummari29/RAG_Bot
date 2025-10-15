@@ -1,0 +1,128 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37403384,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2750476,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2497994,
+          "children": [
+            {
+              "identifier": "740",
+              "label": "Part 740 - Accuracy of Advertising and Notice of Insured Status",
+              "label_level": "Part 740",
+              "label_description": "Accuracy of Advertising and Notice of Insured Status",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 12171,
+              "children": [
+                {
+                  "identifier": "740.0",
+                  "label": "\u00a7 740.0 Scope.",
+                  "label_level": "\u00a7 740.0",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 633
+                },
+                {
+                  "identifier": "740.1",
+                  "label": "\u00a7 740.1 Definitions.",
+                  "label_level": "\u00a7 740.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-10-05T22:00:08-0400",
+                  "size": 1512
+                },
+                {
+                  "identifier": "740.2",
+                  "label": "\u00a7 740.2 Accuracy of advertising.",
+                  "label_level": "\u00a7 740.2",
+                  "label_description": "Accuracy of advertising.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1027
+                },
+                {
+                  "identifier": "740.3",
+                  "label": "\u00a7 740.3 Advertising of excess insurance.",
+                  "label_level": "\u00a7 740.3",
+                  "label_description": "Advertising of excess insurance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 557
+                },
+                {
+                  "identifier": "740.4",
+                  "label": "\u00a7 740.4 Requirements for the official sign.",
+                  "label_level": "\u00a7 740.4",
+                  "label_description": "Requirements for the official sign.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-10-05T22:00:08-0400",
+                  "size": 4742
+                },
+                {
+                  "identifier": "740.5",
+                  "label": "\u00a7 740.5 Requirements for the official advertising statement.",
+                  "label_level": "\u00a7 740.5",
+                  "label_description": "Requirements for the official advertising statement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-10-05T22:00:08-0400",
+                  "size": 3700
+                }
+              ],
+              "descendant_range": "740.0 \u2013 740.5"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

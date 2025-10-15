@@ -1,0 +1,128 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37784848,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII\u2014Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2479990,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Entity Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Entity Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 579251,
+          "children": [
+            {
+              "identifier": "1236",
+              "label": "Part 1236\u2014Prudential Management and Operations Standards",
+              "label_level": "Part 1236",
+              "label_description": "Prudential Management and Operations Standards",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 49931,
+              "children": [
+                {
+                  "identifier": "1236.1",
+                  "label": "\u00a7 1236.1 Purpose.",
+                  "label_level": "\u00a7 1236.1",
+                  "label_description": "Purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-02-21T18:50:13-0500",
+                  "size": 912
+                },
+                {
+                  "identifier": "1236.2",
+                  "label": "\u00a7 1236.2 Definitions.",
+                  "label_level": "\u00a7 1236.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-02-21T18:50:13-0500",
+                  "size": 1702
+                },
+                {
+                  "identifier": "1236.3",
+                  "label": "\u00a7 1236.3 Prudential standards as regulations or guidelines.",
+                  "label_level": "\u00a7 1236.3",
+                  "label_description": "Prudential standards as regulations or guidelines.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-02-21T18:50:13-0500",
+                  "size": 2034
+                },
+                {
+                  "identifier": "1236.4",
+                  "label": "\u00a7 1236.4 Failure to meet a Standard; corrective plans.",
+                  "label_level": "\u00a7 1236.4",
+                  "label_description": "Failure to meet a Standard; corrective plans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-02-21T18:50:13-0500",
+                  "size": 4203
+                },
+                {
+                  "identifier": "1236.5",
+                  "label": "\u00a7 1236.5 Failure to submit a corrective plan; noncompliance.",
+                  "label_level": "\u00a7 1236.5",
+                  "label_description": "Failure to submit a corrective plan; noncompliance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-02-21T18:50:13-0500",
+                  "size": 6150
+                },
+                {
+                  "identifier": "Appendix to Part 1236",
+                  "label": "Appendix to Part 1236\u2014Prudential Management and Operations Standards\n",
+                  "label_level": "Appendix to Part 1236",
+                  "label_description": "Prudential Management and Operations Standards\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2024-02-21T18:50:13-0500",
+                  "size": 34930
+                }
+              ],
+              "descendant_range": "1236.1 \u2013 1236.5"
+            }
+          ],
+          "descendant_range": "1221 \u2013 1239"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

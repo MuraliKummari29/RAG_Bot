@@ -1,0 +1,341 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37383215,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 7809692,
+      "children": [
+        {
+          "identifier": "1006",
+          "label": "Part 1006\u2014Debt Collection Practices (Regulation F)",
+          "label_level": "Part 1006",
+          "label_description": "Debt Collection Practices (Regulation F)",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "8"
+          ],
+          "size": 227265,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General",
+              "label_level": "Subpart A",
+              "label_description": "General",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 8847,
+              "children": [
+                {
+                  "identifier": "1006.1",
+                  "label": "\u00a7 1006.1 Authority, purpose, and coverage.",
+                  "label_level": "\u00a7 1006.1",
+                  "label_description": "Authority, purpose, and coverage.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2021-12-01T21:10:05-0500",
+                  "size": 2441
+                },
+                {
+                  "identifier": "1006.2",
+                  "label": "\u00a7 1006.2 Definitions.",
+                  "label_level": "\u00a7 1006.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2021-12-01T21:10:05-0500",
+                  "size": 6406
+                }
+              ],
+              "descendant_range": "1006.1 \u2013 1006.2"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Rules for FDCPA Debt Collectors",
+              "label_level": "Subpart B",
+              "label_description": "Rules for FDCPA Debt Collectors",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 55331,
+              "children": [
+                {
+                  "identifier": "1006.6",
+                  "label": "\u00a7 1006.6 Communications in connection with debt collection.",
+                  "label_level": "\u00a7 1006.6",
+                  "label_description": "Communications in connection with debt collection.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 11222
+                },
+                {
+                  "identifier": "1006.10",
+                  "label": "\u00a7 1006.10 Acquisition of location information.",
+                  "label_level": "\u00a7 1006.10",
+                  "label_description": "Acquisition of location information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2021-12-01T21:10:05-0500",
+                  "size": 2065
+                },
+                {
+                  "identifier": "1006.14",
+                  "label": "\u00a7 1006.14 Harassing, oppressive, or abusive conduct.",
+                  "label_level": "\u00a7 1006.14",
+                  "label_description": "Harassing, oppressive, or abusive conduct.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5648
+                },
+                {
+                  "identifier": "1006.18",
+                  "label": "\u00a7 1006.18 False, deceptive, or misleading representations or means.",
+                  "label_level": "\u00a7 1006.18",
+                  "label_description": "False, deceptive, or misleading representations or means.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 4902
+                },
+                {
+                  "identifier": "1006.22",
+                  "label": "\u00a7 1006.22 Unfair or unconscionable means.",
+                  "label_level": "\u00a7 1006.22",
+                  "label_description": "Unfair or unconscionable means.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2021-12-01T21:10:05-0500",
+                  "size": 3787
+                },
+                {
+                  "identifier": "1006.26",
+                  "label": "\u00a7 1006.26 Collection of time-barred debts.",
+                  "label_level": "\u00a7 1006.26",
+                  "label_description": "Collection of time-barred debts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2021-12-01T21:10:05-0500",
+                  "size": 916
+                },
+                {
+                  "identifier": "1006.30",
+                  "label": "\u00a7 1006.30 Other prohibited practices.",
+                  "label_level": "\u00a7 1006.30",
+                  "label_description": "Other prohibited practices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 4923
+                },
+                {
+                  "identifier": "1006.34",
+                  "label": "\u00a7 1006.34 Notice for validation of debts.",
+                  "label_level": "\u00a7 1006.34",
+                  "label_description": "Notice for validation of debts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 16939
+                },
+                {
+                  "identifier": "1006.38",
+                  "label": "\u00a7 1006.38 Disputes and requests for original-creditor information.",
+                  "label_level": "\u00a7 1006.38",
+                  "label_description": "Disputes and requests for original-creditor information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 3561
+                },
+                {
+                  "identifier": "1006.42",
+                  "label": "\u00a7 1006.42 Sending required disclosures.",
+                  "label_level": "\u00a7 1006.42",
+                  "label_description": "Sending required disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1368
+                }
+              ],
+              "descendant_range": "1006.6 \u2013 1006.42"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C [Reserved]",
+              "label_level": "Subpart C",
+              "label_description": "Subpart C [Reserved]",
+              "reserved": true,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Miscellaneous",
+              "label_level": "Subpart D",
+              "label_description": "Miscellaneous",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 2924,
+              "children": [
+                {
+                  "identifier": "1006.100",
+                  "label": "\u00a7 1006.100 Record retention.",
+                  "label_level": "\u00a7 1006.100",
+                  "label_description": "Record retention.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2021-12-01T21:10:05-0500",
+                  "size": 871
+                },
+                {
+                  "identifier": "1006.104",
+                  "label": "\u00a7 1006.104 Relation to State laws.",
+                  "label_level": "\u00a7 1006.104",
+                  "label_description": "Relation to State laws.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2021-12-01T21:10:05-0500",
+                  "size": 965
+                },
+                {
+                  "identifier": "1006.108",
+                  "label": "\u00a7 1006.108 Exemption for State regulation.",
+                  "label_level": "\u00a7 1006.108",
+                  "label_description": "Exemption for State regulation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2021-12-01T21:10:05-0500",
+                  "size": 1088
+                }
+              ],
+              "descendant_range": "1006.100 \u2013 1006.108"
+            },
+            {
+              "identifier": "Appendix A to Part 1006",
+              "label": "Appendix A to Part 1006\u2014Procedures for State Application for Exemption From the Provisions of the Act\n",
+              "label_level": "Appendix A to Part 1006",
+              "label_description": "Procedures for State Application for Exemption From the Provisions of the Act\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-04-20T21:40:13-0400",
+              "size": 13336
+            },
+            {
+              "identifier": "Appendix B to Part 1006",
+              "label": "Appendix B to Part 1006\u2014Model Forms\n",
+              "label_level": "Appendix B to Part 1006",
+              "label_description": "Model Forms\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 449
+            },
+            {
+              "identifier": "Appendix C to Part 1006",
+              "label": "Appendix C to Part 1006\u2014Issuance of Advisory Opinions\n",
+              "label_level": "Appendix C to Part 1006",
+              "label_description": "Issuance of Advisory Opinions\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 1605
+            },
+            {
+              "identifier": "Supplement I to Part 1006",
+              "label": "Supplement I to Part 1006\u2014Official Interpretations\n",
+              "label_level": "Supplement I to Part 1006",
+              "label_description": "Official Interpretations\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-04-20T21:40:13-0400",
+              "size": 144773
+            }
+          ],
+          "descendant_range": "1006.1 \u2013 1006.108"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

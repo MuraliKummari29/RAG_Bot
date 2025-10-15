@@ -1,0 +1,63 @@
+{
+  "content_versions": [
+    {
+      "date": "2023-08-21",
+      "amendment_date": "2023-08-21",
+      "issue_date": "2023-08-21",
+      "identifier": "1270.1",
+      "name": "\u00a7 1270.1   Scope, application, and effective date.",
+      "part": "1270",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2023-08-21",
+      "amendment_date": "2023-08-21",
+      "issue_date": "2023-08-21",
+      "identifier": "1270.2",
+      "name": "\u00a7 1270.2   Requirements for adult portable bed rails.",
+      "part": "1270",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2023-08-21",
+      "amendment_date": "2023-08-21",
+      "issue_date": "2023-08-21",
+      "identifier": "1270.3",
+      "name": "\u00a7 1270.3   Prohibited stockpiling.",
+      "part": "1270",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2023-08-21",
+      "amendment_date": "2023-08-21",
+      "issue_date": "2023-08-21",
+      "identifier": "Appendix A to Part 1270",
+      "name": "Appendix A to Part 1270\u2014Findings Under the Consumer Product Safety Act",
+      "part": "1270",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "appendix"
+    }
+  ],
+  "meta": {
+    "title": "16",
+    "part": "1270",
+    "result_count": "4",
+    "latest_amendment_date": "2023-08-21",
+    "latest_issue_date": "2023-08-21"
+  }
+}

@@ -1,0 +1,141 @@
+
+<div class="part" id="part-162"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-09-04/title-17/part-162&quot;,&quot;citation&quot;:&quot;17 CFR Part 162&quot;}">PART 162—PROTECTION OF CONSUMER INFORMATION UNDER THE FAIR CREDIT REPORTING ACT
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph">Sec. 1088, <a href="https://www.govinfo.gov/link/plaw/111/public/203" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 111-203</a>; 124 Stat. 1376 (2010).
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/76-FR-43884" class="fr-reference" data-reference="76 FR 43884">76 FR 43884</a>, July 22, 2011, unless otherwise noted.
+</p></div>
+<div class="section" id="162.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-09-04/title-17/section-162.1","citation":"17 CFR 162.1"}'>§ 162.1 Purpose and scope.</h4>
+<div id="p-162.1(a)">
+<p class="indent-1" data-title="162.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Purpose.</em>  The purpose of this part is to implement various provisions in the Fair Credit Reporting Act, <a href="https://www.govinfo.gov/link/uscode/15/1681" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 1681</a>, <em>et seq.</em> (“FCRA”), which provide certain protections to consumer information.</p>
+</div>
+<div id="p-162.1(b)">
+<p class="indent-1" data-title="162.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Scope.</em>  This part applies to certain consumer information held by the entities listed below. This part shall apply to futures commission merchants, retail foreign exchange dealers, commodity trading advisors, commodity pool operators, introducing brokers, major swap participants and swap dealers, regardless of whether they are required to register with the Commission. This part does not apply to foreign futures commission merchants, foreign retail foreign exchange dealers, commodity trading advisors, commodity pool operators, introducing brokers, major swap participants and swap dealers unless such entity registers with the Commission. Nothing in this part modifies limits or supersedes the requirements set forth in <a href="/on/2024-09-04/title-17/part-160" class="cfr external">part 160 of this title</a>.</p>
+</div>
+<div id="p-162.1(c)"><p class="indent-1" data-title="162.1(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Examples.</em>  The examples in this part are not exclusive. Compliance with an example, to the extent applicable, constitutes compliance with this part. Examples in a section illustrate only the issue described in the section and do not illustrate any other issue that may arise in this part.</p></div>
+</div>
+
+<div class="section" id="162.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-09-04/title-17/section-162.2","citation":"17 CFR 162.2"}'>§ 162.2 Definitions.</h4>
+<div id="p-162.2(a)">
+<p class="indent-1" data-title="162.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Affiliate.</em>  The term “affiliate” for the purposes of this part means any person that is related by common ownership or common corporate control with a covered affiliate.</p>
+</div>
+<div id="p-162.2(b)">
+<p class="indent-1" data-title="162.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Clear and conspicuous.</em>  The term “clear and conspicuous” means reasonably understandable and designed to call attention to the nature and significance of the information presented in the notice.</p>
+</div>
+<div id="p-162.2(c)">
+<p class="indent-1" data-title="162.2(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Common ownership or common corporate control.</em>  The term “common ownership or common corporate control” for the purposes of this part means the power to exercise a controlling influence over the management or policies of a company whether through ownership of securities, by contract, or otherwise. Any person who owns beneficially, either directly or through one or more controlled companies, more than 25 percent of the voting securities of any company is presumed to control the company. Any person who does not own more than 25 percent of the voting securities of a company will be presumed not to control the company.</p>
+</div>
+<div id="p-162.2(d)">
+<p class="indent-1" data-title="162.2(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Company.</em>  The term “company” means any corporation, limited liability company, business trust, general or limited partnership, association, or similar organization.</p>
+</div>
+<div id="p-162.2(e)">
+<p class="indent-1" data-title="162.2(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <em class="paragraph-heading">Concise</em> —</p>
+<div id="p-162.2(e)(1)">
+<p class="indent-2" data-title="162.2(e)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">In general.</em>  The term “concise” means a reasonably brief expression or statement.</p>
+</div>
+<div id="p-162.2(e)(2)">
+<p class="indent-2" data-title="162.2(e)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Combination with other required disclosures.</em>  A notice required by this part may be concise even if it is combined with other disclosures required or authorized by Federal or state law.</p>
+</div>
+</div>
+<div id="p-162.2(f)">
+<p class="indent-1" data-title="162.2(f)"><span class="paragraph-hierarchy"><span class="paren">(</span>f<span class="paren">)</span></span> <em class="paragraph-heading">Consumer.</em>  Except as otherwise provided, the term “consumer” means an individual person. The term consumer does not include market makers, floor brokers, locals, or individual persons whose information is not collected to determine eligibility for personal, family, or household purposes.</p>
+</div>
+<div id="p-162.2(g)">
+<p class="indent-1" data-title="162.2(g)"><span class="paragraph-hierarchy"><span class="paren">(</span>g<span class="paren">)</span></span> <em class="paragraph-heading">Consumer information.</em>  The term “consumer information” means any record about an individual, whether in paper, electronic, or other form, that is a consumer report or is derived from a consumer report (as defined in section 603(d)(2) of the FCRA). Consumer information also means a compilation of such records. Consumer information does not include information that does not identify individuals, such as aggregate information or blind data.</p>
+</div>
+<div id="p-162.2(h)">
+<p class="indent-1" data-title="162.2(h)"><span class="paragraph-hierarchy"><span class="paren">(</span>h<span class="paren">)</span></span> <em class="paragraph-heading">Covered affiliate.</em>  The term “covered affiliate” means a futures commission merchant, retail foreign exchange dealer, commodity trading advisor, commodity pool operator, introducing broker, major swap participant or swap dealer, which is subject to the jurisdiction of the Commission.</p>
+</div>
+<div id="p-162.2(i)">
+<p class="indent-1" data-title="162.2(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> <em class="paragraph-heading">Dispose or Disposal</em> —</p>
+<div id="p-162.2(i)(1)">
+<p class="indent-2" data-title="162.2(i)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">In general.</em>  The terms “dispose” or “disposal” means:</p>
+<div id="p-162.2(i)(1)(i)">
+<p class="indent-3" data-title="162.2(i)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> The discarding or abandonment of consumer information; or</p>
+</div>
+<div id="p-162.2(i)(1)(ii)">
+<p class="indent-3" data-title="162.2(i)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> The sale, donation, or transfer of any medium, including computer equipment, upon which consumer information is stored.</p>
+</div>
+</div>
+<div id="p-162.2(i)(2)">
+<p class="indent-2" data-title="162.2(i)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Sale, donation, or transfer of consumer information.</em>  The sale, donation, or transfer of consumer information is not considered disposal for the purposes of subpart B.</p>
+</div>
+</div>
+<div id="p-162.2(j)">
+<p class="indent-1" data-title="162.2(j)"><span class="paragraph-hierarchy"><span class="paren">(</span>j<span class="paren">)</span></span> <em class="paragraph-heading">Dodd-Frank Act.</em>  The term “Dodd-Frank Act” means the Dodd-Frank Wall Street Reform and Consumer Protection Act (<a href="https://www.govinfo.gov/link/plaw/111/public/203" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 111-203</a>, 124 Stat. 1376 (2010)).</p>
+</div>
+<div id="p-162.2(k)">
+<p class="indent-1" data-title="162.2(k)"><span class="paragraph-hierarchy"><span class="paren">(</span>k<span class="paren">)</span></span> <em class="paragraph-heading">Eligibility information.</em>  The term “eligibility information” means any information that would be a consumer report if the exclusions from the definition of “consumer report” in section 603(d)(2)(A) of the FCRA did not apply. Examples of the type of information that would fall within the definition of eligibility information include an affiliate's own transaction or experience information, such as information about a consumer's account history with that affiliate, and other information, such as information from credit bureau reports or applications. Eligibility information does not include aggregate or blind data that does not contain personal identifiers such as account numbers, names, or addresses.</p>
+</div>
+<div id="p-162.2(l)">
+<p class="indent-1" data-title="162.2(l)"><span class="paragraph-hierarchy"><span class="paren">(</span>l<span class="paren">)</span></span> <em class="paragraph-heading">FCRA.</em>  The term “FCRA” means the Fair Credit Reporting Act (<a href="https://www.govinfo.gov/link/uscode/15/1681" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 1681</a> <em>et seq.</em>).</p>
+</div>
+<div id="p-162.2(m)">
+<p class="indent-1" data-title="162.2(m)"><span class="paragraph-hierarchy"><span class="paren">(</span>m<span class="paren">)</span></span> <em class="paragraph-heading">Financial product or service.</em>  The term “financial product or service” means any product or service that a futures commission merchant, retail foreign exchange dealer, commodity trading advisor, commodity pool operator, introducing broker, major swap participant or swap dealer could offer that is subject to the Commission's jurisdiction.</p>
+</div>
+<div id="p-162.2(n)">
+<p class="indent-1" data-title="162.2(n)"><span class="paragraph-hierarchy"><span class="paren">(</span>n<span class="paren">)</span></span> <em class="paragraph-heading">GLB Act.</em>  The term “GLB Act” means the Gramm-Leach-Bliley Act (<a href="https://www.govinfo.gov/link/plaw/106/public/102" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 106-102</a>, 113 Stat. 1338 (1999)).</p>
+</div>
+<div id="p-162.2(o)">
+<p class="indent-1" data-title="162.2(o)"><span class="paragraph-hierarchy"><span class="paren">(</span>o<span class="paren">)</span></span> <em class="paragraph-heading">Major swap participant.</em>  The term “major swap participant” has the same meaning as in section 1a(33) of the Commodity Exchange Act, <a href="https://www.govinfo.gov/link/uscode/7/1" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 1</a> <em>et seq.,</em> as may be further defined by this title, and includes any person registered as such thereunder.</p>
+</div>
+<div id="p-162.2(p)">
+<p class="indent-1" data-title="162.2(p)"><span class="paragraph-hierarchy"><span class="paren">(</span>p<span class="paren">)</span></span> <em class="paragraph-heading">Person.</em>  The term “person” means any individual, partnership, corporation, trust, estate, cooperative, association, or other entity.</p>
+</div>
+<div id="p-162.2(q)">
+<p class="indent-1" data-title="162.2(q)"><span class="paragraph-hierarchy"><span class="paren">(</span>q<span class="paren">)</span></span> <em class="paragraph-heading">Pre-existing business relationship.</em>  The term “pre-existing business relationship” means a relationship between a person, or a person's licensed agent, and a consumer based on—</p>
+<div id="p-162.2(q)(1)">
+<p class="indent-2" data-title="162.2(q)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A financial contract between the person and the consumer which is in force on the date on which the consumer is sent a solicitation by this part;</p>
+</div>
+<div id="p-162.2(q)(2)">
+<p class="indent-2" data-title="162.2(q)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The purchase, rental, or lease by the consumer of a persons' services or a financial transaction (including holding an active account or policy in force or having another continuing relationship) between the consumer and the person, during the 18-month period immediately preceding the date on which the consumer is sent a solicitation covered by this part; or</p>
+</div>
+<div id="p-162.2(q)(3)">
+<p class="indent-2" data-title="162.2(q)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> An inquiry or application by the consumer regarding a financial product or service offered by that person during the three-month period immediately preceding the date on which the consumer is sent a solicitation covered by this part.</p>
+</div>
+</div>
+<div id="p-162.2(r)">
+<p class="indent-1" data-title="162.2(r)"><span class="paragraph-hierarchy"><span class="paren">(</span>r<span class="paren">)</span></span> <em class="paragraph-heading">Solicitation</em> —</p>
+<div id="p-162.2(r)(1)">
+<p class="indent-2" data-title="162.2(r)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">In general.</em>  The term “solicitation” means the marketing of a financial product or service initiated by an affiliate to a particular consumer that is—</p>
+<div id="p-162.2(r)(1)(i)">
+<p class="indent-3" data-title="162.2(r)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Based on eligibility information communicated to that covered affiliate by an affiliate that has or previously had the pre-existing business relationship with a consumer as described in this part; and</p>
+</div>
+<div id="p-162.2(r)(1)(ii)">
+<p class="indent-3" data-title="162.2(r)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Intended to encourage the consumer to purchase or obtain such financial product or service. A solicitation does not include marketing communications that are directed at the general public.</p>
+</div>
+</div>
+<div id="p-162.2(r)(2)">
+<p class="indent-2" data-title="162.2(r)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Examples.</em>  Examples of what communications constitute solicitations include communications such as a telemarketing solicitation, direct mail, or e-mail, when those communications are directed to a specific consumer based on eligibility information. A solicitation does not include communications that are directed at the general public without regard to eligibility information, even if those communications are intended to encourage consumers to purchase financial products and services from the affiliate initiating the communications.</p>
+</div>
+</div>
+<div id="p-162.2(s)"><p class="indent-1" data-title="162.2(s)"><span class="paragraph-hierarchy"><span class="paren">(</span>s<span class="paren">)</span></span> <em class="paragraph-heading">Swap dealer.</em>  The term “swap dealer” has the same meaning as in section 1a(49) of the Commodity Exchange Act, <a href="https://www.govinfo.gov/link/uscode/7/1" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 1</a> <em>et seq.,</em> as may be further defined by this title, and includes any person registered as such thereunder.</p></div>
+</div>
+
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-09-04/title-17/part-162/subpart-A&quot;,&quot;citation&quot;:&quot;17 CFR Part 162 Subpart A&quot;}">Subpart A—Business Affiliate Marketing Rules</h2>
+<div class="section" id="162.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-09-04/title-17/section-162.3","citation":"17 CFR 162.3"}'>§ 162.3 Affiliate marketing opt out and exceptions.</h4>
+<div id="p-162.3(a)">
+<p class="indent-1" data-title="162.3(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Initial notice and opt out.</em>  A covered affiliate may not use eligibility information about a consumer that the covered affiliate receives from an affiliate with the consumer to make a solicitation for marketing purposes to such consumer unless—</p>
+<div id="p-162.3(a)(1)">
+<p class="indent-2" data-title="162.3(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> It is clearly and conspicuously disclosed to the consumer in writing or if the consumer agrees, electronically, in a concise notice that the person may use shared eligibility information about that consumer received from an affiliate to make solicitations for marketing purposes to such consumer;</p>
+</div>
+<div id="p-162.3(a)(2)">
+<p class="indent-2" data-title="162.3(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The consumer is provided a reasonable opportunity and a reasonable and simple method to opt out, or prohibit the covered affiliate from using eligibility information to make solicitations for marketing purposes to the consumer; and</p>
+</div>
+<div id="p-162.3(a)(3)">
+<p class="indent-2" data-title="162.3(a)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> The consumer has not opted out.</p>
+</div>
+</div>
+<div id="p-162.3(b)">
+<p class="indent-1" data-title="162.3(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Persons responsible for satisfying the notice requirement.</em>  The notice required by this section must be provided:</p>
+<div id="p-162.3(b)(1)">
+<p class="indent-2" data-title="162.3(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> By an affiliate that has or previously had a pre-existing business relationship with a consumer; or</p>
+</div>
+<div id="p-162.3(b)(2)">
+<p class="indent-2" data-title="162.3(b)(2)"><span class="paragraph-hierarchy"><span class="pare

@@ -1,0 +1,115 @@
+{
+  "content_versions": [
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2018-01-01",
+      "identifier": "382.1",
+      "name": "\u00a7 382.1   Definitions.",
+      "part": "382",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2018-01-01",
+      "identifier": "382.2",
+      "name": "\u00a7 382.2   Applicability.",
+      "part": "382",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2018-01-01",
+      "identifier": "382.3",
+      "name": "\u00a7 382.3   U.S. special resolution regimes.",
+      "part": "382",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2018-01-01",
+      "identifier": "382.4",
+      "name": "\u00a7 382.4   Insolvency proceedings.",
+      "part": "382",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2018-01-01",
+      "identifier": "382.5",
+      "name": "\u00a7 382.5   Approval of enhanced creditor protection conditions.",
+      "part": "382",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2018-01-01",
+      "identifier": "382.6",
+      "name": "\u00a7 382.6   [Reserved]",
+      "part": "382",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2018-01-01",
+      "identifier": "382.7",
+      "name": "\u00a7 382.7   Exclusion of certain QFCs.",
+      "part": "382",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-01-01",
+      "amendment_date": "2018-01-01",
+      "issue_date": "2023-03-29",
+      "identifier": "382.4",
+      "name": "\u00a7 382.4   Insolvency proceedings.",
+      "part": "382",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "382",
+    "result_count": "8",
+    "latest_amendment_date": "2018-01-01",
+    "latest_issue_date": "2023-03-29"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941318,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1747557,
+          "children": [
+            {
+              "identifier": "616",
+              "label": "Part 616 - Leasing",
+              "label_level": "Part 616",
+              "label_description": "Leasing",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 11006,
+              "children": [
+                {
+                  "identifier": "616.600",
+                  "label": "\u00a7 616.600 Definitions.",
+                  "label_level": "\u00a7 616.600",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1601
+                },
+                {
+                  "identifier": "616.6100",
+                  "label": "\u00a7 616.6100 Purchase and sale of interests in leases.",
+                  "label_level": "\u00a7 616.6100",
+                  "label_description": "Purchase and sale of interests in leases.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4912
+                },
+                {
+                  "identifier": "616.6200",
+                  "label": "\u00a7 616.6200 Out-of-territory leasing.",
+                  "label_level": "\u00a7 616.6200",
+                  "label_description": "Out-of-territory leasing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 320
+                },
+                {
+                  "identifier": "616.6300",
+                  "label": "\u00a7 616.6300 Leasing policies, procedures, and underwriting standards.",
+                  "label_level": "\u00a7 616.6300",
+                  "label_description": "Leasing policies, procedures, and underwriting standards.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1791
+                },
+                {
+                  "identifier": "616.6400",
+                  "label": "\u00a7 616.6400 Documentation.",
+                  "label_level": "\u00a7 616.6400",
+                  "label_description": "Documentation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 330
+                },
+                {
+                  "identifier": "616.6500",
+                  "label": "\u00a7 616.6500 Investment in leased assets.",
+                  "label_level": "\u00a7 616.6500",
+                  "label_description": "Investment in leased assets.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 363
+                },
+                {
+                  "identifier": "616.6600",
+                  "label": "\u00a7 616.6600 Leasing limit.",
+                  "label_level": "\u00a7 616.6600",
+                  "label_description": "Leasing limit.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 382
+                },
+                {
+                  "identifier": "616.6700",
+                  "label": "\u00a7 616.6700 Stock purchase requirements.",
+                  "label_level": "\u00a7 616.6700",
+                  "label_description": "Stock purchase requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 735
+                },
+                {
+                  "identifier": "616.6800",
+                  "label": "\u00a7 616.6800 Disclosure requirements.",
+                  "label_level": "\u00a7 616.6800",
+                  "label_description": "Disclosure requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 572
+                }
+              ],
+              "descendant_range": "616.600 \u2013 616.6800"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

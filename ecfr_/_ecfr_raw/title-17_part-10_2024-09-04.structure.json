@@ -1,0 +1,953 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17246626,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5974024,
+      "children": [
+        {
+          "identifier": "10",
+          "label": "Part 10\u2014Rules of Practice",
+          "label_level": "Part 10",
+          "label_description": "Rules of Practice",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 143767,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General Provisions",
+              "label_level": "Subpart A",
+              "label_description": "General Provisions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 30013,
+              "children": [
+                {
+                  "identifier": "10.1",
+                  "label": "\u00a7 10.1 Scope and applicability of rules of practice.",
+                  "label_level": "\u00a7 10.1",
+                  "label_description": "Scope and applicability of rules of practice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2563
+                },
+                {
+                  "identifier": "10.2",
+                  "label": "\u00a7 10.2 Definitions.",
+                  "label_level": "\u00a7 10.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 3037
+                },
+                {
+                  "identifier": "10.3",
+                  "label": "\u00a7 10.3 Suspension, amendment, revocation and waiver of rules.",
+                  "label_level": "\u00a7 10.3",
+                  "label_description": "Suspension, amendment, revocation and waiver of rules.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1981
+                },
+                {
+                  "identifier": "10.4",
+                  "label": "\u00a7 10.4 Business address; hours.",
+                  "label_level": "\u00a7 10.4",
+                  "label_description": "Business address; hours.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 622
+                },
+                {
+                  "identifier": "10.5",
+                  "label": "\u00a7 10.5 Computation of time.",
+                  "label_level": "\u00a7 10.5",
+                  "label_description": "Computation of time.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 852
+                },
+                {
+                  "identifier": "10.6",
+                  "label": "\u00a7 10.6 Changes in time permitted for filing.",
+                  "label_level": "\u00a7 10.6",
+                  "label_description": "Changes in time permitted for filing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 721
+                },
+                {
+                  "identifier": "10.7",
+                  "label": "\u00a7 10.7 Date of entry of orders.",
+                  "label_level": "\u00a7 10.7",
+                  "label_description": "Date of entry of orders.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 484
+                },
+                {
+                  "identifier": "10.8",
+                  "label": "\u00a7 10.8 Presiding officers.",
+                  "label_level": "\u00a7 10.8",
+                  "label_description": "Presiding officers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 2815
+                },
+                {
+                  "identifier": "10.9",
+                  "label": "\u00a7 10.9 Separation of functions.",
+                  "label_level": "\u00a7 10.9",
+                  "label_description": "Separation of functions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1079
+                },
+                {
+                  "identifier": "10.10",
+                  "label": "\u00a7 10.10 Ex parte communications.",
+                  "label_level": "\u00a7 10.10",
+                  "label_description": "Ex parte communications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 5693
+                },
+                {
+                  "identifier": "10.11",
+                  "label": "\u00a7 10.11 Appearance in adjudicatory proceedings.",
+                  "label_level": "\u00a7 10.11",
+                  "label_description": "Appearance in adjudicatory proceedings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 2462
+                },
+                {
+                  "identifier": "10.12",
+                  "label": "\u00a7 10.12 Service and filing of documents; form and execution.",
+                  "label_level": "\u00a7 10.12",
+                  "label_description": "Service and filing of documents; form and execution.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 7704
+                }
+              ],
+              "descendant_range": "10.1 \u2013 10.12"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Institution of Adjudica- tory Proceedings; Pleadings; Motions",
+              "label_level": "Subpart B",
+              "label_description": "Institution of Adjudica- tory Proceedings; Pleadings; Motions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 9674,
+              "children": [
+                {
+                  "identifier": "10.21",
+                  "label": "\u00a7 10.21 Commencement of the proceeding.",
+                  "label_level": "\u00a7 10.21",
+                  "label_description": "Commencement of the proceeding.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 444
+                },
+                {
+                  "identifier": "10.22",
+                  "label": "\u00a7 10.22 Complaint and notice of hearing.",
+                  "label_level": "\u00a7 10.22",
+                  "label_description": "Complaint and notice of hearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2141
+                },
+                {
+                  "identifier": "10.23",
+                  "label": "\u00a7 10.23 Answer.",
+                  "label_level": "\u00a7 10.23",
+                  "label_description": "Answer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2408
+                },
+                {
+                  "identifier": "10.24",
+                  "label": "\u00a7 10.24 Amendments and supplemental pleadings.",
+                  "label_level": "\u00a7 10.24",
+                  "label_description": "Amendments and supplemental pleadings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2067
+                },
+                {
+                  "identifier": "10.25",
+                  "label": "\u00a7 10.25 Form of pleadings.",
+                  "label_level": "\u00a7 10.25",
+                  "label_description": "Form of pleadings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 422
+                },
+                {
+                  "identifier": "10.26",
+                  "label": "\u00a7 10.26 Motions and other papers.",
+                  "label_level": "\u00a7 10.26",
+                  "label_description": "Motions and other papers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2192
+                }
+              ],
+              "descendant_range": "10.21 \u2013 10.26"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Parties and Limited Participation",
+              "label_level": "Subpart C",
+              "label_description": "Parties and Limited Participation",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 5320,
+              "children": [
+                {
+                  "identifier": "10.31",
+                  "label": "\u00a7 10.31 Parties.",
+                  "label_level": "\u00a7 10.31",
+                  "label_description": "Parties.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 657
+                },
+                {
+                  "identifier": "10.32",
+                  "label": "\u00a7 10.32 Substitution of parties.",
+                  "label_level": "\u00a7 10.32",
+                  "label_description": "Substitution of parties.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 340
+                },
+                {
+                  "identifier": "10.33",
+                  "label": "\u00a7 10.33 Intervention as a party.",
+                  "label_level": "\u00a7 10.33",
+                  "label_description": "Intervention as a party.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 2229
+                },
+                {
+                  "identifier": "10.34",
+                  "label": "\u00a7 10.34 Limited participation.",
+                  "label_level": "\u00a7 10.34",
+                  "label_description": "Limited participation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1088
+                },
+                {
+                  "identifier": "10.35",
+                  "label": "\u00a7 10.35 Permission to state views.",
+                  "label_level": "\u00a7 10.35",
+                  "label_description": "Permission to state views.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 507
+                },
+                {
+                  "identifier": "10.36",
+                  "label": "\u00a7 10.36 Commission review of rulings.",
+                  "label_level": "\u00a7 10.36",
+                  "label_description": "Commission review of rulings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 499
+                }
+              ],
+              "descendant_range": "10.31 \u2013 10.36"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Prehearing Procedures; Prehearing Conferences; Discovery; Depositions",
+              "label_level": "Subpart D",
+              "label_description": "Prehearing Procedures; Prehearing Conferences; Discovery; Depositions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 25201,
+              "children": [
+                {
+                  "identifier": "10.41",
+                  "label": "\u00a7 10.41 Prehearing conferences; procedural matters.",
+                  "label_level": "\u00a7 10.41",
+                  "label_description": "Prehearing conferences; procedural matters.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1483
+                },
+                {
+                  "identifier": "10.42",
+                  "label": "\u00a7 10.42 Discovery.",
+                  "label_level": "\u00a7 10.42",
+                  "label_description": "Discovery.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 16368
+                },
+                {
+                  "identifier": "10.43",
+                  "label": "\u00a7 10.43 Stipulations.",
+                  "label_level": "\u00a7 10.43",
+                  "label_description": "Stipulations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 589
+                },
+                {
+                  "identifier": "10.44",
+                  "label": "\u00a7 10.44 Depositions and interrogatories.",
+                  "label_level": "\u00a7 10.44",
+                  "label_description": "Depositions and interrogatories.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 6761
+                }
+              ],
+              "descendant_range": "10.41 \u2013 10.44"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E\u2014Hearings",
+              "label_level": "Subpart E",
+              "label_description": "Hearings",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 22460,
+              "children": [
+                {
+                  "identifier": "10.61",
+                  "label": "\u00a7 10.61 Time and place of hearing.",
+                  "label_level": "\u00a7 10.61",
+                  "label_description": "Time and place of hearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 663
+                },
+                {
+                  "identifier": "10.62",
+                  "label": "\u00a7 10.62 Appearances.",
+                  "label_level": "\u00a7 10.62",
+                  "label_description": "Appearances.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1590
+                },
+                {
+                  "identifier": "10.63",
+                  "label": "\u00a7 10.63 Consolidation; separate hearings.",
+                  "label_level": "\u00a7 10.63",
+                  "label_description": "Consolidation; separate hearings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 877
+                },
+                {
+                  "identifier": "10.64",
+                  "label": "\u00a7 10.64 Public hearings.",
+                  "label_level": "\u00a7 10.64",
+                  "label_description": "Public hearings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 596
+                },
+                {
+                  "identifier": "10.65",
+                  "label": "\u00a7 10.65 Record of hearing.",
+                  "label_level": "\u00a7 10.65",
+                  "label_description": "Record of hearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1624
+                },
+                {
+                  "identifier": "10.66",
+                  "label": "\u00a7 10.66 Conduct of the hearing.",
+                  "label_level": "\u00a7 10.66",
+                  "label_description": "Conduct of the hearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2545
+                },
+                {
+                  "identifier": "10.67",
+                  "label": "\u00a7 10.67 Evidence.",
+                  "label_level": "\u00a7 10.67",
+                  "label_description": "Evidence.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3651
+                },
+                {
+                  "identifier": "10.68",
+                  "label": "\u00a7 10.68 Subpoenas.",
+                  "label_level": "\u00a7 10.68",
+                  "label_description": "Subpoenas.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 10325
+                },
+                {
+                  "identifier": "10.69",
+                  "label": "\u00a7 10.69 Reopening hearings.",
+                  "label_level": "\u00a7 10.69",
+                  "label_description": "Reopening hearings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 589
+                }
+              ],
+              "descendant_range": "10.61 \u2013 10.69"
+            },
+            {
+              "identifier": "F",
+              "label": "Subpart F\u2014Post Hearing Procedures; Initial Decisions",
+              "label_level": "Subpart F",
+              "label_description": "Post Hearing Procedures; Initial Decisions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 6830,
+              "children": [
+                {
+                  "identifier": "10.81",
+                  "label": "\u00a7 10.81 Filing the transcript of evidence.",
+                  "label_level": "\u00a7 10.81",
+                  "label_description": "Filing the transcript of evidence.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 650
+                },
+                {
+                  "identifier": "10.82",
+                  "label": "\u00a7 10.82 Proposed findings and conclusions; briefs.",
+                  "label_level": "\u00a7 10.82",
+                  "label_description": "Proposed findings and conclusions; briefs.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3380
+                },
+                {
+                  "identifier": "10.83",
+                  "label": "\u00a7 10.83 Oral arguments.",
+                  "label_level": "\u00a7 10.83",
+                  "label_description": "Oral arguments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 545
+                },
+                {
+                  "identifier": "10.84",
+                  "label": "\u00a7 10.84 Initial decision.",
+                  "label_level": "\u00a7 10.84",
+                  "label_description": "Initial decision.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2255
+                }
+              ],
+              "descendant_range": "10.81 \u2013 10.84"
+            },
+            {
+              "identifier": "G",
+              "label": "Subpart G\u2014Disposition Without Full Hearing",
+              "label_level": "Subpart G",
+              "label_description": "Disposition Without Full Hearing",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 8811,
+              "children": [
+                {
+                  "identifier": "10.91",
+                  "label": "\u00a7 10.91 Summary disposition.",
+                  "label_level": "\u00a7 10.91",
+                  "label_description": "Summary disposition.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2960
+                },
+                {
+                  "identifier": "10.92",
+                  "label": "\u00a7 10.92 Shortened procedure.",
+                  "label_level": "\u00a7 10.92",
+                  "label_description": "Shortened procedure.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 4258
+                },
+                {
+                  "identifier": "10.93",
+                  "label": "\u00a7 10.93 Obtaining default order.",
+                  "label_level": "\u00a7 10.93",
+                  "label_description": "Obtaining default order.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 790
+                },
+                {
+                  "identifier": "10.94",
+                  "label": "\u00a7 10.94 Setting aside of default.",
+                  "label_level": "\u00a7 10.94",
+                  "label_description": "Setting aside of default.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 803
+                }
+              ],
+              "descendant_range": "10.91 \u2013 10.94"
+            },
+            {
+              "identifier": "H",
+              "label": "Subpart H\u2014Appeals to the Commission; Settlements",
+              "label_level": "Subpart H",
+              "label_description": "Appeals to the Commission; Settlements",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 27820,
+              "children": [
+                {
+                  "identifier": "10.101",
+                  "label": "\u00a7 10.101 Interlocutory appeals.",
+                  "label_level": "\u00a7 10.101",
+                  "label_description": "Interlocutory appeals.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 3613
+                },
+                {
+                  "identifier": "10.102",
+                  "label": "\u00a7 10.102 Review of initial decisions.",
+                  "label_level": "\u00a7 10.102",
+                  "label_description": "Review of initial decisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 7843
+                },
+                {
+                  "identifier": "10.103",
+                  "label": "\u00a7 10.103 Oral argument before the Commission.",
+                  "label_level": "\u00a7 10.103",
+                  "label_description": "Oral argument before the Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1726
+                },
+                {
+                  "identifier": "10.104",
+                  "label": "\u00a7 10.104 Scope of review; Commission decision.",
+                  "label_level": "\u00a7 10.104",
+                  "label_description": "Scope of review; Commission decision.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2242
+                },
+                {
+                  "identifier": "10.105",
+                  "label": "\u00a7 10.105 Review by Commission on its own initiative.",
+                  "label_level": "\u00a7 10.105",
+                  "label_description": "Review by Commission on its own initiative.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 865
+                },
+                {
+                  "identifier": "10.106",
+                  "label": "\u00a7 10.106 Reconsideration; stay pending judicial review.",
+                  "label_level": "\u00a7 10.106",
+                  "label_description": "Reconsideration; stay pending judicial review.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 3826
+                },
+                {
+                  "identifier": "10.107",
+                  "label": "\u00a7 10.107 Leave to adduce additional evidence.",
+                  "label_level": "\u00a7 10.107",
+                  "label_description": "Leave to adduce additional evidence.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 863
+                },
+                {
+                  "identifier": "10.108",
+                  "label": "\u00a7 10.108 Settlements.",
+                  "label_level": "\u00a7 10.108",
+                  "label_description": "Settlements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3014
+                },
+                {
+                  "identifier": "10.109",
+                  "label": "\u00a7 10.109 Delegation of authority to Chief of the Opinions Section.",
+                  "label_level": "\u00a7 10.109",
+                  "label_description": "Delegation of authority to Chief of the Opinions Section.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3828
+                }
+              ],
+              "descendant_range": "10.101 \u2013 10.109"
+            },
+            {
+              "identifier": "I",
+              "label": "Subpart I\u2014Restitution Orders",
+              "label_level": "Subpart I",
+              "label_description": "Restitution Orders",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 4982,
+              "children": [
+                {
+                  "identifier": "10.110",
+                  "label": "\u00a7 10.110 Basis for issuance of restitution orders.",
+                  "label_level": "\u00a7 10.110",
+                  "label_description": "Basis for issuance of restitution orders.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1557
+                },
+                {
+                  "identifier": "10.111",
+                  "label": "\u00a7 10.111 Recommendation of procedure for implementing restitution.",
+                  "label_level": "\u00a7 10.111",
+                  "label_description": "Recommendation of procedure for implementing restitution.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 811
+                },
+                {
+                  "identifier": "10.112",
+                  "label": "\u00a7 10.112 Administration of restitution.",
+                  "label_level": "\u00a7 10.112",
+                  "label_description": "Administration of restitution.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1256
+                },
+                {
+                  "identifier": "10.113",
+                  "label": "\u00a7 10.113 Right to challenge distribution of funds to customers.",
+                  "label_level": "\u00a7 10.113",
+                  "label_description": "Right to challenge distribution of funds to customers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 519
+                },
+                {
+                  "identifier": "10.114",
+                  "label": "\u00a7 10.114 Acceleration of establishment of restitution procedure.",
+                  "label_level": "\u00a7 10.114",
+                  "label_description": "Acceleration of establishment of restitution procedure.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 839
+                }
+              ],
+              "descendant_range": "10.110 \u2013 10.114"
+            },
+            {
+              "identifier": "Appendix A to Part 10",
+              "label": "Appendix A to Part 10\u2014Commission Policy Relating to the Acceptance of Settlements in Administrative and Civil Proceedings\n",
+              "label_level": "Appendix A to Part 10",
+              "label_description": "Commission Policy Relating to the Acceptance of Settlements in Administrative and Civil Proceedings\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 2656
+            }
+          ],
+          "descendant_range": "10.1 \u2013 10.114"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

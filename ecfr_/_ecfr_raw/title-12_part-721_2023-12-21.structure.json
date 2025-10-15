@@ -1,0 +1,141 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37745857,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII\u2014National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2872057,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2613169,
+          "children": [
+            {
+              "identifier": "721",
+              "label": "Part 721\u2014Incidental Powers",
+              "label_level": "Part 721",
+              "label_description": "Incidental Powers",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 21577,
+              "children": [
+                {
+                  "identifier": "721.1",
+                  "label": "\u00a7 721.1 What does this part cover?",
+                  "label_level": "\u00a7 721.1",
+                  "label_description": "What does this part cover?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 886
+                },
+                {
+                  "identifier": "721.2",
+                  "label": "\u00a7 721.2 What is an incidental powers activity?",
+                  "label_level": "\u00a7 721.2",
+                  "label_description": "What is an incidental powers activity?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 871
+                },
+                {
+                  "identifier": "721.3",
+                  "label": "\u00a7 721.3 What categories of activities are preapproved as incidental powers necessary or requisite to carry on a credit union's business?",
+                  "label_level": "\u00a7 721.3",
+                  "label_description": "What categories of activities are preapproved as incidental powers necessary or requisite to carry on a credit union's business?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-12-22T18:50:10-0500",
+                  "size": 12984
+                },
+                {
+                  "identifier": "721.4",
+                  "label": "\u00a7 721.4 How may a credit union apply to engage in an activity that is not preapproved as within a credit union's incidental powers?",
+                  "label_level": "\u00a7 721.4",
+                  "label_description": "How may a credit union apply to engage in an activity that is not preapproved as within a credit union's incidental powers?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2937
+                },
+                {
+                  "identifier": "721.5",
+                  "label": "\u00a7 721.5 What limitations apply to a credit union engaging in activities approved under this part?",
+                  "label_level": "\u00a7 721.5",
+                  "label_description": "What limitations apply to a credit union engaging in activities approved under this part?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 512
+                },
+                {
+                  "identifier": "721.6",
+                  "label": "\u00a7 721.6 May a credit union derive income from activities approved under this part?",
+                  "label_level": "\u00a7 721.6",
+                  "label_description": "May a credit union derive income from activities approved under this part?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 374
+                },
+                {
+                  "identifier": "721.7",
+                  "label": "\u00a7 721.7 What are the potential conflicts of interest for officials and employees when credit unions engage in activities approved under this part?",
+                  "label_level": "\u00a7 721.7",
+                  "label_description": "What are the potential conflicts of interest for officials and employees when credit unions engage in activities approved under this part?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3013
+                }
+              ],
+              "descendant_range": "721.1 \u2013 721.7"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

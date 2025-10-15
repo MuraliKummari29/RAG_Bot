@@ -1,0 +1,440 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39749184,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII\u2014National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2902865,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2643859,
+          "children": [
+            {
+              "identifier": "701",
+              "label": "Part 701\u2014Organization and Operation of Federal Credit Unions",
+              "label_level": "Part 701",
+              "label_description": "Organization and Operation of Federal Credit Unions",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 523584,
+              "children": [
+                {
+                  "identifier": "701.1",
+                  "label": "\u00a7 701.1 Federal credit union chartering, field of membership modifications, and conversions.",
+                  "label_level": "\u00a7 701.1",
+                  "label_description": "Federal credit union chartering, field of membership modifications, and conversions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 630
+                },
+                {
+                  "identifier": "701.2",
+                  "label": "\u00a7 701.2 Federal credit union bylaws.",
+                  "label_level": "\u00a7 701.2",
+                  "label_description": "Federal credit union bylaws.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1181
+                },
+                {
+                  "identifier": "701.3",
+                  "label": "\u00a7 701.3 Member inspection of credit union books, records, and minutes.",
+                  "label_level": "\u00a7 701.3",
+                  "label_description": "Member inspection of credit union books, records, and minutes.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5298
+                },
+                {
+                  "identifier": "701.4",
+                  "label": "\u00a7 701.4 General authorities and duties of Federal credit union directors.",
+                  "label_level": "\u00a7 701.4",
+                  "label_description": "General authorities and duties of Federal credit union directors.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2024-12-27T18:50:23-0500",
+                  "size": 3904
+                },
+                {
+                  "identifier": "701.5",
+                  "label": "\u00a7 701.5 [Reserved]",
+                  "label_level": "\u00a7 701.5",
+                  "label_description": "\u00a7 701.5 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 216
+                },
+                {
+                  "identifier": "701.6",
+                  "label": "\u00a7 701.6 Fees paid by Federal credit unions.",
+                  "label_level": "\u00a7 701.6",
+                  "label_description": "Fees paid by Federal credit unions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2021-02-02T21:00:06-0500",
+                  "size": 5749
+                },
+                {
+                  "identifier": "701.7-701.13",
+                  "label": "\u00a7\u00a7 701.7-701.13 [Reserved]",
+                  "label_level": "\u00a7\u00a7 701.7-701.13",
+                  "label_description": "\u00a7\u00a7 701.7-701.13 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 246
+                },
+                {
+                  "identifier": "701.14",
+                  "label": "\u00a7 701.14 Change in official or senior executive officer in credit unions that are newly chartered or are in troubled condition.",
+                  "label_level": "\u00a7 701.14",
+                  "label_description": "Change in official or senior executive officer in credit unions that are newly chartered or are in troubled condition.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2024-10-31T18:50:34-0400",
+                  "size": 8860
+                },
+                {
+                  "identifier": "701.15-701.18",
+                  "label": "\u00a7\u00a7 701.15-701.18 [Reserved]",
+                  "label_level": "\u00a7\u00a7 701.15-701.18",
+                  "label_description": "\u00a7\u00a7 701.15-701.18 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 250
+                },
+                {
+                  "identifier": "701.19",
+                  "label": "\u00a7 701.19 Benefits for employees of Federal credit unions.",
+                  "label_level": "\u00a7 701.19",
+                  "label_description": "Benefits for employees of Federal credit unions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3051
+                },
+                {
+                  "identifier": "701.20",
+                  "label": "\u00a7 701.20 Suretyship and guaranty.",
+                  "label_level": "\u00a7 701.20",
+                  "label_description": "Suretyship and guaranty.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-04-30T11:00:06-0400",
+                  "size": 3502
+                },
+                {
+                  "identifier": "701.21",
+                  "label": "\u00a7 701.21 Loans to members and lines of credit to members.",
+                  "label_level": "\u00a7 701.21",
+                  "label_description": "Loans to members and lines of credit to members.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-10-31T20:00:22-0400",
+                  "size": 38343
+                },
+                {
+                  "identifier": "701.22",
+                  "label": "\u00a7 701.22 Loan participations.",
+                  "label_level": "\u00a7 701.22",
+                  "label_description": "Loan participations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-10-31T20:00:22-0400",
+                  "size": 12549
+                },
+                {
+                  "identifier": "701.23",
+                  "label": "\u00a7 701.23 Purchase, sale, and pledge of eligible obligations.",
+                  "label_level": "\u00a7 701.23",
+                  "label_description": "Purchase, sale, and pledge of eligible obligations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-11-22T18:30:10-0500",
+                  "size": 14258
+                },
+                {
+                  "identifier": "701.24",
+                  "label": "\u00a7 701.24 Refund of interest.",
+                  "label_level": "\u00a7 701.24",
+                  "label_description": "Refund of interest.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1246
+                },
+                {
+                  "identifier": "701.25",
+                  "label": "\u00a7 701.25 Loans to credit unions.",
+                  "label_level": "\u00a7 701.25",
+                  "label_description": "Loans to credit unions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 4835
+                },
+                {
+                  "identifier": "701.26",
+                  "label": "\u00a7 701.26 Credit union service contracts.",
+                  "label_level": "\u00a7 701.26",
+                  "label_description": "Credit union service contracts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 906
+                },
+                {
+                  "identifier": "701.27-701.29",
+                  "label": "\u00a7\u00a7 701.27-701.29 [Reserved]",
+                  "label_level": "\u00a7\u00a7 701.27-701.29",
+                  "label_description": "\u00a7\u00a7 701.27-701.29 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 250
+                },
+                {
+                  "identifier": "701.30",
+                  "label": "\u00a7 701.30 Services for nonmembers within the field of membership.",
+                  "label_level": "\u00a7 701.30",
+                  "label_description": "Services for nonmembers within the field of membership.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 838
+                },
+                {
+                  "identifier": "701.31",
+                  "label": "\u00a7 701.31 Nondiscrimination requirements.",
+                  "label_level": "\u00a7 701.31",
+                  "label_description": "Nondiscrimination requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 13880
+                },
+                {
+                  "identifier": "701.32",
+                  "label": "\u00a7 701.32 Payment on shares by public units and nonmembers.",
+                  "label_level": "\u00a7 701.32",
+                  "label_description": "Payment on shares by public units and nonmembers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2448
+                },
+                {
+                  "identifier": "701.33",
+                  "label": "\u00a7 701.33 Reimbursement, insurance, and indemnification of officials and employees.",
+                  "label_level": "\u00a7 701.33",
+                  "label_description": "Reimbursement, insurance, and indemnification of officials and employees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 7402
+                },
+                {
+                  "identifier": "701.34",
+                  "label": "\u00a7 701.34 Designation of low income status.",
+                  "label_level": "\u00a7 701.34",
+                  "label_description": "Designation of low income status.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2022-01-05T01:10:06-0500",
+                  "size": 5595
+                },
+                {
+                  "identifier": "701.35",
+                  "label": "\u00a7 701.35 Share, share draft, and share certificate accounts.",
+                  "label_level": "\u00a7 701.35",
+                  "label_description": "Share, share draft, and share certificate accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-06-03T12:00:05-0400",
+                  "size": 1545
+                },
+                {
+                  "identifier": "701.36",
+                  "label": "\u00a7 701.36 Federal credit union occupancy and disposal of acquired and abandoned premises.",
+                  "label_level": "\u00a7 701.36",
+                  "label_description": "Federal credit union occupancy and disposal of acquired and abandoned premises.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-01-04T21:00:09-0500",
+                  "size": 6414
+                },
+                {
+                  "identifier": "701.37",
+                  "label": "\u00a7 701.37 Treasury tax and loan depositaries; depositaries and financial agents of the Government.",
+                  "label_level": "\u00a7 701.37",
+                  "label_description": "Treasury tax and loan depositaries; depositaries and financial agents of the Government.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2900
+                },
+                {
+                  "identifier": "701.38",
+                  "label": "\u00a7 701.38 Borrowed funds.",
+                  "label_level": "\u00a7 701.38",
+                  "label_description": "Borrowed funds.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2022-01-05T01:10:06-0500",
+                  "size": 1346
+                },
+                {
+                  "identifier": "701.39",
+                  "label": "\u00a7 701.39 Statutory lien.",
+                  "label_level": "\u00a7 701.39",
+                  "label_description": "Statutory lien.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 3602
+                },
+                {
+                  "identifier": "Appendix A to Part 701",
+                  "label": "Appendix A to Part 701\u2014Federal Credit Union Bylaws\n",
+                  "label_level": "Appendix A to Part 701",
+                  "label_description": "Federal Credit Union Bylaws\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2024-10-31T18:50:34-0400",
+                  "size": 131571
+                },
+                {
+                  "identifier": "Appendix B to Part 701",
+                  "label": "Appendix B to Part 701\u2014Chartering and Field of Membership Manual\n",
+                  "label_level": "Appendix B to Part 701",
+                  "label_description": "Chartering and Field of Membership Manual\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 240769
+                }
+              ],
+              "descendant_range": "701.1 \u2013 701.39"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

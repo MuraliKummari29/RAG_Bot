@@ -1,0 +1,154 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37274309,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5311442,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4507129,
+          "children": [
+            {
+              "identifier": "348",
+              "label": "Part 348 - Management Official Interlocks",
+              "label_level": "Part 348",
+              "label_description": "Management Official Interlocks",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 20501,
+              "children": [
+                {
+                  "identifier": "348.1",
+                  "label": "\u00a7 348.1 Purpose and scope.",
+                  "label_level": "\u00a7 348.1",
+                  "label_description": "Purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 826
+                },
+                {
+                  "identifier": "348.2",
+                  "label": "\u00a7 348.2 Other definitions and rules of construction.",
+                  "label_level": "\u00a7 348.2",
+                  "label_description": "Other definitions and rules of construction.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2020-12-03T21:20:07-0500",
+                  "size": 8786
+                },
+                {
+                  "identifier": "348.3",
+                  "label": "\u00a7 348.3 Prohibitions.",
+                  "label_level": "\u00a7 348.3",
+                  "label_description": "Prohibitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2019-10-11T20:00:07-0400",
+                  "size": 1788
+                },
+                {
+                  "identifier": "348.4",
+                  "label": "\u00a7 348.4 Interlocking relationships permitted by statute.",
+                  "label_level": "\u00a7 348.4",
+                  "label_description": "Interlocking relationships permitted by statute.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2019-02-28T21:00:05-0500",
+                  "size": 4316
+                },
+                {
+                  "identifier": "348.5",
+                  "label": "\u00a7 348.5 Small market share exemption.",
+                  "label_level": "\u00a7 348.5",
+                  "label_description": "Small market share exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-03-01T00:00:00-0500",
+                  "size": 1082
+                },
+                {
+                  "identifier": "348.6",
+                  "label": "\u00a7 348.6 General exemption.",
+                  "label_level": "\u00a7 348.6",
+                  "label_description": "General exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1728
+                },
+                {
+                  "identifier": "348.7",
+                  "label": "\u00a7 348.7 Change in circumstances.",
+                  "label_level": "\u00a7 348.7",
+                  "label_description": "Change in circumstances.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1152
+                },
+                {
+                  "identifier": "348.8",
+                  "label": "\u00a7 348.8 Enforcement.",
+                  "label_level": "\u00a7 348.8",
+                  "label_description": "Enforcement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 823
+                }
+              ],
+              "descendant_range": "348.1 \u2013 348.8"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

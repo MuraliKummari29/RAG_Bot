@@ -1,0 +1,141 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941318,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1747557,
+          "children": [
+            {
+              "identifier": "623",
+              "label": "Part 623 - Practice Before the Farm Credit Administration",
+              "label_level": "Part 623",
+              "label_description": "Practice Before the Farm Credit Administration",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 15157,
+              "children": [
+                {
+                  "identifier": "623.1",
+                  "label": "\u00a7 623.1 Scope of part.",
+                  "label_level": "\u00a7 623.1",
+                  "label_description": "Scope of part.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1064
+                },
+                {
+                  "identifier": "623.2",
+                  "label": "\u00a7 623.2 Definitions.",
+                  "label_level": "\u00a7 623.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2689
+                },
+                {
+                  "identifier": "623.3",
+                  "label": "\u00a7 623.3 Who may practice.",
+                  "label_level": "\u00a7 623.3",
+                  "label_description": "Who may practice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1225
+                },
+                {
+                  "identifier": "623.4",
+                  "label": "\u00a7 623.4 Suspension and debarment.",
+                  "label_level": "\u00a7 623.4",
+                  "label_description": "Suspension and debarment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6486
+                },
+                {
+                  "identifier": "623.5",
+                  "label": "\u00a7 623.5 Reinstatement.",
+                  "label_level": "\u00a7 623.5",
+                  "label_description": "Reinstatement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1576
+                },
+                {
+                  "identifier": "623.6",
+                  "label": "\u00a7 623.6 Duty to file information concerning adverse judicial or administrative action.",
+                  "label_level": "\u00a7 623.6",
+                  "label_description": "Duty to file information concerning adverse judicial or administrative action.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1222
+                },
+                {
+                  "identifier": "623.7",
+                  "label": "\u00a7 623.7 Proceeding under this part.",
+                  "label_level": "\u00a7 623.7",
+                  "label_description": "Proceeding under this part.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 895
+                }
+              ],
+              "descendant_range": "623.1 \u2013 623.7"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

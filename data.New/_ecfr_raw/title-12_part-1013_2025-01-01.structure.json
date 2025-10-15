@@ -1,0 +1,207 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39777631,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8202783,
+      "children": [
+        {
+          "identifier": "1013",
+          "label": "Part 1013\u2014Consumer Leasing (Regulation M)",
+          "label_level": "Part 1013",
+          "label_description": "Consumer Leasing (Regulation M)",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "8"
+          ],
+          "size": 101551,
+          "children": [
+            {
+              "identifier": "1013.1",
+              "label": "\u00a7 1013.1 Authority, scope, purpose, and enforcement.",
+              "label_level": "\u00a7 1013.1",
+              "label_description": "Authority, scope, purpose, and enforcement.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1875
+            },
+            {
+              "identifier": "1013.2",
+              "label": "\u00a7 1013.2 Definitions.",
+              "label_level": "\u00a7 1013.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 4756
+            },
+            {
+              "identifier": "1013.3",
+              "label": "\u00a7 1013.3 General disclosure requirements.",
+              "label_level": "\u00a7 1013.3",
+              "label_description": "General disclosure requirements.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 4328
+            },
+            {
+              "identifier": "1013.4",
+              "label": "\u00a7 1013.4 Content of disclosures.",
+              "label_level": "\u00a7 1013.4",
+              "label_description": "Content of disclosures.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 11523
+            },
+            {
+              "identifier": "1013.5",
+              "label": "\u00a7 1013.5 Renegotiations, extensions, and assumptions.",
+              "label_level": "\u00a7 1013.5",
+              "label_description": "Renegotiations, extensions, and assumptions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1839
+            },
+            {
+              "identifier": "1013.6",
+              "label": "\u00a7 1013.6 [Reserved]",
+              "label_level": "\u00a7 1013.6",
+              "label_description": "\u00a7 1013.6 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 220
+            },
+            {
+              "identifier": "1013.7",
+              "label": "\u00a7 1013.7 Advertising.",
+              "label_level": "\u00a7 1013.7",
+              "label_description": "Advertising.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 4730
+            },
+            {
+              "identifier": "1013.8",
+              "label": "\u00a7 1013.8 Record retention.",
+              "label_level": "\u00a7 1013.8",
+              "label_description": "Record retention.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 513
+            },
+            {
+              "identifier": "1013.9",
+              "label": "\u00a7 1013.9 Relation to state laws.",
+              "label_level": "\u00a7 1013.9",
+              "label_description": "Relation to state laws.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 1733
+            },
+            {
+              "identifier": "Appendix A to Part 1013",
+              "label": "Appendix A to Part 1013\u2014Model Forms\n",
+              "label_level": "Appendix A to Part 1013",
+              "label_description": "Model Forms\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 770
+            },
+            {
+              "identifier": "Appendix B to Part 1013",
+              "label": "Appendix B to Part 1013 [Reserved]\n",
+              "label_level": "Appendix B to Part 1013",
+              "label_description": "Appendix B to Part 1013 [Reserved]\n",
+              "reserved": true,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 301
+            },
+            {
+              "identifier": "Appendix C to Part 1013",
+              "label": "Appendix C to Part 1013\u2014Issuance of Official Interpretations\n",
+              "label_level": "Appendix C to Part 1013",
+              "label_description": "Issuance of Official Interpretations\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 798
+            },
+            {
+              "identifier": "Supplement I to Part 1013",
+              "label": "Supplement I to Part 1013\u2014Official Interpretations\n",
+              "label_level": "Supplement I to Part 1013",
+              "label_description": "Official Interpretations\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2025-01-02T20:50:15-0500",
+              "size": 68165
+            }
+          ],
+          "descendant_range": "1013.1 \u2013 1013.9"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

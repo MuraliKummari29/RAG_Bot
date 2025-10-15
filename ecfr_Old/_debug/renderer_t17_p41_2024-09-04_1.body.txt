@@ -1,0 +1,144 @@
+
+<div class="part" id="part-41"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-09-04/title-17/part-41&quot;,&quot;citation&quot;:&quot;17 CFR Part 41&quot;}">PART 41—SECURITY FUTURES PRODUCTS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph">Sections 206, 251 and 252, <a href="https://www.govinfo.gov/link/plaw/106/public/554" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 106-554</a>, 114 Stat. 2763, <a href="https://www.govinfo.gov/link/uscode/7/1a" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 1a</a>, <a href="https://www.govinfo.gov/link/uscode/7/2" class="usc external" target="_blank" rel="noopener noreferrer">2</a>, <a href="https://www.govinfo.gov/link/uscode/7/6f" class="usc external" target="_blank" rel="noopener noreferrer">6f</a>, <a href="https://www.govinfo.gov/link/uscode/7/6j" class="usc external" target="_blank" rel="noopener noreferrer">6j</a>, <a href="https://www.govinfo.gov/link/uscode/7/7a-2" class="usc external" target="_blank" rel="noopener noreferrer">7a-2</a>, <a href="https://www.govinfo.gov/link/uscode/7/12a" class="usc external" target="_blank" rel="noopener noreferrer">12a</a>; <a href="https://www.govinfo.gov/link/uscode/15/78g" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78g(c)(2)</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/66-FR-44511" class="fr-reference" data-reference="66 FR 44511">66 FR 44511</a>, Aug. 23, 2001, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-09-04/title-17/part-41/subpart-A&quot;,&quot;citation&quot;:&quot;17 CFR Part 41 Subpart A&quot;}">Subpart A—General Provisions</h2>
+<div class="section" id="41.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-09-04/title-17/section-41.1","citation":"17 CFR 41.1"}'>§ 41.1 Definitions.</h4>
+<p>For purposes of this part:</p>
+<div id="p-41.1(a)">
+<p class="indent-1" data-title="41.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> Alternative trading system shall have the meaning set forth in section 1a(1) of the Act.</p>
+</div>
+<div id="p-41.1(b)">
+<p class="indent-1" data-title="41.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> Board of trade shall have the meaning set forth in section 1a(2) of the Act.</p>
+</div>
+<div id="p-41.1(c)">
+<p class="indent-1" data-title="41.1(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Broad-based security index</em>  means a group or index of securities that does not constitute a narrow-based security index.</p>
+</div>
+<div id="p-41.1(d)">
+<p class="indent-1" data-title="41.1(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Foreign board of trade</em>  means a board of trade located outside of the United States, its territories or possessions, whether incorporated or unincorporated, where foreign futures or foreign options are entered into.</p>
+</div>
+<div id="p-41.1(e)">
+<p class="indent-1" data-title="41.1(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <em class="paragraph-heading">Narrow-based security index</em>  has the same meaning as in section 1a(35) of the Commodity Exchange Act.</p>
+</div>
+<div id="p-41.1(f)">
+<p class="indent-1" data-title="41.1(f)"><span class="paragraph-hierarchy"><span class="paren">(</span>f<span class="paren">)</span></span> National securities association means a board of trade registered with the Securities and Exchange Commission pursuant to section 15A(a) of the Securities Exchange Act of 1934.</p>
+</div>
+<div id="p-41.1(g)">
+<p class="indent-1" data-title="41.1(g)"><span class="paragraph-hierarchy"><span class="paren">(</span>g<span class="paren">)</span></span> National securities exchange means a board of trade registered with the Securities and Exchange Commission pursuant to section 6(a) of the Securities Exchange Act of 1934.</p>
+</div>
+<div id="p-41.1(h)">
+<p class="indent-1" data-title="41.1(h)"><span class="paragraph-hierarchy"><span class="paren">(</span>h<span class="paren">)</span></span> Rule shall have the meaning set forth in Commission regulation 40.1.</p>
+</div>
+<div id="p-41.1(i)">
+<p class="indent-1" data-title="41.1(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Security futures product shall have the meaning set forth in section 1a(32) of the Act.</p>
+</div>
+<div id="p-41.1(j)">
+<p class="indent-1" data-title="41.1(j)"><span class="paragraph-hierarchy"><span class="paren">(</span>j<span class="paren">)</span></span> <em class="paragraph-heading">Opening price</em>  means the price at which a security opened for trading, or a price that fairly reflects the price at which a security opened for trading, during the regular trading session of the national securities exchange or national securities association that lists the security. If the security is not listed on a national securities exchange or a national securities association, then <em>opening price</em> shall mean the price at which a security opened for trading, or a price that fairly reflects the price at which a security opened for trading, on the primary market for the security.</p>
+</div>
+<div id="p-41.1(k)">
+<p class="indent-1" data-title="41.1(k)"><span class="paragraph-hierarchy"><span class="paren">(</span>k<span class="paren">)</span></span> <em class="paragraph-heading">Regular trading session</em>  of a security means the normal hours for business of a national securities exchange or national securities association that lists the security.</p>
+</div>
+<div id="p-41.1(l)">
+<p class="indent-1" data-title="41.1(l)"><span class="paragraph-hierarchy"><span class="paren">(</span>l<span class="paren">)</span></span> <em class="paragraph-heading">Regulatory halt</em>  means a delay, halt, or suspension in the trading of a security, that is instituted by the national securities exchange or national securities association that lists the security, as a result of:</p>
+<div id="p-41.1(l)(1)">
+<p class="indent-2" data-title="41.1(l)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A determination that there are matters relating to the security or issuer that have not been adequately disclosed to the public, or that there are regulatory problems relating to the security which should be clarified before trading is permitted to continue; or</p>
+</div>
+<div id="p-41.1(l)(2)"><p class="indent-2" data-title="41.1(l)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The operation of circuit breaker procedures to halt or suspend trading in all equity securities trading on that national securities exchange or national securities association.</p></div>
+</div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/66-FR-44511" class="fr-reference" data-reference="66 FR 44511">66 FR 44511</a>, Aug. 23, 2001, as amended at <a href="https://www.federalregister.gov/citation/66-FR-44965" class="fr-reference" data-reference="66 FR 44965">66 FR 44965</a>, Aug. 27, 2001; <a href="https://www.federalregister.gov/citation/67-FR-36761" class="fr-reference" data-reference="67 FR 36761">67 FR 36761</a>, May 24, 2002; <a href="https://www.federalregister.gov/citation/77-FR-66344" class="fr-reference" data-reference="77 FR 66344">77 FR 66344</a>, Nov. 2, 2012]
+</p>
+</div>
+
+<div class="section" id="41.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-09-04/title-17/section-41.2","citation":"17 CFR 41.2"}'>§ 41.2 Required records.</h4>
+<p>A designated contract market that trades a security index or security futures product shall maintain in accordance with the requirements of <a href="/on/2024-09-04/title-17/section-1.31" class="cfr external">§ 1.31 of this chapter</a> books and records of all activities related to the trading of such products, including: Records related to any determination under <a href="/on/2024-09-04/title-17/part-41/subpart-B" class="cfr external">subpart B of this part</a> whether or not a futures contract on a security index is a narrow-based security index or a broad-based security index.</p>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/77-FR-66344" class="fr-reference" data-reference="77 FR 66344">77 FR 66344</a>, Nov. 2, 2012]
+</p>
+</div>
+
+<div class="section" id="41.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-09-04/title-17/section-41.3","citation":"17 CFR 41.3"}'>§ 41.3 Application for an exemptive order pursuant to section 4f(a)(4)(B) of the Act.</h4>
+<div id="p-41.3(a)">
+<p class="indent-1" data-title="41.3(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> Any futures commission merchant or introducing broker registered in accordance with the notice registration provisions of <a href="/on/2024-09-04/title-17/section-3.10" class="cfr external">§ 3.10 of this chapter</a>, or any broker or dealer exempt from floor broker or floor trader registration pursuant to section 4f(a)(3) of the Act, may apply to the Commission for an order pursuant to section 4f(a)(4)(B) of the Act granting exemption to such person from any provision of the Act or the Commission's regulations other than sections 4c(b), 4c(d), 4c(e), 4c(g), 4d, 4e, 4h, 4f(b), 4f(c), 4j, 4k(1), 4p, 6d, 8(d), 8(g), and 16 of the Act and the rules thereunder.</p>
+</div>
+<div id="p-41.3(b)">
+<p class="indent-1" data-title="41.3(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> An application pursuant to this section must set forth in writing or in an electronic mail message the following information:</p>
+<div id="p-41.3(b)(1)">
+<p class="indent-2" data-title="41.3(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The name, main business address and main business telephone number of the person applying for an order;</p>
+</div>
+<div id="p-41.3(b)(2)">
+<p class="indent-2" data-title="41.3(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The capacity in which the person is registered with the Securities and Exchange Commission and the person's CRD number (if a member of the National Association of Securities Dealers, Inc.) or equivalent self-regulatory organization identification, together with a certification, if true, that the person's registration is not suspended pursuant to an order of the Securities and Exchange Commission;</p>
+</div>
+<div id="p-41.3(b)(3)">
+<p class="indent-2" data-title="41.3(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> The particular section(s) of the Act and/or provision(s) of the Commission's regulations with respect to which the person seeks exemption;</p>
+</div>
+<div id="p-41.3(b)(4)">
+<p class="indent-2" data-title="41.3(b)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Any provision(s) of the securities laws or rules, or of the rules of a securities self-regulatory organization analogous to the provision(s);</p>
+</div>
+<div id="p-41.3(b)(5)">
+<p class="indent-2" data-title="41.3(b)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> A clear explanation of the facts and circumstances under which the person believes that the requested exemptive relief is necessary or appropriate in the public interest; and</p>
+</div>
+<div id="p-41.3(b)(6)">
+<p class="indent-2" data-title="41.3(b)(6)"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> A clear explanation of the extent to which the requested exemptive relief is consistent with the protection of investors.</p>
+</div>
+</div>
+<div id="p-41.3(c)">
+<p class="indent-1" data-title="41.3(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> A national securities exchange or other securities industry self-regulatory organization may submit an application for an order pursuant to this section on behalf of its members.</p>
+</div>
+<div id="p-41.3(d)">
+<p class="indent-1" data-title="41.3(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> An application for an order must be submitted to the Director of the Market Participants Division, at the Commission's Washington, DC headquarters if in paper form, or to <em><a href="mailto:MPDletters@cftc.gov" class="email">MPDletters@cftc.gov</a></em> if submitted via electronic mail.</p>
+</div>
+<div id="p-41.3(e)"><p class="indent-1" data-title="41.3(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> The Commission may, in its sole discretion, grant the application, deny the application, decline to entertain the application, or grant the application subject to one or more conditions.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/66-FR-43086" class="fr-reference" data-reference="66 FR 43086">66 FR 43086</a>, Aug. 17, 2001. Redesignated at <a href="https://www.federalregister.gov/citation/67-FR-53171" class="fr-reference" data-reference="67 FR 53171">67 FR 53171</a>, Aug. 14, 2002, as amended at <a href="https://www.federalregister.gov/citation/67-FR-62352" class="fr-reference" data-reference="67 FR 62352">67 FR 62352</a>, Oct. 7, 2002; <a href="https://www.federalregister.gov/citation/78-FR-22419" class="fr-reference" data-reference="78 FR 22419">78 FR 22419</a>, Apr. 16, 2013; <a href="https://www.federalregister.gov/citation/89-FR-71812" class="fr-reference" data-reference="89 FR 71812">89 FR 71812</a>, Sept. 4, 2024]
+</p>
+</div>
+
+<div class="section" id="41.4-41.9">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-09-04/title-17/section-41.4-41.9","citation":"17 CFR 41.4-41.9"}'>§§ 41.4-41.9 [Reserved]</h4>
+</div>
+
+</div>
+
+<div class="subpart" id="subpart-B"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-09-04/title-17/part-41/subpart-B&quot;,&quot;citation&quot;:&quot;17 CFR Part 41 Subpart B&quot;}">Subpart B—Narrow-Based Security Indexes</h2>
+<div class="section" id="41.11">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-09-04/title-17/section-41.11","citation":"17 CFR 41.11"}'>§ 41.11 Method for determining market capitalization and dollar value of average daily trading volume; application of the definition of narrow-based security index.</h4>
+<div id="p-41.11(a)">
+<p class="indent-1" data-title="41.11(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Market capitalization.</em>  For purposes of section 1a(35)(B) of the Act (<a href="https://www.govinfo.gov/link/uscode/7/1a" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 1a(35)(B)</a>):</p>
+<div id="p-41.11(a)(1)">
+<p class="indent-2" data-title="41.11(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> On a particular day, a security shall be 1 of 750 securities with the largest market capitalization as of the preceding 6 full calendar months when it is included on a list of such securities designated by the Commission and the SEC as applicable for that day.</p>
+</div>
+<div id="p-41.11(a)(2)">
+<p class="indent-2" data-title="41.11(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> In the event that the Commission and the SEC have not designated a list under <a href="/on/2024-09-04/title-17/section-41.11#p-41.11(a)(1)" class="cfr external">paragraph (a)(1)</a> of this section:</p>
+<div id="p-41.11(a)(2)(i)">
+<p class="indent-3" data-title="41.11(a)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> The method to be used to determine market capitalization of a security as of the preceding 6 full calendar months is to sum the values of the market capitalization of such security for each U.S. trading day of the preceding 6 full calendar months, and to divide this sum by the total number of such trading days.</p>
+</div>
+<div id="p-41.11(a)(2)(ii)">
+<p class="indent-3" data-title="41.11(a)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> The 750 securities with the largest market capitalization shall be identified from the universe of all NMS securities as defined in <a href="/on/2024-09-04/title-17/section-242.600" class="cfr external">§ 242.600</a> that are common stock or depositary shares.</p>
+</div>
+</div>
+</div>
+<div id="p-41.11(b)">
+<p class="indent-1" data-title="41.11(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Dollar value of ADTV.</em> </p>
+<div id="p-41.11(b)(1)">
+<p class="indent-2" data-title="41.11(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> For purposes of section 1a(35)(A) and (B) of the Act (<a href="https://www.govinfo.gov/link/uscode/7/1a" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 1a(35)(A)</a> and <a href="https://www.govinfo.gov/link/uscode/7/1a" class="usc external" target="_blank" rel="noopener noreferrer">(B)</a>):</p>
+<div id="p-41.11(b)(1)(i)">
+<p class="indent-3" data-title="41.11(b)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> </p>
+<div id="p-41.11(b)(1)(i)(A)">
+<p class="indent-4" data-title="41.11(b)(1)(i)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> The method to be used to determine the dollar value of ADTV of a security is to sum the dollar value of ADTV of all reported transactions in such security in each jurisdiction as calculated pursuant to <a href="/on/2024-09-04/title-17/section-41.11#p-41.11(b)(1)(ii)" class="cfr external">paragraphs (b)(1)(ii)</a> and <a href="/on/2024-09-04/title-17/section-41.11#p-41.11(b)(1)(iii)" class="cfr external">(iii)</a> of this section.</p>
+</div>
+<div id="p-41.11(b)(1)(i)(B)">
+<p class="indent-4" data-title="41.11(b)(1)(i)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> The dollar value of ADTV of a security shall include the value of all reported transactions for such security and for any depositary share that represents such security.</p>
+</div>
+<div id="p-41.11(b)(1)(i)(C)">
+<p class="indent-4" data-title="41.11(b)(1)(i)(C)"><span class="paragraph-hierarchy"><span class="paren">(</span>C<span class="paren">)</span></span> The dollar value of ADTV of a depositary share shall include the value of all reported transactions for such depositary share and for the security that is represented by such depositary share.</p>
+</div>
+</div>
+<div id="p-41.11(b)(1)(ii)">
+<p class="indent-3" data-title="41.11(b)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> For trading in a security in the United States, the method to be used to determine the dollar value of ADTV as of the preceding 6 full calendar months is to sum the value of all reported transactions in such security for each U.S. trading day during the preceding 6 full calendar months, and to divide this sum by the total number of such tra

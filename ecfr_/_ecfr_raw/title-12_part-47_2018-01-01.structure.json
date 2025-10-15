@@ -1,0 +1,142 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39167673,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4790887,
+      "children": [
+        {
+          "identifier": "47",
+          "label": "Part 47 - Mandatory Contractual Stay Requirements for Qualified Financial Contracts",
+          "label_level": "Part 47",
+          "label_description": "Mandatory Contractual Stay Requirements for Qualified Financial Contracts",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 48841,
+          "children": [
+            {
+              "identifier": "47.1",
+              "label": "\u00a7 47.1 Authority and purpose.",
+              "label_level": "\u00a7 47.1",
+              "label_description": "Authority and purpose.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2018-01-05T00:00:00-0500",
+              "size": 901
+            },
+            {
+              "identifier": "47.2",
+              "label": "\u00a7 47.2 Definitions.",
+              "label_level": "\u00a7 47.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2018-01-05T00:00:00-0500",
+              "size": 16207
+            },
+            {
+              "identifier": "47.3",
+              "label": "\u00a7 47.3 Applicability.",
+              "label_level": "\u00a7 47.3",
+              "label_description": "Applicability.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2018-01-05T00:00:00-0500",
+              "size": 7327
+            },
+            {
+              "identifier": "47.4",
+              "label": "\u00a7 47.4 U.S. special resolution regimes.",
+              "label_level": "\u00a7 47.4",
+              "label_description": "U.S. special resolution regimes.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2018-01-05T00:00:00-0500",
+              "size": 2796
+            },
+            {
+              "identifier": "47.5",
+              "label": "\u00a7 47.5 Insolvency proceedings.",
+              "label_level": "\u00a7 47.5",
+              "label_description": "Insolvency proceedings.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2018-01-05T00:00:00-0500",
+              "size": 10071
+            },
+            {
+              "identifier": "47.6",
+              "label": "\u00a7 47.6 Approval of enhanced creditor protection conditions.",
+              "label_level": "\u00a7 47.6",
+              "label_description": "Approval of enhanced creditor protection conditions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2018-01-05T00:00:00-0500",
+              "size": 7366
+            },
+            {
+              "identifier": "47.7",
+              "label": "\u00a7 47.7 Foreign bank multi-branch master agreements.",
+              "label_level": "\u00a7 47.7",
+              "label_description": "Foreign bank multi-branch master agreements.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2018-01-05T00:00:00-0500",
+              "size": 1187
+            },
+            {
+              "identifier": "47.8",
+              "label": "\u00a7 47.8 Exclusion of certain QFCs.",
+              "label_level": "\u00a7 47.8",
+              "label_description": "Exclusion of certain QFCs.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2018-01-05T00:00:00-0500",
+              "size": 2986
+            }
+          ],
+          "descendant_range": "47.1 \u2013 47.8"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

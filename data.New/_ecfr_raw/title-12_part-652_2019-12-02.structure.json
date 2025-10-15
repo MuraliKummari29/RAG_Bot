@@ -1,0 +1,418 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36400782,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1939869,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1746313,
+          "children": [
+            {
+              "identifier": "652",
+              "label": "Part 652 - Federal Agricultural Mortgage Corporation Funding and Fiscal Affairs",
+              "label_level": "Part 652",
+              "label_description": "Federal Agricultural Mortgage Corporation Funding and Fiscal Affairs",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 157258,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Investment Management",
+                  "label_level": "Subpart A",
+                  "label_description": "Investment Management",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 39197,
+                  "children": [
+                    {
+                      "identifier": "652.1",
+                      "label": "\u00a7 652.1 Purpose.",
+                      "label_level": "\u00a7 652.1",
+                      "label_description": "Purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 763
+                    },
+                    {
+                      "identifier": "652.5",
+                      "label": "\u00a7 652.5 Definitions.",
+                      "label_level": "\u00a7 652.5",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-28T21:00:05-0500",
+                      "size": 4439
+                    },
+                    {
+                      "identifier": "652.10",
+                      "label": "\u00a7 652.10 Investment management.",
+                      "label_level": "\u00a7 652.10",
+                      "label_description": "Investment management.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-28T21:00:05-0500",
+                      "size": 10440
+                    },
+                    {
+                      "identifier": "652.15",
+                      "label": "\u00a7 652.15 Non-program investment purposes and limitation.",
+                      "label_level": "\u00a7 652.15",
+                      "label_description": "Non-program investment purposes and limitation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1074
+                    },
+                    {
+                      "identifier": "652.20",
+                      "label": "\u00a7 652.20 Eligible non-program investments.",
+                      "label_level": "\u00a7 652.20",
+                      "label_description": "Eligible non-program investments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-28T21:00:05-0500",
+                      "size": 2096
+                    },
+                    {
+                      "identifier": "652.23",
+                      "label": "\u00a7 652.23 Other non-program investments.",
+                      "label_level": "\u00a7 652.23",
+                      "label_description": "Other non-program investments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-28T21:00:05-0500",
+                      "size": 1177
+                    },
+                    {
+                      "identifier": "652.25",
+                      "label": "\u00a7 652.25 Ineligible investments.",
+                      "label_level": "\u00a7 652.25",
+                      "label_description": "Ineligible investments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-28T21:00:05-0500",
+                      "size": 1899
+                    },
+                    {
+                      "identifier": "652.27",
+                      "label": "\u00a7 652.27 Reservation of authority for investment activities.",
+                      "label_level": "\u00a7 652.27",
+                      "label_description": "Reservation of authority for investment activities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-28T21:00:05-0500",
+                      "size": 1017
+                    },
+                    {
+                      "identifier": "652.30",
+                      "label": "\u00a7 652.30 Interest rate risk management.",
+                      "label_level": "\u00a7 652.30",
+                      "label_description": "Interest rate risk management.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3282
+                    },
+                    {
+                      "identifier": "652.35",
+                      "label": "\u00a7 652.35 Liquidity management.",
+                      "label_level": "\u00a7 652.35",
+                      "label_description": "Liquidity management.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5156
+                    },
+                    {
+                      "identifier": "652.40",
+                      "label": "\u00a7 652.40 Liquidity reserve requirement and supplemental liquidity.",
+                      "label_level": "\u00a7 652.40",
+                      "label_description": "Liquidity reserve requirement and supplemental liquidity.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-12-04T03:30:06-0500",
+                      "size": 7088
+                    },
+                    {
+                      "identifier": "652.45",
+                      "label": "\u00a7 652.45 Temporary regulatory waivers or modifications for extraordinary situations.",
+                      "label_level": "\u00a7 652.45",
+                      "label_description": "Temporary regulatory waivers or modifications for extraordinary situations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 766
+                    }
+                  ],
+                  "descendant_range": "652.1 \u2013 652.45"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Risk-Based Capital Requirements",
+                  "label_level": "Subpart B",
+                  "label_description": "Risk-Based Capital Requirements",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 118061,
+                  "children": [
+                    {
+                      "identifier": "652.50",
+                      "label": "\u00a7 652.50 Definitions.",
+                      "label_level": "\u00a7 652.50",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1932
+                    },
+                    {
+                      "identifier": "652.55",
+                      "label": "\u00a7 652.55 General.",
+                      "label_level": "\u00a7 652.55",
+                      "label_description": "General.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 315
+                    },
+                    {
+                      "identifier": "652.60",
+                      "label": "\u00a7 652.60 Corporate business planning.",
+                      "label_level": "\u00a7 652.60",
+                      "label_description": "Corporate business planning.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1743
+                    },
+                    {
+                      "identifier": "652.61",
+                      "label": "\u00a7 652.61 Capital planning.",
+                      "label_level": "\u00a7 652.61",
+                      "label_description": "Capital planning.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-02-28T00:00:00-0500",
+                      "size": 9479
+                    },
+                    {
+                      "identifier": "652.62",
+                      "label": "\u00a7 652.62 Notice to OSMO of capital distributions.",
+                      "label_level": "\u00a7 652.62",
+                      "label_description": "Notice to OSMO of capital distributions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1304
+                    },
+                    {
+                      "identifier": "652.65",
+                      "label": "\u00a7 652.65 Risk-based capital stress test.",
+                      "label_level": "\u00a7 652.65",
+                      "label_description": "Risk-based capital stress test.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6683
+                    },
+                    {
+                      "identifier": "652.70",
+                      "label": "\u00a7 652.70 Risk-based capital level.",
+                      "label_level": "\u00a7 652.70",
+                      "label_description": "Risk-based capital level.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 611
+                    },
+                    {
+                      "identifier": "652.75",
+                      "label": "\u00a7 652.75 Your responsibility for determining the risk-based capital level.",
+                      "label_level": "\u00a7 652.75",
+                      "label_description": "Your responsibility for determining the risk-based capital level.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1147
+                    },
+                    {
+                      "identifier": "652.80",
+                      "label": "\u00a7 652.80 When you must determine the risk-based capital level.",
+                      "label_level": "\u00a7 652.80",
+                      "label_description": "When you must determine the risk-based capital level.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1079
+                    },
+                    {
+                      "identifier": "652.85",
+                      "label": "\u00a7 652.85 When to report the risk-based capital level.",
+                      "label_level": "\u00a7 652.85",
+                      "label_description": "When to report the risk-based capital level.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1367
+                    },
+                    {
+                      "identifier": "652.90",
+                      "label": "\u00a7 652.90 How to report your risk-based capital determination.",
+                      "label_level": "\u00a7 652.90",
+                      "label_description": "How to report your risk-based capital determination.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 884
+                    },
+                    {
+                      "identifier": "652.95",
+                      "label": "\u00a7 652.95 Failure to meet capital requirements.",
+                      "label_level": "\u00a7 652.95",
+                      "label_description": "Failure to meet capital requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 959
+                    },
+                    {
+                      "identifier": "652.100",
+                      "label": "\u00a7 652.100 Audit of the risk-based capital stress test.",
+                      "label_level": "\u00a7 652.100",
+                      "label_description": "Audit of the risk-based capital stress test.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 450
+                    },
+                    {
+                      "identifier": "Appendix A to Subpart B of Part 652",
+                      "label": "Appendix A to Subpart B of Part 652 - Risk-Based Capital Stress Test\n",
+                      "label_level": "Appendix A to Subpart B of Part 652",
+                      "label_description": "Risk-Based Capital Stress Test\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-27T00:00:00-0500",
+                      "size": 90108
+                    }
+                  ],
+                  "descendant_range": "652.50 \u2013 652.100"
+                }
+              ],
+              "descendant_range": "652.1 \u2013 652.100"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

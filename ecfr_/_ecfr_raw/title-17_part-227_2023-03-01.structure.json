@@ -1,0 +1,399 @@
+{
+  "identifier": "17",
+  "label": "Title 17 - Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 16547407,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10499615,
+      "children": [
+        {
+          "identifier": "227",
+          "label": "Part 227 - Regulation Crowdfunding, General Rules and Regulations",
+          "label_level": "Part 227",
+          "label_description": "Regulation Crowdfunding, General Rules and Regulations",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "3"
+          ],
+          "size": 111309,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A - General",
+              "label_level": "Subpart A",
+              "label_description": "General",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 6864,
+              "children": [
+                {
+                  "identifier": "227.100",
+                  "label": "\u00a7 227.100 Crowdfunding exemption and requirements.",
+                  "label_level": "\u00a7 227.100",
+                  "label_description": "Crowdfunding exemption and requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-02T20:50:10-0500",
+                  "size": 6864
+                }
+              ],
+              "descendant_range": "227.100"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B - Requirements for Issuers",
+              "label_level": "Subpart B",
+              "label_description": "Requirements for Issuers",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 39718,
+              "children": [
+                {
+                  "identifier": "227.201",
+                  "label": "\u00a7 227.201 Disclosure requirements.",
+                  "label_level": "\u00a7 227.201",
+                  "label_description": "Disclosure requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-02T20:50:10-0500",
+                  "size": 23685
+                },
+                {
+                  "identifier": "227.202",
+                  "label": "\u00a7 227.202 Ongoing reporting requirements.",
+                  "label_level": "\u00a7 227.202",
+                  "label_description": "Ongoing reporting requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2020-07-16T20:30:05-0400",
+                  "size": 3213
+                },
+                {
+                  "identifier": "227.203",
+                  "label": "\u00a7 227.203 Filing requirements and form.",
+                  "label_level": "\u00a7 227.203",
+                  "label_description": "Filing requirements and form.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-03-16T22:00:06-0400",
+                  "size": 5867
+                },
+                {
+                  "identifier": "227.204",
+                  "label": "\u00a7 227.204 Advertising.",
+                  "label_level": "\u00a7 227.204",
+                  "label_description": "Advertising.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-06-07T22:10:06-0400",
+                  "size": 3442
+                },
+                {
+                  "identifier": "227.205",
+                  "label": "\u00a7 227.205 Promoter compensation.",
+                  "label_level": "\u00a7 227.205",
+                  "label_description": "Promoter compensation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1807
+                },
+                {
+                  "identifier": "227.206",
+                  "label": "\u00a7 227.206 Solicitations of interest and other communications.",
+                  "label_level": "\u00a7 227.206",
+                  "label_description": "Solicitations of interest and other communications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-03-16T22:00:06-0400",
+                  "size": 1704
+                }
+              ],
+              "descendant_range": "227.201 \u2013 227.206"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C - Requirements for Intermediaries",
+              "label_level": "Subpart C",
+              "label_description": "Requirements for Intermediaries",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 26250,
+              "children": [
+                {
+                  "identifier": "227.300",
+                  "label": "\u00a7 227.300 Intermediaries.",
+                  "label_level": "\u00a7 227.300",
+                  "label_description": "Intermediaries.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4550
+                },
+                {
+                  "identifier": "227.301",
+                  "label": "\u00a7 227.301 Measures to reduce risk of fraud.",
+                  "label_level": "\u00a7 227.301",
+                  "label_description": "Measures to reduce risk of fraud.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-02T20:50:10-0500",
+                  "size": 3383
+                },
+                {
+                  "identifier": "227.302",
+                  "label": "\u00a7 227.302 Account opening.",
+                  "label_level": "\u00a7 227.302",
+                  "label_description": "Account opening.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-08-31T01:00:00-0400",
+                  "size": 5002
+                },
+                {
+                  "identifier": "227.303",
+                  "label": "\u00a7 227.303 Requirements with respect to transactions.",
+                  "label_level": "\u00a7 227.303",
+                  "label_description": "Requirements with respect to transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-09-02T22:10:04-0400",
+                  "size": 8747
+                },
+                {
+                  "identifier": "227.304",
+                  "label": "\u00a7 227.304 Completion of offerings, cancellations and reconfirmations.",
+                  "label_level": "\u00a7 227.304",
+                  "label_description": "Completion of offerings, cancellations and reconfirmations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-09-02T22:10:04-0400",
+                  "size": 3689
+                },
+                {
+                  "identifier": "227.305",
+                  "label": "\u00a7 227.305 Payments to third parties.",
+                  "label_level": "\u00a7 227.305",
+                  "label_description": "Payments to third parties.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 879
+                }
+              ],
+              "descendant_range": "227.300 \u2013 227.305"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D - Funding Portal Regulation",
+              "label_level": "Subpart D",
+              "label_description": "Funding Portal Regulation",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 24441,
+              "children": [
+                {
+                  "identifier": "227.400",
+                  "label": "\u00a7 227.400 Registration of funding portals.",
+                  "label_level": "\u00a7 227.400",
+                  "label_description": "Registration of funding portals.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 7909
+                },
+                {
+                  "identifier": "227.401",
+                  "label": "\u00a7 227.401 Exemption.",
+                  "label_level": "\u00a7 227.401",
+                  "label_description": "Exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 486
+                },
+                {
+                  "identifier": "227.402",
+                  "label": "\u00a7 227.402 Conditional safe harbor.",
+                  "label_level": "\u00a7 227.402",
+                  "label_description": "Conditional safe harbor.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 9182
+                },
+                {
+                  "identifier": "227.403",
+                  "label": "\u00a7 227.403 Compliance.",
+                  "label_level": "\u00a7 227.403",
+                  "label_description": "Compliance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1003
+                },
+                {
+                  "identifier": "227.404",
+                  "label": "\u00a7 227.404 Records to be made and kept by funding portals.",
+                  "label_level": "\u00a7 227.404",
+                  "label_description": "Records to be made and kept by funding portals.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 5861
+                }
+              ],
+              "descendant_range": "227.400 \u2013 227.404"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E - Miscellaneous Provisions",
+              "label_level": "Subpart E",
+              "label_description": "Miscellaneous Provisions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 14036,
+              "children": [
+                {
+                  "identifier": "227.501",
+                  "label": "\u00a7 227.501 Restrictions on resales.",
+                  "label_level": "\u00a7 227.501",
+                  "label_description": "Restrictions on resales.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2057
+                },
+                {
+                  "identifier": "227.502",
+                  "label": "\u00a7 227.502 Insignificant deviations from a term, condition or requirement of this part (Regulation Crowdfunding).",
+                  "label_level": "\u00a7 227.502",
+                  "label_description": "Insignificant deviations from a term, condition or requirement of this part (Regulation Crowdfunding).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1500
+                },
+                {
+                  "identifier": "227.503",
+                  "label": "\u00a7 227.503 Disqualification provisions.",
+                  "label_level": "\u00a7 227.503",
+                  "label_description": "Disqualification provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-03-16T22:00:06-0400",
+                  "size": 9919
+                },
+                {
+                  "identifier": "227.504",
+                  "label": "\u00a7 227.504 Definition of \u201cqualified purchaser\u201d.",
+                  "label_level": "\u00a7 227.504",
+                  "label_description": "Definition of \u201cqualified purchaser\u201d.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-03-16T22:00:06-0400",
+                  "size": 560
+                }
+              ],
+              "descendant_range": "227.501 \u2013 227.504"
+            }
+          ],
+          "descendant_range": "227.100 \u2013 227.504"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

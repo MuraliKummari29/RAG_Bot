@@ -1,0 +1,301 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37123181,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10878851,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 10822802,
+          "children": [
+            {
+              "identifier": "237",
+              "label": "Part 237 - Swaps Margin and Swaps Push-out (Regulation KK)",
+              "label_level": "Part 237",
+              "label_description": "Swaps Margin and Swaps Push-out (Regulation KK)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "4"
+              ],
+              "size": 113548,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Margin and Capital Requirements for Covered Swap Entities (Regulation KK)",
+                  "label_level": "Subpart A",
+                  "label_description": "Margin and Capital Requirements for Covered Swap Entities (Regulation KK)",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 106635,
+                  "children": [
+                    {
+                      "identifier": "237.1",
+                      "label": "\u00a7 237.1 Authority, purpose, scope, exemptions and compliance dates.",
+                      "label_level": "\u00a7 237.1",
+                      "label_description": "Authority, purpose, scope, exemptions and compliance dates.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-09-03T17:00:13-0400",
+                      "size": 19022
+                    },
+                    {
+                      "identifier": "237.2",
+                      "label": "\u00a7 237.2 Definitions.",
+                      "label_level": "\u00a7 237.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2018-12-15T00:00:00-0500",
+                      "size": 23465
+                    },
+                    {
+                      "identifier": "237.3",
+                      "label": "\u00a7 237.3 Initial margin.",
+                      "label_level": "\u00a7 237.3",
+                      "label_description": "Initial margin.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2455
+                    },
+                    {
+                      "identifier": "237.4",
+                      "label": "\u00a7 237.4 Variation margin.",
+                      "label_level": "\u00a7 237.4",
+                      "label_description": "Variation margin.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1807
+                    },
+                    {
+                      "identifier": "237.5",
+                      "label": "\u00a7 237.5 Netting arrangements, minimum transfer amount, and satisfaction of collecting and posting requirements.",
+                      "label_level": "\u00a7 237.5",
+                      "label_description": "Netting arrangements, minimum transfer amount, and satisfaction of collecting and posting requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4784
+                    },
+                    {
+                      "identifier": "237.6",
+                      "label": "\u00a7 237.6 Eligible collateral.",
+                      "label_level": "\u00a7 237.6",
+                      "label_description": "Eligible collateral.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 12185
+                    },
+                    {
+                      "identifier": "237.7",
+                      "label": "\u00a7 237.7 Segregation of collateral.",
+                      "label_level": "\u00a7 237.7",
+                      "label_description": "Segregation of collateral.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2908
+                    },
+                    {
+                      "identifier": "237.8",
+                      "label": "\u00a7 237.8 Initial margin models and standardized amounts.",
+                      "label_level": "\u00a7 237.8",
+                      "label_description": "Initial margin models and standardized amounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 13196
+                    },
+                    {
+                      "identifier": "237.9",
+                      "label": "\u00a7 237.9 Cross-border application of margin requirements.",
+                      "label_level": "\u00a7 237.9",
+                      "label_description": "Cross-border application of margin requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-09-03T15:00:08-0400",
+                      "size": 10845
+                    },
+                    {
+                      "identifier": "237.10",
+                      "label": "\u00a7 237.10 Documentation of margin matters.",
+                      "label_level": "\u00a7 237.10",
+                      "label_description": "Documentation of margin matters.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-09-03T15:00:08-0400",
+                      "size": 1592
+                    },
+                    {
+                      "identifier": "237.11",
+                      "label": "\u00a7 237.11 Special rules for affiliates.",
+                      "label_level": "\u00a7 237.11",
+                      "label_description": "Special rules for affiliates.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-09-03T15:00:08-0400",
+                      "size": 4474
+                    },
+                    {
+                      "identifier": "237.12",
+                      "label": "\u00a7 237.12 Capital.",
+                      "label_level": "\u00a7 237.12",
+                      "label_description": "Capital.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1716
+                    },
+                    {
+                      "identifier": "Appendix A to Subpart A to Part 237",
+                      "label": "Appendix A to Subpart A to Part 237 - Standardized Minimum Initial Margin Requirements for Non-Cleared Swaps and Non - Cleared Security-Based Swaps\n",
+                      "label_level": "Appendix A to Subpart A to Part 237",
+                      "label_description": "Standardized Minimum Initial Margin Requirements for Non-Cleared Swaps and Non - Cleared Security-Based Swaps\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-03-29T01:00:00-0400",
+                      "size": 4121
+                    },
+                    {
+                      "identifier": "Appendix B to Subpart A to Part 237",
+                      "label": "Appendix B to Subpart A to Part 237 - Margin Values for Eligible Noncash Margin Collateral\n",
+                      "label_level": "Appendix B to Subpart A to Part 237",
+                      "label_description": "Margin Values for Eligible Noncash Margin Collateral\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4065
+                    }
+                  ],
+                  "descendant_range": "237.1 \u2013 237.12"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Prohibition Against Federal Assistance to Swaps Entities",
+                  "label_level": "Subpart B",
+                  "label_description": "Prohibition Against Federal Assistance to Swaps Entities",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 6913,
+                  "children": [
+                    {
+                      "identifier": "237.20",
+                      "label": "\u00a7 237.20 Definitions.",
+                      "label_level": "\u00a7 237.20",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2128
+                    },
+                    {
+                      "identifier": "237.21",
+                      "label": "\u00a7 237.21 Definition of insured depository institution for purposes of section 716 of the Dodd-Frank Act.",
+                      "label_level": "\u00a7 237.21",
+                      "label_description": "Definition of insured depository institution for purposes of section 716 of the Dodd-Frank Act.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 748
+                    },
+                    {
+                      "identifier": "237.22",
+                      "label": "\u00a7 237.22 Transition period for insured depository institutions.",
+                      "label_level": "\u00a7 237.22",
+                      "label_description": "Transition period for insured depository institutions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4037
+                    }
+                  ],
+                  "descendant_range": "237.20 \u2013 237.22"
+                }
+              ],
+              "descendant_range": "237.1 \u2013 237.22"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

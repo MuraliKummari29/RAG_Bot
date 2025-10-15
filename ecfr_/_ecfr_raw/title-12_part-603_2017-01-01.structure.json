@@ -1,0 +1,206 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941318,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Administrative Provisions",
+          "label_level": "Subchapter A",
+          "label_description": "Administrative Provisions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 193761,
+          "children": [
+            {
+              "identifier": "603",
+              "label": "Part 603 - Privacy Act Regulations",
+              "label_level": "Part 603",
+              "label_description": "Privacy Act Regulations",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 17443,
+              "children": [
+                {
+                  "identifier": "603.300",
+                  "label": "\u00a7 603.300 Purpose and scope.",
+                  "label_level": "\u00a7 603.300",
+                  "label_description": "Purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1056
+                },
+                {
+                  "identifier": "603.305",
+                  "label": "\u00a7 603.305 Definitions.",
+                  "label_level": "\u00a7 603.305",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1732
+                },
+                {
+                  "identifier": "603.310",
+                  "label": "\u00a7 603.310 Procedures for requests pertaining to individual records in a record system.",
+                  "label_level": "\u00a7 603.310",
+                  "label_description": "Procedures for requests pertaining to individual records in a record system.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1541
+                },
+                {
+                  "identifier": "603.315",
+                  "label": "\u00a7 603.315 Times, places, and requirements for identification of individuals making requests.",
+                  "label_level": "\u00a7 603.315",
+                  "label_description": "Times, places, and requirements for identification of individuals making requests.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 903
+                },
+                {
+                  "identifier": "603.320",
+                  "label": "\u00a7 603.320 Disclosure of requested information to individuals.",
+                  "label_level": "\u00a7 603.320",
+                  "label_description": "Disclosure of requested information to individuals.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1890
+                },
+                {
+                  "identifier": "603.325",
+                  "label": "\u00a7 603.325 Special procedures for medical records.",
+                  "label_level": "\u00a7 603.325",
+                  "label_description": "Special procedures for medical records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 614
+                },
+                {
+                  "identifier": "603.330",
+                  "label": "\u00a7 603.330 Request for amendment to record.",
+                  "label_level": "\u00a7 603.330",
+                  "label_description": "Request for amendment to record.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1186
+                },
+                {
+                  "identifier": "603.335",
+                  "label": "\u00a7 603.335 Agency review of request for amendment of record.",
+                  "label_level": "\u00a7 603.335",
+                  "label_description": "Agency review of request for amendment of record.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 863
+                },
+                {
+                  "identifier": "603.340",
+                  "label": "\u00a7 603.340 Appeal of an initial adverse determination of a request to amend a record.",
+                  "label_level": "\u00a7 603.340",
+                  "label_description": "Appeal of an initial adverse determination of a request to amend a record.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2378
+                },
+                {
+                  "identifier": "603.345",
+                  "label": "\u00a7 603.345 Fees for providing copies of records.",
+                  "label_level": "\u00a7 603.345",
+                  "label_description": "Fees for providing copies of records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 494
+                },
+                {
+                  "identifier": "603.350",
+                  "label": "\u00a7 603.350 Criminal penalties.",
+                  "label_level": "\u00a7 603.350",
+                  "label_description": "Criminal penalties.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 749
+                },
+                {
+                  "identifier": "603.355",
+                  "label": "\u00a7 603.355 Exemptions.",
+                  "label_level": "\u00a7 603.355",
+                  "label_description": "Exemptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4037
+                }
+              ],
+              "descendant_range": "603.300 \u2013 603.355"
+            }
+          ],
+          "descendant_range": "600 \u2013 608"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

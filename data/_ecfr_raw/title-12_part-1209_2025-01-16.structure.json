@@ -1,0 +1,946 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39785295,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII\u2014Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2548189,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Organization and Operations",
+          "label_level": "Subchapter A",
+          "label_description": "Organization and Operations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 516141,
+          "children": [
+            {
+              "identifier": "1209",
+              "label": "Part 1209\u2014Rules of Practice and Procedure",
+              "label_level": "Part 1209",
+              "label_description": "Rules of Practice and Procedure",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 172078,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014Scope and Authority",
+                  "label_level": "Subpart A",
+                  "label_description": "Scope and Authority",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 11317,
+                  "children": [
+                    {
+                      "identifier": "1209.1",
+                      "label": "\u00a7 1209.1 Scope.",
+                      "label_level": "\u00a7 1209.1",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2018-08-11T01:00:00-0400",
+                      "size": 4576
+                    },
+                    {
+                      "identifier": "1209.2",
+                      "label": "\u00a7 1209.2 Rules of construction.",
+                      "label_level": "\u00a7 1209.2",
+                      "label_description": "Rules of construction.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 691
+                    },
+                    {
+                      "identifier": "1209.3",
+                      "label": "\u00a7 1209.3 Definitions.",
+                      "label_level": "\u00a7 1209.3",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 6050
+                    }
+                  ],
+                  "descendant_range": "1209.1 \u2013 1209.3"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Enforcement Proceedings Under Sections 1371 Through 1379D of the Safety and Soundness Act",
+                  "label_level": "Subpart B",
+                  "label_description": "Enforcement Proceedings Under Sections 1371 Through 1379D of the Safety and Soundness Act",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 29611,
+                  "children": [
+                    {
+                      "identifier": "1209.4",
+                      "label": "\u00a7 1209.4 Scope and authority.",
+                      "label_level": "\u00a7 1209.4",
+                      "label_description": "Scope and authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1040
+                    },
+                    {
+                      "identifier": "1209.5",
+                      "label": "\u00a7 1209.5 Cease and desist proceedings.",
+                      "label_level": "\u00a7 1209.5",
+                      "label_description": "Cease and desist proceedings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 6047
+                    },
+                    {
+                      "identifier": "1209.6",
+                      "label": "\u00a7 1209.6 Temporary cease and desist orders.",
+                      "label_level": "\u00a7 1209.6",
+                      "label_description": "Temporary cease and desist orders.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4761
+                    },
+                    {
+                      "identifier": "1209.7",
+                      "label": "\u00a7 1209.7 Civil money penalties.",
+                      "label_level": "\u00a7 1209.7",
+                      "label_description": "Civil money penalties.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5488
+                    },
+                    {
+                      "identifier": "1209.8",
+                      "label": "\u00a7 1209.8 Removal and prohibition proceedings.",
+                      "label_level": "\u00a7 1209.8",
+                      "label_description": "Removal and prohibition proceedings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 10849
+                    },
+                    {
+                      "identifier": "1209.9",
+                      "label": "\u00a7 1209.9 Supervisory actions not affected.",
+                      "label_level": "\u00a7 1209.9",
+                      "label_description": "Supervisory actions not affected.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1426
+                    }
+                  ],
+                  "descendant_range": "1209.4 \u2013 1209.9"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Rules of Practice and Procedure",
+                  "label_level": "Subpart C",
+                  "label_description": "Rules of Practice and Procedure",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 95016,
+                  "children": [
+                    {
+                      "identifier": "1209.10",
+                      "label": "\u00a7 1209.10 Authority of the Director.",
+                      "label_level": "\u00a7 1209.10",
+                      "label_description": "Authority of the Director.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 438
+                    },
+                    {
+                      "identifier": "1209.11",
+                      "label": "\u00a7 1209.11 Authority of the Presiding Officer.",
+                      "label_level": "\u00a7 1209.11",
+                      "label_description": "Authority of the Presiding Officer.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3619
+                    },
+                    {
+                      "identifier": "1209.12",
+                      "label": "\u00a7 1209.12 Public hearings; closed hearings.",
+                      "label_level": "\u00a7 1209.12",
+                      "label_description": "Public hearings; closed hearings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2778
+                    },
+                    {
+                      "identifier": "1209.13",
+                      "label": "\u00a7 1209.13 Good faith certification.",
+                      "label_level": "\u00a7 1209.13",
+                      "label_description": "Good faith certification.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2350
+                    },
+                    {
+                      "identifier": "1209.14",
+                      "label": "\u00a7 1209.14 Ex parte communications.",
+                      "label_level": "\u00a7 1209.14",
+                      "label_description": "Ex parte communications.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3888
+                    },
+                    {
+                      "identifier": "1209.15",
+                      "label": "\u00a7 1209.15 Filing of papers.",
+                      "label_level": "\u00a7 1209.15",
+                      "label_description": "Filing of papers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2960
+                    },
+                    {
+                      "identifier": "1209.16",
+                      "label": "\u00a7 1209.16 Service of papers.",
+                      "label_level": "\u00a7 1209.16",
+                      "label_description": "Service of papers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4944
+                    },
+                    {
+                      "identifier": "1209.17",
+                      "label": "\u00a7 1209.17 Time computations.",
+                      "label_level": "\u00a7 1209.17",
+                      "label_description": "Time computations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3203
+                    },
+                    {
+                      "identifier": "1209.18",
+                      "label": "\u00a7 1209.18 Change of time limits.",
+                      "label_level": "\u00a7 1209.18",
+                      "label_description": "Change of time limits.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 738
+                    },
+                    {
+                      "identifier": "1209.19",
+                      "label": "\u00a7 1209.19 Witness fees and expenses.",
+                      "label_level": "\u00a7 1209.19",
+                      "label_description": "Witness fees and expenses.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 943
+                    },
+                    {
+                      "identifier": "1209.20",
+                      "label": "\u00a7 1209.20 Opportunity for informal settlement.",
+                      "label_level": "\u00a7 1209.20",
+                      "label_description": "Opportunity for informal settlement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 861
+                    },
+                    {
+                      "identifier": "1209.21",
+                      "label": "\u00a7 1209.21 Conduct of examination.",
+                      "label_level": "\u00a7 1209.21",
+                      "label_description": "Conduct of examination.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 474
+                    },
+                    {
+                      "identifier": "1209.22",
+                      "label": "\u00a7 1209.22 Collateral attacks on adjudicatory proceeding.",
+                      "label_level": "\u00a7 1209.22",
+                      "label_description": "Collateral attacks on adjudicatory proceeding.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 746
+                    },
+                    {
+                      "identifier": "1209.23",
+                      "label": "\u00a7 1209.23 Commencement of proceeding and contents of notice of charges.",
+                      "label_level": "\u00a7 1209.23",
+                      "label_description": "Commencement of proceeding and contents of notice of charges.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1746
+                    },
+                    {
+                      "identifier": "1209.24",
+                      "label": "\u00a7 1209.24 Answer.",
+                      "label_level": "\u00a7 1209.24",
+                      "label_description": "Answer.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1992
+                    },
+                    {
+                      "identifier": "1209.25",
+                      "label": "\u00a7 1209.25 Amended pleadings.",
+                      "label_level": "\u00a7 1209.25",
+                      "label_description": "Amended pleadings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1625
+                    },
+                    {
+                      "identifier": "1209.26",
+                      "label": "\u00a7 1209.26 Failure to appear.",
+                      "label_level": "\u00a7 1209.26",
+                      "label_description": "Failure to appear.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 703
+                    },
+                    {
+                      "identifier": "1209.27",
+                      "label": "\u00a7 1209.27 Consolidation and severance of actions.",
+                      "label_level": "\u00a7 1209.27",
+                      "label_description": "Consolidation and severance of actions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1364
+                    },
+                    {
+                      "identifier": "1209.28",
+                      "label": "\u00a7 1209.28 Motions.",
+                      "label_level": "\u00a7 1209.28",
+                      "label_description": "Motions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2675
+                    },
+                    {
+                      "identifier": "1209.29",
+                      "label": "\u00a7 1209.29 Discovery.",
+                      "label_level": "\u00a7 1209.29",
+                      "label_description": "Discovery.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 6460
+                    },
+                    {
+                      "identifier": "1209.30",
+                      "label": "\u00a7 1209.30 Request for document discovery from parties.",
+                      "label_level": "\u00a7 1209.30",
+                      "label_description": "Request for document discovery from parties.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 10524
+                    },
+                    {
+                      "identifier": "1209.31",
+                      "label": "\u00a7 1209.31 Document discovery subpoenas to non-parties.",
+                      "label_level": "\u00a7 1209.31",
+                      "label_description": "Document discovery subpoenas to non-parties.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5001
+                    },
+                    {
+                      "identifier": "1209.32",
+                      "label": "\u00a7 1209.32 Deposition of witness unavailable for hearing.",
+                      "label_level": "\u00a7 1209.32",
+                      "label_description": "Deposition of witness unavailable for hearing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5655
+                    },
+                    {
+                      "identifier": "1209.33",
+                      "label": "\u00a7 1209.33 Interlocutory review.",
+                      "label_level": "\u00a7 1209.33",
+                      "label_description": "Interlocutory review.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1785
+                    },
+                    {
+                      "identifier": "1209.34",
+                      "label": "\u00a7 1209.34 Summary disposition.",
+                      "label_level": "\u00a7 1209.34",
+                      "label_description": "Summary disposition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2941
+                    },
+                    {
+                      "identifier": "1209.35",
+                      "label": "\u00a7 1209.35 Partial summary disposition.",
+                      "label_level": "\u00a7 1209.35",
+                      "label_description": "Partial summary disposition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 680
+                    },
+                    {
+                      "identifier": "1209.36",
+                      "label": "\u00a7 1209.36 Scheduling and pre-hearing conferences.",
+                      "label_level": "\u00a7 1209.36",
+                      "label_description": "Scheduling and pre-hearing conferences.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2612
+                    },
+                    {
+                      "identifier": "1209.37",
+                      "label": "\u00a7 1209.37 Pre-hearing submissions.",
+                      "label_level": "\u00a7 1209.37",
+                      "label_description": "Pre-hearing submissions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1043
+                    },
+                    {
+                      "identifier": "1209.38",
+                      "label": "\u00a7 1209.38 Hearing subpoenas.",
+                      "label_level": "\u00a7 1209.38",
+                      "label_description": "Hearing subpoenas.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3111
+                    },
+                    {
+                      "identifier": "1209.39-1209.49",
+                      "label": "\u00a7\u00a7 1209.39-1209.49 [Reserved]",
+                      "label_level": "\u00a7\u00a7 1209.39-1209.49",
+                      "label_description": "\u00a7\u00a7 1209.39-1209.49 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 258
+                    },
+                    {
+                      "identifier": "1209.50",
+                      "label": "\u00a7 1209.50 Conduct of hearings.",
+                      "label_level": "\u00a7 1209.50",
+                      "label_description": "Conduct of hearings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2444
+                    },
+                    {
+                      "identifier": "1209.51",
+                      "label": "\u00a7 1209.51 Evidence.",
+                      "label_level": "\u00a7 1209.51",
+                      "label_description": "Evidence.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4313
+                    },
+                    {
+                      "identifier": "1209.52",
+                      "label": "\u00a7 1209.52 Post-hearing filings.",
+                      "label_level": "\u00a7 1209.52",
+                      "label_description": "Post-hearing filings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2025
+                    },
+                    {
+                      "identifier": "1209.53",
+                      "label": "\u00a7 1209.53 Recommended decision and filing of record.",
+                      "label_level": "\u00a7 1209.53",
+                      "label_description": "Recommended decision and filing of record.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1920
+                    },
+                    {
+                      "identifier": "1209.54",
+                      "label": "\u00a7 1209.54 Exceptions to recommended decision.",
+                      "label_level": "\u00a7 1209.54",
+                      "label_description": "Exceptions to recommended decision.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2230
+                    },
+                    {
+                      "identifier": "1209.55",
+                      "label": "\u00a7 1209.55 Review by Director.",
+                      "label_level": "\u00a7 1209.55",
+                      "label_description": "Review by Director.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2193
+                    },
+                    {
+                      "identifier": "1209.56",
+                      "label": "\u00a7 1209.56 Exhaustion of administrative remedies.",
+                      "label_level": "\u00a7 1209.56",
+                      "label_description": "Exhaustion of administrative remedies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 607
+                    },
+                    {
+                      "identifier": "1209.57",
+                      "label": "\u00a7 1209.57 Judicial review; no automatic stay.",
+                      "label_level": "\u00a7 1209.57",
+                      "label_description": "Judicial review; no automatic stay.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 909
+                    },
+                    {
+                      "identifier": "1209.58-1209.69",
+                      "label": "\u00a7\u00a7 1209.58-1209.69 [Reserved]",
+                      "label_level": "\u00a7\u00a7 1209.58-1209.69",
+                      "label_description": "\u00a7\u00a7 1209.58-1209.69 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 258
+                    }
+                  ],
+                  "descendant_range": "1209.10 \u2013 1209.69"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014Parties and Representational Practice Before the Federal Housing Finance Agency; Standards of Conduct",
+                  "label_level": "Subpart D",
+                  "label_description": "Parties and Representational Practice Before the Federal Housing Finance Agency; Standards of Conduct",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 18363,
+                  "children": [
+                    {
+                      "identifier": "1209.70",
+                      "label": "\u00a7 1209.70 Scope.",
+                      "label_level": "\u00a7 1209.70",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 1052
+                    },
+                    {
+                      "identifier": "1209.71",
+                      "label": "\u00a7 1209.71 Definitions.",
+                      "label_level": "\u00a7 1209.71",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 957
+                    },
+                    {
+                      "identifier": "1209.72",
+                      "label": "\u00a7 1209.72 Appearance and practice in adjudicatory proceedings.",
+                      "label_level": "\u00a7 1209.72",
+                      "label_description": "Appearance and practice in adjudicatory proceedings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2532
+                    },
+                    {
+                      "identifier": "1209.73",
+                      "label": "\u00a7 1209.73 Conflicts of interest.",
+                      "label_level": "\u00a7 1209.73",
+                      "label_description": "Conflicts of interest.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1633
+                    },
+                    {
+                      "identifier": "1209.74",
+                      "label": "\u00a7 1209.74 Sanctions.",
+                      "label_level": "\u00a7 1209.74",
+                      "label_description": "Sanctions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3721
+                    },
+                    {
+                      "identifier": "1209.75",
+                      "label": "\u00a7 1209.75 Censure, suspension, disbarment, and reinstatement.",
+                      "label_level": "\u00a7 1209.75",
+                      "label_description": "Censure, suspension, disbarment, and reinstatement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 8210
+                    },
+                    {
+                      "identifier": "1209.76-1209.79",
+                      "label": "\u00a7\u00a7 1209.76-1209.79 [Reserved]",
+                      "label_level": "\u00a7\u00a7 1209.76-1209.79",
+                      "label_description": "\u00a7\u00a7 1209.76-1209.79 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 258
+                    }
+                  ],
+                  "descendant_range": "1209.70 \u2013 1209.79"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E\u2014Civil Money Penalty Inflation Adjustments",
+                  "label_level": "Subpart E",
+                  "label_description": "Civil Money Penalty Inflation Adjustments",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 2473,
+                  "children": [
+                    {
+                      "identifier": "1209.80",
+                      "label": "\u00a7 1209.80 Inflation adjustments.",
+                      "label_level": "\u00a7 1209.80",
+                      "label_description": "Inflation adjustments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2025-01-17T20:51:20-0500",
+                      "size": 1662
+                    },
+                    {
+                      "identifier": "1209.81",
+                      "label": "\u00a7 1209.81 Applicability.",
+                      "label_level": "\u00a7 1209.81",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2025-01-17T20:51:20-0500",
+                      "size": 553
+                    },
+                    {
+                      "identifier": "1209.82-1209.99",
+                      "label": "\u00a7\u00a7 1209.82-1209.99 [Reserved]",
+                      "label_level": "\u00a7\u00a7 1209.82-1209.99",
+                      "label_description": "\u00a7\u00a7 1209.82-1209.99 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 258
+                    }
+                  ],
+                  "descendant_range": "1209.80 \u2013 1209.99"
+                },
+                {
+                  "identifier": "F",
+                  "label": "Subpart F\u2014Suspension or Removal of an Entity-Affiliated Party Charged With Felony",
+                  "label_level": "Subpart F",
+                  "label_description": "Suspension or Removal of an Entity-Affiliated Party Charged With Felony",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 15298,
+                  "children": [
+                    {
+                      "identifier": "1209.100",
+                      "label": "\u00a7 1209.100 Scope.",
+                      "label_level": "\u00a7 1209.100",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 563
+                    },
+                    {
+                      "identifier": "1209.101",
+                      "label": "\u00a7 1209.101 Suspension, removal, or prohibition.",
+                      "label_level": "\u00a7 1209.101",
+                      "label_description": "Suspension, removal, or prohibition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3980
+                    },
+                    {
+                      "identifier": "1209.102",
+                      "label": "\u00a7 1209.102 Hearing on removal or suspension.",
+                      "label_level": "\u00a7 1209.102",
+                      "label_description": "Hearing on removal or suspension.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 7487
+                    },
+                    {
+                      "identifier": "1209.103",
+                      "label": "\u00a7 1209.103 Recommended and final decisions.",
+                      "label_level": "\u00a7 1209.103",
+                      "label_description": "Recommended and final decisions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3268
+                    }
+                  ],
+                  "descendant_range": "1209.100 \u2013 1209.103"
+                }
+              ],
+              "descendant_range": "1209.1 \u2013 1209.103"
+            }
+          ],
+          "descendant_range": "1200 \u2013 1217"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

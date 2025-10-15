@@ -1,0 +1,453 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37834201,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 11377287,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 11313715,
+          "children": [
+            {
+              "identifier": "250",
+              "label": "Part 250\u2014Miscellaneous Interpretations",
+              "label_level": "Part 250",
+              "label_description": "Miscellaneous Interpretations",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "4"
+              ],
+              "size": 130784,
+              "children": [
+                {
+                  "generated_id": true,
+                  "identifier": "ECFRee9f05a8a65fae0",
+                  "label": "Interpretations",
+                  "label_level": "Interpretations",
+                  "label_description": "Interpretations",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 77452,
+                  "children": [
+                    {
+                      "identifier": "250.141",
+                      "label": "\u00a7 250.141 Member bank purchase of stock of \u201coperations subsidiaries.\u201d",
+                      "label_level": "\u00a7 250.141",
+                      "label_description": "Member bank purchase of stock of \u201coperations subsidiaries.\u201d",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 7568
+                    },
+                    {
+                      "identifier": "250.142",
+                      "label": "\u00a7 250.142 Meaning of \u201cobligor or maker\u201d in determining limitation on securities investments by member State banks.",
+                      "label_level": "\u00a7 250.142",
+                      "label_description": "Meaning of \u201cobligor or maker\u201d in determining limitation on securities investments by member State banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3642
+                    },
+                    {
+                      "identifier": "250.143",
+                      "label": "\u00a7 250.143 Member bank purchase of stock of foreign operations subsidiaries.",
+                      "label_level": "\u00a7 250.143",
+                      "label_description": "Member bank purchase of stock of foreign operations subsidiaries.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6156
+                    },
+                    {
+                      "identifier": "250.160",
+                      "label": "\u00a7 250.160 Federal funds transactions.",
+                      "label_level": "\u00a7 250.160",
+                      "label_description": "Federal funds transactions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 700
+                    },
+                    {
+                      "identifier": "250.163",
+                      "label": "\u00a7 250.163 Inapplicability of amount limitations to \u201cineligible acceptances.\u201d",
+                      "label_level": "\u00a7 250.163",
+                      "label_description": "Inapplicability of amount limitations to \u201cineligible acceptances.\u201d",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5875
+                    },
+                    {
+                      "identifier": "250.164",
+                      "label": "\u00a7 250.164 Bankers' acceptances.",
+                      "label_level": "\u00a7 250.164",
+                      "label_description": "Bankers' acceptances.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6190
+                    },
+                    {
+                      "identifier": "250.165",
+                      "label": "\u00a7 250.165 Bankers' acceptances: definition of participations.",
+                      "label_level": "\u00a7 250.165",
+                      "label_description": "Bankers' acceptances: definition of participations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 8503
+                    },
+                    {
+                      "identifier": "250.166",
+                      "label": "\u00a7 250.166 Treatment of mandatory convertible debt and subordinated notes of state member banks and bank holding companies as \u201ccapital\u201d.",
+                      "label_level": "\u00a7 250.166",
+                      "label_description": "Treatment of mandatory convertible debt and subordinated notes of state member banks and bank holding companies as \u201ccapital\u201d.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 18892
+                    },
+                    {
+                      "identifier": "250.180",
+                      "label": "\u00a7 250.180 Reports of changes in control of management.",
+                      "label_level": "\u00a7 250.180",
+                      "label_description": "Reports of changes in control of management.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1488
+                    },
+                    {
+                      "identifier": "250.181",
+                      "label": "\u00a7 250.181 Reports of change in control of bank management incident to a merger.",
+                      "label_level": "\u00a7 250.181",
+                      "label_description": "Reports of change in control of bank management incident to a merger.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1593
+                    },
+                    {
+                      "identifier": "250.182",
+                      "label": "\u00a7 250.182 Terms defining competitive effects of proposed mergers.",
+                      "label_level": "\u00a7 250.182",
+                      "label_description": "Terms defining competitive effects of proposed mergers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1637
+                    },
+                    {
+                      "identifier": "250.200",
+                      "label": "\u00a7 250.200 Investment in bank premises by holding company banks.",
+                      "label_level": "\u00a7 250.200",
+                      "label_description": "Investment in bank premises by holding company banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3415
+                    },
+                    {
+                      "identifier": "250.220",
+                      "label": "\u00a7 250.220 Whether member bank acting as trustee is prohibited by section 20 of the Banking Act of 1933 from acquiring majority of shares of mutual fund.",
+                      "label_level": "\u00a7 250.220",
+                      "label_description": "Whether member bank acting as trustee is prohibited by section 20 of the Banking Act of 1933 from acquiring majority of shares of mutual fund.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5365
+                    },
+                    {
+                      "identifier": "250.221",
+                      "label": "\u00a7 250.221 Issuance and sale of short-term debt obligations by bank holding companies.",
+                      "label_level": "\u00a7 250.221",
+                      "label_description": "Issuance and sale of short-term debt obligations by bank holding companies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4968
+                    },
+                    {
+                      "identifier": "250.260",
+                      "label": "\u00a7 250.260 Miscellaneous interpretations; gold coin and bullion.",
+                      "label_level": "\u00a7 250.260",
+                      "label_description": "Miscellaneous interpretations; gold coin and bullion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1460
+                    }
+                  ],
+                  "descendant_range": "250.141 \u2013 250.260"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFRa3ce12c27a7f9e8",
+                  "label": "Interpretations of Section 32 of the Glass-Steagall Act",
+                  "label_level": "Interpretations of Section 32 of the Glass-Steagall Act",
+                  "label_description": "Interpretations of Section 32 of the Glass-Steagall Act",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 53332,
+                  "children": [
+                    {
+                      "identifier": "250.400",
+                      "label": "\u00a7 250.400 Service of open-end investment company.",
+                      "label_level": "\u00a7 250.400",
+                      "label_description": "Service of open-end investment company.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2586
+                    },
+                    {
+                      "identifier": "250.401",
+                      "label": "\u00a7 250.401 Director serving member bank and closed-end investment company being organized.",
+                      "label_level": "\u00a7 250.401",
+                      "label_description": "Director serving member bank and closed-end investment company being organized.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1662
+                    },
+                    {
+                      "identifier": "250.402",
+                      "label": "\u00a7 250.402 Service as officer, director, or employee of licensee corporation under the Small Business Investment Act of 1958.",
+                      "label_level": "\u00a7 250.402",
+                      "label_description": "Service as officer, director, or employee of licensee corporation under the Small Business Investment Act of 1958.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1616
+                    },
+                    {
+                      "identifier": "250.403",
+                      "label": "\u00a7 250.403 Service of member bank and real estate investment company.",
+                      "label_level": "\u00a7 250.403",
+                      "label_description": "Service of member bank and real estate investment company.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3525
+                    },
+                    {
+                      "identifier": "250.404",
+                      "label": "\u00a7 250.404 Serving as director of member bank and corporation selling own stock.",
+                      "label_level": "\u00a7 250.404",
+                      "label_description": "Serving as director of member bank and corporation selling own stock.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1559
+                    },
+                    {
+                      "identifier": "250.405",
+                      "label": "\u00a7 250.405 No exception granted a special or limited partner.",
+                      "label_level": "\u00a7 250.405",
+                      "label_description": "No exception granted a special or limited partner.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1192
+                    },
+                    {
+                      "identifier": "250.406",
+                      "label": "\u00a7 250.406 Serving member bank and investment advisor with mutual fund affiliation.",
+                      "label_level": "\u00a7 250.406",
+                      "label_description": "Serving member bank and investment advisor with mutual fund affiliation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4859
+                    },
+                    {
+                      "identifier": "250.407",
+                      "label": "\u00a7 250.407 Interlocking relationship involving securities affiliate of brokerage firm.",
+                      "label_level": "\u00a7 250.407",
+                      "label_description": "Interlocking relationship involving securities affiliate of brokerage firm.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6771
+                    },
+                    {
+                      "identifier": "250.408",
+                      "label": "\u00a7 250.408 Short-term negotiable notes of banks not securities under section 32, Banking Act of 1933.",
+                      "label_level": "\u00a7 250.408",
+                      "label_description": "Short-term negotiable notes of banks not securities under section 32, Banking Act of 1933.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1536
+                    },
+                    {
+                      "identifier": "250.409",
+                      "label": "\u00a7 250.409 Investment for own account affects applicability of section 32.",
+                      "label_level": "\u00a7 250.409",
+                      "label_description": "Investment for own account affects applicability of section 32.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6518
+                    },
+                    {
+                      "identifier": "250.410",
+                      "label": "\u00a7 250.410 Interlocking relationships between bank and its commingled investment account.",
+                      "label_level": "\u00a7 250.410",
+                      "label_description": "Interlocking relationships between bank and its commingled investment account.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2024-01-03T18:50:10-0500",
+                      "size": 6953
+                    },
+                    {
+                      "identifier": "250.411",
+                      "label": "\u00a7 250.411 Interlocking relationships between member bank and variable annuity insurance company.",
+                      "label_level": "\u00a7 250.411",
+                      "label_description": "Interlocking relationships between member bank and variable annuity insurance company.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4717
+                    },
+                    {
+                      "identifier": "250.412",
+                      "label": "\u00a7 250.412 Interlocking relationships between member bank and insurance company-mutual fund complex.",
+                      "label_level": "\u00a7 250.412",
+                      "label_description": "Interlocking relationships between member bank and insurance company-mutual fund complex.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 8432
+                    },
+                    {
+                      "identifier": "250.413",
+                      "label": "\u00a7 250.413 \u201cBank-eligible\u201d securities activities.",
+                      "label_level": "\u00a7 250.413",
+                      "label_description": "\u201cBank-eligible\u201d securities activities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1406
+                    }
+                  ],
+                  "descendant_range": "250.400 \u2013 250.413"
+                }
+              ],
+              "descendant_range": "250.141 \u2013 250.413"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

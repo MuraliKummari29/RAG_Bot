@@ -1,0 +1,193 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38816321,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941007,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Administrative Provisions",
+          "label_level": "Subchapter A",
+          "label_description": "Administrative Provisions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 193556,
+          "children": [
+            {
+              "identifier": "607",
+              "label": "Part 607 - Assessment and Apportionment of Administrative Expenses",
+              "label_level": "Part 607",
+              "label_description": "Assessment and Apportionment of Administrative Expenses",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 23760,
+              "children": [
+                {
+                  "identifier": "607.1",
+                  "label": "\u00a7 607.1 Purpose and scope.",
+                  "label_level": "\u00a7 607.1",
+                  "label_description": "Purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 954
+                },
+                {
+                  "identifier": "607.2",
+                  "label": "\u00a7 607.2 Definitions.",
+                  "label_level": "\u00a7 607.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-12-15T00:00:00-0500",
+                  "size": 4985
+                },
+                {
+                  "identifier": "607.3",
+                  "label": "\u00a7 607.3 Assessment of banks, associations, and designated other System entities.",
+                  "label_level": "\u00a7 607.3",
+                  "label_description": "Assessment of banks, associations, and designated other System entities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 8530
+                },
+                {
+                  "identifier": "607.4",
+                  "label": "\u00a7 607.4 Assessment of other System entities.",
+                  "label_level": "\u00a7 607.4",
+                  "label_description": "Assessment of other System entities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1910
+                },
+                {
+                  "identifier": "607.5",
+                  "label": "\u00a7 607.5 Notice of assessment.",
+                  "label_level": "\u00a7 607.5",
+                  "label_description": "Notice of assessment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1987
+                },
+                {
+                  "identifier": "607.6",
+                  "label": "\u00a7 607.6 Payment of assessment.",
+                  "label_level": "\u00a7 607.6",
+                  "label_description": "Payment of assessment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 892
+                },
+                {
+                  "identifier": "607.7",
+                  "label": "\u00a7 607.7 Late-payment charges on assessments.",
+                  "label_level": "\u00a7 607.7",
+                  "label_description": "Late-payment charges on assessments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1509
+                },
+                {
+                  "identifier": "607.8",
+                  "label": "\u00a7 607.8 Reimbursements for services to non-System entities.",
+                  "label_level": "\u00a7 607.8",
+                  "label_description": "Reimbursements for services to non-System entities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 676
+                },
+                {
+                  "identifier": "607.9",
+                  "label": "\u00a7 607.9 Reimbursable billings.",
+                  "label_level": "\u00a7 607.9",
+                  "label_description": "Reimbursable billings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 635
+                },
+                {
+                  "identifier": "607.10",
+                  "label": "\u00a7 607.10 Adjustments for overpayment or underpayment of assessments.",
+                  "label_level": "\u00a7 607.10",
+                  "label_description": "Adjustments for overpayment or underpayment of assessments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1110
+                },
+                {
+                  "identifier": "607.11",
+                  "label": "\u00a7 607.11 Report of assessments and expenses.",
+                  "label_level": "\u00a7 607.11",
+                  "label_description": "Report of assessments and expenses.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 572
+                }
+              ],
+              "descendant_range": "607.1 \u2013 607.11"
+            }
+          ],
+          "descendant_range": "600 \u2013 608"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "identifier": "16",
+  "label": "Title 16 - Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6400285,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3525584,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - General",
+          "label_level": "Subchapter A",
+          "label_description": "General",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 623683,
+          "children": [
+            {
+              "identifier": "1028",
+              "label": "Part 1028 - Protection of Human Subjects",
+              "label_level": "Part 1028",
+              "label_description": "Protection of Human Subjects",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 77152,
+              "children": [
+                {
+                  "identifier": "1028.101",
+                  "label": "\u00a7 1028.101 To what does this policy apply?",
+                  "label_level": "\u00a7 1028.101",
+                  "label_description": "To what does this policy apply?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 6692
+                },
+                {
+                  "identifier": "1028.102",
+                  "label": "\u00a7 1028.102 Definitions for purposes of this policy.",
+                  "label_level": "\u00a7 1028.102",
+                  "label_description": "Definitions for purposes of this policy.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 8985
+                },
+                {
+                  "identifier": "1028.103",
+                  "label": "\u00a7 1028.103 Assuring compliance with this policy - research conducted or supported by any Federal department or agency.",
+                  "label_level": "\u00a7 1028.103",
+                  "label_description": "Assuring compliance with this policy - research conducted or supported by any Federal department or agency.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 3787
+                },
+                {
+                  "identifier": "1028.104",
+                  "label": "\u00a7 1028.104 Exempt research.",
+                  "label_level": "\u00a7 1028.104",
+                  "label_description": "Exempt research.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 11168
+                },
+                {
+                  "identifier": "1028.105-1028.106",
+                  "label": "\u00a7 1028.105-1028.106 [Reserved.]",
+                  "label_level": "\u00a7 1028.105-1028.106",
+                  "label_description": "[Reserved.]",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 265
+                },
+                {
+                  "identifier": "1028.107",
+                  "label": "\u00a7 1028.107 IRB membership.",
+                  "label_level": "\u00a7 1028.107",
+                  "label_description": "IRB membership.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 2334
+                },
+                {
+                  "identifier": "1028.108",
+                  "label": "\u00a7 1028.108 IRB functions and operations.",
+                  "label_level": "\u00a7 1028.108",
+                  "label_description": "IRB functions and operations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 2819
+                },
+                {
+                  "identifier": "1028.109",
+                  "label": "\u00a7 1028.109 IRB review of research.",
+                  "label_level": "\u00a7 1028.109",
+                  "label_description": "IRB review of research.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 2810
+                },
+                {
+                  "identifier": "1028.110",
+                  "label": "\u00a7 1028.110 Expedited review procedures for certain kinds of research involving no more than minimal risk, and for minor changes in approved research.",
+                  "label_level": "\u00a7 1028.110",
+                  "label_description": "Expedited review procedures for certain kinds of research involving no more than minimal risk, and for minor changes in approved research.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 2270
+                },
+                {
+                  "identifier": "1028.111",
+                  "label": "\u00a7 1028.111 Criteria for IRB approval of research.",
+                  "label_level": "\u00a7 1028.111",
+                  "label_description": "Criteria for IRB approval of research.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 4049
+                },
+                {
+                  "identifier": "1028.112",
+                  "label": "\u00a7 1028.112 Review by institution.",
+                  "label_level": "\u00a7 1028.112",
+                  "label_description": "Review by institution.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-03T00:00:00-0500",
+                  "size": 511
+                },
+                {
+                  "identifier": "1028.113",
+                  "label": "\u00a7 1028.113 Suspension or termination of IRB approval of research.",
+                  "label_level": "\u00a7 1028.113",
+                  "label_description": "Suspension or termination of IRB approval of research.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 720
+                },
+                {
+                  "identifier": "1028.114",
+                  "label": "\u00a7 1028.114 Cooperative research.",
+                  "label_level": "\u00a7 1028.114",
+                  "label_description": "Cooperative research.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 1720
+                },
+                {
+                  "identifier": "1028.115",
+                  "label": "\u00a7 1028.115 IRB Records.",
+                  "label_level": "\u00a7 1028.115",
+                  "label_description": "IRB Records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 2461
+                },
+                {
+                  "identifier": "1028.116",
+                  "label": "\u00a7 1028.116 General requirements for informed consent.",
+                  "label_level": "\u00a7 1028.116",
+                  "label_description": "General requirements for informed consent.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 17317
+                },
+                {
+                  "identifier": "1028.117",
+                  "label": "\u00a7 1028.117 Documentation of informed consent.",
+                  "label_level": "\u00a7 1028.117",
+                  "label_description": "Documentation of informed consent.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 3369
+                },
+                {
+                  "identifier": "1028.118",
+                  "label": "\u00a7 1028.118 Applications and proposals lacking definite plans for involvement of human subjects.",
+                  "label_level": "\u00a7 1028.118",
+                  "label_description": "Applications and proposals lacking definite plans for involvement of human subjects.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 1331
+                },
+                {
+                  "identifier": "1028.119",
+                  "label": "\u00a7 1028.119 Research undertaken without the intention of involving human subjects.",
+                  "label_level": "\u00a7 1028.119",
+                  "label_description": "Research undertaken without the intention of involving human subjects.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 829
+                },
+                {
+                  "identifier": "1028.120",
+                  "label": "\u00a7 1028.120 Evaluation and disposition of applications and proposals for research to be conducted or supported by a Federal department or agency.",
+                  "label_level": "\u00a7 1028.120",
+                  "label_description": "Evaluation and disposition of applications and proposals for research to be conducted or supported by a Federal department or agency.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 1109
+                },
+                {
+                  "identifier": "1028.121",
+                  "label": "\u00a7 1028.121 [Reserved]",
+                  "label_level": "\u00a7 1028.121",
+                  "label_description": "\u00a7 1028.121 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-03T00:00:00-0500",
+                  "size": 228
+                },
+                {
+                  "identifier": "1028.122",
+                  "label": "\u00a7 1028.122 Use of Federal funds.",
+                  "label_level": "\u00a7 1028.122",
+                  "label_description": "Use of Federal funds.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 425
+                },
+                {
+                  "identifier": "1028.123",
+                  "label": "\u00a7 1028.123 Early termination of research support: Evaluation of applications and proposals.",
+                  "label_level": "\u00a7 1028.123",
+                  "label_description": "Early termination of research support: Evaluation of applications and proposals.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 1348
+                },
+                {
+                  "identifier": "1028.124",
+                  "label": "\u00a7 1028.124 Conditions",
+                  "label_level": "\u00a7 1028.124",
+                  "label_description": "Conditions",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-07-24T01:00:00-0400",
+                  "size": 605
+                }
+              ],
+              "descendant_range": "1028.101 \u2013 1028.124"
+            }
+          ],
+          "descendant_range": "1000 \u2013 1061"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}

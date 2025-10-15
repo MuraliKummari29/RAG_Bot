@@ -1,0 +1,48 @@
+# Dockerfile for scheduled job container
+FROM python:3.11-slim
+
+# Set working directory
+WORKDIR /app
+
+# Install system dependencies (PDF tooling, fonts, X libs)
+RUN apt-get update && apt-get install -y \
+    curl \
+    wkhtmltopdf \
+    poppler-utils \
+    ghostscript \
+    fonts-dejavu \
+    xfonts-75dpi \
+    xfonts-base \
+    xvfb \
+    libxrender1 \
+    libxext6 \
+    libfontconfig1 \
+    libfreetype6 \
+    libglib2.0-0 \
+    && rm -rf /var/lib/apt/lists/*
+
+# Copy requirements and install Python dependencies
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy the application code
+COPY . .
+
+# Ensure eCFR CSV is included in the image (relative to repo root)
+# The build context is app/backend, so copy the CSV from two levels up won't work directly.
+# Place a copy under app/backend/eCFR in the repo, or copy from context if present.
+# Here we copy eCFR directory if it exists in the build context.
+COPY eCFR ./eCFR
+
+# Set environment variables
+ENV PYTHONPATH=/app
+ENV PYTHONUNBUFFERED=1
+ENV WKHTMLTOPDF_BINARY=/usr/bin/wkhtmltopdf
+
+
+# Create data and logs directories
+RUN mkdir -p /app/data /app/logs
+
+# Default command for the job (run the original pipeline)
+# Default command for the job (unbuffered output)
+CMD ["python", "-u", "run_pipeline.py"]

@@ -1,0 +1,76 @@
+{
+  "content_versions": [
+    {
+      "date": "2023-06-26",
+      "amendment_date": "2023-06-26",
+      "issue_date": "2023-06-26",
+      "identifier": "1272.1",
+      "name": "\u00a7 1272.1   Applicability.",
+      "part": "1272",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2023-06-26",
+      "amendment_date": "2023-06-26",
+      "issue_date": "2023-06-26",
+      "identifier": "1272.2",
+      "name": "\u00a7 1272.2   Prohibitions.",
+      "part": "1272",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2023-06-26",
+      "amendment_date": "2023-06-26",
+      "issue_date": "2023-06-26",
+      "identifier": "1272.3",
+      "name": "\u00a7 1272.3   Approved markings.",
+      "part": "1272",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2023-06-26",
+      "amendment_date": "2023-06-26",
+      "issue_date": "2023-06-26",
+      "identifier": "1272.4",
+      "name": "\u00a7 1272.4   Waiver.",
+      "part": "1272",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2023-06-26",
+      "amendment_date": "2023-06-26",
+      "issue_date": "2023-06-26",
+      "identifier": "1272.5",
+      "name": "\u00a7 1272.5   Preemption.",
+      "part": "1272",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "16",
+    "part": "1272",
+    "result_count": "5",
+    "latest_amendment_date": "2023-06-26",
+    "latest_issue_date": "2023-06-26"
+  }
+}

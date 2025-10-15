@@ -1,0 +1,102 @@
+{
+  "identifier": "16",
+  "label": "Title 16\u2014Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6709966,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3704827,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Consumer Product Safety Act Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Consumer Product Safety Act Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1492189,
+          "children": [
+            {
+              "identifier": "1270",
+              "label": "Part 1270\u2014Safety Standard for Adult Portable Bed Rails",
+              "label_level": "Part 1270",
+              "label_description": "Safety Standard for Adult Portable Bed Rails",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 24463,
+              "children": [
+                {
+                  "identifier": "1270.1",
+                  "label": "\u00a7 1270.1 Scope, application, and effective date.",
+                  "label_level": "\u00a7 1270.1",
+                  "label_description": "Scope, application, and effective date.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-08-22T19:50:10-0400",
+                  "size": 378
+                },
+                {
+                  "identifier": "1270.2",
+                  "label": "\u00a7 1270.2 Requirements for adult portable bed rails.",
+                  "label_level": "\u00a7 1270.2",
+                  "label_description": "Requirements for adult portable bed rails.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-08-22T19:50:10-0400",
+                  "size": 11577
+                },
+                {
+                  "identifier": "1270.3",
+                  "label": "\u00a7 1270.3 Prohibited stockpiling.",
+                  "label_level": "\u00a7 1270.3",
+                  "label_description": "Prohibited stockpiling.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-08-22T19:50:10-0400",
+                  "size": 814
+                },
+                {
+                  "identifier": "Appendix A to Part 1270",
+                  "label": "Appendix A to Part 1270\u2014Findings Under the Consumer Product Safety Act\n",
+                  "label_level": "Appendix A to Part 1270",
+                  "label_description": "Findings Under the Consumer Product Safety Act\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-08-22T19:50:10-0400",
+                  "size": 11694
+                }
+              ],
+              "descendant_range": "1270.1 \u2013 1270.3"
+            }
+          ],
+          "descendant_range": "1101 \u2013 1460"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "content_versions": [
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "605.500",
+      "name": "\u00a7 605.500   Policy.",
+      "part": "605",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "605.501",
+      "name": "\u00a7 605.501   Information Security Officer.",
+      "part": "605",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "605.502",
+      "name": "\u00a7 605.502   Program and procedures.",
+      "part": "605",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2023-03-29",
+      "identifier": "605.502",
+      "name": "\u00a7 605.502   Program and procedures.",
+      "part": "605",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "605",
+    "result_count": "4",
+    "latest_amendment_date": "2017-01-01",
+    "latest_issue_date": "2023-03-29"
+  }
+}

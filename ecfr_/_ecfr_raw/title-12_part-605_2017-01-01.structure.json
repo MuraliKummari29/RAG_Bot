@@ -1,0 +1,89 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941318,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Administrative Provisions",
+          "label_level": "Subchapter A",
+          "label_description": "Administrative Provisions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 193761,
+          "children": [
+            {
+              "identifier": "605",
+              "label": "Part 605 - Information",
+              "label_level": "Part 605",
+              "label_description": "Information",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 9298,
+              "children": [
+                {
+                  "identifier": "605.500",
+                  "label": "\u00a7 605.500 Policy.",
+                  "label_level": "\u00a7 605.500",
+                  "label_description": "Policy.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 560
+                },
+                {
+                  "identifier": "605.501",
+                  "label": "\u00a7 605.501 Information Security Officer.",
+                  "label_level": "\u00a7 605.501",
+                  "label_description": "Information Security Officer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2495
+                },
+                {
+                  "identifier": "605.502",
+                  "label": "\u00a7 605.502 Program and procedures.",
+                  "label_level": "\u00a7 605.502",
+                  "label_description": "Program and procedures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6243
+                }
+              ],
+              "descendant_range": "605.500 \u2013 605.502"
+            }
+          ],
+          "descendant_range": "600 \u2013 608"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

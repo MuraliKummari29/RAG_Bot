@@ -1,0 +1,346 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37158406,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1942407,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1748191,
+          "children": [
+            {
+              "identifier": "621",
+              "label": "Part 621 - Accounting and Reporting Requirements",
+              "label_level": "Part 621",
+              "label_description": "Accounting and Reporting Requirements",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 39095,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Purpose and Definitions",
+                  "label_level": "Subpart A",
+                  "label_description": "Purpose and Definitions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 7235,
+                  "children": [
+                    {
+                      "identifier": "621.1",
+                      "label": "\u00a7 621.1 Purpose and applicability.",
+                      "label_level": "\u00a7 621.1",
+                      "label_description": "Purpose and applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 900
+                    },
+                    {
+                      "identifier": "621.2",
+                      "label": "\u00a7 621.2 Definitions.",
+                      "label_level": "\u00a7 621.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2020-11-19T21:00:08-0500",
+                      "size": 6335
+                    }
+                  ],
+                  "descendant_range": "621.1 \u2013 621.2"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - General Rules",
+                  "label_level": "Subpart B",
+                  "label_description": "General Rules",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 6626,
+                  "children": [
+                    {
+                      "identifier": "621.3",
+                      "label": "\u00a7 621.3 Application of generally accepted accounting principles.",
+                      "label_level": "\u00a7 621.3",
+                      "label_description": "Application of generally accepted accounting principles.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1133
+                    },
+                    {
+                      "identifier": "621.4",
+                      "label": "\u00a7 621.4 Audit by qualified public accountant.",
+                      "label_level": "\u00a7 621.4",
+                      "label_description": "Audit by qualified public accountant.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3870
+                    },
+                    {
+                      "identifier": "621.5",
+                      "label": "\u00a7 621.5 Accounting for the allowance for credit losses and chargeoffs.",
+                      "label_level": "\u00a7 621.5",
+                      "label_description": "Accounting for the allowance for credit losses and chargeoffs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 1623
+                    }
+                  ],
+                  "descendant_range": "621.3 \u2013 621.5"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Loan Performance and Valuation Assessment",
+                  "label_level": "Subpart C",
+                  "label_description": "Loan Performance and Valuation Assessment",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 11113,
+                  "children": [
+                    {
+                      "identifier": "621.6",
+                      "label": "\u00a7 621.6 Categorizing high-risk loans and other property owned.",
+                      "label_level": "\u00a7 621.6",
+                      "label_description": "Categorizing high-risk loans and other property owned.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2020-11-19T21:00:08-0500",
+                      "size": 2633
+                    },
+                    {
+                      "identifier": "621.7",
+                      "label": "\u00a7 621.7 Rule of aggregation.",
+                      "label_level": "\u00a7 621.7",
+                      "label_description": "Rule of aggregation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2424
+                    },
+                    {
+                      "identifier": "621.8",
+                      "label": "\u00a7 621.8 Application of payments and income recognition on nonaccrual loans.",
+                      "label_level": "\u00a7 621.8",
+                      "label_description": "Application of payments and income recognition on nonaccrual loans.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 2122
+                    },
+                    {
+                      "identifier": "621.9",
+                      "label": "\u00a7 621.9 Reinstatement to accrual status.",
+                      "label_level": "\u00a7 621.9",
+                      "label_description": "Reinstatement to accrual status.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2020-11-19T21:00:08-0500",
+                      "size": 2108
+                    },
+                    {
+                      "identifier": "621.10",
+                      "label": "\u00a7 621.10 Monitoring of performance categories and other property owned.",
+                      "label_level": "\u00a7 621.10",
+                      "label_description": "Monitoring of performance categories and other property owned.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1826
+                    }
+                  ],
+                  "descendant_range": "621.6 \u2013 621.10"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D - -Reports of Condition and Performance and Accounts and Exposures",
+                  "label_level": "Subpart D",
+                  "label_description": "-Reports of Condition and Performance and Accounts and Exposures",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 10757,
+                  "children": [
+                    {
+                      "identifier": "621.12",
+                      "label": "\u00a7 621.12 Reports of condition and performance.",
+                      "label_level": "\u00a7 621.12",
+                      "label_description": "Reports of condition and performance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1391
+                    },
+                    {
+                      "identifier": "621.13",
+                      "label": "\u00a7 621.13 Content and standards - general rules.",
+                      "label_level": "\u00a7 621.13",
+                      "label_description": "Content and standards - general rules.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 887
+                    },
+                    {
+                      "identifier": "621.14",
+                      "label": "\u00a7 621.14 Certification of correctness.",
+                      "label_level": "\u00a7 621.14",
+                      "label_description": "Certification of correctness.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 992
+                    },
+                    {
+                      "identifier": "621.15",
+                      "label": "\u00a7 621.15 Reports of accounts and exposures.",
+                      "label_level": "\u00a7 621.15",
+                      "label_description": "Reports of accounts and exposures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 7487
+                    }
+                  ],
+                  "descendant_range": "621.12 \u2013 621.15"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E - Auditor Independence",
+                  "label_level": "Subpart E",
+                  "label_description": "Auditor Independence",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 3364,
+                  "children": [
+                    {
+                      "identifier": "621.30",
+                      "label": "\u00a7 621.30 General.",
+                      "label_level": "\u00a7 621.30",
+                      "label_description": "General.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 660
+                    },
+                    {
+                      "identifier": "621.31",
+                      "label": "\u00a7 621.31 Non-audit services.",
+                      "label_level": "\u00a7 621.31",
+                      "label_description": "Non-audit services.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1388
+                    },
+                    {
+                      "identifier": "621.32",
+                      "label": "\u00a7 621.32 Conflicts of interest and rotation.",
+                      "label_level": "\u00a7 621.32",
+                      "label_description": "Conflicts of interest and rotation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1316
+                    }
+                  ],
+                  "descendant_range": "621.30 \u2013 621.32"
+                }
+              ],
+              "descendant_range": "621.1 \u2013 621.32"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

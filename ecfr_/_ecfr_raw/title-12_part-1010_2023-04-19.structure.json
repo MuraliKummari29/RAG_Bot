@@ -1,0 +1,993 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37383215,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 7809692,
+      "children": [
+        {
+          "identifier": "1010",
+          "label": "Part 1010\u2014Land Registration (Regulation J)",
+          "label_level": "Part 1010",
+          "label_description": "Land Registration (Regulation J)",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "8"
+          ],
+          "size": 268600,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General Requirements",
+              "label_level": "Subpart A",
+              "label_description": "General Requirements",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 64701,
+              "children": [
+                {
+                  "identifier": "1010.1",
+                  "label": "\u00a7 1010.1 Definitions.",
+                  "label_level": "\u00a7 1010.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3690
+                },
+                {
+                  "identifier": "1010.2",
+                  "label": "\u00a7 1010.2 [Reserved]",
+                  "label_level": "\u00a7 1010.2",
+                  "label_description": "\u00a7 1010.2 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 220
+                },
+                {
+                  "identifier": "1010.3",
+                  "label": "\u00a7 1010.3 General applicability.",
+                  "label_level": "\u00a7 1010.3",
+                  "label_description": "General applicability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 986
+                },
+                {
+                  "identifier": "1010.4",
+                  "label": "\u00a7 1010.4 Exemptions\u2014general.",
+                  "label_level": "\u00a7 1010.4",
+                  "label_description": "Exemptions\u2014general.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2449
+                },
+                {
+                  "identifier": "1010.5",
+                  "label": "\u00a7 1010.5 Statutory exemptions.",
+                  "label_level": "\u00a7 1010.5",
+                  "label_description": "Statutory exemptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 955
+                },
+                {
+                  "identifier": "1010.6",
+                  "label": "\u00a7 1010.6 One hundred lot exemption.",
+                  "label_level": "\u00a7 1010.6",
+                  "label_description": "One hundred lot exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 655
+                },
+                {
+                  "identifier": "1010.7",
+                  "label": "\u00a7 1010.7 Twelve lot exemption.",
+                  "label_level": "\u00a7 1010.7",
+                  "label_description": "Twelve lot exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1368
+                },
+                {
+                  "identifier": "1010.8",
+                  "label": "\u00a7 1010.8 Scattered site subdivisions.",
+                  "label_level": "\u00a7 1010.8",
+                  "label_description": "Scattered site subdivisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 902
+                },
+                {
+                  "identifier": "1010.9",
+                  "label": "\u00a7 1010.9 Twenty acre lots.",
+                  "label_level": "\u00a7 1010.9",
+                  "label_description": "Twenty acre lots.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 753
+                },
+                {
+                  "identifier": "1010.10",
+                  "label": "\u00a7 1010.10 Single-family residence exemption.",
+                  "label_level": "\u00a7 1010.10",
+                  "label_description": "Single-family residence exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4624
+                },
+                {
+                  "identifier": "1010.11",
+                  "label": "\u00a7 1010.11 Manufactured home exemption.",
+                  "label_level": "\u00a7 1010.11",
+                  "label_description": "Manufactured home exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2429
+                },
+                {
+                  "identifier": "1010.12",
+                  "label": "\u00a7 1010.12 Intrastate exemption.",
+                  "label_level": "\u00a7 1010.12",
+                  "label_description": "Intrastate exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5588
+                },
+                {
+                  "identifier": "1010.13",
+                  "label": "\u00a7 1010.13 Metropolitan Statistical Area (MSA) exemption.",
+                  "label_level": "\u00a7 1010.13",
+                  "label_description": "Metropolitan Statistical Area (MSA) exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6734
+                },
+                {
+                  "identifier": "1010.14",
+                  "label": "\u00a7 1010.14 Regulatory exemptions.",
+                  "label_level": "\u00a7 1010.14",
+                  "label_description": "Regulatory exemptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1925
+                },
+                {
+                  "identifier": "1010.15",
+                  "label": "\u00a7 1010.15 Regulatory exemption\u2014multiple site subdivision\u2014determination required.",
+                  "label_level": "\u00a7 1010.15",
+                  "label_description": "Regulatory exemption\u2014multiple site subdivision\u2014determination required.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 7253
+                },
+                {
+                  "identifier": "1010.16",
+                  "label": "\u00a7 1010.16 Regulatory exemption\u2014determination required.",
+                  "label_level": "\u00a7 1010.16",
+                  "label_description": "Regulatory exemption\u2014determination required.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 4163
+                },
+                {
+                  "identifier": "1010.17",
+                  "label": "\u00a7 1010.17 Advisory opinion.",
+                  "label_level": "\u00a7 1010.17",
+                  "label_description": "Advisory opinion.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1155
+                },
+                {
+                  "identifier": "1010.18",
+                  "label": "\u00a7 1010.18 No Action Letter.",
+                  "label_level": "\u00a7 1010.18",
+                  "label_description": "No Action Letter.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1107
+                },
+                {
+                  "identifier": "1010.19",
+                  "label": "\u00a7 1010.19 [Reserved]",
+                  "label_level": "\u00a7 1010.19",
+                  "label_description": "\u00a7 1010.19 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 224
+                },
+                {
+                  "identifier": "1010.20",
+                  "label": "\u00a7 1010.20 Requirements for registering a subdivision\u2014Statement of Record\u2014filing and form.",
+                  "label_level": "\u00a7 1010.20",
+                  "label_description": "Requirements for registering a subdivision\u2014Statement of Record\u2014filing and form.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2156
+                },
+                {
+                  "identifier": "1010.21",
+                  "label": "\u00a7 1010.21 Effective dates.",
+                  "label_level": "\u00a7 1010.21",
+                  "label_description": "Effective dates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1738
+                },
+                {
+                  "identifier": "1010.22",
+                  "label": "\u00a7 1010.22 Statement of record\u2014initial or consolidated.",
+                  "label_level": "\u00a7 1010.22",
+                  "label_description": "Statement of record\u2014initial or consolidated.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5249
+                },
+                {
+                  "identifier": "1010.23",
+                  "label": "\u00a7 1010.23 Amendment\u2014filing and form.",
+                  "label_level": "\u00a7 1010.23",
+                  "label_description": "Amendment\u2014filing and form.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1947
+                },
+                {
+                  "identifier": "1010.24-1010.28",
+                  "label": "\u00a7\u00a7 1010.24-1010.28 [Reserved]",
+                  "label_level": "\u00a7\u00a7 1010.24-1010.28",
+                  "label_description": "\u00a7\u00a7 1010.24-1010.28 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "1010.29",
+                  "label": "\u00a7 1010.29 Use of property report\u2014misstatements, omissions, or representation of Bureau approval prohibited.",
+                  "label_level": "\u00a7 1010.29",
+                  "label_description": "Use of property report\u2014misstatements, omissions, or representation of Bureau approval prohibited.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 755
+                },
+                {
+                  "identifier": "1010.35",
+                  "label": "\u00a7 1010.35 Payment of fees.",
+                  "label_level": "\u00a7 1010.35",
+                  "label_description": "Payment of fees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1802
+                },
+                {
+                  "identifier": "1010.45",
+                  "label": "\u00a7 1010.45 Suspensions.",
+                  "label_level": "\u00a7 1010.45",
+                  "label_description": "Suspensions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 3616
+                }
+              ],
+              "descendant_range": "1010.1 \u2013 1010.45"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Reporting Requirements",
+              "label_level": "Subpart B",
+              "label_description": "Reporting Requirements",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 138657,
+              "children": [
+                {
+                  "identifier": "1010.100",
+                  "label": "\u00a7 1010.100 Statement of Record\u2014format.",
+                  "label_level": "\u00a7 1010.100",
+                  "label_description": "Statement of Record\u2014format.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 566
+                },
+                {
+                  "identifier": "1010.101",
+                  "label": "\u00a7 1010.101 [Reserved]",
+                  "label_level": "\u00a7 1010.101",
+                  "label_description": "\u00a7 1010.101 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 228
+                },
+                {
+                  "identifier": "1010.102",
+                  "label": "\u00a7 1010.102 General instructions for completing the Statement of Record.",
+                  "label_level": "\u00a7 1010.102",
+                  "label_description": "General instructions for completing the Statement of Record.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 11419
+                },
+                {
+                  "identifier": "1010.103",
+                  "label": "\u00a7 1010.103 Developer obligated improvements.",
+                  "label_level": "\u00a7 1010.103",
+                  "label_description": "Developer obligated improvements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1742
+                },
+                {
+                  "identifier": "1010.104",
+                  "label": "\u00a7 1010.104 [Reserved]",
+                  "label_level": "\u00a7 1010.104",
+                  "label_description": "\u00a7 1010.104 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 228
+                },
+                {
+                  "identifier": "1010.105",
+                  "label": "\u00a7 1010.105 Cover page.",
+                  "label_level": "\u00a7 1010.105",
+                  "label_description": "Cover page.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3149
+                },
+                {
+                  "identifier": "1010.106",
+                  "label": "\u00a7 1010.106 Table of contents.",
+                  "label_level": "\u00a7 1010.106",
+                  "label_description": "Table of contents.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 812
+                },
+                {
+                  "identifier": "1010.107",
+                  "label": "\u00a7 1010.107 Risks of buying land.",
+                  "label_level": "\u00a7 1010.107",
+                  "label_description": "Risks of buying land.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 993
+                },
+                {
+                  "identifier": "1010.108",
+                  "label": "\u00a7 1010.108 General information.",
+                  "label_level": "\u00a7 1010.108",
+                  "label_description": "General information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 364
+                },
+                {
+                  "identifier": "1010.109",
+                  "label": "\u00a7 1010.109 Title to the property and land use.",
+                  "label_level": "\u00a7 1010.109",
+                  "label_description": "Title to the property and land use.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 13041
+                },
+                {
+                  "identifier": "1010.110",
+                  "label": "\u00a7 1010.110 Roads.",
+                  "label_level": "\u00a7 1010.110",
+                  "label_description": "Roads.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3390
+                },
+                {
+                  "identifier": "1010.111",
+                  "label": "\u00a7 1010.111 Utilities.",
+                  "label_level": "\u00a7 1010.111",
+                  "label_description": "Utilities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 20816
+                },
+                {
+                  "identifier": "1010.112",
+                  "label": "\u00a7 1010.112 Financial information.",
+                  "label_level": "\u00a7 1010.112",
+                  "label_description": "Financial information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2022-05-31T22:10:09-0400",
+                  "size": 2399
+                },
+                {
+                  "identifier": "1010.113",
+                  "label": "\u00a7 1010.113 Local services.",
+                  "label_level": "\u00a7 1010.113",
+                  "label_description": "Local services.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1365
+                },
+                {
+                  "identifier": "1010.114",
+                  "label": "\u00a7 1010.114 Recreational facilities.",
+                  "label_level": "\u00a7 1010.114",
+                  "label_description": "Recreational facilities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6968
+                },
+                {
+                  "identifier": "1010.115",
+                  "label": "\u00a7 1010.115 Subdivision characteristics and climate.",
+                  "label_level": "\u00a7 1010.115",
+                  "label_description": "Subdivision characteristics and climate.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5152
+                },
+                {
+                  "identifier": "1010.116",
+                  "label": "\u00a7 1010.116 Additional information.",
+                  "label_level": "\u00a7 1010.116",
+                  "label_description": "Additional information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 10751
+                },
+                {
+                  "identifier": "1010.117",
+                  "label": "\u00a7 1010.117 Cost sheet, signature of Senior Executive Officer.",
+                  "label_level": "\u00a7 1010.117",
+                  "label_description": "Cost sheet, signature of Senior Executive Officer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2353
+                },
+                {
+                  "identifier": "1010.118",
+                  "label": "\u00a7 1010.118 Receipt, agent certification, and cancellation page.",
+                  "label_level": "\u00a7 1010.118",
+                  "label_description": "Receipt, agent certification, and cancellation page.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1747
+                },
+                {
+                  "identifier": "1010.200",
+                  "label": "\u00a7 1010.200 Instructions for Statement of Record, Additional Information and Documentation.",
+                  "label_level": "\u00a7 1010.200",
+                  "label_description": "Instructions for Statement of Record, Additional Information and Documentation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1390
+                },
+                {
+                  "identifier": "1010.201-1010.207",
+                  "label": "\u00a7\u00a7 1010.201-1010.207 [Reserved]",
+                  "label_level": "\u00a7\u00a7 1010.201-1010.207",
+                  "label_description": "\u00a7\u00a7 1010.201-1010.207 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 266
+                },
+                {
+                  "identifier": "1010.208",
+                  "label": "\u00a7 1010.208 General information.",
+                  "label_level": "\u00a7 1010.208",
+                  "label_description": "General information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2020-03-05T17:00:05-0500",
+                  "size": 6408
+                },
+                {
+                  "identifier": "1010.209",
+                  "label": "\u00a7 1010.209 Title and land use.",
+                  "label_level": "\u00a7 1010.209",
+                  "label_description": "Title and land use.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 14924
+                },
+                {
+                  "identifier": "1010.210",
+                  "label": "\u00a7 1010.210 Roads.",
+                  "label_level": "\u00a7 1010.210",
+                  "label_description": "Roads.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 880
+                },
+                {
+                  "identifier": "1010.211",
+                  "label": "\u00a7 1010.211 Utilities.",
+                  "label_level": "\u00a7 1010.211",
+                  "label_description": "Utilities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4903
+                },
+                {
+                  "identifier": "1010.212",
+                  "label": "\u00a7 1010.212 Financial information.",
+                  "label_level": "\u00a7 1010.212",
+                  "label_description": "Financial information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 11225
+                },
+                {
+                  "identifier": "1010.214",
+                  "label": "\u00a7 1010.214 Recreational facilities.",
+                  "label_level": "\u00a7 1010.214",
+                  "label_description": "Recreational facilities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 808
+                },
+                {
+                  "identifier": "1010.215",
+                  "label": "\u00a7 1010.215 Subdivision characteristics and climate.",
+                  "label_level": "\u00a7 1010.215",
+                  "label_description": "Subdivision characteristics and climate.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1253
+                },
+                {
+                  "identifier": "1010.216",
+                  "label": "\u00a7 1010.216 Additional information.",
+                  "label_level": "\u00a7 1010.216",
+                  "label_description": "Additional information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5070
+                },
+                {
+                  "identifier": "1010.219",
+                  "label": "\u00a7 1010.219 Affirmation.",
+                  "label_level": "\u00a7 1010.219",
+                  "label_description": "Affirmation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 429
+                },
+                {
+                  "identifier": "1010.310",
+                  "label": "\u00a7 1010.310 Annual report of activity.",
+                  "label_level": "\u00a7 1010.310",
+                  "label_description": "Annual report of activity.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3618
+                }
+              ],
+              "descendant_range": "1010.100 \u2013 1010.310"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Certification of Substantially Equivalent State Law",
+              "label_level": "Subpart C",
+              "label_description": "Certification of Substantially Equivalent State Law",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 25601,
+              "children": [
+                {
+                  "identifier": "1010.500",
+                  "label": "\u00a7 1010.500 General.",
+                  "label_level": "\u00a7 1010.500",
+                  "label_description": "General.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2940
+                },
+                {
+                  "identifier": "1010.503",
+                  "label": "\u00a7 1010.503 Notice of certification.",
+                  "label_level": "\u00a7 1010.503",
+                  "label_description": "Notice of certification.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1644
+                },
+                {
+                  "identifier": "1010.504",
+                  "label": "\u00a7 1010.504 Cooperation among certified states and between certified states and the Director.",
+                  "label_level": "\u00a7 1010.504",
+                  "label_description": "Cooperation among certified states and between certified states and the Director.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4339
+                },
+                {
+                  "identifier": "1010.505",
+                  "label": "\u00a7 1010.505 Withdrawal of state certification.",
+                  "label_level": "\u00a7 1010.505",
+                  "label_description": "Withdrawal of state certification.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1636
+                },
+                {
+                  "identifier": "1010.506",
+                  "label": "\u00a7 1010.506 State/Federal filing requirements.",
+                  "label_level": "\u00a7 1010.506",
+                  "label_description": "State/Federal filing requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3523
+                },
+                {
+                  "identifier": "1010.507",
+                  "label": "\u00a7 1010.507 Effect of suspension or withdrawal of certification granted under 15 U.S.C. 1708(a)(1): Full disclosure requirement.",
+                  "label_level": "\u00a7 1010.507",
+                  "label_description": "Effect of suspension or withdrawal of certification granted under 15 U.S.C. 1708(a)(1): Full disclosure requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1175
+                },
+                {
+                  "identifier": "1010.508",
+                  "label": "\u00a7 1010.508 Effect of suspension of certification granted under 15 U.S.C. 1708(a)(2): Sufficient protection requirement.",
+                  "label_level": "\u00a7 1010.508",
+                  "label_description": "Effect of suspension of certification granted under 15 U.S.C. 1708(a)(2): Sufficient protection requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1339
+                },
+                {
+                  "identifier": "1010.552",
+                  "label": "\u00a7 1010.552 Previously accepted state filings.",
+                  "label_level": "\u00a7 1010.552",
+                  "label_description": "Previously accepted state filings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1778
+                },
+                {
+                  "identifier": "1010.556",
+                  "label": "\u00a7 1010.556 Previously accepted state filings\u2014amendments and consolidations.",
+                  "label_level": "\u00a7 1010.556",
+                  "label_description": "Previously accepted state filings\u2014amendments and consolidations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 3466
+                },
+                {
+                  "identifier": "1010.558",
+                  "label": "\u00a7 1010.558 Previously accepted state filings\u2014notice of revocation rights on property report cover page.",
+                  "label_level": "\u00a7 1010.558",
+                  "label_description": "Previously accepted state filings\u2014notice of revocation rights on property report cover page.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2502
+                },
+                {
+                  "identifier": "1010.559",
+                  "label": "\u00a7 1010.559 Previously accepted state filings\u2014notice of revocation rights in contracts and agreements.",
+                  "label_level": "\u00a7 1010.559",
+                  "label_description": "Previously accepted state filings\u2014notice of revocation rights in contracts and agreements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1259
+                }
+              ],
+              "descendant_range": "1010.500 \u2013 1010.559"
+            },
+            {
+              "identifier": "Appendix A to Part 1010",
+              "label": "Appendix A to Part 1010\u2014Standard and Model Forms and Clauses\n",
+              "label_level": "Appendix A to Part 1010",
+              "label_description": "Standard and Model Forms and Clauses\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-04-20T21:40:13-0400",
+              "size": 39641
+            }
+          ],
+          "descendant_range": "1010.1 \u2013 1010.559"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

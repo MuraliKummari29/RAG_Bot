@@ -1,0 +1,141 @@
+{
+  "content_versions": [
+    {
+      "date": "2019-07-01",
+      "amendment_date": "2019-07-01",
+      "issue_date": "2019-07-01",
+      "identifier": "101.1",
+      "name": "\u00a7 101.1   Authority and purposes.",
+      "part": "101",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-07-01",
+      "amendment_date": "2019-07-01",
+      "issue_date": "2019-07-01",
+      "identifier": "101.2",
+      "name": "\u00a7 101.2   Definitions and computation of time.",
+      "part": "101",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-07-01",
+      "amendment_date": "2019-07-01",
+      "issue_date": "2019-07-01",
+      "identifier": "101.3",
+      "name": "\u00a7 101.3   Procedures.",
+      "part": "101",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-07-01",
+      "amendment_date": "2019-07-01",
+      "issue_date": "2019-07-01",
+      "identifier": "101.4",
+      "name": "\u00a7 101.4   Treatment of covered savings associations.",
+      "part": "101",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-07-01",
+      "amendment_date": "2019-07-01",
+      "issue_date": "2019-07-01",
+      "identifier": "101.5",
+      "name": "\u00a7 101.5   Nonconforming subsidiaries, assets, and activities.",
+      "part": "101",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-07-01",
+      "amendment_date": "2019-07-01",
+      "issue_date": "2019-07-01",
+      "identifier": "101.6",
+      "name": "\u00a7 101.6   Termination.",
+      "part": "101",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-07-01",
+      "amendment_date": "2019-07-01",
+      "issue_date": "2019-07-01",
+      "identifier": "101.7",
+      "name": "\u00a7 101.7   Reelection.",
+      "part": "101",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-07-01",
+      "amendment_date": "2019-07-01",
+      "issue_date": "2019-07-01",
+      "identifier": "101.8",
+      "name": "\u00a7 101.8   Evasion.",
+      "part": "101",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-07-01",
+      "amendment_date": "2019-07-01",
+      "issue_date": "2023-03-29",
+      "identifier": "101.3",
+      "name": "\u00a7 101.3   Procedures.",
+      "part": "101",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-07-01",
+      "amendment_date": "2019-07-01",
+      "issue_date": "2023-03-29",
+      "identifier": "101.4",
+      "name": "\u00a7 101.4   Treatment of covered savings associations.",
+      "part": "101",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "101",
+    "result_count": "10",
+    "latest_amendment_date": "2019-07-01",
+    "latest_issue_date": "2023-03-29"
+  }
+}

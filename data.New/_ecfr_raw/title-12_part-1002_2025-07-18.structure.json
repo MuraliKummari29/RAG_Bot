@@ -1,0 +1,549 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39790648,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8254624,
+      "children": [
+        {
+          "identifier": "1002",
+          "label": "Part 1002\u2014Equal Credit Opportunity Act (Regulation B)",
+          "label_level": "Part 1002",
+          "label_description": "Equal Credit Opportunity Act (Regulation B)",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "8"
+          ],
+          "size": 547585,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General",
+              "label_level": "Subpart A",
+              "label_description": "General",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 83471,
+              "children": [
+                {
+                  "identifier": "1002.1",
+                  "label": "\u00a7 1002.1 Authority, scope and purpose.",
+                  "label_level": "\u00a7 1002.1",
+                  "label_description": "Authority, scope and purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 2199
+                },
+                {
+                  "identifier": "1002.2",
+                  "label": "\u00a7 1002.2 Definitions.",
+                  "label_level": "\u00a7 1002.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 11307
+                },
+                {
+                  "identifier": "1002.3",
+                  "label": "\u00a7 1002.3 Limited exceptions for certain classes of transactions.",
+                  "label_level": "\u00a7 1002.3",
+                  "label_description": "Limited exceptions for certain classes of transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 4041
+                },
+                {
+                  "identifier": "1002.4",
+                  "label": "\u00a7 1002.4 General rules.",
+                  "label_level": "\u00a7 1002.4",
+                  "label_description": "General rules.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 2109
+                },
+                {
+                  "identifier": "1002.5",
+                  "label": "\u00a7 1002.5 Rules concerning requests for information.",
+                  "label_level": "\u00a7 1002.5",
+                  "label_description": "Rules concerning requests for information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 12477
+                },
+                {
+                  "identifier": "1002.6",
+                  "label": "\u00a7 1002.6 Rules concerning evaluation of applications.",
+                  "label_level": "\u00a7 1002.6",
+                  "label_description": "Rules concerning evaluation of applications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 5432
+                },
+                {
+                  "identifier": "1002.7",
+                  "label": "\u00a7 1002.7 Rules concerning extensions of credit.",
+                  "label_level": "\u00a7 1002.7",
+                  "label_description": "Rules concerning extensions of credit.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 4985
+                },
+                {
+                  "identifier": "1002.8",
+                  "label": "\u00a7 1002.8 Special purpose credit programs.",
+                  "label_level": "\u00a7 1002.8",
+                  "label_description": "Special purpose credit programs.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 3682
+                },
+                {
+                  "identifier": "1002.9",
+                  "label": "\u00a7 1002.9 Notifications.",
+                  "label_level": "\u00a7 1002.9",
+                  "label_description": "Notifications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 8234
+                },
+                {
+                  "identifier": "1002.10",
+                  "label": "\u00a7 1002.10 Furnishing of credit information.",
+                  "label_level": "\u00a7 1002.10",
+                  "label_description": "Furnishing of credit information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 1403
+                },
+                {
+                  "identifier": "1002.11",
+                  "label": "\u00a7 1002.11 Relation to state law.",
+                  "label_level": "\u00a7 1002.11",
+                  "label_description": "Relation to state law.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 3524
+                },
+                {
+                  "identifier": "1002.12",
+                  "label": "\u00a7 1002.12 Record retention.",
+                  "label_level": "\u00a7 1002.12",
+                  "label_description": "Record retention.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 5761
+                },
+                {
+                  "identifier": "1002.13",
+                  "label": "\u00a7 1002.13 Information for monitoring purposes.",
+                  "label_level": "\u00a7 1002.13",
+                  "label_description": "Information for monitoring purposes.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 3479
+                },
+                {
+                  "identifier": "1002.14",
+                  "label": "\u00a7 1002.14 Rules on providing appraisals and other valuations.",
+                  "label_level": "\u00a7 1002.14",
+                  "label_description": "Rules on providing appraisals and other valuations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2024-09-20T18:40:52-0400",
+                  "size": 4141
+                },
+                {
+                  "identifier": "1002.15",
+                  "label": "\u00a7 1002.15 Incentives for self-testing and self-correction.",
+                  "label_level": "\u00a7 1002.15",
+                  "label_description": "Incentives for self-testing and self-correction.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 5731
+                },
+                {
+                  "identifier": "1002.16",
+                  "label": "\u00a7 1002.16 Enforcement, penalties and liabilities.",
+                  "label_level": "\u00a7 1002.16",
+                  "label_description": "Enforcement, penalties and liabilities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 4966
+                }
+              ],
+              "descendant_range": "1002.1 \u2013 1002.16"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Small Business Lending Data Collection",
+              "label_level": "Subpart B",
+              "label_description": "Small Business Lending Data Collection",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 38701,
+              "children": [
+                {
+                  "identifier": "1002.101",
+                  "label": "\u00a7 1002.101 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 1002.101",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 1175
+                },
+                {
+                  "identifier": "1002.102",
+                  "label": "\u00a7 1002.102 Definitions.",
+                  "label_level": "\u00a7 1002.102",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 3206
+                },
+                {
+                  "identifier": "1002.103",
+                  "label": "\u00a7 1002.103 Covered applications.",
+                  "label_level": "\u00a7 1002.103",
+                  "label_description": "Covered applications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 833
+                },
+                {
+                  "identifier": "1002.104",
+                  "label": "\u00a7 1002.104 Covered credit transactions and excluded transactions.",
+                  "label_level": "\u00a7 1002.104",
+                  "label_description": "Covered credit transactions and excluded transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 1991
+                },
+                {
+                  "identifier": "1002.105",
+                  "label": "\u00a7 1002.105 Covered financial institutions and exempt institutions.",
+                  "label_level": "\u00a7 1002.105",
+                  "label_description": "Covered financial institutions and exempt institutions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 702
+                },
+                {
+                  "identifier": "1002.106",
+                  "label": "\u00a7 1002.106 Business and small business.",
+                  "label_level": "\u00a7 1002.106",
+                  "label_description": "Business and small business.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 1377
+                },
+                {
+                  "identifier": "1002.107",
+                  "label": "\u00a7 1002.107 Compilation of reportable data.",
+                  "label_level": "\u00a7 1002.107",
+                  "label_description": "Compilation of reportable data.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 10076
+                },
+                {
+                  "identifier": "1002.108",
+                  "label": "\u00a7 1002.108 Firewall.",
+                  "label_level": "\u00a7 1002.108",
+                  "label_description": "Firewall.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 3305
+                },
+                {
+                  "identifier": "1002.109",
+                  "label": "\u00a7 1002.109 Reporting of data to the Bureau.",
+                  "label_level": "\u00a7 1002.109",
+                  "label_description": "Reporting of data to the Bureau.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 3573
+                },
+                {
+                  "identifier": "1002.110",
+                  "label": "\u00a7 1002.110 Publication of data and other disclosures.",
+                  "label_level": "\u00a7 1002.110",
+                  "label_description": "Publication of data and other disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 2708
+                },
+                {
+                  "identifier": "1002.111",
+                  "label": "\u00a7 1002.111 Recordkeeping.",
+                  "label_level": "\u00a7 1002.111",
+                  "label_description": "Recordkeeping.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 1776
+                },
+                {
+                  "identifier": "1002.112",
+                  "label": "\u00a7 1002.112 Enforcement.",
+                  "label_level": "\u00a7 1002.112",
+                  "label_description": "Enforcement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 3613
+                },
+                {
+                  "identifier": "1002.113",
+                  "label": "\u00a7 1002.113 Severability.",
+                  "label_level": "\u00a7 1002.113",
+                  "label_description": "Severability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-08-30T20:00:18-0400",
+                  "size": 431
+                },
+                {
+                  "identifier": "1002.114",
+                  "label": "\u00a7 1002.114 Effective date, compliance date, and special transitional rules.",
+                  "label_level": "\u00a7 1002.114",
+                  "label_description": "Effective date, compliance date, and special transitional rules.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2025-07-21T18:00:08-0400",
+                  "size": 3935
+                }
+              ],
+              "descendant_range": "1002.101 \u2013 1002.114"
+            },
+            {
+              "identifier": "Appendix A to Part 1002",
+              "label": "Appendix A to Part 1002\u2014Federal Agencies To Be Listed in Adverse Action Notices\n",
+              "label_level": "Appendix A to Part 1002",
+              "label_description": "Federal Agencies To Be Listed in Adverse Action Notices\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-09-26T19:50:18-0400",
+              "size": 3721
+            },
+            {
+              "identifier": "Appendix B to Part 1002",
+              "label": "Appendix B to Part 1002\u2014Model Application Forms\n",
+              "label_level": "Appendix B to Part 1002",
+              "label_description": "Model Application Forms\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 2752
+            },
+            {
+              "identifier": "Appendix C to Part 1002",
+              "label": "Appendix C to Part 1002\u2014Sample Notification Forms\n",
+              "label_level": "Appendix C to Part 1002",
+              "label_description": "Sample Notification Forms\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 27283
+            },
+            {
+              "identifier": "Appendix D to Part 1002",
+              "label": "Appendix D to Part 1002\u2014Issuance of Official Interpretations\n",
+              "label_level": "Appendix D to Part 1002",
+              "label_description": "Issuance of Official Interpretations\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-04-20T21:40:13-0400",
+              "size": 1482
+            },
+            {
+              "identifier": "Appendix E to Part 1002",
+              "label": "Appendix E to Part 1002\u2014Sample Form for Collecting Certain Applicant-Provided Data Under Subpart B\n",
+              "label_level": "Appendix E to Part 1002",
+              "label_description": "Sample Form for Collecting Certain Applicant-Provided Data Under Subpart B\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-09-15T19:40:11-0400",
+              "size": 508
+            },
+            {
+              "identifier": "Appendix F to Part 1002",
+              "label": "Appendix F to Part 1002\u2014Tolerances for Bona Fide Errors in Data Reported Under Subpart B\n",
+              "label_level": "Appendix F to Part 1002",
+              "label_description": "Tolerances for Bona Fide Errors in Data Reported Under Subpart B\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2024-06-12T18:40:16-0400",
+              "size": 5653
+            },
+            {
+              "identifier": "Supplement I to Part 1002",
+              "label": "Supplement I to Part 1002\u2014Official Interpretations\n",
+              "label_level": "Supplement I to Part 1002",
+              "label_description": "Official Interpretations\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2025-07-21T18:00:08-0400",
+              "size": 384014
+            }
+          ],
+          "descendant_range": "1002.1 \u2013 1002.114"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

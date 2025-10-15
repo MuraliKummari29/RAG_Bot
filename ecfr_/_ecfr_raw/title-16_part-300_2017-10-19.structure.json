@@ -1,0 +1,596 @@
+{
+  "identifier": "16",
+  "label": "Title 16 - Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6345659,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Federal Trade Commission",
+      "label_level": " Chapter I",
+      "label_description": "Federal Trade Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2862948,
+      "children": [
+        {
+          "identifier": "C",
+          "label": "Subchapter C - Regulations Under Specific Acts of Congress",
+          "label_level": "Subchapter C",
+          "label_description": "Regulations Under Specific Acts of Congress",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 868672,
+          "children": [
+            {
+              "identifier": "300",
+              "label": "Part 300 - Rules and Regulations Under the Wool Products Labeling Act of 1939",
+              "label_level": "Part 300",
+              "label_description": "Rules and Regulations Under the Wool Products Labeling Act of 1939",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "1"
+              ],
+              "size": 60869,
+              "children": [
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR181673ef36e4e05",
+                  "label": "Definitions",
+                  "label_level": "Definitions",
+                  "label_description": "Definitions",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 2765,
+                  "children": [
+                    {
+                      "identifier": "300.1",
+                      "label": "\u00a7 300.1 Terms defined.",
+                      "label_level": "\u00a7 300.1",
+                      "label_description": "Terms defined.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2765
+                    }
+                  ],
+                  "descendant_range": "300.1"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFRdd744afeb60bdf7",
+                  "label": "Labeling",
+                  "label_level": "Labeling",
+                  "label_description": "Labeling",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 51402,
+                  "children": [
+                    {
+                      "identifier": "300.2",
+                      "label": "\u00a7 300.2 General requirement.",
+                      "label_level": "\u00a7 300.2",
+                      "label_description": "General requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 443
+                    },
+                    {
+                      "identifier": "300.3",
+                      "label": "\u00a7 300.3 Required label information.",
+                      "label_level": "\u00a7 300.3",
+                      "label_description": "Required label information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2740
+                    },
+                    {
+                      "identifier": "300.4",
+                      "label": "\u00a7 300.4 Registered identification numbers.",
+                      "label_level": "\u00a7 300.4",
+                      "label_description": "Registered identification numbers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-10-23T01:00:00-0400",
+                      "size": 3052
+                    },
+                    {
+                      "identifier": "300.5",
+                      "label": "\u00a7 300.5 Required label and method of affixing.",
+                      "label_level": "\u00a7 300.5",
+                      "label_description": "Required label and method of affixing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2046
+                    },
+                    {
+                      "identifier": "300.6",
+                      "label": "\u00a7 300.6 Labels to be avoided.",
+                      "label_level": "\u00a7 300.6",
+                      "label_description": "Labels to be avoided.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 581
+                    },
+                    {
+                      "identifier": "300.7",
+                      "label": "\u00a7 300.7 English language requirement.",
+                      "label_level": "\u00a7 300.7",
+                      "label_description": "English language requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 729
+                    },
+                    {
+                      "identifier": "300.8",
+                      "label": "\u00a7 300.8 Use of fiber trademark and generic names.",
+                      "label_level": "\u00a7 300.8",
+                      "label_description": "Use of fiber trademark and generic names.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 4525
+                    },
+                    {
+                      "identifier": "300.9",
+                      "label": "\u00a7 300.9 Abbreviations, ditto marks, and asterisks.",
+                      "label_level": "\u00a7 300.9",
+                      "label_description": "Abbreviations, ditto marks, and asterisks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 890
+                    },
+                    {
+                      "identifier": "300.10",
+                      "label": "\u00a7 300.10 Disclosure of information on labels.",
+                      "label_level": "\u00a7 300.10",
+                      "label_description": "Disclosure of information on labels.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1208
+                    },
+                    {
+                      "identifier": "300.11",
+                      "label": "\u00a7 300.11 Improper methods of labeling.",
+                      "label_level": "\u00a7 300.11",
+                      "label_description": "Improper methods of labeling.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1004
+                    },
+                    {
+                      "identifier": "300.12",
+                      "label": "\u00a7 300.12 Labeling of pairs or products containing two or more units.",
+                      "label_level": "\u00a7 300.12",
+                      "label_description": "Labeling of pairs or products containing two or more units.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1444
+                    },
+                    {
+                      "identifier": "300.13",
+                      "label": "\u00a7 300.13 Name or other identification required to appear on labels.",
+                      "label_level": "\u00a7 300.13",
+                      "label_description": "Name or other identification required to appear on labels.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 880
+                    },
+                    {
+                      "identifier": "300.14",
+                      "label": "\u00a7 300.14 Substitute label requirement.",
+                      "label_level": "\u00a7 300.14",
+                      "label_description": "Substitute label requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 693
+                    },
+                    {
+                      "identifier": "300.15",
+                      "label": "\u00a7 300.15 Labeling of containers or packaging of wool products.",
+                      "label_level": "\u00a7 300.15",
+                      "label_description": "Labeling of containers or packaging of wool products.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 756
+                    },
+                    {
+                      "identifier": "300.16",
+                      "label": "\u00a7 300.16 Ornamentation.",
+                      "label_level": "\u00a7 300.16",
+                      "label_description": "Ornamentation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1444
+                    },
+                    {
+                      "identifier": "300.17",
+                      "label": "\u00a7 300.17 Use of the term \u201call\u201d or \u201c100%.\u201d",
+                      "label_level": "\u00a7 300.17",
+                      "label_description": "Use of the term \u201call\u201d or \u201c100%.\u201d",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1106
+                    },
+                    {
+                      "identifier": "300.18",
+                      "label": "\u00a7 300.18 Use of name of specialty fiber.",
+                      "label_level": "\u00a7 300.18",
+                      "label_description": "Use of name of specialty fiber.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1785
+                    },
+                    {
+                      "identifier": "300.19",
+                      "label": "\u00a7 300.19 Use of terms \u201cmohair\u201d and \u201ccashmere.\u201d",
+                      "label_level": "\u00a7 300.19",
+                      "label_description": "Use of terms \u201cmohair\u201d and \u201ccashmere.\u201d",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2485
+                    },
+                    {
+                      "identifier": "300.20",
+                      "label": "\u00a7 300.20 Use of the terms \u201cvirgin\u201d or \u201cnew.\u201d",
+                      "label_level": "\u00a7 300.20",
+                      "label_description": "Use of the terms \u201cvirgin\u201d or \u201cnew.\u201d",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 650
+                    },
+                    {
+                      "identifier": "300.20a",
+                      "label": "\u00a7 300.20a Labeling of very fine wool.",
+                      "label_level": "\u00a7 300.20a",
+                      "label_description": "Labeling of very fine wool.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 3019
+                    },
+                    {
+                      "identifier": "300.21",
+                      "label": "\u00a7 300.21 Marking of samples, swatches or specimens.",
+                      "label_level": "\u00a7 300.21",
+                      "label_description": "Marking of samples, swatches or specimens.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 677
+                    },
+                    {
+                      "identifier": "300.22",
+                      "label": "\u00a7 300.22 Sectional disclosure of content.",
+                      "label_level": "\u00a7 300.22",
+                      "label_description": "Sectional disclosure of content.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 762
+                    },
+                    {
+                      "identifier": "300.23",
+                      "label": "\u00a7 300.23 Linings, paddings, stiffening, trimmings and facings.",
+                      "label_level": "\u00a7 300.23",
+                      "label_description": "Linings, paddings, stiffening, trimmings and facings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2666
+                    },
+                    {
+                      "identifier": "300.24",
+                      "label": "\u00a7 300.24 Representations as to fiber content.",
+                      "label_level": "\u00a7 300.24",
+                      "label_description": "Representations as to fiber content.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1973
+                    },
+                    {
+                      "identifier": "300.25",
+                      "label": "\u00a7 300.25 Country where wool products are processed or manufactured.",
+                      "label_level": "\u00a7 300.25",
+                      "label_description": "Country where wool products are processed or manufactured.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 4436
+                    },
+                    {
+                      "identifier": "300.25a",
+                      "label": "\u00a7 300.25a Country of origin in mail order advertising.",
+                      "label_level": "\u00a7 300.25a",
+                      "label_description": "Country of origin in mail order advertising.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 790
+                    },
+                    {
+                      "identifier": "300.26",
+                      "label": "\u00a7 300.26 Pile fabrics and products composed thereof.",
+                      "label_level": "\u00a7 300.26",
+                      "label_description": "Pile fabrics and products composed thereof.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1241
+                    },
+                    {
+                      "identifier": "300.27",
+                      "label": "\u00a7 300.27 Wool products containing superimposed or added fibers.",
+                      "label_level": "\u00a7 300.27",
+                      "label_description": "Wool products containing superimposed or added fibers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1248
+                    },
+                    {
+                      "identifier": "300.28",
+                      "label": "\u00a7 300.28 Undetermined quantities of reclaimed fibers.",
+                      "label_level": "\u00a7 300.28",
+                      "label_description": "Undetermined quantities of reclaimed fibers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 3107
+                    },
+                    {
+                      "identifier": "300.29",
+                      "label": "\u00a7 300.29 Garments or products composed of or containing miscellaneous cloth scraps.",
+                      "label_level": "\u00a7 300.29",
+                      "label_description": "Garments or products composed of or containing miscellaneous cloth scraps.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2590
+                    },
+                    {
+                      "identifier": "300.30",
+                      "label": "\u00a7 300.30 Deceptive labeling in general.",
+                      "label_level": "\u00a7 300.30",
+                      "label_description": "Deceptive labeling in general.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 432
+                    }
+                  ],
+                  "descendant_range": "300.2 \u2013 300.30"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFRef157bd6ec39b1f",
+                  "label": "Manufacturers' Records",
+                  "label_level": "Manufacturers' Records",
+                  "label_description": "Manufacturers' Records",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 1808,
+                  "children": [
+                    {
+                      "identifier": "300.31",
+                      "label": "\u00a7 300.31 Maintenance of records.",
+                      "label_level": "\u00a7 300.31",
+                      "label_description": "Maintenance of records.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1808
+                    }
+                  ],
+                  "descendant_range": "300.31"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFRf46c233805a40a1",
+                  "label": "Guaranties",
+                  "label_level": "Guaranties",
+                  "label_description": "Guaranties",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 4006,
+                  "children": [
+                    {
+                      "identifier": "300.32",
+                      "label": "\u00a7 300.32 Form of separate guaranty.",
+                      "label_level": "\u00a7 300.32",
+                      "label_description": "Form of separate guaranty.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1618
+                    },
+                    {
+                      "identifier": "300.33",
+                      "label": "\u00a7 300.33 Continuing guaranty filed with Federal Trade Commission.",
+                      "label_level": "\u00a7 300.33",
+                      "label_description": "Continuing guaranty filed with Federal Trade Commission.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1879
+                    },
+                    {
+                      "identifier": "300.34",
+                      "label": "\u00a7 300.34 Reference to existing guaranty on labels not permitted.",
+                      "label_level": "\u00a7 300.34",
+                      "label_description": "Reference to existing guaranty on labels not permitted.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 509
+                    }
+                  ],
+                  "descendant_range": "300.32 \u2013 300.34"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFRaef53bc87169985",
+                  "label": "General",
+                  "label_level": "General",
+                  "label_description": "General",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 888,
+                  "children": [
+                    {
+                      "identifier": "300.35",
+                      "label": "\u00a7 300.35 Hearings under section 4(d) of the act.",
+                      "label_level": "\u00a7 300.35",
+                      "label_description": "Hearings under section 4(d) of the act.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 888
+                    }
+                  ],
+                  "descendant_range": "300.35"
+                }
+              ],
+              "descendant_range": "300.1 \u2013 300.35"
+            }
+          ],
+          "descendant_range": "300 \u2013 322"
+        }
+      ],
+      "descendant_range": "0 \u2013 999"
+    }
+  ]
+}

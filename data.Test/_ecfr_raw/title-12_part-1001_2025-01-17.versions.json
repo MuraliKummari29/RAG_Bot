@@ -1,0 +1,63 @@
+{
+  "content_versions": [
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "1001.1",
+      "name": "\u00a7 1001.1   Authority and purpose.",
+      "part": "1001",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "1001.2",
+      "name": "\u00a7 1001.2   Definitions.",
+      "part": "1001",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2024-11-18",
+      "amendment_date": "2024-11-18",
+      "issue_date": "2024-11-18",
+      "identifier": "1001.2",
+      "name": "\u00a7 1001.2   Definitions.",
+      "part": "1001",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2025-01-17",
+      "amendment_date": "2025-01-17",
+      "issue_date": "2025-01-17",
+      "identifier": "1001.2",
+      "name": "\u00a7 1001.2   Definitions.",
+      "part": "1001",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "1001",
+    "result_count": "4",
+    "latest_amendment_date": "2025-01-17",
+    "latest_issue_date": "2025-01-17"
+  }
+}

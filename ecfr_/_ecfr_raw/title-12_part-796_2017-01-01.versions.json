@@ -1,0 +1,102 @@
+{
+  "content_versions": [
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "796.1",
+      "name": "\u00a7 796.1   What is the purpose and scope of this part?",
+      "part": "796",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "796.2",
+      "name": "\u00a7 796.2   Who is considered a senior examiner of the NCUA?",
+      "part": "796",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "796.3",
+      "name": "\u00a7 796.3   What special post-employment restrictions apply to senior examiners?",
+      "part": "796",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "796.4",
+      "name": "\u00a7 796.4   When do these special restrictions become effective and may they be waived?",
+      "part": "796",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "796.5",
+      "name": "\u00a7 796.5   What are the penalties for violating these special post-employment restrictions?",
+      "part": "796",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "796.6",
+      "name": "\u00a7 796.6   What other definitions and rules of construction apply for purposes of this part?",
+      "part": "796",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2023-03-29",
+      "identifier": "796.2",
+      "name": "\u00a7 796.2   Who is considered a senior examiner of the NCUA?",
+      "part": "796",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "796",
+    "result_count": "7",
+    "latest_amendment_date": "2017-01-01",
+    "latest_issue_date": "2023-03-29"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X - Bureau of Consumer Financial Protection",
+      "label_level": " Chapter X",
+      "label_description": "Bureau of Consumer Financial Protection",
+      "reserved": false,
+      "type": "chapter",
+      "size": 6371290,
+      "children": [
+        {
+          "identifier": "1004",
+          "label": "Part 1004 - Alternative Mortgage Transaction Parity (Regulation D)",
+          "label_level": "Part 1004",
+          "label_description": "Alternative Mortgage Transaction Parity (Regulation D)",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "8"
+          ],
+          "size": 20106,
+          "children": [
+            {
+              "identifier": "1004.1",
+              "label": "\u00a7 1004.1 Authority, purpose, and scope.",
+              "label_level": "\u00a7 1004.1",
+              "label_description": "Authority, purpose, and scope.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1573
+            },
+            {
+              "identifier": "1004.2",
+              "label": "\u00a7 1004.2 Definitions.",
+              "label_level": "\u00a7 1004.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1995
+            },
+            {
+              "identifier": "1004.3",
+              "label": "\u00a7 1004.3 Preemption of State law.",
+              "label_level": "\u00a7 1004.3",
+              "label_description": "Preemption of State law.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 789
+            },
+            {
+              "identifier": "1004.4",
+              "label": "\u00a7 1004.4 Requirements for alternative mortgage transactions.",
+              "label_level": "\u00a7 1004.4",
+              "label_description": "Requirements for alternative mortgage transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 3140
+            },
+            {
+              "identifier": "Appendix A to Part 1004",
+              "label": "Appendix A to Part 1004 - Official Commentary on Regulation D\n",
+              "label_level": "Appendix A to Part 1004",
+              "label_description": "Official Commentary on Regulation D\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 12609
+            }
+          ],
+          "descendant_range": "1004.1 \u2013 1004.4"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39748736,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 11905665,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 11842119,
+          "children": [
+            {
+              "identifier": "209",
+              "label": "Part 209\u2014Federal Reserve Bank Capital Stock (Regulation I)",
+              "label_level": "Part 209",
+              "label_description": "Federal Reserve Bank Capital Stock (Regulation I)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 23912,
+              "children": [
+                {
+                  "identifier": "209.1",
+                  "label": "\u00a7 209.1 Authority, purpose, scope, and definitions.",
+                  "label_level": "\u00a7 209.1",
+                  "label_description": "Authority, purpose, scope, and definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 3479
+                },
+                {
+                  "identifier": "209.2",
+                  "label": "\u00a7 209.2 Banks desiring to become member banks.",
+                  "label_level": "\u00a7 209.2",
+                  "label_description": "Banks desiring to become member banks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2024-12-13T18:50:25-0500",
+                  "size": 4824
+                },
+                {
+                  "identifier": "209.3",
+                  "label": "\u00a7 209.3 Cancellation of Reserve Bank stock; mergers involving member banks.",
+                  "label_level": "\u00a7 209.3",
+                  "label_description": "Cancellation of Reserve Bank stock; mergers involving member banks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2024-12-13T18:50:25-0500",
+                  "size": 6886
+                },
+                {
+                  "identifier": "209.4",
+                  "label": "\u00a7 209.4 Amounts and payments for subscriptions and cancellations; timing and rate of dividends.",
+                  "label_level": "\u00a7 209.4",
+                  "label_description": "Amounts and payments for subscriptions and cancellations; timing and rate of dividends.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2024-12-13T18:50:25-0500",
+                  "size": 7759
+                },
+                {
+                  "identifier": "209.5",
+                  "label": "\u00a7 209.5 The share register.",
+                  "label_level": "\u00a7 209.5",
+                  "label_description": "The share register.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 964
+                }
+              ],
+              "descendant_range": "209.1 \u2013 209.5"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

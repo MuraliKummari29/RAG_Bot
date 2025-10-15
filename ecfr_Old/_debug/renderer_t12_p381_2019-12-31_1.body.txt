@@ -1,0 +1,116 @@
+
+<div class="part" id="part-381"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2019-12-31/title-12/part-381&quot;,&quot;citation&quot;:&quot;12 CFR Part 381&quot;}">PART 381 - RESOLUTION PLANS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/5365" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5365(d)</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/84-FR-59228" class="fr-reference" data-reference="84 FR 59228">84 FR 59228</a>, Nov. 1, 2019, unless otherwise noted.
+</p></div>
+<div class="section" id="381.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2019-12-31/title-12/section-381.1","citation":"12 CFR 381.1"}'>§ 381.1 Authority and scope.</h4>
+<div id="p-381.1(a)">
+<p class="indent-1" data-title="381.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Authority.</em>  This part is issued pursuant to section 165(d)(8) of the Dodd-Frank Wall Street Reform and Consumer Protection Act (<a href="https://www.govinfo.gov/link/plaw/111/public/203" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 111-203</a>, 124 Stat. 1376, 1426-1427), as amended by the Economic Growth, Regulatory Relief, and Consumer Protection Act (<a href="https://www.govinfo.gov/link/plaw/115/public/174" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 115-174</a>, 132 Stat. 1296) (the <em>Dodd-Frank Act</em>), <a href="https://www.govinfo.gov/link/uscode/12/5365" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5365(d)(8)</a>, which requires the Board of Governors of the Federal Reserve System (Board) and the Federal Deposit Insurance Corporation (Corporation) to jointly issue rules implementing the provisions of section 165(d) of the Dodd-Frank Act.</p>
+</div>
+<div id="p-381.1(b)"><p class="indent-1" data-title="381.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Scope.</em>  This part applies to each covered company and establishes rules and requirements regarding the submission and content of a resolution plan, as well as procedures for review by the Board and Corporation of a resolution plan.</p></div>
+</div>
+
+<div class="section" id="381.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2019-12-31/title-12/section-381.2","citation":"12 CFR 381.2"}'>§ 381.2 Definitions.</h4>
+<p>For purposes of this part:</p>
+<div id="p-381.2(Bankruptcy%20Code)">
+<p class="indent-1" data-title="381.2 “Bankruptcy Code”" data-term="true"><em class="paragraph-hierarchy">Bankruptcy Code</em>   means Title 11 of the United States Code.</p>
+</div>
+<div id="p-381.2(Biennial%20filer)">
+<p class="indent-1" data-title="381.2 “Biennial filer”" data-term="true"><em class="paragraph-hierarchy">Biennial filer</em>   is defined in <a href="/on/2019-12-31/title-12/section-381.4#p-381.4(a)(1)" class="cfr external">§ 381.4(a)(1)</a>.</p>
+</div>
+<div id="p-381.2(Category%20II%20banking%20organization)">
+<p class="indent-1" data-title="381.2 “Category II banking organization”" data-term="true"><em class="paragraph-hierarchy">Category II banking organization</em>   means a covered company that is a category II banking organization pursuant to <a href="/on/2019-12-31/title-12/section-252.5" class="cfr external">§ 252.5 of this title</a>.</p>
+</div>
+<div id="p-381.2(Category%20III%20banking%20organization)">
+<p class="indent-1" data-title="381.2 “Category III banking organization”" data-term="true"><em class="paragraph-hierarchy">Category III banking organization</em>   means a covered company that is a category III banking organization pursuant to <a href="/on/2019-12-31/title-12/section-252.5" class="cfr external">§ 252.5 of this title</a>.</p>
+</div>
+<div id="p-381.2(Company)">
+<p class="indent-1" data-title="381.2 “Company”" data-term="true"><em class="paragraph-hierarchy">Company</em>   means a corporation, partnership, limited liability company, depository institution, business trust, special purpose entity, association, or similar organization, but does not include any organization, the majority of the voting securities of which are owned by the United States.</p>
+</div>
+<div id="p-381.2(Control)">
+<p class="indent-1" data-title="381.2 “Control”" data-term="true"><em class="paragraph-hierarchy">Control.</em>   A company controls another company when the first company, directly or indirectly, owns, or holds with power to vote, 25 percent or more of any class of the second company's outstanding voting securities.</p>
+</div>
+<div id="p-381.2(Core%20business%20lines)">
+<p class="indent-1" data-title="381.2 “Core business lines”" data-term="true"><em class="paragraph-hierarchy">Core business lines</em>   means those business lines of the covered company, including associated operations, services, functions and support, that, in the view of the covered company, upon failure would result in a material loss of revenue, profit, or franchise value.</p>
+</div>
+<div id="p-381.2(Core%20elements)">
+<p class="indent-1" data-title="381.2 “Core elements”" data-term="true"><em class="paragraph-hierarchy">Core elements</em>   mean the information required to be included in a full resolution plan pursuant to <a href="/on/2019-12-31/title-12/section-381.5#p-381.5(c)" class="cfr external">§ 381.5(c)</a>, <a href="/on/2019-12-31/title-12/section-381.5#p-381.5(d)(1)(i)" class="cfr external">(d)(1)(i)</a>, <a href="/on/2019-12-31/title-12/section-381.5#p-381.5(d)(1)(iii)" class="cfr external">(iii)</a>, and <a href="/on/2019-12-31/title-12/section-381.5#p-381.5(d)(1)(iv)" class="cfr external">(iv)</a>, <a href="/on/2019-12-31/title-12/section-381.5#p-381.5(e)(1)(ii)" class="cfr external">(e)(1)(ii)</a>, <a href="/on/2019-12-31/title-12/section-381.5#p-381.5(e)(2)" class="cfr external">(e)(2)</a>, <a href="/on/2019-12-31/title-12/section-381.5#p-381.5(e)(3)" class="cfr external">(3)</a>, and <a href="/on/2019-12-31/title-12/section-381.5#p-381.5(e)(5)" class="cfr external">(5)</a>, <a href="/on/2019-12-31/title-12/section-381.5#p-381.5(f)(1)(v)" class="cfr external">(f)(1)(v)</a>, and <a href="/on/2019-12-31/title-12/section-381.5#p-381.5(f)(1)(g)" class="cfr external">(g)</a> regarding capital, liquidity, and the covered company's plan for executing any recapitalization contemplated in its resolution plan, including updated quantitative financial information and analyses important to the execution of the covered company's resolution strategy.</p>
+</div>
+<div id="p-381.2(Council)">
+<p class="indent-1" data-title="381.2 “Council”" data-term="true"><em class="paragraph-hierarchy">Council</em>   means the Financial Stability Oversight Council established by section 111 of the Dodd-Frank Act (<a href="https://www.govinfo.gov/link/uscode/12/5321" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5321</a>).</p>
+</div>
+<div id="p-381.2(Covered%20company)">
+<p class="indent-1" data-title="381.2 “Covered company”" data-term="true"><em class="paragraph-hierarchy">Covered company</em>  —</p>
+<div id="p-381.2(Covered%20company)(1)">
+<p class="indent-2" data-title="381.2 “Covered company” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">In general.</em>  A covered company means:</p>
+<div id="p-381.2(Covered%20company)(1)(i)">
+<p class="indent-3" data-title="381.2 “Covered company” (1)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Any nonbank financial company supervised by the Board;</p>
+</div>
+<div id="p-381.2(Covered%20company)(1)(ii)">
+<p class="indent-3" data-title="381.2 “Covered company” (1)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Any global systemically important BHC;</p>
+</div>
+<div id="p-381.2(Covered%20company)(1)(iii)">
+<p class="indent-3" data-title="381.2 “Covered company” (1)(iii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Any bank holding company, as that term is defined in section 2 of the Bank Holding Company Act, as amended (<a href="https://www.govinfo.gov/link/uscode/12/1841" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1841</a>), and <a href="/on/2019-12-31/title-12/part-225" class="cfr external">part 225 of this title</a> (the Board's Regulation Y), that has $250 billion or more in total consolidated assets, as determined based on the average of the company's four most recent Consolidated Financial Statements for Holding Companies as reported on the Federal Reserve's Form FR Y-9C; provided that in the case of a company whose total consolidated assets have increased as the result of a merger, acquisition, combination, or similar transaction, the Board and the Corporation may alternatively consider, in their discretion, to the extent and in the manner the Board and the Corporation jointly consider to be appropriate, one or more of the four most recent Consolidated Financial Statements for Holding Companies as reported on the Federal Reserve's Form FR Y-9C or Capital and Asset Reports for Foreign Banking Organizations as reported on the Federal Reserve's Form FR Y-7Q of the companies that were party to the merger, acquisition, combination or similar transaction;</p>
+</div>
+<div id="p-381.2(Covered%20company)(1)(iv)">
+<p class="indent-3" data-title="381.2 “Covered company” (1)(iv)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> Any foreign bank or company that is a bank holding company or is treated as a bank holding company under section 8(a) of the International Banking Act of 1978 (<a href="https://www.govinfo.gov/link/uscode/12/3106" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 3106(a)</a>), and that has $250 billion or more in total consolidated assets, as determined annually based on the foreign bank's or company's most recent annual or, as applicable, quarterly based on the average of the foreign bank's or company's four most recent quarterly Capital and Asset Reports for Foreign Banking Organizations as reported on the Federal Reserve's Form FR Y-7Q; provided that in the case of a company whose total consolidated assets have increased as the result of a merger, acquisition, combination, or similar transaction, the Board and the Corporation may alternatively consider, in their discretion, to the extent and in the manner the Board and the Corporation jointly consider to be appropriate, one or more of the four most recent Consolidated Financial Statements for Holding Companies as reported on the Federal Reserve's Form FR Y-9C or Capital and Asset Reports for Foreign Banking Organizations as reported on the Federal Reserve's Form FR Y-7Q of the companies that were party to the merger, acquisition, combination or similar transaction; and</p>
+</div>
+<div id="p-381.2(Covered%20company)(1)(v)">
+<p class="indent-3" data-title="381.2 “Covered company” (1)(v)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>v<span class="paren">)</span></span> Any additional covered company as determined pursuant to <a href="/on/2019-12-31/title-12/section-243.13" class="cfr external">§ 243.13 of this title</a>.</p>
+</div>
+</div>
+<div id="p-381.2(Covered%20company)(2)">
+<p class="indent-2" data-title="381.2 “Covered company” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Cessation of covered company status for nonbank financial companies supervised by the Board and global systemically important BHCs.</em>  Once a covered company meets the requirements described in paragraph (1)(i) or (ii) of this definition of covered company, the company shall remain a covered company until it no longer meets any of the requirements described in paragraph (1) of this definition of covered company.</p>
+</div>
+<div id="p-381.2(Covered%20company)(3)">
+<p class="indent-2" data-title="381.2 “Covered company” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> <em class="paragraph-heading">Cessation of covered company status for other covered companies.</em>  Once a company meets the requirements described in paragraph (1)(iii) or (iv) of this definition of covered company, the company shall remain a covered company until—</p>
+<div id="p-381.2(Covered%20company)(3)(i)">
+<p class="indent-3" data-title="381.2 “Covered company” (3)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> In the case of a covered company described in paragraph (1)(iii) of this definition of covered company or a covered company described in paragraph (1)(iv) of this definition of covered company that files quarterly Capital and Asset Reports for Foreign Banking Organizations on the Federal Reserve's Form FR Y-7Q, the company has reported total consolidated assets that are below $250 billion for each of four consecutive quarters, as determined based on its total consolidated assets as reported on each of its four most recent Consolidated Financial Statements for Holding Companies on the Federal Reserve's Form FR Y-9C or Capital and Asset Reports for Foreign Banking Organizations on the Federal Reserve's Form FR Y-7Q, as applicable; or</p>
+</div>
+<div id="p-381.2(Covered%20company)(3)(ii)">
+<p class="indent-3" data-title="381.2 “Covered company” (3)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> In the case of a covered company described in paragraph (1)(iv) of this definition of covered company that does not file quarterly Capital and Asset Reports for Foreign Banking Organizations on the Federal Reserve's Form FR Y-7Q, the company has reported total consolidated assets that are below $250 billion for each of two consecutive years, as determined based on its total consolidated assets as reported on each of its two most recent annual Capital and Asset Reports for Foreign Banking Organizations on the Federal Reserve's Form FR Y-7Q, or such earlier time as jointly determined by the Board and the Corporation.</p>
+</div>
+</div>
+<div id="p-381.2(Covered%20company)(4)">
+<p class="indent-2" data-title="381.2 “Covered company” (4)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> <em class="paragraph-heading">Multi-tiered holding company.</em>  In a multi-tiered holding company structure, covered company means the top-tier of the multi-tiered holding company unless the Board and the Corporation jointly identify a different holding company to satisfy the requirements that apply to the covered company. In making this determination, the Board and the Corporation shall consider:</p>
+<div id="p-381.2(Covered%20company)(4)(i)">
+<p class="indent-3" data-title="381.2 “Covered company” (4)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> The ownership structure of the foreign banking organization, including whether the foreign banking organization is owned or controlled by a foreign government;</p>
+</div>
+<div id="p-381.2(Covered%20company)(4)(ii)">
+<p class="indent-3" data-title="381.2 “Covered company” (4)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Whether the action would be consistent with the purposes of this part; and</p>
+</div>
+<div id="p-381.2(Covered%20company)(4)(iii)">
+<p class="indent-3" data-title="381.2 “Covered company” (4)(iii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Any other factors that the Board and the Corporation determine are relevant.</p>
+</div>
+</div>
+<div id="p-381.2(Covered%20company)(5)">
+<p class="indent-2" data-title="381.2 “Covered company” (5)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> <em class="paragraph-heading">Asset threshold for bank holding companies and foreign banking organizations.</em>  The Board may, pursuant to a recommendation of the Council, raise any asset threshold specified in paragraph (1)(iii) or (iv) of this definition of covered company.</p>
+</div>
+<div id="p-381.2(Covered%20company)(6)">
+<p class="indent-2" data-title="381.2 “Covered company” (6)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> <em class="paragraph-heading">Exclusion.</em>  A bridge financial company chartered pursuant to <a href="https://www.govinfo.gov/link/uscode/12/5390" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5390(h)</a> shall not be deemed to be a covered company hereunder.</p>
+</div>
+</div>
+<div id="p-381.2(Critical%20operations)">
+<p class="indent-1" data-title="381.2 “Critical operations”" data-term="true"><em class="paragraph-hierarchy">Critical operations</em>   means those operations of the covered company, including associated services, functions and support, the failure or discontinuance of which would pose a threat to the financial stability of the United States.</p>
+</div>
+<div id="p-381.2(Deficiency)">
+<p class="indent-1" data-title="381.2 “Deficiency”" data-term="true"><em class="paragraph-hierarchy">Deficiency</em>   is defined in <a href="/on/2019-12-31/title-12/section-381.8#p-381.8(b)" class="cfr external">§ 381.8(b)</a>.</p>
+</div>
+<div id="p-381.2(Depository%20institution)">
+<p class="indent-1" data-title="381.2 “Depository institution”" data-term="true"><em class="paragraph-hierarchy">Depository institution</em>   has the same meaning as in section 3(c)(1) of the Federal Deposit Insurance Act (<a href="https://www.govinfo.gov/link/uscode/12/1813" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1813(c)(1)</a>) and includes a state-licensed uninsured branch, agency, or commercial lending subsidiary of a foreign bank.</p>
+</div>
+<div id="p-381.2(Foreign%20banking%20organization)">
+<p class="indent-1" data-title="381.2 “Foreign banking organization”" data-term="true"><em class="paragraph-hierarchy">Foreign banking organization</em>   means—</p>
+<div id="p-381.2(Foreign%20banking%20organization)(1)">
+<p class="indent-2" data-title="381.2 “Foreign banking organization” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A foreign bank, as defined in section 1(b)(7) of the International Banking Act of 1978 (<a href="https://www.govinfo.gov/link/uscode/12/3101" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 3101(7)</a>), that:</p>
+<div id="p-381.2(Foreign%20banking%20organization)(1)(i)">
+<p class="indent-3" data-title="381.2 “Foreign banking organization” (1)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Operates a branch, agency, or commercial lending company subsidiary in the United States;</p>
+</div>
+<div id="p-381.2(Foreign%20banking%20organization)(1)(ii)">
+<p class="indent-3" data-title="381.2 “Foreign banking organization” (1)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Contr

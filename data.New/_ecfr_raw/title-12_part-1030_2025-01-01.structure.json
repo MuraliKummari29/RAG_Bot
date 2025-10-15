@@ -1,0 +1,246 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39777631,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8202783,
+      "children": [
+        {
+          "identifier": "1030",
+          "label": "Part 1030\u2014Truth in Savings (Regulation DD)",
+          "label_level": "Part 1030",
+          "label_description": "Truth in Savings (Regulation DD)",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "9"
+          ],
+          "size": 151484,
+          "children": [
+            {
+              "identifier": "1030.1",
+              "label": "\u00a7 1030.1 Authority, purpose, coverage, and effect on state laws.",
+              "label_level": "\u00a7 1030.1",
+              "label_description": "Authority, purpose, coverage, and effect on state laws.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2019-09-04T20:30:06-0400",
+              "size": 2295
+            },
+            {
+              "identifier": "1030.2",
+              "label": "\u00a7 1030.2 Definitions.",
+              "label_level": "\u00a7 1030.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 5661
+            },
+            {
+              "identifier": "1030.3",
+              "label": "\u00a7 1030.3 General disclosure requirements.",
+              "label_level": "\u00a7 1030.3",
+              "label_description": "General disclosure requirements.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 3007
+            },
+            {
+              "identifier": "1030.4",
+              "label": "\u00a7 1030.4 Account disclosures.",
+              "label_level": "\u00a7 1030.4",
+              "label_description": "Account disclosures.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 6792
+            },
+            {
+              "identifier": "1030.5",
+              "label": "\u00a7 1030.5 Subsequent disclosures.",
+              "label_level": "\u00a7 1030.5",
+              "label_description": "Subsequent disclosures.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 3728
+            },
+            {
+              "identifier": "1030.6",
+              "label": "\u00a7 1030.6 Periodic statement disclosures.",
+              "label_level": "\u00a7 1030.6",
+              "label_description": "Periodic statement disclosures.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2002
+            },
+            {
+              "identifier": "1030.7",
+              "label": "\u00a7 1030.7 Payment of interest.",
+              "label_level": "\u00a7 1030.7",
+              "label_description": "Payment of interest.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 1629
+            },
+            {
+              "identifier": "1030.8",
+              "label": "\u00a7 1030.8 Advertising.",
+              "label_level": "\u00a7 1030.8",
+              "label_description": "Advertising.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 5018
+            },
+            {
+              "identifier": "1030.9",
+              "label": "\u00a7 1030.9 Enforcement and record retention.",
+              "label_level": "\u00a7 1030.9",
+              "label_description": "Enforcement and record retention.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1024
+            },
+            {
+              "identifier": "1030.10",
+              "label": "\u00a7 1030.10 [Reserved]",
+              "label_level": "\u00a7 1030.10",
+              "label_description": "\u00a7 1030.10 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 224
+            },
+            {
+              "identifier": "1030.11",
+              "label": "\u00a7 1030.11 Additional disclosure requirements for overdraft services.",
+              "label_level": "\u00a7 1030.11",
+              "label_description": "Additional disclosure requirements for overdraft services.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 5295
+            },
+            {
+              "identifier": "Appendix A to Part 1030",
+              "label": "Appendix A to Part 1030\u2014Annual Percentage Yield Calculation\n",
+              "label_level": "Appendix A to Part 1030",
+              "label_description": "Annual Percentage Yield Calculation\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2024-06-12T18:40:16-0400",
+              "size": 21495
+            },
+            {
+              "identifier": "Appendix B to Part 1030",
+              "label": "Appendix B to Part 1030\u2014Model Clauses and Sample Forms\n",
+              "label_level": "Appendix B to Part 1030",
+              "label_description": "Model Clauses and Sample Forms\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 10585
+            },
+            {
+              "identifier": "Appendix C to Part 1030",
+              "label": "Appendix C to Part 1030\u2014Effect on State Laws\n",
+              "label_level": "Appendix C to Part 1030",
+              "label_description": "Effect on State Laws\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-04-20T21:40:13-0400",
+              "size": 2673
+            },
+            {
+              "identifier": "Appendix D to Part 1030",
+              "label": "Appendix D to Part 1030\u2014Issuance of Official Interpretations\n",
+              "label_level": "Appendix D to Part 1030",
+              "label_description": "Issuance of Official Interpretations\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 637
+            },
+            {
+              "identifier": "Supplement I to Part 1030",
+              "label": "Supplement I to Part 1030\u2014Official Interpretations\n",
+              "label_level": "Supplement I to Part 1030",
+              "label_description": "Official Interpretations\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2025-01-02T20:50:15-0500",
+              "size": 79419
+            }
+          ],
+          "descendant_range": "1030.1 \u2013 1030.11"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

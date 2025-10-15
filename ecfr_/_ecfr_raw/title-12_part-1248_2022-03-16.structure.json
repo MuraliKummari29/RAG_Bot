@@ -1,0 +1,154 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36821327,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII - Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2384798,
+      "children": [
+        {
+          "identifier": "C",
+          "label": "Subchapter C - Enterprises",
+          "label_level": "Subchapter C",
+          "label_description": "Enterprises",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 482862,
+          "children": [
+            {
+              "identifier": "1248",
+              "label": "Part 1248 - Uniform Mortgage-Backed Securities",
+              "label_level": "Part 1248",
+              "label_description": "Uniform Mortgage-Backed Securities",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 15810,
+              "children": [
+                {
+                  "identifier": "1248.1",
+                  "label": "\u00a7 1248.1 Definitions.",
+                  "label_level": "\u00a7 1248.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-05-07T21:00:09-0400",
+                  "size": 6110
+                },
+                {
+                  "identifier": "1248.2",
+                  "label": "\u00a7 1248.2 Purpose.",
+                  "label_level": "\u00a7 1248.2",
+                  "label_description": "Purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-05-07T21:00:09-0400",
+                  "size": 635
+                },
+                {
+                  "identifier": "1248.3",
+                  "label": "\u00a7 1248.3 General alignment.",
+                  "label_level": "\u00a7 1248.3",
+                  "label_description": "General alignment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-05-07T21:00:09-0400",
+                  "size": 758
+                },
+                {
+                  "identifier": "1248.4",
+                  "label": "\u00a7 1248.4 Enterprise consultation.",
+                  "label_level": "\u00a7 1248.4",
+                  "label_description": "Enterprise consultation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-05-07T21:00:09-0400",
+                  "size": 575
+                },
+                {
+                  "identifier": "1248.5",
+                  "label": "\u00a7 1248.5 Misalignment.",
+                  "label_level": "\u00a7 1248.5",
+                  "label_description": "Misalignment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-05-07T21:00:09-0400",
+                  "size": 3663
+                },
+                {
+                  "identifier": "1248.6",
+                  "label": "\u00a7 1248.6 Covered programs, policies, and practices.",
+                  "label_level": "\u00a7 1248.6",
+                  "label_description": "Covered programs, policies, and practices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-05-07T21:00:09-0400",
+                  "size": 1703
+                },
+                {
+                  "identifier": "1248.7",
+                  "label": "\u00a7 1248.7 Remedial actions.",
+                  "label_level": "\u00a7 1248.7",
+                  "label_description": "Remedial actions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2019-05-07T21:00:09-0400",
+                  "size": 1842
+                },
+                {
+                  "identifier": "1248.8",
+                  "label": "\u00a7 1248.8 <em>De minimis</em> exception.",
+                  "label_level": "\u00a7 1248.8",
+                  "label_description": "<em>De minimis</em> exception.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2022-03-18T08:40:08-0400",
+                  "size": 524
+                }
+              ],
+              "descendant_range": "1248.1 \u2013 1248.8"
+            }
+          ],
+          "descendant_range": "1240 \u2013 1254"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

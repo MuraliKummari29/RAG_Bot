@@ -1,0 +1,368 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941318,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1747557,
+          "children": [
+            {
+              "identifier": "625",
+              "label": "Part 625 - Application for Award of Fees and Other Expenses Under the Equal Access to Justice Act",
+              "label_level": "Part 625",
+              "label_description": "Application for Award of Fees and Other Expenses Under the Equal Access to Justice Act",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 26825,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - General Provisions",
+                  "label_level": "Subpart A",
+                  "label_description": "General Provisions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 11166,
+                  "children": [
+                    {
+                      "identifier": "625.1",
+                      "label": "\u00a7 625.1 Purpose.",
+                      "label_level": "\u00a7 625.1",
+                      "label_description": "Purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 987
+                    },
+                    {
+                      "identifier": "625.2",
+                      "label": "\u00a7 625.2 Proceedings covered.",
+                      "label_level": "\u00a7 625.2",
+                      "label_description": "Proceedings covered.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1977
+                    },
+                    {
+                      "identifier": "625.3",
+                      "label": "\u00a7 625.3 Eligibility of applicants.",
+                      "label_level": "\u00a7 625.3",
+                      "label_description": "Eligibility of applicants.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3135
+                    },
+                    {
+                      "identifier": "625.4",
+                      "label": "\u00a7 625.4 Standards for awards.",
+                      "label_level": "\u00a7 625.4",
+                      "label_description": "Standards for awards.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1174
+                    },
+                    {
+                      "identifier": "625.5",
+                      "label": "\u00a7 625.5 Allowable fees and expenses.",
+                      "label_level": "\u00a7 625.5",
+                      "label_description": "Allowable fees and expenses.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2054
+                    },
+                    {
+                      "identifier": "625.6",
+                      "label": "\u00a7 625.6 Rulemaking on maximum rates for attorney fees.",
+                      "label_level": "\u00a7 625.6",
+                      "label_description": "Rulemaking on maximum rates for attorney fees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1263
+                    },
+                    {
+                      "identifier": "625.7",
+                      "label": "\u00a7 625.7 Awards against other agencies.",
+                      "label_level": "\u00a7 625.7",
+                      "label_description": "Awards against other agencies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 576
+                    }
+                  ],
+                  "descendant_range": "625.1 \u2013 625.7"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Applicant Information Required",
+                  "label_level": "Subpart B",
+                  "label_description": "Applicant Information Required",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 6999,
+                  "children": [
+                    {
+                      "identifier": "625.10",
+                      "label": "\u00a7 625.10 Contents of application.",
+                      "label_level": "\u00a7 625.10",
+                      "label_description": "Contents of application.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2459
+                    },
+                    {
+                      "identifier": "625.11",
+                      "label": "\u00a7 625.11 Net worth exhibit.",
+                      "label_level": "\u00a7 625.11",
+                      "label_description": "Net worth exhibit.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2250
+                    },
+                    {
+                      "identifier": "625.12",
+                      "label": "\u00a7 625.12 Documentation of fees and expenses.",
+                      "label_level": "\u00a7 625.12",
+                      "label_description": "Documentation of fees and expenses.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1118
+                    },
+                    {
+                      "identifier": "625.13",
+                      "label": "\u00a7 625.13 When an application may be filed.",
+                      "label_level": "\u00a7 625.13",
+                      "label_description": "When an application may be filed.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1172
+                    }
+                  ],
+                  "descendant_range": "625.10 \u2013 625.13"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Procedures for Considering Applications",
+                  "label_level": "Subpart C",
+                  "label_description": "Procedures for Considering Applications",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 8660,
+                  "children": [
+                    {
+                      "identifier": "625.20",
+                      "label": "\u00a7 625.20 Settlement.",
+                      "label_level": "\u00a7 625.20",
+                      "label_description": "Settlement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 834
+                    },
+                    {
+                      "identifier": "625.21",
+                      "label": "\u00a7 625.21 Filing and service of documents.",
+                      "label_level": "\u00a7 625.21",
+                      "label_description": "Filing and service of documents.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 614
+                    },
+                    {
+                      "identifier": "625.22",
+                      "label": "\u00a7 625.22 Answer to application.",
+                      "label_level": "\u00a7 625.22",
+                      "label_description": "Answer to application.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1429
+                    },
+                    {
+                      "identifier": "625.23",
+                      "label": "\u00a7 625.23 Reply.",
+                      "label_level": "\u00a7 625.23",
+                      "label_description": "Reply.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 537
+                    },
+                    {
+                      "identifier": "625.24",
+                      "label": "\u00a7 625.24 Comments by other parties.",
+                      "label_level": "\u00a7 625.24",
+                      "label_description": "Comments by other parties.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 676
+                    },
+                    {
+                      "identifier": "625.25",
+                      "label": "\u00a7 625.25 Further proceedings.",
+                      "label_level": "\u00a7 625.25",
+                      "label_description": "Further proceedings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1450
+                    },
+                    {
+                      "identifier": "625.26",
+                      "label": "\u00a7 625.26 Recommended decision.",
+                      "label_level": "\u00a7 625.26",
+                      "label_description": "Recommended decision.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1196
+                    },
+                    {
+                      "identifier": "625.27",
+                      "label": "\u00a7 625.27 Board decision.",
+                      "label_level": "\u00a7 625.27",
+                      "label_description": "Board decision.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 820
+                    },
+                    {
+                      "identifier": "625.28",
+                      "label": "\u00a7 625.28 Judicial review.",
+                      "label_level": "\u00a7 625.28",
+                      "label_description": "Judicial review.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 331
+                    },
+                    {
+                      "identifier": "625.29",
+                      "label": "\u00a7 625.29 Payment of award.",
+                      "label_level": "\u00a7 625.29",
+                      "label_description": "Payment of award.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 773
+                    }
+                  ],
+                  "descendant_range": "625.20 \u2013 625.29"
+                }
+              ],
+              "descendant_range": "625.1 \u2013 625.29"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

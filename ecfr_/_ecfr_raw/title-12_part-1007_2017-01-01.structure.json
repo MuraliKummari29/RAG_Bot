@@ -1,0 +1,116 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X - Bureau of Consumer Financial Protection",
+      "label_level": " Chapter X",
+      "label_description": "Bureau of Consumer Financial Protection",
+      "reserved": false,
+      "type": "chapter",
+      "size": 6371290,
+      "children": [
+        {
+          "identifier": "1007",
+          "label": "Part 1007 - S.A.F.E. Mortgage Licensing Act - Federal Registration of Residential Mortgage Loan Originators (Regulation G)",
+          "label_level": "Part 1007",
+          "label_description": "S.A.F.E. Mortgage Licensing Act - Federal Registration of Residential Mortgage Loan Originators (Regulation G)",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "8"
+          ],
+          "size": 34181,
+          "children": [
+            {
+              "identifier": "1007.101",
+              "label": "\u00a7 1007.101 Authority, purpose, and scope.",
+              "label_level": "\u00a7 1007.101",
+              "label_description": "Authority, purpose, and scope.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 5629
+            },
+            {
+              "identifier": "1007.102",
+              "label": "\u00a7 1007.102 Definitions.",
+              "label_level": "\u00a7 1007.102",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 4472
+            },
+            {
+              "identifier": "1007.103",
+              "label": "\u00a7 1007.103 Registration of mortgage loan originators.",
+              "label_level": "\u00a7 1007.103",
+              "label_description": "Registration of mortgage loan originators.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 13430
+            },
+            {
+              "identifier": "1007.104",
+              "label": "\u00a7 1007.104 Policies and procedures.",
+              "label_level": "\u00a7 1007.104",
+              "label_description": "Policies and procedures.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 3048
+            },
+            {
+              "identifier": "1007.105",
+              "label": "\u00a7 1007.105 Use of unique identifier.",
+              "label_level": "\u00a7 1007.105",
+              "label_description": "Use of unique identifier.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 767
+            },
+            {
+              "identifier": "Appendix A to Part 1007",
+              "label": "Appendix A to Part 1007 - Examples of Mortgage Loan Originator Activities\n",
+              "label_level": "Appendix A to Part 1007",
+              "label_description": "Examples of Mortgage Loan Originator Activities\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 6835
+            }
+          ],
+          "descendant_range": "1007.101 \u2013 1007.105"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

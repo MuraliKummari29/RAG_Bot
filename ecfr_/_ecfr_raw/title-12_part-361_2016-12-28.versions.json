@@ -1,0 +1,89 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "361.1",
+      "name": "\u00a7 361.1   Why do minority- and women-owned businesses need this outreach regulation?",
+      "part": "361",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "361.2",
+      "name": "\u00a7 361.2   Why does the FDIC have this outreach program?",
+      "part": "361",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "361.3",
+      "name": "\u00a7 361.3   Who may participate in this outreach program?",
+      "part": "361",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "361.4",
+      "name": "\u00a7 361.4   What contracts are eligible for this outreach program?",
+      "part": "361",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "361.5",
+      "name": "\u00a7 361.5   What are the FDIC's oversight and monitoring responsibilities in administering this program?",
+      "part": "361",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "361.6",
+      "name": "\u00a7 361.6   What outreach efforts are included in this program?",
+      "part": "361",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "361",
+    "result_count": "6",
+    "latest_amendment_date": "2016-12-28",
+    "latest_issue_date": "2017-01-01"
+  }
+}

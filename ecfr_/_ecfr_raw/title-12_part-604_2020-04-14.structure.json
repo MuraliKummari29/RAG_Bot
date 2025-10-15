@@ -1,0 +1,167 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36946773,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1940368,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Administrative Provisions",
+          "label_level": "Subchapter A",
+          "label_description": "Administrative Provisions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 194216,
+          "children": [
+            {
+              "identifier": "604",
+              "label": "Part 604 - Farm Credit Administration Board Meetings",
+              "label_level": "Part 604",
+              "label_description": "Farm Credit Administration Board Meetings",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 14330,
+              "children": [
+                {
+                  "identifier": "604.400",
+                  "label": "\u00a7 604.400 Definitions.",
+                  "label_level": "\u00a7 604.400",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1472
+                },
+                {
+                  "identifier": "604.405",
+                  "label": "\u00a7 604.405 Notice of public observation.",
+                  "label_level": "\u00a7 604.405",
+                  "label_description": "Notice of public observation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1482
+                },
+                {
+                  "identifier": "604.410",
+                  "label": "\u00a7 604.410 Scope of application.",
+                  "label_level": "\u00a7 604.410",
+                  "label_description": "Scope of application.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 556
+                },
+                {
+                  "identifier": "604.415",
+                  "label": "\u00a7 604.415 Open meetings.",
+                  "label_level": "\u00a7 604.415",
+                  "label_description": "Open meetings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 673
+                },
+                {
+                  "identifier": "604.420",
+                  "label": "\u00a7 604.420 Exemptive provisions.",
+                  "label_level": "\u00a7 604.420",
+                  "label_description": "Exemptive provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3621
+                },
+                {
+                  "identifier": "604.425",
+                  "label": "\u00a7 604.425 Announcement of meetings.",
+                  "label_level": "\u00a7 604.425",
+                  "label_description": "Announcement of meetings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-04-15T20:30:07-0400",
+                  "size": 1528
+                },
+                {
+                  "identifier": "604.430",
+                  "label": "\u00a7 604.430 Closure of meetings.",
+                  "label_level": "\u00a7 604.430",
+                  "label_description": "Closure of meetings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1780
+                },
+                {
+                  "identifier": "604.435",
+                  "label": "\u00a7 604.435 Record of closed meetings or closed portion of a meeting.",
+                  "label_level": "\u00a7 604.435",
+                  "label_description": "Record of closed meetings or closed portion of a meeting.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2373
+                },
+                {
+                  "identifier": "604.440",
+                  "label": "\u00a7 604.440 Requests for information.",
+                  "label_level": "\u00a7 604.440",
+                  "label_description": "Requests for information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-04-15T20:30:07-0400",
+                  "size": 845
+                }
+              ],
+              "descendant_range": "604.400 \u2013 604.440"
+            }
+          ],
+          "descendant_range": "600 \u2013 608"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

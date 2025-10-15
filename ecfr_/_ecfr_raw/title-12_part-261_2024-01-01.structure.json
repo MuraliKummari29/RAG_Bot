@@ -1,0 +1,329 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37834201,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 11377287,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 11313715,
+          "children": [
+            {
+              "identifier": "261",
+              "label": "Part 261\u2014Rules Regarding Availability of Information",
+              "label_level": "Part 261",
+              "label_description": "Rules Regarding Availability of Information",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "4"
+              ],
+              "size": 73485,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014General",
+                  "label_level": "Subpart A",
+                  "label_description": "General",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 9077,
+                  "children": [
+                    {
+                      "identifier": "261.1",
+                      "label": "\u00a7 261.1 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 261.1",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2024-01-03T18:50:10-0500",
+                      "size": 2183
+                    },
+                    {
+                      "identifier": "261.2",
+                      "label": "\u00a7 261.2 Definitions.",
+                      "label_level": "\u00a7 261.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-10-16T22:00:09-0400",
+                      "size": 4701
+                    },
+                    {
+                      "identifier": "261.3",
+                      "label": "\u00a7 261.3 Custodian of records; certification; service; alternative authority.",
+                      "label_level": "\u00a7 261.3",
+                      "label_description": "Custodian of records; certification; service; alternative authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-10-16T22:00:09-0400",
+                      "size": 1587
+                    },
+                    {
+                      "identifier": "261.4",
+                      "label": "\u00a7 261.4 Prohibition against disclosure.",
+                      "label_level": "\u00a7 261.4",
+                      "label_description": "Prohibition against disclosure.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-10-16T22:00:09-0400",
+                      "size": 606
+                    }
+                  ],
+                  "descendant_range": "261.1 \u2013 261.4"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Published Information and Records Available to Public; Procedures for Requests",
+                  "label_level": "Subpart B",
+                  "label_description": "Published Information and Records Available to Public; Procedures for Requests",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 45012,
+                  "children": [
+                    {
+                      "identifier": "261.10",
+                      "label": "\u00a7 261.10 Published information.",
+                      "label_level": "\u00a7 261.10",
+                      "label_description": "Published information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3221
+                    },
+                    {
+                      "identifier": "261.11",
+                      "label": "\u00a7 261.11 Records available to the public upon request.",
+                      "label_level": "\u00a7 261.11",
+                      "label_description": "Records available to the public upon request.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-10-16T22:00:09-0400",
+                      "size": 2832
+                    },
+                    {
+                      "identifier": "261.12",
+                      "label": "\u00a7 261.12 Processing requests.",
+                      "label_level": "\u00a7 261.12",
+                      "label_description": "Processing requests.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5582
+                    },
+                    {
+                      "identifier": "261.13",
+                      "label": "\u00a7 261.13 Responses to requests.",
+                      "label_level": "\u00a7 261.13",
+                      "label_description": "Responses to requests.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3072
+                    },
+                    {
+                      "identifier": "261.14",
+                      "label": "\u00a7 261.14 Appeals.",
+                      "label_level": "\u00a7 261.14",
+                      "label_description": "Appeals.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-10-16T22:00:09-0400",
+                      "size": 2016
+                    },
+                    {
+                      "identifier": "261.15",
+                      "label": "\u00a7 261.15 Exemptions from disclosure.",
+                      "label_level": "\u00a7 261.15",
+                      "label_description": "Exemptions from disclosure.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-10-16T22:00:09-0400",
+                      "size": 4145
+                    },
+                    {
+                      "identifier": "261.16",
+                      "label": "\u00a7 261.16 Fee schedules; waiver of fees.",
+                      "label_level": "\u00a7 261.16",
+                      "label_description": "Fee schedules; waiver of fees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 16032
+                    },
+                    {
+                      "identifier": "261.17",
+                      "label": "\u00a7 261.17 Request for confidential treatment.",
+                      "label_level": "\u00a7 261.17",
+                      "label_description": "Request for confidential treatment.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-10-16T22:00:09-0400",
+                      "size": 2860
+                    },
+                    {
+                      "identifier": "261.18",
+                      "label": "\u00a7 261.18 Process for addressing a submitter's request for confidential treatment.",
+                      "label_level": "\u00a7 261.18",
+                      "label_description": "Process for addressing a submitter's request for confidential treatment.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-10-16T22:00:09-0400",
+                      "size": 5252
+                    }
+                  ],
+                  "descendant_range": "261.10 \u2013 261.18"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Nonpublic Information Made Available to Supervised Financial Institutions, Governmental Agencies, and Others in Certain Circumstances",
+                  "label_level": "Subpart C",
+                  "label_description": "Nonpublic Information Made Available to Supervised Financial Institutions, Governmental Agencies, and Others in Certain Circumstances",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 19396,
+                  "children": [
+                    {
+                      "identifier": "261.20",
+                      "label": "\u00a7 261.20 General.",
+                      "label_level": "\u00a7 261.20",
+                      "label_description": "General.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-10-16T22:00:09-0400",
+                      "size": 1534
+                    },
+                    {
+                      "identifier": "261.21",
+                      "label": "\u00a7 261.21 Confidential supervisory information made available to supervised financial institutions.",
+                      "label_level": "\u00a7 261.21",
+                      "label_description": "Confidential supervisory information made available to supervised financial institutions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4452
+                    },
+                    {
+                      "identifier": "261.22",
+                      "label": "\u00a7 261.22 Nonpublic information made available by the Board to governmental agencies and entities exercising governmental authority.",
+                      "label_level": "\u00a7 261.22",
+                      "label_description": "Nonpublic information made available by the Board to governmental agencies and entities exercising governmental authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-10-16T22:00:09-0400",
+                      "size": 5474
+                    },
+                    {
+                      "identifier": "261.23",
+                      "label": "\u00a7 261.23 Other disclosure of confidential supervisory information.",
+                      "label_level": "\u00a7 261.23",
+                      "label_description": "Other disclosure of confidential supervisory information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5578
+                    },
+                    {
+                      "identifier": "261.24",
+                      "label": "\u00a7 261.24 Subpoenas, orders compelling production, and other process.",
+                      "label_level": "\u00a7 261.24",
+                      "label_description": "Subpoenas, orders compelling production, and other process.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-10-16T22:00:09-0400",
+                      "size": 2358
+                    }
+                  ],
+                  "descendant_range": "261.20 \u2013 261.24"
+                }
+              ],
+              "descendant_range": "261.1 \u2013 261.24"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

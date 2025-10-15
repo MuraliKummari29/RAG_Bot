@@ -1,0 +1,177 @@
+
+<div class="part" id="part-235"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2023-07-01/title-12/part-235&quot;,&quot;citation&quot;:&quot;12 CFR Part 235&quot;}">PART 235—DEBIT CARD INTERCHANGE FEES AND ROUTING (REGULATION II)
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/15/1693o-2" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 1693o-2</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph">Reg. II, <a href="https://www.federalregister.gov/citation/76-FR-43466" class="fr-reference" data-reference="76 FR 43466">76 FR 43466</a>, July 20, 2011, unless otherwise noted.
+</p></div>
+<div class="section" id="235.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2023-07-01/title-12/section-235.1","citation":"12 CFR 235.1"}'>§ 235.1 Authority and purpose.</h4>
+<div id="p-235.1(a)">
+<p class="indent-1" data-title="235.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Authority.</em>  This part is issued by the Board of Governors of the Federal Reserve System (Board) under section 920 of the Electronic Fund Transfer Act (EFTA) (<a href="https://www.govinfo.gov/link/uscode/15/1693o-2" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 1693o-2</a>, as added by section 1075 of the Dodd-Frank Wall Street Reform and Consumer Protection Act, <a href="https://www.govinfo.gov/link/plaw/111/public/203" class="publ external" target="_blank" rel="noopener noreferrer">Public Law 111-203</a>, 124 Stat. 1376 (2010)).</p>
+</div>
+<div id="p-235.1(b)"><p class="indent-1" data-title="235.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Purpose.</em>  This part implements the provisions of section 920 of the EFTA, including standards for reasonable and proportional interchange transaction fees for electronic debit transactions, standards for receiving a fraud-prevention adjustment to interchange transaction fees, exemptions from the interchange transaction fee limitations, prohibitions on evasion and circumvention, prohibitions on payment card network exclusivity arrangements and routing restrictions for debit card transactions, and reporting requirements for debit card issuers and payment card networks.</p></div>
+</div>
+
+<div class="section" id="235.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2023-07-01/title-12/section-235.2","citation":"12 CFR 235.2"}'>§ 235.2 Definitions.</h4>
+<p>For purposes of this part:</p>
+<div id="p-235.2(a)">
+<p class="indent-1" data-title="235.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Account</em> </p>
+<div id="p-235.2(a)(1)">
+<p class="indent-2" data-title="235.2(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Means a transaction, savings, or other asset account (other than an occasional or incidental credit balance in a credit plan) established for any purpose and that is located in the United States; and</p>
+</div>
+<div id="p-235.2(a)(2)">
+<p class="indent-2" data-title="235.2(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Does not include an account held under a bona fide trust agreement that is excluded by section 903(2) of the Electronic Fund Transfer Act and rules prescribed thereunder.</p>
+</div>
+</div>
+<div id="p-235.2(b)">
+<p class="indent-1" data-title="235.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Acquirer</em>  means a person that contracts directly or indirectly with a merchant to provide settlement for the merchant's electronic debit transactions over a payment card network. An acquirer does not include a person that acts only as a processor for the services it provides to the merchant.</p>
+</div>
+<div id="p-235.2(c)">
+<p class="indent-1" data-title="235.2(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Affiliate</em>  means any company that controls, is controlled by, or is under common control with another company.</p>
+</div>
+<div id="p-235.2(d)">
+<p class="indent-1" data-title="235.2(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Cardholder</em>  means the person to whom a debit card is issued.</p>
+</div>
+<div id="p-235.2(e)">
+<p class="indent-1" data-title="235.2(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <em class="paragraph-heading">Control</em>  of a company means—</p>
+<div id="p-235.2(e)(1)">
+<p class="indent-2" data-title="235.2(e)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Ownership, control, or power to vote 25 percent or more of the outstanding shares of any class of voting security of the company, directly or indirectly, or acting through one or more other persons;</p>
+</div>
+<div id="p-235.2(e)(2)">
+<p class="indent-2" data-title="235.2(e)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Control in any manner over the election of a majority of the directors, trustees, or general partners (or individuals exercising similar functions) of the company; or</p>
+</div>
+<div id="p-235.2(e)(3)">
+<p class="indent-2" data-title="235.2(e)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> The power to exercise, directly or indirectly, a controlling influence over the management or policies of the company, as the Board determines.</p>
+</div>
+</div>
+<div id="p-235.2(f)">
+<p class="indent-1" data-title="235.2(f)"><span class="paragraph-hierarchy"><span class="paren">(</span>f<span class="paren">)</span></span> <em class="paragraph-heading">Debit card</em> </p>
+<div id="p-235.2(f)(1)">
+<p class="indent-2" data-title="235.2(f)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Means any card, or other payment code or device, issued or approved for use through a payment card network to debit an account, regardless of whether authorization is based on signature, personal identification number (PIN), or other means, and regardless of whether the issuer holds the account, and</p>
+</div>
+<div id="p-235.2(f)(2)">
+<p class="indent-2" data-title="235.2(f)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Includes any general-use prepaid card; and</p>
+</div>
+<div id="p-235.2(f)(3)">
+<p class="indent-2" data-title="235.2(f)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Does not include—</p>
+<div id="p-235.2(f)(3)(i)">
+<p class="indent-3" data-title="235.2(f)(3)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Any card, or other payment code or device, that is redeemable upon presentation at only a single merchant or an affiliated group of merchants for goods or services; or</p>
+</div>
+<div id="p-235.2(f)(3)(ii)">
+<p class="indent-3" data-title="235.2(f)(3)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> A check, draft, or similar paper instrument, or an electronic representation thereof.</p>
+</div>
+</div>
+</div>
+<div id="p-235.2(g)">
+<p class="indent-1" data-title="235.2(g)"><span class="paragraph-hierarchy"><span class="paren">(</span>g<span class="paren">)</span></span> <em class="paragraph-heading">Designated automated teller machine (ATM) network</em>  means either—</p>
+<div id="p-235.2(g)(1)">
+<p class="indent-2" data-title="235.2(g)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> All ATMs identified in the name of the issuer; or</p>
+</div>
+<div id="p-235.2(g)(2)">
+<p class="indent-2" data-title="235.2(g)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Any network of ATMs identified by the issuer that provides reasonable and convenient access to the issuer's customers.</p>
+</div>
+</div>
+<div id="p-235.2(h)">
+<p class="indent-1" data-title="235.2(h)"><span class="paragraph-hierarchy"><span class="paren">(</span>h<span class="paren">)</span></span> <em class="paragraph-heading">Electronic debit transaction</em> </p>
+<div id="p-235.2(h)(1)">
+<p class="indent-2" data-title="235.2(h)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Means the use of a debit card by a person as a form of payment in the United States to initiate a debit to an account, and</p>
+</div>
+<div id="p-235.2(h)(2)">
+<p class="indent-2" data-title="235.2(h)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Does not include transactions initiated at an ATM, including cash withdrawals and balance transfers initiated at an ATM.</p>
+</div>
+</div>
+<div id="p-235.2(i)">
+<p class="indent-1" data-title="235.2(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> <em class="paragraph-heading">General-use prepaid card</em>  means a card, or other payment code or device, that is—</p>
+<div id="p-235.2(i)(1)">
+<p class="indent-2" data-title="235.2(i)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Issued on a prepaid basis in a specified amount, whether or not that amount may be increased or reloaded, in exchange for payment; and</p>
+</div>
+<div id="p-235.2(i)(2)">
+<p class="indent-2" data-title="235.2(i)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Redeemable upon presentation at multiple, unaffiliated merchants for goods or services.</p>
+</div>
+</div>
+<div id="p-235.2(j)">
+<p class="indent-1" data-title="235.2(j)"><span class="paragraph-hierarchy"><span class="paren">(</span>j<span class="paren">)</span></span> <em class="paragraph-heading">Interchange transaction fee</em>  means any fee established, charged, or received by a payment card network and paid by a merchant or an acquirer for the purpose of compensating an issuer for its involvement in an electronic debit transaction.</p>
+</div>
+<div id="p-235.2(k)">
+<p class="indent-1" data-title="235.2(k)"><span class="paragraph-hierarchy"><span class="paren">(</span>k<span class="paren">)</span></span> <em class="paragraph-heading">Issuer</em>  means any person that authorizes the use of a debit card to perform an electronic debit transaction.</p>
+</div>
+<div id="p-235.2(l)">
+<p class="indent-1" data-title="235.2(l)"><span class="paragraph-hierarchy"><span class="paren">(</span>l<span class="paren">)</span></span> <em class="paragraph-heading">Merchant</em>  means any person that accepts debit cards as payment.</p>
+</div>
+<div id="p-235.2(m)">
+<p class="indent-1" data-title="235.2(m)"><span class="paragraph-hierarchy"><span class="paren">(</span>m<span class="paren">)</span></span> <em class="paragraph-heading">Payment card network</em>  means an entity that—</p>
+<div id="p-235.2(m)(1)">
+<p class="indent-2" data-title="235.2(m)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Directly or indirectly provides the proprietary services, infrastructure, and software that route information and data to an issuer from an acquirer to conduct the authorization, clearance, and settlement of electronic debit transactions; and</p>
+</div>
+<div id="p-235.2(m)(2)">
+<p class="indent-2" data-title="235.2(m)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> A merchant uses in order to accept as a form of payment a brand of debit card or other device that may be used to carry out electronic debit transactions.</p>
+</div>
+</div>
+<div id="p-235.2(n)">
+<p class="indent-1" data-title="235.2(n)"><span class="paragraph-hierarchy"><span class="paren">(</span>n<span class="paren">)</span></span> <em class="paragraph-heading">Person</em>  means a natural person or an organization, including a corporation, government agency, estate, trust, partnership, proprietorship, cooperative, or association.</p>
+</div>
+<div id="p-235.2(o)">
+<p class="indent-1" data-title="235.2(o)"><span class="paragraph-hierarchy"><span class="paren">(</span>o<span class="paren">)</span></span> <em class="paragraph-heading">Processor</em>  means a person that processes or routes electronic debit transactions for issuers, acquirers, or merchants.</p>
+</div>
+<div id="p-235.2(p)">
+<p class="indent-1" data-title="235.2(p)"><span class="paragraph-hierarchy"><span class="paren">(</span>p<span class="paren">)</span></span> <em class="paragraph-heading">Route</em>  means to direct and send information and data to an unaffiliated entity or to an affiliated entity acting on behalf of an unaffiliated entity.</p>
+</div>
+<div id="p-235.2(q)"><p class="indent-1" data-title="235.2(q)"><span class="paragraph-hierarchy"><span class="paren">(</span>q<span class="paren">)</span></span> <em class="paragraph-heading">United States</em>  means the States, territories, and possessions of the United States, the District of Columbia, the Commonwealth of Puerto Rico, or any political subdivision of any of the foregoing.</p></div>
+</div>
+
+<div class="section" id="235.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2023-07-01/title-12/section-235.3","citation":"12 CFR 235.3"}'>§ 235.3 Reasonable and proportional interchange transaction fees.</h4>
+<div id="p-235.3(a)">
+<p class="indent-1" data-title="235.3(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">In general.</em>  The amount of any interchange transaction fee that an issuer may receive or charge with respect to an electronic debit transaction shall be reasonable and proportional to the cost incurred by the issuer with respect to the electronic debit transaction.</p>
+</div>
+<div id="p-235.3(b)">
+<p class="indent-1" data-title="235.3(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Determination of reasonable and proportional fees.</em>  An issuer complies with the requirements of <a href="/on/2023-07-01/title-12/section-235.3#p-235.3(a)" class="cfr external">paragraph (a)</a> of this section only if each interchange transaction fee received or charged by the issuer for an electronic debit transaction is no more than the sum of—</p>
+<div id="p-235.3(b)(1)">
+<p class="indent-2" data-title="235.3(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> 21 cents and;</p>
+</div>
+<div id="p-235.3(b)(2)"><p class="indent-2" data-title="235.3(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> 5 basis points multiplied by the value of the transaction.</p></div>
+</div>
+</div>
+
+<div class="section" id="235.4">
+<h4 data-hierarchy-metadata='{"path":"/on/2023-07-01/title-12/section-235.4","citation":"12 CFR 235.4"}'>§ 235.4 Fraud-prevention adjustment.</h4>
+<div id="p-235.4(a)">
+<p class="indent-1" data-title="235.4(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">In general.</em>  Subject to <a href="/on/2023-07-01/title-12/section-235.4#p-235.4(b)" class="cfr external">paragraph (b)</a> of this section, an issuer may receive or charge an amount of no more than 1 cent per transaction in addition to any interchange transaction fee it receives or charges in accordance with <a href="/on/2023-07-01/title-12/section-235.3" class="cfr external">§ 235.3</a>.</p>
+</div>
+<div id="p-235.4(b)">
+<p class="indent-1" data-title="235.4(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Issuer standards.</em> </p>
+<div id="p-235.4(b)(1)">
+<p class="indent-2" data-title="235.4(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> To be eligible to receive or charge the fraud-prevention adjustment in <a href="/on/2023-07-01/title-12/section-235.4#p-235.4(a)" class="cfr external">paragraph (a)</a> of this section, an issuer must develop and implement policies and procedures reasonably designed to take effective steps to reduce the occurrence of, and costs to all parties from, fraudulent electronic debit transactions, including through the development and implementation of cost-effective fraud-prevention technology.</p>
+</div>
+<div id="p-235.4(b)(2)">
+<p class="indent-2" data-title="235.4(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> An issuer's policies and procedures must address—</p>
+<div id="p-235.4(b)(2)(i)">
+<p class="indent-3" data-title="235.4(b)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Methods to identify and prevent fraudulent electronic debit transactions;</p>
+</div>
+<div id="p-235.4(b)(2)(ii)">
+<p class="indent-3" data-title="235.4(b)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Monitoring of the volume and value of its fraudulent electronic debit transactions;</p>
+</div>
+<div id="p-235.4(b)(2)(iii)">
+<p class="indent-3" data-title="235.4(b)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Appropriate responses to suspicious electronic debit transactions in a manner designed to limit the costs to all parties from and prevent the occurrence of future fraudulent electronic debit transactions;</p>
+</div>
+<div id="p-235.4(b)(2)(iv)">
+<p class="indent-3" data-title="235.4(b)(2)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> Methods to secure debit card and cardholder data; and</p>
+</div>
+<div id="p-235.4(b)(2)(v)">
+<p class="indent-3" data-title="235.4(b)(2)(v)"><span class="paragraph-hierarchy"><span class="paren">(</span>v<span class="paren">)</span></span> Such other factors as the issuer considers appropriate.</p>
+</div>
+</div>
+<div id="p-235.4(b)(3)">
+<p class="indent-2" data-title="235.4(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> An issuer must review, at least annually, its fraud-prevention policies and procedures, and their implementation and update them as necessary in light of—</p>
+<div id="p-235.4(b)(3)(i)">
+<p class="indent-3" data-title="235.4(b)(3)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Their effectiveness in reducing the occurrence of, and cost to all parties from, fraudulent electronic debit transactions involving the issuer;</p>
+</div>
+<div id="p-235.4(b)(3)(ii)">
+<p class="indent-3" data-title="235.4(b)(3)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Their cost-effectiveness; and</p>
+</div>
+<div id="p-235.4(b)(3)(iii)">
+<p class="indent-3" data-title="235.4(b)(3)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Changes in the types of fraud, methods used to commit fraud, and available methods for detecting and preventing 

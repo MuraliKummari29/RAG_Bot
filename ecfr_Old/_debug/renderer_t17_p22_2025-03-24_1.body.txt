@@ -1,0 +1,146 @@
+
+<div class="part" id="part-22"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2025-03-24/title-17/part-22&quot;,&quot;citation&quot;:&quot;17 CFR Part 22&quot;}">PART 22—CLEARED SWAPS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/7/1a" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 1a</a>, <a href="https://www.govinfo.gov/link/uscode/7/6d" class="usc external" target="_blank" rel="noopener noreferrer">6d</a>, <a href="https://www.govinfo.gov/link/uscode/7/7a-1" class="usc external" target="_blank" rel="noopener noreferrer">7a-1</a> as amended by <a href="https://www.govinfo.gov/link/plaw/111/public/203" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 111-203</a>, 124 Stat. 1376.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/77-FR-6371" class="fr-reference" data-reference="77 FR 6371">77 FR 6371</a>, Feb. 7, 2012, unless otherwise noted.
+</p></div>
+<div class="section" id="22.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2025-03-24/title-17/section-22.1","citation":"17 CFR 22.1"}'>§ 22.1 Definitions.</h4>
+<p>For the purposes of this part:</p>
+<div id="p-22.1(Cleared%20Swap)">
+<p class="indent-1" data-title="22.1 “Cleared Swap”" data-term="true"><em class="paragraph-hierarchy">Cleared Swap.</em>   This term refers to a transaction constituting a “cleared swap” within the meaning of section 1a(7) of the Act.</p>
+<div id="p-22.1(Cleared%20Swap)(1)">
+<p class="indent-2" data-title="22.1 “Cleared Swap” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> This term shall exclude any swap (along with money, securities, or other property received to margin, guarantee, or secure such a swap) that, pursuant to a Commission rule, regulation, or order, is (along with such money, securities, or other property) commingled with a commodity future or option (along with money, securities, or other property received to margin, guarantee, or secure such a future or option) that is segregated pursuant to section 4d(a) of the Act.</p>
+</div>
+<div id="p-22.1(Cleared%20Swap)(2)">
+<p class="indent-2" data-title="22.1 “Cleared Swap” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> This term shall include any trade or contract (along with money, securities or other property received to margin, guarantee, or secure such a trade or contract), that</p>
+<div id="p-22.1(Cleared%20Swap)(2)(i)">
+<p class="indent-3" data-title="22.1 “Cleared Swap” (2)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Would be required to be segregated pursuant to section 4d(a) of the Act, or</p>
+</div>
+<div id="p-22.1(Cleared%20Swap)(2)(ii)">
+<p class="indent-3" data-title="22.1 “Cleared Swap” (2)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Would be subject to <a href="/on/2025-03-24/title-17/section-30.7" class="cfr external">§ 30.7 of this chapter</a>, but which is, in either case, pursuant to a Commission rule, regulation, or order (or a derivatives clearing organization rule approved in accordance with <a href="/on/2025-03-24/title-17/section-39.15#p-39.15(b)(2)" class="cfr external">§ 39.15(b)(2) of this chapter</a>), commingled with a swap (along with money, securities, or other property received to margin, guarantee, or secure such a swap) in an account segregated pursuant to section 4d(f) of the Act.</p>
+</div>
+</div>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Customer)">
+<p class="indent-1" data-title="22.1 “Cleared Swaps Customer”" data-term="true"><em class="paragraph-hierarchy">Cleared Swaps Customer.</em>   This term refers to any person entering into a Cleared Swap, but shall exclude:</p>
+<div id="p-22.1(Cleared%20Swaps%20Customer)(1)">
+<p class="indent-2" data-title="22.1 “Cleared Swaps Customer” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Any owner or holder of a Cleared Swaps Proprietary Account with respect to the Cleared Swaps in such account; and</p>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Customer)(2)">
+<p class="indent-2" data-title="22.1 “Cleared Swaps Customer” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> A clearing member of a derivatives clearing organization with respect to Cleared Swaps cleared on that derivatives clearing organization. A person shall be a Cleared Swaps Customer only with respect to its Cleared Swaps.</p>
+</div>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Customer%20Account)">
+<p class="indent-1" data-title="22.1 “Cleared Swaps Customer Account”" data-term="true"><em class="paragraph-hierarchy">Cleared Swaps Customer Account.</em>   This term refers to any account for the Cleared Swaps of Cleared Swaps Customers and associated Cleared Swaps Customer Collateral that:</p>
+<div id="p-22.1(Cleared%20Swaps%20Customer%20Account)(1)">
+<p class="indent-2" data-title="22.1 “Cleared Swaps Customer Account” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A futures commission merchant maintains on behalf of Cleared Swaps Customers (including, in the case of a Collecting Futures Commission Merchant, the Cleared Swaps Customers of a Depositing Futures Commission Merchant) or</p>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Customer%20Account)(2)">
+<p class="indent-2" data-title="22.1 “Cleared Swaps Customer Account” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> A derivatives clearing organization maintains for futures commission merchants on behalf of Cleared Swaps Customers thereof.</p>
+</div>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Customer%20Collateral)">
+<p class="indent-1" data-title="22.1 “Cleared Swaps Customer Collateral”" data-term="true"><em class="paragraph-hierarchy">Cleared Swaps Customer Collateral.</em>  </p>
+<div id="p-22.1(Cleared%20Swaps%20Customer%20Collateral)(1)">
+<p class="indent-2" data-title="22.1 “Cleared Swaps Customer Collateral” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> This term means all money, securities, or other property received by a futures commission merchant or by a derivatives clearing organization from, for, or on behalf of a Cleared Swaps Customer, which money, securities, or other property:</p>
+<div id="p-22.1(Cleared%20Swaps%20Customer%20Collateral)(1)(i)">
+<p class="indent-3" data-title="22.1 “Cleared Swaps Customer Collateral” (1)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Is intended to or does margin, guarantee, or secure a Cleared Swap; or</p>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Customer%20Collateral)(1)(ii)">
+<p class="indent-3" data-title="22.1 “Cleared Swaps Customer Collateral” (1)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Constitutes, if a Cleared Swap is in the form or nature of an option, the settlement value of such option.</p>
+</div>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Customer%20Collateral)(2)">
+<p class="indent-2" data-title="22.1 “Cleared Swaps Customer Collateral” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> This term shall also include accruals, <em>i.e.,</em> all money, securities, or other property that a futures commission merchant or derivatives clearing organization receives, directly or indirectly, which is incident to or results from a Cleared Swap that a futures commission merchant intermediates for a Cleared Swaps Customer.</p>
+</div>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)">
+<p class="indent-1" data-title="22.1 “Cleared Swaps Proprietary Account”" data-term="true"><em class="paragraph-hierarchy">Cleared Swaps Proprietary Account.</em>  </p>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(1)">
+<p class="indent-2" data-title="22.1 “Cleared Swaps Proprietary Account” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> This term means an account for Cleared Swaps and associated collateral that is carried on the books and records of a futures commission merchant for persons with certain relationships with that futures commission merchant, specifically:</p>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(1)(i)">
+<p class="indent-3" data-title="22.1 “Cleared Swaps Proprietary Account” (1)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Where such account is carried for a person falling within one of the categories specified in paragraph (2) of this definition, or</p>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(1)(ii)">
+<p class="indent-3" data-title="22.1 “Cleared Swaps Proprietary Account” (1)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Where ten percent or more of such account is owned by a person falling within one of the categories specified in paragraph (2) of this definition, or</p>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(1)(iii)">
+<p class="indent-3" data-title="22.1 “Cleared Swaps Proprietary Account” (1)(iii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Where an aggregate of ten percent or more of such account is owned by more than one person falling within one or more of the categories specified in paragraph (2) of this definition.</p>
+</div>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)">
+<p class="indent-2" data-title="22.1 “Cleared Swaps Proprietary Account” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The relationships to the futures commission merchant referred to in paragraph (1) of this definition are as follows:</p>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(i)">
+<p class="indent-3" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Such individual himself, or such partnership, corporation or association itself;</p>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(ii)">
+<p class="indent-3" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> In the case of a partnership, a general partner in such partnership;</p>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(iii)">
+<p class="indent-3" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(iii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> In the case of a limited partnership, a limited or special partner in such partnership whose duties include:</p>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(iii)(A)">
+<p class="indent-4" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(iii)(A)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> The management of the partnership business or any part thereof;</p>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(iii)(B)">
+<p class="indent-4" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(iii)(B)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> The handling, on behalf of such partnership, of:</p>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(iii)(B)(1)">
+<p class="indent-5" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(iii)(B)(&lt;em&gt;1&lt;/em&gt;)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span><em>1</em><span class="paren">)</span></span> The Cleared Swaps of Cleared Swaps Customers or</p>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(iii)(B)(2)">
+<p class="indent-5" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(iii)(B)(&lt;em&gt;2&lt;/em&gt;)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span><em>2</em><span class="paren">)</span></span> The Cleared Swaps Customer Collateral;</p>
+</div>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(iii)(C)">
+<p class="indent-4" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(iii)(C)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>C<span class="paren">)</span></span> The keeping, on behalf of such partnership, of records pertaining to</p>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(iii)(C)(1)">
+<p class="indent-5" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(iii)(C)(&lt;em&gt;1&lt;/em&gt;)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span><em>1</em><span class="paren">)</span></span> the Cleared Swaps of Cleared Swaps Customers or</p>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(iii)(C)(2)">
+<p class="indent-5" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(iii)(C)(&lt;em&gt;2&lt;/em&gt;)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span><em>2</em><span class="paren">)</span></span> the Cleared Swaps Customer Collateral; or</p>
+</div>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(iii)(D)">
+<p class="indent-4" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(iii)(D)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>D<span class="paren">)</span></span> The signing or co-signing of checks or drafts on behalf of such partnership;</p>
+</div>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(iv)">
+<p class="indent-3" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(iv)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> In the case of a corporation or association, an officer, director, or owner of ten percent or more of the capital stock of such organization;</p>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(v)">
+<p class="indent-3" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(v)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>v<span class="paren">)</span></span> An employee of such individual, partnership, corporation or association whose duties include:</p>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(v)(A)">
+<p class="indent-4" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(v)(A)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> The management of the business of such individual, partnership, corporation or association or any part thereof;</p>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(v)(B)">
+<p class="indent-4" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(v)(B)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> The handling, on behalf of such individual, partnership, corporation, or association, of the Cleared Swaps of Cleared Swaps Customers or the Cleared Swaps Customer Collateral;</p>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(v)(C)">
+<p class="indent-4" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(v)(C)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>C<span class="paren">)</span></span> The keeping of records, on behalf of such individual, partnership, corporation, or association, pertaining to the Cleared Swaps of Cleared Swaps Customers or the Cleared Swaps Customer Collateral; or</p>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(v)(D)">
+<p class="indent-4" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(v)(D)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>D<span class="paren">)</span></span> The signing or co-signing of checks or drafts on behalf of such individual, partnership, corporation, or association;</p>
+</div>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(vi)">
+<p class="indent-3" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(vi)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>vi<span class="paren">)</span></span> A spouse or minor dependent living in the same household of any of the foregoing persons;</p>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(vii)">
+<p class="indent-3" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(vii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>vii<span class="paren">)</span></span> A business affiliate that, directly or indirectly, controls such individual, partnership, corporation, or association; or</p>
+</div>
+<div id="p-22.1(Cleared%20Swaps%20Proprietary%20Account)(2)(viii)">
+<p class="indent-3" data-title="22.1 “Cleared Swaps Proprietary Account” (2)(viii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>viii<span class="paren">)</span></span> A business affiliate that, directly or indirectly, is controlled by or is under common control with, such individual, partnership, corporation or association. <em>Provided, however,</em> that an account owned by any shareholder or member of a cooperative association of producers, within the meaning of section 6a of the Act, which association is registered as a futures commission merchant and carries such account on its records, shall be deemed to be a Cleared Swaps Customer Account and not a Cleared Swaps Proprietary Account of such association, unless the shareholder or member is an officer, director, or manager of the association.</p>
+</div>
+</div>
+</div>
+<div id="p-22.1(Clearing%20Member)">
+<p class="indent-1" data-title="22.1 “Clearing Member”" data-term="true"><em class="paragraph-hierarchy">Clearing Member.</em>   This term means any person that has clearing privileges such that it can process, clear and settle trades through a derivatives clearing organization on behalf of itself or others. The derivatives clearing organization need not be organized as a membership organization.</p>
+</div>
+<div id="p-22.1(Collecting%20Futures%20Commission%20Merchant)">
+<p class="indent-1" data-title="22.1 “Collecting Futures Commission Merchant”" data-term="true"><em class="paragraph-hierarchy">Collecting Futures Commission Merchant.</em>   A futures commission merchant that carries Cleared Swaps on behalf of another futures commission merchant and the Cleared Swaps Customers of the latter futures commission merchant, and as part of carrying such Cleared Swaps, collects Cleared Swaps Customer Collateral.</p>
+</div>
+<div id="p-22.1(Commingle)">
+<p class="indent-1" data-title="22.1 “Commingle”" data-term="true"><em class="paragraph-hierarchy">Commingle.</em>   To commingle two or more items means to hold su

@@ -1,0 +1,1550 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39604334,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5270439,
+      "children": [
+        {
+          "identifier": "192",
+          "label": "Part 192\u2014Conversions from Mutual to Stock Form",
+          "label_level": "Part 192",
+          "label_description": "Conversions from Mutual to Stock Form",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 141974,
+          "children": [
+            {
+              "identifier": "192.5",
+              "label": "\u00a7 192.5 Purpose, prescribed forms, waiver.",
+              "label_level": "\u00a7 192.5",
+              "label_description": "Purpose, prescribed forms, waiver.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-08-14T20:00:11-0400",
+              "size": 2374
+            },
+            {
+              "identifier": "192.7",
+              "label": "\u00a7 192.7 Electronic filing.",
+              "label_level": "\u00a7 192.7",
+              "label_description": "Electronic filing.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-08-14T20:00:11-0400",
+              "size": 502
+            },
+            {
+              "identifier": "192.8",
+              "label": "\u00a7 192.8 Computation of time.",
+              "label_level": "\u00a7 192.8",
+              "label_description": "Computation of time.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-08-14T20:00:11-0400",
+              "size": 590
+            },
+            {
+              "identifier": "192.10",
+              "label": "\u00a7 192.10 Forming a holding company upon conversion.",
+              "label_level": "\u00a7 192.10",
+              "label_description": "Forming a holding company upon conversion.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-08-14T20:00:11-0400",
+              "size": 746
+            },
+            {
+              "identifier": "192.15",
+              "label": "\u00a7 192.15 Forming a charitable organization upon conversion.",
+              "label_level": "\u00a7 192.15",
+              "label_description": "Forming a charitable organization upon conversion.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-08-14T20:00:11-0400",
+              "size": 496
+            },
+            {
+              "identifier": "192.20",
+              "label": "\u00a7 192.20 Acquiring another insured depository institution upon conversion.",
+              "label_level": "\u00a7 192.20",
+              "label_description": "Acquiring another insured depository institution upon conversion.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-08-14T20:00:11-0400",
+              "size": 453
+            },
+            {
+              "identifier": "192.25",
+              "label": "\u00a7 192.25 Definitions.",
+              "label_level": "\u00a7 192.25",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-11-02T21:00:11-0500",
+              "size": 9439
+            },
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014Standard Conversions",
+              "label_level": "Subpart A",
+              "label_description": "Standard Conversions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 111305,
+              "children": [
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR6ce5703c620123e",
+                  "label": "Prior to Conversion",
+                  "label_level": "Prior to Conversion",
+                  "label_description": "Prior to Conversion",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 8110,
+                  "children": [
+                    {
+                      "identifier": "192.100",
+                      "label": "\u00a7 192.100 Preparing for a conversion.",
+                      "label_level": "\u00a7 192.100",
+                      "label_description": "Preparing for a conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1236
+                    },
+                    {
+                      "identifier": "192.105",
+                      "label": "\u00a7 192.105 Information required in business plan.",
+                      "label_level": "\u00a7 192.105",
+                      "label_description": "Information required in business plan.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 2820
+                    },
+                    {
+                      "identifier": "192.110",
+                      "label": "\u00a7 192.110 Review of business plan by chief executive officer and board of directors.",
+                      "label_level": "\u00a7 192.110",
+                      "label_description": "Review of business plan by chief executive officer and board of directors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 982
+                    },
+                    {
+                      "identifier": "192.115",
+                      "label": "\u00a7 192.115 Review of business plan by the appropriate Federal banking agency.",
+                      "label_level": "\u00a7 192.115",
+                      "label_description": "Review of business plan by the appropriate Federal banking agency.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1666
+                    },
+                    {
+                      "identifier": "192.120",
+                      "label": "\u00a7 192.120 Confidentiality of conversion information.",
+                      "label_level": "\u00a7 192.120",
+                      "label_description": "Confidentiality of conversion information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1406
+                    }
+                  ],
+                  "descendant_range": "192.100 \u2013 192.120"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR072e072fcb862bd",
+                  "label": "Plan of Conversion",
+                  "label_level": "Plan of Conversion",
+                  "label_description": "Plan of Conversion",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 7301,
+                  "children": [
+                    {
+                      "identifier": "192.125",
+                      "label": "\u00a7 192.125 Adoption of plan of conversion by board of directors.",
+                      "label_level": "\u00a7 192.125",
+                      "label_description": "Adoption of plan of conversion by board of directors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 670
+                    },
+                    {
+                      "identifier": "192.130",
+                      "label": "\u00a7 192.130 Information required in plan of conversion.",
+                      "label_level": "\u00a7 192.130",
+                      "label_description": "Information required in plan of conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 707
+                    },
+                    {
+                      "identifier": "192.135",
+                      "label": "\u00a7 192.135 Notifying members of adopted plan of conversion.",
+                      "label_level": "\u00a7 192.135",
+                      "label_description": "Notifying members of adopted plan of conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 5447
+                    },
+                    {
+                      "identifier": "192.140",
+                      "label": "\u00a7 192.140 Amendments to plan of conversion.",
+                      "label_level": "\u00a7 192.140",
+                      "label_description": "Amendments to plan of conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 477
+                    }
+                  ],
+                  "descendant_range": "192.125 \u2013 192.140"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFRe5edd249f4ecb5d",
+                  "label": "Filing Requirements",
+                  "label_level": "Filing Requirements",
+                  "label_description": "Filing Requirements",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 4854,
+                  "children": [
+                    {
+                      "identifier": "192.150",
+                      "label": "\u00a7 192.150 Information required in an application for conversion.",
+                      "label_level": "\u00a7 192.150",
+                      "label_description": "Information required in an application for conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 2056
+                    },
+                    {
+                      "identifier": "192.155",
+                      "label": "\u00a7 192.155 Filing an application for conversion.",
+                      "label_level": "\u00a7 192.155",
+                      "label_description": "Filing an application for conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 437
+                    },
+                    {
+                      "identifier": "192.160",
+                      "label": "\u00a7 192.160 Request for confidential treatment.",
+                      "label_level": "\u00a7 192.160",
+                      "label_description": "Request for confidential treatment.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1747
+                    },
+                    {
+                      "identifier": "192.165",
+                      "label": "\u00a7 192.165 Amendments to an application for conversion.",
+                      "label_level": "\u00a7 192.165",
+                      "label_description": "Amendments to an application for conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 614
+                    }
+                  ],
+                  "descendant_range": "192.150 \u2013 192.165"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR79aeaaec8d880ed",
+                  "label": "Notice of Filing of Application and Comment Process",
+                  "label_level": "Notice of Filing of Application and Comment Process",
+                  "label_description": "Notice of Filing of Application and Comment Process",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 1330,
+                  "children": [
+                    {
+                      "identifier": "192.180",
+                      "label": "\u00a7 192.180 Public notice of an application for conversion.",
+                      "label_level": "\u00a7 192.180",
+                      "label_description": "Public notice of an application for conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 936
+                    },
+                    {
+                      "identifier": "192.185",
+                      "label": "\u00a7 192.185 Public comment on application for conversion.",
+                      "label_level": "\u00a7 192.185",
+                      "label_description": "Public comment on application for conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 394
+                    }
+                  ],
+                  "descendant_range": "192.180 \u2013 192.185"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFRe1ee48c731c0329",
+                  "label": "Agency Review of the Application for Conversion",
+                  "label_level": "Agency Review of the Application for Conversion",
+                  "label_description": "Agency Review of the Application for Conversion",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 5655,
+                  "children": [
+                    {
+                      "identifier": "192.200",
+                      "label": "\u00a7 192.200 Review, approval, or denial of application for conversion.",
+                      "label_level": "\u00a7 192.200",
+                      "label_description": "Review, approval, or denial of application for conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 4392
+                    },
+                    {
+                      "identifier": "192.205",
+                      "label": "\u00a7 192.205 Court review of final action on application for conversion.",
+                      "label_level": "\u00a7 192.205",
+                      "label_description": "Court review of final action on application for conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-11-02T21:00:11-0500",
+                      "size": 1263
+                    }
+                  ],
+                  "descendant_range": "192.200 \u2013 192.205"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR0c9859de150fa63",
+                  "label": "Vote by Members",
+                  "label_level": "Vote by Members",
+                  "label_description": "Vote by Members",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 4382,
+                  "children": [
+                    {
+                      "identifier": "192.225",
+                      "label": "\u00a7 192.225 Approval of plan of conversion by members.",
+                      "label_level": "\u00a7 192.225",
+                      "label_description": "Approval of plan of conversion by members.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1305
+                    },
+                    {
+                      "identifier": "192.230",
+                      "label": "\u00a7 192.230 Members' voting eligibility.",
+                      "label_level": "\u00a7 192.230",
+                      "label_description": "Members' voting eligibility.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 593
+                    },
+                    {
+                      "identifier": "192.235",
+                      "label": "\u00a7 192.235 Notice of members' meeting.",
+                      "label_level": "\u00a7 192.235",
+                      "label_description": "Notice of members' meeting.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1152
+                    },
+                    {
+                      "identifier": "192.240",
+                      "label": "\u00a7 192.240 Submission of documents to the appropriate Federal banking agency after the members' meeting.",
+                      "label_level": "\u00a7 192.240",
+                      "label_description": "Submission of documents to the appropriate Federal banking agency after the members' meeting.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-11-02T21:00:11-0500",
+                      "size": 1332
+                    }
+                  ],
+                  "descendant_range": "192.225 \u2013 192.240"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR1f48f70c071404a",
+                  "label": "Proxy Solicitation",
+                  "label_level": "Proxy Solicitation",
+                  "label_description": "Proxy Solicitation",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 10856,
+                  "children": [
+                    {
+                      "identifier": "192.250",
+                      "label": "\u00a7 192.250 Compliance with proxy solicitation provisions.",
+                      "label_level": "\u00a7 192.250",
+                      "label_description": "Compliance with proxy solicitation provisions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1421
+                    },
+                    {
+                      "identifier": "192.255",
+                      "label": "\u00a7 192.255 Form of proxy requirements.",
+                      "label_level": "\u00a7 192.255",
+                      "label_description": "Form of proxy requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1460
+                    },
+                    {
+                      "identifier": "192.260",
+                      "label": "\u00a7 192.260 Previously executed proxies.",
+                      "label_level": "\u00a7 192.260",
+                      "label_description": "Previously executed proxies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 548
+                    },
+                    {
+                      "identifier": "192.265",
+                      "label": "\u00a7 192.265 Proxies executed under this part.",
+                      "label_level": "\u00a7 192.265",
+                      "label_description": "Proxies executed under this part.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 562
+                    },
+                    {
+                      "identifier": "192.270",
+                      "label": "\u00a7 192.270 Proxy statement requirements.",
+                      "label_level": "\u00a7 192.270",
+                      "label_description": "Proxy statement requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 946
+                    },
+                    {
+                      "identifier": "192.275",
+                      "label": "\u00a7 192.275 Filing revised proxy materials.",
+                      "label_level": "\u00a7 192.275",
+                      "label_description": "Filing revised proxy materials.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1471
+                    },
+                    {
+                      "identifier": "192.280",
+                      "label": "\u00a7 192.280 Mailing member's proxy solicitation materials.",
+                      "label_level": "\u00a7 192.280",
+                      "label_description": "Mailing member's proxy solicitation materials.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1874
+                    },
+                    {
+                      "identifier": "192.285",
+                      "label": "\u00a7 192.285 Prohibited solicitations.",
+                      "label_level": "\u00a7 192.285",
+                      "label_description": "Prohibited solicitations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1364
+                    },
+                    {
+                      "identifier": "192.290",
+                      "label": "\u00a7 192.290 Remedial measures for prohibited solicitations.",
+                      "label_level": "\u00a7 192.290",
+                      "label_description": "Remedial measures for prohibited solicitations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 731
+                    },
+                    {
+                      "identifier": "192.295",
+                      "label": "\u00a7 192.295 Re-solicitation of proxies.",
+                      "label_level": "\u00a7 192.295",
+                      "label_description": "Re-solicitation of proxies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 479
+                    }
+                  ],
+                  "descendant_range": "192.250 \u2013 192.295"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR3542f13e2ef6143",
+                  "label": "Offering Circular",
+                  "label_level": "Offering Circular",
+                  "label_description": "Offering Circular",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 4616,
+                  "children": [
+                    {
+                      "identifier": "192.300",
+                      "label": "\u00a7 192.300 Offering circular requirements.",
+                      "label_level": "\u00a7 192.300",
+                      "label_description": "Offering circular requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1906
+                    },
+                    {
+                      "identifier": "192.305",
+                      "label": "\u00a7 192.305 Distribution of offering circular.",
+                      "label_level": "\u00a7 192.305",
+                      "label_description": "Distribution of offering circular.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1311
+                    },
+                    {
+                      "identifier": "192.310",
+                      "label": "\u00a7 192.310 Filing a post-effective amendment to an offering circular.",
+                      "label_level": "\u00a7 192.310",
+                      "label_description": "Filing a post-effective amendment to an offering circular.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1399
+                    }
+                  ],
+                  "descendant_range": "192.300 \u2013 192.310"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFRcb79ee7ce698072",
+                  "label": "Offers and Sales of Stock",
+                  "label_level": "Offers and Sales of Stock",
+                  "label_description": "Offers and Sales of Stock",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 21793,
+                  "children": [
+                    {
+                      "identifier": "192.320",
+                      "label": "\u00a7 192.320 Order of priority to purchase conversion shares.",
+                      "label_level": "\u00a7 192.320",
+                      "label_description": "Order of priority to purchase conversion shares.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 660
+                    },
+                    {
+                      "identifier": "192.325",
+                      "label": "\u00a7 192.325 Timing of offer to sell conversion shares.",
+                      "label_level": "\u00a7 192.325",
+                      "label_description": "Timing of offer to sell conversion shares.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 628
+                    },
+                    {
+                      "identifier": "192.330",
+                      "label": "\u00a7 192.330 Pricing of conversion shares.",
+                      "label_level": "\u00a7 192.330",
+                      "label_description": "Pricing of conversion shares.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1373
+                    },
+                    {
+                      "identifier": "192.335",
+                      "label": "\u00a7 192.335 Procedures for the sale of conversion shares.",
+                      "label_level": "\u00a7 192.335",
+                      "label_description": "Procedures for the sale of conversion shares.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1984
+                    },
+                    {
+                      "identifier": "192.340",
+                      "label": "\u00a7 192.340 Prohibited sales practices.",
+                      "label_level": "\u00a7 192.340",
+                      "label_description": "Prohibited sales practices.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 2332
+                    },
+                    {
+                      "identifier": "192.345",
+                      "label": "\u00a7 192.345 Permissible forms of subscriber payment.",
+                      "label_level": "\u00a7 192.345",
+                      "label_description": "Permissible forms of subscriber payment.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 721
+                    },
+                    {
+                      "identifier": "192.350",
+                      "label": "\u00a7 192.350 Interest on payments for conversion shares.",
+                      "label_level": "\u00a7 192.350",
+                      "label_description": "Interest on payments for conversion shares.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1310
+                    },
+                    {
+                      "identifier": "192.355",
+                      "label": "\u00a7 192.355 Subscription rights for eligible account holders and supplemental eligible account holders.",
+                      "label_level": "\u00a7 192.355",
+                      "label_description": "Subscription rights for eligible account holders and supplemental eligible account holders.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1666
+                    },
+                    {
+                      "identifier": "192.360",
+                      "label": "\u00a7 192.360 Officers, directors, and associates as eligible account holders.",
+                      "label_level": "\u00a7 192.360",
+                      "label_description": "Officers, directors, and associates as eligible account holders.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 695
+                    },
+                    {
+                      "identifier": "192.365",
+                      "label": "\u00a7 192.365 Purchase of conversion shares by other voting members.",
+                      "label_level": "\u00a7 192.365",
+                      "label_description": "Purchase of conversion shares by other voting members.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1034
+                    },
+                    {
+                      "identifier": "192.370",
+                      "label": "\u00a7 192.370 Limits on aggregate purchases by officers, directors, and associates.",
+                      "label_level": "\u00a7 192.370",
+                      "label_description": "Limits on aggregate purchases by officers, directors, and associates.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 2641
+                    },
+                    {
+                      "identifier": "192.375",
+                      "label": "\u00a7 192.375 Allocation of oversubscribed conversion shares.",
+                      "label_level": "\u00a7 192.375",
+                      "label_description": "Allocation of oversubscribed conversion shares.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 2064
+                    },
+                    {
+                      "identifier": "192.380",
+                      "label": "\u00a7 192.380 Purchase of conversion shares by employee stock ownership plan.",
+                      "label_level": "\u00a7 192.380",
+                      "label_description": "Purchase of conversion shares by employee stock ownership plan.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1633
+                    },
+                    {
+                      "identifier": "192.385",
+                      "label": "\u00a7 192.385 Purchase limitations.",
+                      "label_level": "\u00a7 192.385",
+                      "label_description": "Purchase limitations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1582
+                    },
+                    {
+                      "identifier": "192.390",
+                      "label": "\u00a7 192.390 Community offering of conversion shares.",
+                      "label_level": "\u00a7 192.390",
+                      "label_description": "Community offering of conversion shares.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 711
+                    },
+                    {
+                      "identifier": "192.395",
+                      "label": "\u00a7 192.395 Other conditions for community and public offerings.",
+                      "label_level": "\u00a7 192.395",
+                      "label_description": "Other conditions for community and public offerings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 759
+                    }
+                  ],
+                  "descendant_range": "192.320 \u2013 192.395"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR9a7490d1c0ea607",
+                  "label": "Completion of the Offering",
+                  "label_level": "Completion of the Offering",
+                  "label_description": "Completion of the Offering",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 17035,
+                  "children": [
+                    {
+                      "identifier": "192.400",
+                      "label": "\u00a7 192.400 Time period for completion of sale of stock.",
+                      "label_level": "\u00a7 192.400",
+                      "label_description": "Time period for completion of sale of stock.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 445
+                    },
+                    {
+                      "identifier": "192.405",
+                      "label": "\u00a7 192.405 Extension of the offering period.",
+                      "label_level": "\u00a7 192.405",
+                      "label_description": "Extension of the offering period.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-11-02T21:00:11-0500",
+                      "size": 1148
+                    },
+                    {
+                      "identifier": "192.420",
+                      "label": "\u00a7 192.420 Time period for completion of conversion.",
+                      "label_level": "\u00a7 192.420",
+                      "label_description": "Time period for completion of conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 803
+                    },
+                    {
+                      "identifier": "192.425",
+                      "label": "\u00a7 192.425 Termination of conversion.",
+                      "label_level": "\u00a7 192.425",
+                      "label_description": "Termination of conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 570
+                    },
+                    {
+                      "identifier": "192.430",
+                      "label": "\u00a7 192.430 Charter amendments.",
+                      "label_level": "\u00a7 192.430",
+                      "label_description": "Charter amendments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 2944
+                    },
+                    {
+                      "identifier": "192.435",
+                      "label": "\u00a7 192.435 Corporate existence after conversion.",
+                      "label_level": "\u00a7 192.435",
+                      "label_description": "Corporate existence after conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 444
+                    },
+                    {
+                      "identifier": "192.440",
+                      "label": "\u00a7 192.440 Stockholder voting rights after conversion.",
+                      "label_level": "\u00a7 192.440",
+                      "label_description": "Stockholder voting rights after conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 383
+                    },
+                    {
+                      "identifier": "192.445",
+                      "label": "\u00a7 192.445 Savings account holder's account after conversion.",
+                      "label_level": "\u00a7 192.445",
+                      "label_description": "Savings account holder's account after conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1213
+                    },
+                    {
+                      "identifier": "192.450",
+                      "label": "\u00a7 192.450 Liquidation accounts.",
+                      "label_level": "\u00a7 192.450",
+                      "label_description": "Liquidation accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1179
+                    },
+                    {
+                      "identifier": "192.455",
+                      "label": "\u00a7 192.455 Initial balance of liquidation account.",
+                      "label_level": "\u00a7 192.455",
+                      "label_description": "Initial balance of liquidation account.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 427
+                    },
+                    {
+                      "identifier": "192.460",
+                      "label": "\u00a7 192.460 Initial balance of liquidation sub-account.",
+                      "label_level": "\u00a7 192.460",
+                      "label_description": "Initial balance of liquidation sub-account.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 2705
+                    },
+                    {
+                      "identifier": "192.465",
+                      "label": "\u00a7 192.465 Retention of voting rights based on liquidation sub-accounts.",
+                      "label_level": "\u00a7 192.465",
+                      "label_description": "Retention of voting rights based on liquidation sub-accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 421
+                    },
+                    {
+                      "identifier": "192.470",
+                      "label": "\u00a7 192.470 Required adjustments to liquidation sub-accounts.",
+                      "label_level": "\u00a7 192.470",
+                      "label_description": "Required adjustments to liquidation sub-accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 2154
+                    },
+                    {
+                      "identifier": "192.475",
+                      "label": "\u00a7 192.475 Definition of liquidation.",
+                      "label_level": "\u00a7 192.475",
+                      "label_description": "Definition of liquidation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 868
+                    },
+                    {
+                      "identifier": "192.480",
+                      "label": "\u00a7 192.480 Effect of liquidation account on net worth.",
+                      "label_level": "\u00a7 192.480",
+                      "label_description": "Effect of liquidation account on net worth.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 339
+                    },
+                    {
+                      "identifier": "192.485",
+                      "label": "\u00a7 192.485 Required liquidation account provision in new Federal charter.",
+                      "label_level": "\u00a7 192.485",
+                      "label_description": "Required liquidation account provision in new Federal charter.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2022-05-23T22:10:08-0400",
+                      "size": 992
+                    }
+                  ],
+                  "descendant_range": "192.400 \u2013 192.485"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFRefcc9d7b2fd6385",
+                  "label": "Post-Conversion",
+                  "label_level": "Post-Conversion",
+                  "label_description": "Post-Conversion",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 17659,
+                  "children": [
+                    {
+                      "identifier": "192.500",
+                      "label": "\u00a7 192.500 Permissible management stock benefit plans after conversion.",
+                      "label_level": "\u00a7 192.500",
+                      "label_description": "Permissible management stock benefit plans after conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 5471
+                    },
+                    {
+                      "identifier": "192.505",
+                      "label": "\u00a7 192.505 Restrictions on the trading of shares by directors, officers, and associates.",
+                      "label_level": "\u00a7 192.505",
+                      "label_description": "Restrictions on the trading of shares by directors, officers, and associates.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1705
+                    },
+                    {
+                      "identifier": "192.510",
+                      "label": "\u00a7 192.510 Repurchase of shares after conversion.",
+                      "label_level": "\u00a7 192.510",
+                      "label_description": "Repurchase of shares after conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 2496
+                    },
+                    {
+                      "identifier": "192.515",
+                      "label": "\u00a7 192.515 Information to be filed with Federal banking agency prior to repurchase of shares.",
+                      "label_level": "\u00a7 192.515",
+                      "label_description": "Information to be filed with Federal banking agency prior to repurchase of shares.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1984
+                    },
+                    {
+                      "identifier": "192.520",
+                      "label": "\u00a7 192.520 Declaring and paying dividends after the conversion.",
+                      "label_level": "\u00a7 192.520",
+                      "label_description": "Declaring and paying dividends after the conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 939
+                    },
+                    {
+                      "identifier": "192.525",
+                      "label": "\u00a7 192.525 Restrictions on acquisition of shares after conversion.",
+                      "label_level": "\u00a7 192.525",
+                      "label_description": "Restrictions on acquisition of shares after conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 3783
+                    },
+                    {
+                      "identifier": "192.530",
+                      "label": "\u00a7 192.530 Other post-conversion requirements.",
+                      "label_level": "\u00a7 192.530",
+                      "label_description": "Other post-conversion requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-11-02T21:00:11-0500",
+                      "size": 1281
+                    }
+                  ],
+                  "descendant_range": "192.500 \u2013 192.530"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR71a573f736881b0",
+                  "label": "Contributions to Charitable Organizations",
+                  "label_level": "Contributions to Charitable Organizations",
+                  "label_description": "Contributions to Charitable Organizations",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 7714,
+                  "children": [
+                    {
+                      "identifier": "192.550",
+                      "label": "\u00a7 192.550 Donating conversion shares or conversion proceeds to a charitable organization.",
+                      "label_level": "\u00a7 192.550",
+                      "label_description": "Donating conversion shares or conversion proceeds to a charitable organization.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 779
+                    },
+                    {
+                      "identifier": "192.555",
+                      "label": "\u00a7 192.555 Member approval of charitable contributions.",
+                      "label_level": "\u00a7 192.555",
+                      "label_description": "Member approval of charitable contributions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 766
+                    },
+                    {
+                      "identifier": "192.560",
+                      "label": "\u00a7 192.560 Limitations on charitable contributions.",
+                      "label_level": "\u00a7 192.560",
+                      "label_description": "Limitations on charitable contributions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 800
+                    },
+                    {
+                      "identifier": "192.565",
+                      "label": "\u00a7 192.565 Contents of organizational documents of charitable organization.",
+                      "label_level": "\u00a7 192.565",
+                      "label_description": "Contents of organizational documents of charitable organization.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1548
+                    },
+                    {
+                      "identifier": "192.570",
+                      "label": "\u00a7 192.570 Conflicts of interest among directors.",
+                      "label_level": "\u00a7 192.570",
+                      "label_description": "Conflicts of interest among directors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1221
+                    },
+                    {
+                      "identifier": "192.575",
+                      "label": "\u00a7 192.575 Other requirements for charitable organizations.",
+                      "label_level": "\u00a7 192.575",
+                      "label_description": "Other requirements for charitable organizations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 2600
+                    }
+                  ],
+                  "descendant_range": "192.550 \u2013 192.575"
+                }
+              ],
+              "descendant_range": "192.100 \u2013 192.575"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Voluntary Supervisory Conversions",
+              "label_level": "Subpart B",
+              "label_description": "Voluntary Supervisory Conversions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 16069,
+              "children": [
+                {
+                  "identifier": "192.600",
+                  "label": "\u00a7 192.600 Voluntary supervisory conversions.",
+                  "label_level": "\u00a7 192.600",
+                  "label_description": "Voluntary supervisory conversions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-08-14T20:00:11-0400",
+                  "size": 706
+                },
+                {
+                  "identifier": "192.605",
+                  "label": "\u00a7 192.605 Conducting a voluntary supervisory conversion.",
+                  "label_level": "\u00a7 192.605",
+                  "label_description": "Conducting a voluntary supervisory conversion.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-08-14T20:00:11-0400",
+                  "size": 1059
+                },
+                {
+                  "identifier": "192.610",
+                  "label": "\u00a7 192.610 Member rights in a voluntary supervisory conversion.",
+                  "label_level": "\u00a7 192.610",
+                  "label_description": "Member rights in a voluntary supervisory conversion.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-08-14T20:00:11-0400",
+                  "size": 642
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR58594912c245277",
+                  "label": "Eligibility",
+                  "label_level": "Eligibility",
+                  "label_description": "Eligibility",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 2904,
+                  "children": [
+                    {
+                      "identifier": "192.625",
+                      "label": "\u00a7 192.625 Eligibility for a voluntary supervisory conversion.",
+                      "label_level": "\u00a7 192.625",
+                      "label_description": "Eligibility for a voluntary supervisory conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1722
+                    },
+                    {
+                      "identifier": "192.630",
+                      "label": "\u00a7 192.630 Eligibility of State-chartered savings bank for voluntary supervisory conversion.",
+                      "label_level": "\u00a7 192.630",
+                      "label_description": "Eligibility of State-chartered savings bank for voluntary supervisory conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-11-02T21:00:11-0500",
+                      "size": 1182
+                    }
+                  ],
+                  "descendant_range": "192.625 \u2013 192.630"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFRb9c2c91f1bc0ddc",
+                  "label": "Plan of Supervisory Conversion",
+                  "label_level": "Plan of Supervisory Conversion",
+                  "label_description": "Plan of Supervisory Conversion",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 853,
+                  "children": [
+                    {
+                      "identifier": "192.650",
+                      "label": "\u00a7 192.650 Contents of plan of voluntary supervisory conversion.",
+                      "label_level": "\u00a7 192.650",
+                      "label_description": "Contents of plan of voluntary supervisory conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 853
+                    }
+                  ],
+                  "descendant_range": "192.650"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR84467ec5436ed49",
+                  "label": "Voluntary Supervisory Conversion Application",
+                  "label_level": "Voluntary Supervisory Conversion Application",
+                  "label_description": "Voluntary Supervisory Conversion Application",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 5155,
+                  "children": [
+                    {
+                      "identifier": "192.660",
+                      "label": "\u00a7 192.660 Contents of voluntary supervisory conversion application.",
+                      "label_level": "\u00a7 192.660",
+                      "label_description": "Contents of voluntary supervisory conversion application.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 5155
+                    }
+                  ],
+                  "descendant_range": "192.660"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR084729c02025c5b",
+                  "label": "Appropriate Federal Banking Agency Review of the Voluntary Supervisory Conversion Application",
+                  "label_level": "Appropriate Federal Banking Agency Review of the Voluntary Supervisory Conversion Application",
+                  "label_description": "Appropriate Federal Banking Agency Review of the Voluntary Supervisory Conversion Application",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 3712,
+                  "children": [
+                    {
+                      "identifier": "192.670",
+                      "label": "\u00a7 192.670 Approval of voluntary supervisory conversion application.",
+                      "label_level": "\u00a7 192.670",
+                      "label_description": "Approval of voluntary supervisory conversion application.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 1562
+                    },
+                    {
+                      "identifier": "192.675",
+                      "label": "\u00a7 192.675 Conditions imposed upon approval of voluntary supervisory conversion application.",
+                      "label_level": "\u00a7 192.675",
+                      "label_description": "Conditions imposed upon approval of voluntary supervisory conversion application.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 2150
+                    }
+                  ],
+                  "descendant_range": "192.670 \u2013 192.675"
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR100f4055c7032b8",
+                  "label": "Offers and Sales of Stock",
+                  "label_level": "Offers and Sales of Stock",
+                  "label_description": "Offers and Sales of Stock",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 1038,
+                  "children": [
+                    {
+                      "identifier": "192.680",
+                      "label": "\u00a7 192.680 Offer and sale of shares in a voluntary supervisory conversion.",
+                      "label_level": "\u00a7 192.680",
+                      "label_description": "Offer and sale of shares in a voluntary supervisory conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 475
+                    },
+                    {
+                      "identifier": "192.690",
+                      "label": "\u00a7 192.690 Restrictions on acquisition of additional shares after voluntary supervisory conversion.",
+                      "label_level": "\u00a7 192.690",
+                      "label_description": "Restrictions on acquisition of additional shares after voluntary supervisory conversion.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2020-08-14T20:00:11-0400",
+                      "size": 563
+                    }
+                  ],
+                  "descendant_range": "192.680 \u2013 192.690"
+                }
+              ],
+              "descendant_range": "192.600 \u2013 192.690"
+            }
+          ],
+          "descendant_range": "192.5 \u2013 192.690"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

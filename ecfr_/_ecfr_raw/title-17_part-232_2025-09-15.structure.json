@@ -1,0 +1,597 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17294917,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10991812,
+      "children": [
+        {
+          "identifier": "232",
+          "label": "Part 232\u2014Regulation S-T\u2014General Rules and Regulations for Electronic Filings",
+          "label_level": "Part 232",
+          "label_description": "Regulation S-T\u2014General Rules and Regulations for Electronic Filings",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "3"
+          ],
+          "size": 158552,
+          "children": [
+            {
+              "generated_id": true,
+              "identifier": "ECFRb47776402eba41a",
+              "label": "General",
+              "label_level": "General",
+              "label_description": "General",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 31214,
+              "children": [
+                {
+                  "identifier": "232.10",
+                  "label": "\u00a7 232.10 Application of part 232.",
+                  "label_level": "\u00a7 232.10",
+                  "label_description": "Application of part 232.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 4342
+                },
+                {
+                  "identifier": "232.11",
+                  "label": "\u00a7 232.11 Definition of terms used in this part.",
+                  "label_level": "\u00a7 232.11",
+                  "label_description": "Definition of terms used in this part.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 15256
+                },
+                {
+                  "identifier": "232.12",
+                  "label": "\u00a7 232.12 Business hours of the Commission.",
+                  "label_level": "\u00a7 232.12",
+                  "label_description": "Business hours of the Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-21T21:50:27-0400",
+                  "size": 1602
+                },
+                {
+                  "identifier": "232.13",
+                  "label": "\u00a7 232.13 Date of filing; adjustment of filing date.",
+                  "label_level": "\u00a7 232.13",
+                  "label_description": "Date of filing; adjustment of filing date.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-02-06T20:50:07-0500",
+                  "size": 4947
+                },
+                {
+                  "identifier": "232.14",
+                  "label": "\u00a7 232.14 Paper filings not accepted without exemption.",
+                  "label_level": "\u00a7 232.14",
+                  "label_description": "Paper filings not accepted without exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 669
+                },
+                {
+                  "identifier": "232.15",
+                  "label": "\u00a7 232.15 Administration of EDGAR.",
+                  "label_level": "\u00a7 232.15",
+                  "label_description": "Administration of EDGAR.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-02-04T20:40:05-0500",
+                  "size": 4398
+                }
+              ],
+              "descendant_range": "232.10 \u2013 232.15"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRbb4b18809a52a60",
+              "label": "Electronic Filing Requirements",
+              "label_level": "Electronic Filing Requirements",
+              "label_description": "Electronic Filing Requirements",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 37669,
+              "children": [
+                {
+                  "identifier": "232.100",
+                  "label": "\u00a7 232.100 Persons and entities subject to mandated electronic filing.",
+                  "label_level": "\u00a7 232.100",
+                  "label_description": "Persons and entities subject to mandated electronic filing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 1135
+                },
+                {
+                  "identifier": "232.101",
+                  "label": "\u00a7 232.101 Mandated electronic submissions and exceptions.",
+                  "label_level": "\u00a7 232.101",
+                  "label_description": "Mandated electronic submissions and exceptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 20244
+                },
+                {
+                  "identifier": "232.102",
+                  "label": "\u00a7 232.102 Exhibits.",
+                  "label_level": "\u00a7 232.102",
+                  "label_description": "Exhibits.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2022-08-30T21:50:21-0400",
+                  "size": 4931
+                },
+                {
+                  "identifier": "232.103",
+                  "label": "\u00a7 232.103 Liability for transmission errors or omissions in documents filed via EDGAR.",
+                  "label_level": "\u00a7 232.103",
+                  "label_description": "Liability for transmission errors or omissions in documents filed via EDGAR.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 810
+                },
+                {
+                  "identifier": "232.104",
+                  "label": "\u00a7 232.104 Unofficial PDF copies included in an electronic submission.",
+                  "label_level": "\u00a7 232.104",
+                  "label_description": "Unofficial PDF copies included in an electronic submission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 3998
+                },
+                {
+                  "identifier": "232.105",
+                  "label": "\u00a7 232.105 Use of HTML and hyperlinks.",
+                  "label_level": "\u00a7 232.105",
+                  "label_description": "Use of HTML and hyperlinks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2019-08-14T20:00:07-0400",
+                  "size": 5107
+                },
+                {
+                  "identifier": "232.106",
+                  "label": "\u00a7 232.106 Prohibition against electronic submissions containing executable code.",
+                  "label_level": "\u00a7 232.106",
+                  "label_description": "Prohibition against electronic submissions containing executable code.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1444
+                }
+              ],
+              "descendant_range": "232.100 \u2013 232.106"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRaedbc38c7a0751f",
+              "label": "Hardship Exemptions",
+              "label_level": "Hardship Exemptions",
+              "label_description": "Hardship Exemptions",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 15953,
+              "children": [
+                {
+                  "identifier": "232.201",
+                  "label": "\u00a7 232.201 Temporary hardship exemption.",
+                  "label_level": "\u00a7 232.201",
+                  "label_description": "Temporary hardship exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 8630
+                },
+                {
+                  "identifier": "232.202",
+                  "label": "\u00a7 232.202 Continuing hardship exemption.",
+                  "label_level": "\u00a7 232.202",
+                  "label_description": "Continuing hardship exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 7323
+                }
+              ],
+              "descendant_range": "232.201 \u2013 232.202"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRd7d61c154ee5265",
+              "label": "Preparation of Electronic Submissions",
+              "label_level": "Preparation of Electronic Submissions",
+              "label_description": "Preparation of Electronic Submissions",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 27112,
+              "children": [
+                {
+                  "identifier": "232.301",
+                  "label": "\u00a7 232.301 EDGAR Filer Manual.",
+                  "label_level": "\u00a7 232.301",
+                  "label_description": "EDGAR Filer Manual.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2025-09-16T17:50:05-0400",
+                  "size": 1911
+                },
+                {
+                  "identifier": "232.302",
+                  "label": "\u00a7 232.302 Signatures.",
+                  "label_level": "\u00a7 232.302",
+                  "label_description": "Signatures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2020-12-07T21:00:07-0500",
+                  "size": 3410
+                },
+                {
+                  "identifier": "232.303",
+                  "label": "\u00a7 232.303 Incorporation by reference.",
+                  "label_level": "\u00a7 232.303",
+                  "label_description": "Incorporation by reference.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2019-05-03T19:30:04-0400",
+                  "size": 1948
+                },
+                {
+                  "identifier": "232.304",
+                  "label": "\u00a7 232.304 Graphic, image, audio and video material.",
+                  "label_level": "\u00a7 232.304",
+                  "label_description": "Graphic, image, audio and video material.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 5554
+                },
+                {
+                  "identifier": "232.305",
+                  "label": "\u00a7 232.305 Number of characters per line; tabular and columnar information.",
+                  "label_level": "\u00a7 232.305",
+                  "label_description": "Number of characters per line; tabular and columnar information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-09-19T01:00:00-0400",
+                  "size": 1130
+                },
+                {
+                  "identifier": "232.306",
+                  "label": "\u00a7 232.306 Foreign language documents and symbols.",
+                  "label_level": "\u00a7 232.306",
+                  "label_description": "Foreign language documents and symbols.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2022-07-12T22:00:13-0400",
+                  "size": 3357
+                },
+                {
+                  "identifier": "232.307",
+                  "label": "\u00a7 232.307 Bold face type.",
+                  "label_level": "\u00a7 232.307",
+                  "label_description": "Bold face type.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 577
+                },
+                {
+                  "identifier": "232.308",
+                  "label": "\u00a7 232.308 Type size and font; legibility.",
+                  "label_level": "\u00a7 232.308",
+                  "label_description": "Type size and font; legibility.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 373
+                },
+                {
+                  "identifier": "232.309",
+                  "label": "\u00a7 232.309 Paper size; binding; sequential numbering; number of copies.",
+                  "label_level": "\u00a7 232.309",
+                  "label_description": "Paper size; binding; sequential numbering; number of copies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 623
+                },
+                {
+                  "identifier": "232.310",
+                  "label": "\u00a7 232.310 Marking changed material.",
+                  "label_level": "\u00a7 232.310",
+                  "label_description": "Marking changed material.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 657
+                },
+                {
+                  "identifier": "232.311",
+                  "label": "\u00a7 232.311 Documents submitted in paper under cover of Form SE.",
+                  "label_level": "\u00a7 232.311",
+                  "label_description": "Documents submitted in paper under cover of Form SE.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2022-07-12T22:00:13-0400",
+                  "size": 1950
+                },
+                {
+                  "identifier": "232.312",
+                  "label": "\u00a7 232.312 [Reserved]",
+                  "label_level": "\u00a7 232.312",
+                  "label_description": "\u00a7 232.312 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2020-09-01T22:00:11-0400",
+                  "size": 224
+                },
+                {
+                  "identifier": "232.313",
+                  "label": "\u00a7 232.313 Identification of investment company type and series and/or class (or contract).",
+                  "label_level": "\u00a7 232.313",
+                  "label_description": "Identification of investment company type and series and/or class (or contract).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-09-24T18:41:15-0400",
+                  "size": 4168
+                },
+                {
+                  "identifier": "232.314",
+                  "label": "\u00a7 232.314 Accommodation for certain securitizers of asset-backed securities.",
+                  "label_level": "\u00a7 232.314",
+                  "label_description": "Accommodation for certain securitizers of asset-backed securities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1230
+                }
+              ],
+              "descendant_range": "232.301 \u2013 232.314"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR6529c71dfe2cdfb",
+              "label": "Interactive Data",
+              "label_level": "Interactive Data",
+              "label_description": "Interactive Data",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 43082,
+              "children": [
+                {
+                  "identifier": "232.401-232.404",
+                  "label": "\u00a7\u00a7 232.401-232.404 [Reserved]",
+                  "label_level": "\u00a7\u00a7 232.401-232.404",
+                  "label_description": "\u00a7\u00a7 232.401-232.404 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2020-01-17T04:00:08-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "232.405",
+                  "label": "\u00a7 232.405 Interactive Data File submissions.",
+                  "label_level": "\u00a7 232.405",
+                  "label_description": "Interactive Data File submissions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 34839
+                },
+                {
+                  "identifier": "232.406",
+                  "label": "\u00a7 232.406 Cover Page XBRL Data Tagging.",
+                  "label_level": "\u00a7 232.406",
+                  "label_description": "Cover Page XBRL Data Tagging.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2019-05-03T19:30:04-0400",
+                  "size": 837
+                },
+                {
+                  "identifier": "232.407",
+                  "label": "\u00a7 232.407 Interactive data financial report filings.",
+                  "label_level": "\u00a7 232.407",
+                  "label_description": "Interactive data financial report filings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 5707
+                },
+                {
+                  "identifier": "232.408",
+                  "label": "\u00a7 232.408 Filing fee exhibit interactive data.",
+                  "label_level": "\u00a7 232.408",
+                  "label_description": "Filing fee exhibit interactive data.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 1441
+                }
+              ],
+              "descendant_range": "232.401 \u2013 232.408"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR3dbcdef32d41ae6",
+              "label": "EDGAR Functions",
+              "label_level": "EDGAR Functions",
+              "label_description": "EDGAR Functions",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 3264,
+              "children": [
+                {
+                  "identifier": "232.501",
+                  "label": "\u00a7 232.501 Modular submissions and segmented filings.",
+                  "label_level": "\u00a7 232.501",
+                  "label_description": "Modular submissions and segmented filings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3264
+                }
+              ],
+              "descendant_range": "232.501"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR2be3f8fda7513ec",
+              "label": "Foreign Private Issuers and Foreign Governments",
+              "label_level": "Foreign Private Issuers and Foreign Governments",
+              "label_description": "Foreign Private Issuers and Foreign Governments",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 258,
+              "children": [
+                {
+                  "identifier": "232.600-232.903",
+                  "label": "\u00a7\u00a7 232.600-232.903 [Reserved]",
+                  "label_level": "\u00a7\u00a7 232.600-232.903",
+                  "label_description": "\u00a7\u00a7 232.600-232.903 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 258
+                }
+              ],
+              "descendant_range": "232.600"
+            }
+          ],
+          "descendant_range": "232.10 \u2013 232.903"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

@@ -1,0 +1,629 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39790636,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8254612,
+      "children": [
+        {
+          "identifier": "1024",
+          "label": "Part 1024\u2014Real Estate Settlement Procedures Act (Regulation X)",
+          "label_level": "Part 1024",
+          "label_description": "Real Estate Settlement Procedures Act (Regulation X)",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "8"
+          ],
+          "size": 512227,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General Provisions",
+              "label_level": "Subpart A",
+              "label_description": "General Provisions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 28755,
+              "children": [
+                {
+                  "identifier": "1024.1",
+                  "label": "\u00a7 1024.1 Designation.",
+                  "label_level": "\u00a7 1024.1",
+                  "label_description": "Designation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 427
+                },
+                {
+                  "identifier": "1024.2",
+                  "label": "\u00a7 1024.2 Definitions.",
+                  "label_level": "\u00a7 1024.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-04-20T21:40:13-0400",
+                  "size": 19364
+                },
+                {
+                  "identifier": "1024.3",
+                  "label": "\u00a7 1024.3 E-Sign applicability.",
+                  "label_level": "\u00a7 1024.3",
+                  "label_description": "E-Sign applicability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 555
+                },
+                {
+                  "identifier": "1024.4",
+                  "label": "\u00a7 1024.4 Reliance upon rule, regulation, or interpretation by the Bureau.",
+                  "label_level": "\u00a7 1024.4",
+                  "label_description": "Reliance upon rule, regulation, or interpretation by the Bureau.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2292
+                },
+                {
+                  "identifier": "1024.5",
+                  "label": "\u00a7 1024.5 Coverage of RESPA.",
+                  "label_level": "\u00a7 1024.5",
+                  "label_description": "Coverage of RESPA.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6117
+                }
+              ],
+              "descendant_range": "1024.1 \u2013 1024.5"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Mortgage Settlement and Escrow Accounts",
+              "label_level": "Subpart B",
+              "label_description": "Mortgage Settlement and Escrow Accounts",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 89132,
+              "children": [
+                {
+                  "identifier": "1024.6",
+                  "label": "\u00a7 1024.6 Special information booklet at time of loan application.",
+                  "label_level": "\u00a7 1024.6",
+                  "label_description": "Special information booklet at time of loan application.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-10-23T01:00:00-0400",
+                  "size": 4817
+                },
+                {
+                  "identifier": "1024.7",
+                  "label": "\u00a7 1024.7 Good faith estimate.",
+                  "label_level": "\u00a7 1024.7",
+                  "label_description": "Good faith estimate.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 11645
+                },
+                {
+                  "identifier": "1024.8",
+                  "label": "\u00a7 1024.8 Use of HUD-1 or HUD-1A settlement statements.",
+                  "label_level": "\u00a7 1024.8",
+                  "label_description": "Use of HUD-1 or HUD-1A settlement statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4641
+                },
+                {
+                  "identifier": "1024.9",
+                  "label": "\u00a7 1024.9 Reproduction of settlement statements.",
+                  "label_level": "\u00a7 1024.9",
+                  "label_description": "Reproduction of settlement statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 4678
+                },
+                {
+                  "identifier": "1024.10",
+                  "label": "\u00a7 1024.10 One-day advance inspection of HUD-1 or HUD-1A settlement statement; delivery; recordkeeping.",
+                  "label_level": "\u00a7 1024.10",
+                  "label_description": "One-day advance inspection of HUD-1 or HUD-1A settlement statement; delivery; recordkeeping.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2698
+                },
+                {
+                  "identifier": "1024.11",
+                  "label": "\u00a7 1024.11 Mailing.",
+                  "label_level": "\u00a7 1024.11",
+                  "label_description": "Mailing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 770
+                },
+                {
+                  "identifier": "1024.12",
+                  "label": "\u00a7 1024.12 No fee.",
+                  "label_level": "\u00a7 1024.12",
+                  "label_description": "No fee.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 801
+                },
+                {
+                  "identifier": "1024.13",
+                  "label": "\u00a7 1024.13 [Reserved]",
+                  "label_level": "\u00a7 1024.13",
+                  "label_description": "\u00a7 1024.13 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 224
+                },
+                {
+                  "identifier": "1024.14",
+                  "label": "\u00a7 1024.14 Prohibition against kickbacks and unearned fees.",
+                  "label_level": "\u00a7 1024.14",
+                  "label_description": "Prohibition against kickbacks and unearned fees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 7562
+                },
+                {
+                  "identifier": "1024.15",
+                  "label": "\u00a7 1024.15 Affiliated business arrangements.",
+                  "label_level": "\u00a7 1024.15",
+                  "label_description": "Affiliated business arrangements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 8249
+                },
+                {
+                  "identifier": "1024.16",
+                  "label": "\u00a7 1024.16 Title companies.",
+                  "label_level": "\u00a7 1024.16",
+                  "label_description": "Title companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 471
+                },
+                {
+                  "identifier": "1024.17",
+                  "label": "\u00a7 1024.17 Escrow accounts.",
+                  "label_level": "\u00a7 1024.17",
+                  "label_description": "Escrow accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 37886
+                },
+                {
+                  "identifier": "1024.18-1024.19",
+                  "label": "\u00a7\u00a7 1024.18-1024.19 [Reserved]",
+                  "label_level": "\u00a7\u00a7 1024.18-1024.19",
+                  "label_description": "\u00a7\u00a7 1024.18-1024.19 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "1024.20",
+                  "label": "\u00a7 1024.20 List of homeownership counseling organizations.",
+                  "label_level": "\u00a7 1024.20",
+                  "label_description": "List of homeownership counseling organizations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 4432
+                }
+              ],
+              "descendant_range": "1024.6 \u2013 1024.20"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Mortgage Servicing",
+              "label_level": "Subpart C",
+              "label_description": "Mortgage Servicing",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 111398,
+              "children": [
+                {
+                  "identifier": "1024.30",
+                  "label": "\u00a7 1024.30 Scope.",
+                  "label_level": "\u00a7 1024.30",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2018-04-23T01:00:00-0400",
+                  "size": 1502
+                },
+                {
+                  "identifier": "1024.31",
+                  "label": "\u00a7 1024.31 Definitions.",
+                  "label_level": "\u00a7 1024.31",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2025-07-16T18:10:14-0400",
+                  "size": 4458
+                },
+                {
+                  "identifier": "1024.32",
+                  "label": "\u00a7 1024.32 General disclosure requirements.",
+                  "label_level": "\u00a7 1024.32",
+                  "label_description": "General disclosure requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 6173
+                },
+                {
+                  "identifier": "1024.33",
+                  "label": "\u00a7 1024.33 Mortgage servicing transfers.",
+                  "label_level": "\u00a7 1024.33",
+                  "label_description": "Mortgage servicing transfers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 7278
+                },
+                {
+                  "identifier": "1024.34",
+                  "label": "\u00a7 1024.34 Timely escrow payments and treatment of escrow account balances.",
+                  "label_level": "\u00a7 1024.34",
+                  "label_description": "Timely escrow payments and treatment of escrow account balances.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1791
+                },
+                {
+                  "identifier": "1024.35",
+                  "label": "\u00a7 1024.35 Error resolution procedures.",
+                  "label_level": "\u00a7 1024.35",
+                  "label_description": "Error resolution procedures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 12977
+                },
+                {
+                  "identifier": "1024.36",
+                  "label": "\u00a7 1024.36 Requests for information.",
+                  "label_level": "\u00a7 1024.36",
+                  "label_description": "Requests for information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 11701
+                },
+                {
+                  "identifier": "1024.37",
+                  "label": "\u00a7 1024.37 Force-placed insurance.",
+                  "label_level": "\u00a7 1024.37",
+                  "label_description": "Force-placed insurance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 16077
+                },
+                {
+                  "identifier": "1024.38",
+                  "label": "\u00a7 1024.38 General servicing policies, procedures, and requirements.",
+                  "label_level": "\u00a7 1024.38",
+                  "label_description": "General servicing policies, procedures, and requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 8296
+                },
+                {
+                  "identifier": "1024.39",
+                  "label": "\u00a7 1024.39 Early intervention requirements for certain borrowers.",
+                  "label_level": "\u00a7 1024.39",
+                  "label_description": "Early intervention requirements for certain borrowers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2025-07-16T18:10:14-0400",
+                  "size": 7903
+                },
+                {
+                  "identifier": "1024.40",
+                  "label": "\u00a7 1024.40 Continuity of contact.",
+                  "label_level": "\u00a7 1024.40",
+                  "label_description": "Continuity of contact.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3212
+                },
+                {
+                  "identifier": "1024.41",
+                  "label": "\u00a7 1024.41 Loss mitigation procedures.",
+                  "label_level": "\u00a7 1024.41",
+                  "label_description": "Loss mitigation procedures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2025-07-16T18:10:14-0400",
+                  "size": 30030
+                }
+              ],
+              "descendant_range": "1024.30 \u2013 1024.41"
+            },
+            {
+              "identifier": "Appendix A to Part 1024",
+              "label": "Appendix A to Part 1024\u2014Instructions for Completing HUD-1 and HUD-1a Settlement Statements; Sample HUD-1 and HUD-1a Statements\n",
+              "label_level": "Appendix A to Part 1024",
+              "label_description": "Instructions for Completing HUD-1 and HUD-1a Settlement Statements; Sample HUD-1 and HUD-1a Statements\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2024-03-12T19:21:20-0400",
+              "size": 40863
+            },
+            {
+              "identifier": "Appendix B to Part 1024",
+              "label": "Appendix B to Part 1024\u2014Illustrations of Requirements of RESPA\n",
+              "label_level": "Appendix B to Part 1024",
+              "label_description": "Illustrations of Requirements of RESPA\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 15464
+            },
+            {
+              "identifier": "Appendix C to Part 1024",
+              "label": "Appendix C to Part 1024\u2014Instructions for Completing Good Faith Estimate (GFE) Form\n",
+              "label_level": "Appendix C to Part 1024",
+              "label_description": "Instructions for Completing Good Faith Estimate (GFE) Form\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 22358
+            },
+            {
+              "identifier": "Appendix D to Part 1024",
+              "label": "Appendix D to Part 1024\u2014Affiliated Business Arrangement Disclosure Statement Format Notice\n",
+              "label_level": "Appendix D to Part 1024",
+              "label_description": "Affiliated Business Arrangement Disclosure Statement Format Notice\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 3112
+            },
+            {
+              "identifier": "Appendix E to Part 1024",
+              "label": "Appendix E to Part 1024\u2014Arithmetic Steps\n",
+              "label_level": "Appendix E to Part 1024",
+              "label_description": "Arithmetic Steps\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2024-06-12T18:40:16-0400",
+              "size": 26337
+            },
+            {
+              "identifier": "Appendix MS to Part 1024",
+              "label": "Appendix MS to Part 1024\u2014Mortgage Servicing\n",
+              "label_level": "Appendix MS to Part 1024",
+              "label_description": "Mortgage Servicing\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 315
+            },
+            {
+              "identifier": "Appendix MS-1 to Part 1024",
+              "label": "Appendix MS-1 to Part 1024\n",
+              "label_level": "Appendix MS-1 to Part 1024\n",
+              "label_description": "Appendix MS-1 to Part 1024\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1871
+            },
+            {
+              "identifier": "Appendix MS-2 to Part 1024",
+              "label": "Appendix MS-2 to Part 1024\n",
+              "label_level": "Appendix MS-2 to Part 1024\n",
+              "label_description": "Appendix MS-2 to Part 1024\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2024-06-12T18:40:16-0400",
+              "size": 2951
+            },
+            {
+              "identifier": "Appendix MS-3 to Part 1024",
+              "label": "Appendix MS-3 to Part 1024\n",
+              "label_level": "Appendix MS-3 to Part 1024\n",
+              "label_description": "Appendix MS-3 to Part 1024\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 7147
+            },
+            {
+              "identifier": "Appendix MS-4 to Part 1024",
+              "label": "Appendix MS-4 to Part 1024\u2014Model Clauses for the Written Early Intervention Notice\n",
+              "label_level": "Appendix MS-4 to Part 1024",
+              "label_description": "Model Clauses for the Written Early Intervention Notice\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 2700
+            },
+            {
+              "identifier": "Supplement I to Part 1024",
+              "label": "Supplement I to Part 1024\u2014Official Bureau Interpretations\n",
+              "label_level": "Supplement I to Part 1024",
+              "label_description": "Official Bureau Interpretations\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2025-07-16T18:10:14-0400",
+              "size": 159824
+            }
+          ],
+          "descendant_range": "1024.1 \u2013 1024.41"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

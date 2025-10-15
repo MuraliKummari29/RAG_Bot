@@ -1,0 +1,549 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36823429,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10790135,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 10734086,
+          "children": [
+            {
+              "identifier": "223",
+              "label": "Part 223 - Transactions Between Member Banks and Their Affiliates (Regulation W)",
+              "label_level": "Part 223",
+              "label_description": "Transactions Between Member Banks and Their Affiliates (Regulation W)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "3"
+              ],
+              "size": 116518,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Introduction and Definitions",
+                  "label_level": "Subpart A",
+                  "label_description": "Introduction and Definitions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 26323,
+                  "children": [
+                    {
+                      "identifier": "223.1",
+                      "label": "\u00a7 223.1 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 223.1",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1838
+                    },
+                    {
+                      "identifier": "223.2",
+                      "label": "\u00a7 223.2 What is an \u201caffiliate\u201d for purposes of sections 23A and 23B and this part?",
+                      "label_level": "\u00a7 223.2",
+                      "label_description": "What is an \u201caffiliate\u201d for purposes of sections 23A and 23B and this part?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 7921
+                    },
+                    {
+                      "identifier": "223.3",
+                      "label": "\u00a7 223.3 What are the meanings of the other terms used in sections 23A and 23B and this part?",
+                      "label_level": "\u00a7 223.3",
+                      "label_description": "What are the meanings of the other terms used in sections 23A and 23B and this part?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2020-01-07T03:30:06-0500",
+                      "size": 16564
+                    }
+                  ],
+                  "descendant_range": "223.1 \u2013 223.3"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - General Provisions of Section 23A",
+                  "label_level": "Subpart B",
+                  "label_description": "General Provisions of Section 23A",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 17546,
+                  "children": [
+                    {
+                      "identifier": "223.11",
+                      "label": "\u00a7 223.11 What is the maximum amount of covered transactions that a member bank may enter into with any single affiliate?",
+                      "label_level": "\u00a7 223.11",
+                      "label_description": "What is the maximum amount of covered transactions that a member bank may enter into with any single affiliate?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 618
+                    },
+                    {
+                      "identifier": "223.12",
+                      "label": "\u00a7 223.12 What is the maximum amount of covered transactions that a member bank may enter into with all affiliates?",
+                      "label_level": "\u00a7 223.12",
+                      "label_description": "What is the maximum amount of covered transactions that a member bank may enter into with all affiliates?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 558
+                    },
+                    {
+                      "identifier": "223.13",
+                      "label": "\u00a7 223.13 What safety and soundness requirement applies to covered transactions?",
+                      "label_level": "\u00a7 223.13",
+                      "label_description": "What safety and soundness requirement applies to covered transactions?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 509
+                    },
+                    {
+                      "identifier": "223.14",
+                      "label": "\u00a7 223.14 What are the collateral requirements for a credit transaction with an affiliate?",
+                      "label_level": "\u00a7 223.14",
+                      "label_description": "What are the collateral requirements for a credit transaction with an affiliate?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5875
+                    },
+                    {
+                      "identifier": "223.15",
+                      "label": "\u00a7 223.15 May a member bank purchase a low-quality asset from an affiliate?",
+                      "label_level": "\u00a7 223.15",
+                      "label_description": "May a member bank purchase a low-quality asset from an affiliate?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2678
+                    },
+                    {
+                      "identifier": "223.16",
+                      "label": "\u00a7 223.16 What transactions by a member bank with any person are treated as transactions with an affiliate?",
+                      "label_level": "\u00a7 223.16",
+                      "label_description": "What transactions by a member bank with any person are treated as transactions with an affiliate?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 7308
+                    }
+                  ],
+                  "descendant_range": "223.11 \u2013 223.16"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Valuation and Timing Principles Under Section 23A",
+                  "label_level": "Subpart C",
+                  "label_description": "Valuation and Timing Principles Under Section 23A",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 17992,
+                  "children": [
+                    {
+                      "identifier": "223.21",
+                      "label": "\u00a7 223.21 What valuation and timing principles apply to credit transactions?",
+                      "label_level": "\u00a7 223.21",
+                      "label_description": "What valuation and timing principles apply to credit transactions?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6685
+                    },
+                    {
+                      "identifier": "223.22",
+                      "label": "\u00a7 223.22 What valuation and timing principles apply to asset purchases?",
+                      "label_level": "\u00a7 223.22",
+                      "label_description": "What valuation and timing principles apply to asset purchases?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4120
+                    },
+                    {
+                      "identifier": "223.23",
+                      "label": "\u00a7 223.23 What valuation and timing principles apply to purchases of and investments in securities issued by an affiliate?",
+                      "label_level": "\u00a7 223.23",
+                      "label_description": "What valuation and timing principles apply to purchases of and investments in securities issued by an affiliate?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3104
+                    },
+                    {
+                      "identifier": "223.24",
+                      "label": "\u00a7 223.24 What valuation principles apply to extensions of credit secured by affiliate securities?",
+                      "label_level": "\u00a7 223.24",
+                      "label_description": "What valuation principles apply to extensions of credit secured by affiliate securities?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4083
+                    }
+                  ],
+                  "descendant_range": "223.21 \u2013 223.24"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D - Other Requirements Under Section 23A",
+                  "label_level": "Subpart D",
+                  "label_description": "Other Requirements Under Section 23A",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 12930,
+                  "children": [
+                    {
+                      "identifier": "223.31",
+                      "label": "\u00a7 223.31 How does section 23A apply to a member bank's acquisition of an affiliate that becomes an operating subsidiary of the member bank after the acquisition?",
+                      "label_level": "\u00a7 223.31",
+                      "label_description": "How does section 23A apply to a member bank's acquisition of an affiliate that becomes an operating subsidiary of the member bank after the acquisition?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5553
+                    },
+                    {
+                      "identifier": "223.32",
+                      "label": "\u00a7 223.32 What rules apply to financial subsidiaries of a member bank?",
+                      "label_level": "\u00a7 223.32",
+                      "label_description": "What rules apply to financial subsidiaries of a member bank?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5332
+                    },
+                    {
+                      "identifier": "223.33",
+                      "label": "\u00a7 223.33 What rules apply to derivative transactions?",
+                      "label_level": "\u00a7 223.33",
+                      "label_description": "What rules apply to derivative transactions?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2045
+                    }
+                  ],
+                  "descendant_range": "223.31 \u2013 223.33"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E - Exemptions from the Provisions of Section 23A",
+                  "label_level": "Subpart E",
+                  "label_description": "Exemptions from the Provisions of Section 23A",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 18890,
+                  "children": [
+                    {
+                      "identifier": "223.41",
+                      "label": "\u00a7 223.41 What covered transactions are exempt from the quantitative limits and collateral requirements?",
+                      "label_level": "\u00a7 223.41",
+                      "label_description": "What covered transactions are exempt from the quantitative limits and collateral requirements?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3966
+                    },
+                    {
+                      "identifier": "223.42",
+                      "label": "\u00a7 223.42 What covered transactions are exempt from the quantitative limits, collateral requirements, and low-quality asset prohibition?",
+                      "label_level": "\u00a7 223.42",
+                      "label_description": "What covered transactions are exempt from the quantitative limits, collateral requirements, and low-quality asset prohibition?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 13751
+                    },
+                    {
+                      "identifier": "223.43",
+                      "label": "\u00a7 223.43 What are the standards under which the Board may grant additional exemptions from the requirements of section 23A?",
+                      "label_level": "\u00a7 223.43",
+                      "label_description": "What are the standards under which the Board may grant additional exemptions from the requirements of section 23A?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1173
+                    }
+                  ],
+                  "descendant_range": "223.41 \u2013 223.43"
+                },
+                {
+                  "identifier": "F",
+                  "label": "Subpart F - General Provisions of Section 23B",
+                  "label_level": "Subpart F",
+                  "label_description": "General Provisions of Section 23B",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 8690,
+                  "children": [
+                    {
+                      "identifier": "223.51",
+                      "label": "\u00a7 223.51 What is the market terms requirement of section 23B?",
+                      "label_level": "\u00a7 223.51",
+                      "label_description": "What is the market terms requirement of section 23B?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 802
+                    },
+                    {
+                      "identifier": "223.52",
+                      "label": "\u00a7 223.52 What transactions with affiliates or others must comply with section 23B's market terms requirement?",
+                      "label_level": "\u00a7 223.52",
+                      "label_description": "What transactions with affiliates or others must comply with section 23B's market terms requirement?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1492
+                    },
+                    {
+                      "identifier": "223.53",
+                      "label": "\u00a7 223.53 What asset purchases are prohibited by section 23B?",
+                      "label_level": "\u00a7 223.53",
+                      "label_description": "What asset purchases are prohibited by section 23B?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3348
+                    },
+                    {
+                      "identifier": "223.54",
+                      "label": "\u00a7 223.54 What advertisements and statements are prohibited by section 23B?",
+                      "label_level": "\u00a7 223.54",
+                      "label_description": "What advertisements and statements are prohibited by section 23B?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1247
+                    },
+                    {
+                      "identifier": "223.55",
+                      "label": "\u00a7 223.55 What are the standards under which the Board may grant exemptions from the requirements of section 23B?",
+                      "label_level": "\u00a7 223.55",
+                      "label_description": "What are the standards under which the Board may grant exemptions from the requirements of section 23B?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 566
+                    },
+                    {
+                      "identifier": "223.56",
+                      "label": "\u00a7 223.56 What transactions are exempt from the market-terms requirement of section 23B?",
+                      "label_level": "\u00a7 223.56",
+                      "label_description": "What transactions are exempt from the market-terms requirement of section 23B?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1235
+                    }
+                  ],
+                  "descendant_range": "223.51 \u2013 223.56"
+                },
+                {
+                  "identifier": "G",
+                  "label": "Subpart G - Application of Sections 23A and 23B to U.S. Branches and Agencies of Foreign Banks",
+                  "label_level": "Subpart G",
+                  "label_description": "Application of Sections 23A and 23B to U.S. Branches and Agencies of Foreign Banks",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 2827,
+                  "children": [
+                    {
+                      "identifier": "223.61",
+                      "label": "\u00a7 223.61 How do sections 23A and 23B apply to U.S. branches and agencies of foreign banks?",
+                      "label_level": "\u00a7 223.61",
+                      "label_description": "How do sections 23A and 23B apply to U.S. branches and agencies of foreign banks?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2827
+                    }
+                  ],
+                  "descendant_range": "223.61"
+                },
+                {
+                  "identifier": "H",
+                  "label": "Subpart H - Miscellaneous Interpretations",
+                  "label_level": "Subpart H",
+                  "label_description": "Miscellaneous Interpretations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 2888,
+                  "children": [
+                    {
+                      "identifier": "223.71",
+                      "label": "\u00a7 223.71 How do sections 23A and 23B apply to transactions in which a member bank purchases from one affiliate an asset relating to another affiliate?",
+                      "label_level": "\u00a7 223.71",
+                      "label_description": "How do sections 23A and 23B apply to transactions in which a member bank purchases from one affiliate an asset relating to another affiliate?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2888
+                    }
+                  ],
+                  "descendant_range": "223.71"
+                },
+                {
+                  "identifier": "I",
+                  "label": "Subpart I - Savings Associations - Transactions with Affiliates",
+                  "label_level": "Subpart I",
+                  "label_description": "Savings Associations - Transactions with Affiliates",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 8432,
+                  "children": [
+                    {
+                      "identifier": "223.72",
+                      "label": "\u00a7 223.72 Transactions with affiliates.",
+                      "label_level": "\u00a7 223.72",
+                      "label_description": "Transactions with affiliates.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 8432
+                    }
+                  ],
+                  "descendant_range": "223.72"
+                }
+              ],
+              "descendant_range": "223.1 \u2013 223.72"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

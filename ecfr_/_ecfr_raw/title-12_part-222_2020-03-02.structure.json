@@ -1,0 +1,684 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36757662,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10793187,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 10737138,
+          "children": [
+            {
+              "identifier": "222",
+              "label": "Part 222 - Fair Credit Reporting (Regulation V)",
+              "label_level": "Part 222",
+              "label_description": "Fair Credit Reporting (Regulation V)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "3"
+              ],
+              "size": 225417,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - General Provisions",
+                  "label_level": "Subpart A",
+                  "label_description": "General Provisions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 8542,
+                  "children": [
+                    {
+                      "identifier": "222.1",
+                      "label": "\u00a7 222.1 Purpose, scope, and effective dates.",
+                      "label_level": "\u00a7 222.1",
+                      "label_description": "Purpose, scope, and effective dates.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5106
+                    },
+                    {
+                      "identifier": "222.2",
+                      "label": "\u00a7 222.2 Examples.",
+                      "label_level": "\u00a7 222.2",
+                      "label_description": "Examples.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 556
+                    },
+                    {
+                      "identifier": "222.3",
+                      "label": "\u00a7 222.3 Definitions.",
+                      "label_level": "\u00a7 222.3",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2880
+                    }
+                  ],
+                  "descendant_range": "222.1 \u2013 222.3"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B [Reserved]",
+                  "label_level": "Subpart B",
+                  "label_description": "Subpart B [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Affiliate Marketing",
+                  "label_level": "Subpart C",
+                  "label_description": "Affiliate Marketing",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 58936,
+                  "children": [
+                    {
+                      "identifier": "222.20",
+                      "label": "\u00a7 222.20 Coverage and definitions.",
+                      "label_level": "\u00a7 222.20",
+                      "label_description": "Coverage and definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 10449
+                    },
+                    {
+                      "identifier": "222.21",
+                      "label": "\u00a7 222.21 Affiliate marketing opt-out and exceptions.",
+                      "label_level": "\u00a7 222.21",
+                      "label_description": "Affiliate marketing opt-out and exceptions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 23758
+                    },
+                    {
+                      "identifier": "222.22",
+                      "label": "\u00a7 222.22 Scope and duration of opt-out.",
+                      "label_level": "\u00a7 222.22",
+                      "label_description": "Scope and duration of opt-out.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5961
+                    },
+                    {
+                      "identifier": "222.23",
+                      "label": "\u00a7 222.23 Contents of opt-out notice; consolidated and equivalent notices.",
+                      "label_level": "\u00a7 222.23",
+                      "label_description": "Contents of opt-out notice; consolidated and equivalent notices.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5241
+                    },
+                    {
+                      "identifier": "222.24",
+                      "label": "\u00a7 222.24 Reasonable opportunity to opt out.",
+                      "label_level": "\u00a7 222.24",
+                      "label_description": "Reasonable opportunity to opt out.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3129
+                    },
+                    {
+                      "identifier": "222.25",
+                      "label": "\u00a7 222.25 Reasonable and simple methods of opting out.",
+                      "label_level": "\u00a7 222.25",
+                      "label_description": "Reasonable and simple methods of opting out.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2377
+                    },
+                    {
+                      "identifier": "222.26",
+                      "label": "\u00a7 222.26 Delivery of opt-out notices.",
+                      "label_level": "\u00a7 222.26",
+                      "label_description": "Delivery of opt-out notices.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1923
+                    },
+                    {
+                      "identifier": "222.27",
+                      "label": "\u00a7 222.27 Renewal of opt-out.",
+                      "label_level": "\u00a7 222.27",
+                      "label_description": "Renewal of opt-out.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5210
+                    },
+                    {
+                      "identifier": "222.28",
+                      "label": "\u00a7 222.28 Effective date, compliance date, and prospective application.",
+                      "label_level": "\u00a7 222.28",
+                      "label_description": "Effective date, compliance date, and prospective application.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 888
+                    }
+                  ],
+                  "descendant_range": "222.20 \u2013 222.28"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D - Medical Information",
+                  "label_level": "Subpart D",
+                  "label_description": "Medical Information",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 25350,
+                  "children": [
+                    {
+                      "identifier": "222.30",
+                      "label": "\u00a7 222.30 Obtaining or using medical information in connection with a determination of eligibility for credit.",
+                      "label_level": "\u00a7 222.30",
+                      "label_description": "Obtaining or using medical information in connection with a determination of eligibility for credit.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2020-03-05T17:00:05-0500",
+                      "size": 21574
+                    },
+                    {
+                      "identifier": "222.31",
+                      "label": "\u00a7 222.31 Limits on redisclosure of information.",
+                      "label_level": "\u00a7 222.31",
+                      "label_description": "Limits on redisclosure of information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1309
+                    },
+                    {
+                      "identifier": "222.32",
+                      "label": "\u00a7 222.32 Sharing medical information with affiliates.",
+                      "label_level": "\u00a7 222.32",
+                      "label_description": "Sharing medical information with affiliates.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2467
+                    }
+                  ],
+                  "descendant_range": "222.30 \u2013 222.32"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E - Duties of Furnishers of Information",
+                  "label_level": "Subpart E",
+                  "label_description": "Duties of Furnishers of Information",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 12298,
+                  "children": [
+                    {
+                      "identifier": "222.40",
+                      "label": "\u00a7 222.40 Scope.",
+                      "label_level": "\u00a7 222.40",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 849
+                    },
+                    {
+                      "identifier": "222.41",
+                      "label": "\u00a7 222.41 Definitions.",
+                      "label_level": "\u00a7 222.41",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2944
+                    },
+                    {
+                      "identifier": "222.42",
+                      "label": "\u00a7 222.42 Reasonable policies and procedures concerning the accuracy and integrity of furnished information.",
+                      "label_level": "\u00a7 222.42",
+                      "label_description": "Reasonable policies and procedures concerning the accuracy and integrity of furnished information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1142
+                    },
+                    {
+                      "identifier": "222.43",
+                      "label": "\u00a7 222.43 Direct disputes.",
+                      "label_level": "\u00a7 222.43",
+                      "label_description": "Direct disputes.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 7363
+                    }
+                  ],
+                  "descendant_range": "222.40 \u2013 222.43"
+                },
+                {
+                  "identifier": "F",
+                  "label": "Subpart F [Reserved]",
+                  "label_level": "Subpart F",
+                  "label_description": "Subpart F [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "H",
+                  "label": "Subpart H - Duties of Users Regarding Risk-Based Pricing",
+                  "label_level": "Subpart H",
+                  "label_description": "Duties of Users Regarding Risk-Based Pricing",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 60261,
+                  "children": [
+                    {
+                      "identifier": "222.70",
+                      "label": "\u00a7 222.70 Scope.",
+                      "label_level": "\u00a7 222.70",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1619
+                    },
+                    {
+                      "identifier": "222.71",
+                      "label": "\u00a7 222.71 Definitions.",
+                      "label_level": "\u00a7 222.71",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4263
+                    },
+                    {
+                      "identifier": "222.72",
+                      "label": "\u00a7 222.72 General requirements for risk-based pricing notices.",
+                      "label_level": "\u00a7 222.72",
+                      "label_description": "General requirements for risk-based pricing notices.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 16768
+                    },
+                    {
+                      "identifier": "222.73",
+                      "label": "\u00a7 222.73 Content, form, and timing of risk-based pricing notices.",
+                      "label_level": "\u00a7 222.73",
+                      "label_description": "Content, form, and timing of risk-based pricing notices.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 12207
+                    },
+                    {
+                      "identifier": "222.74",
+                      "label": "\u00a7 222.74 Exceptions.",
+                      "label_level": "\u00a7 222.74",
+                      "label_description": "Exceptions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-02-14T00:00:00-0500",
+                      "size": 19589
+                    },
+                    {
+                      "identifier": "222.75",
+                      "label": "\u00a7 222.75 Rules of construction.",
+                      "label_level": "\u00a7 222.75",
+                      "label_description": "Rules of construction.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5815
+                    }
+                  ],
+                  "descendant_range": "222.70 \u2013 222.75"
+                },
+                {
+                  "identifier": "I",
+                  "label": "Subpart I - Duties of Users of Consumer Reports Regarding Identity Theft",
+                  "label_level": "Subpart I",
+                  "label_description": "Duties of Users of Consumer Reports Regarding Identity Theft",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 5896,
+                  "children": [
+                    {
+                      "identifier": "222.80-222.81",
+                      "label": "\u00a7\u00a7 222.80-222.81 [Reserved]",
+                      "label_level": "\u00a7\u00a7 222.80-222.81",
+                      "label_description": "\u00a7\u00a7 222.80-222.81 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 250
+                    },
+                    {
+                      "identifier": "222.82",
+                      "label": "\u00a7 222.82 Duties of users regarding address discrepancies.",
+                      "label_level": "\u00a7 222.82",
+                      "label_description": "Duties of users regarding address discrepancies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4158
+                    },
+                    {
+                      "identifier": "222.83",
+                      "label": "\u00a7 222.83 Disposal of consumer information.",
+                      "label_level": "\u00a7 222.83",
+                      "label_description": "Disposal of consumer information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1488
+                    }
+                  ],
+                  "descendant_range": "222.80 \u2013 222.83"
+                },
+                {
+                  "identifier": "J",
+                  "label": "Subpart J - Identity Theft Red Flags",
+                  "label_level": "Subpart J",
+                  "label_description": "Identity Theft Red Flags",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 8808,
+                  "children": [
+                    {
+                      "identifier": "222.90",
+                      "label": "\u00a7 222.90 Duties regarding the detection, prevention, and mitigation of identity theft.",
+                      "label_level": "\u00a7 222.90",
+                      "label_description": "Duties regarding the detection, prevention, and mitigation of identity theft.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6271
+                    },
+                    {
+                      "identifier": "222.91",
+                      "label": "\u00a7 222.91 Duties of card issuers regarding changes of address.",
+                      "label_level": "\u00a7 222.91",
+                      "label_description": "Duties of card issuers regarding changes of address.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2537
+                    }
+                  ],
+                  "descendant_range": "222.90 \u2013 222.91"
+                },
+                {
+                  "identifier": "Appendix A to Part 222",
+                  "label": "Appendix A to Part 222 [Reserved]\n",
+                  "label_level": "Appendix A to Part 222",
+                  "label_description": "Appendix A to Part 222 [Reserved]\n",
+                  "reserved": true,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 296
+                },
+                {
+                  "identifier": "Appendix B to Part 222",
+                  "label": "Appendix B to Part 222 - Model Notices of Furnishing Negative Information\n",
+                  "label_level": "Appendix B to Part 222",
+                  "label_description": "Model Notices of Furnishing Negative Information\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2500
+                },
+                {
+                  "identifier": "Appendix C to Part 222",
+                  "label": "Appendix C to Part 222 - Model Forms for Opt-Out Notices\n",
+                  "label_level": "Appendix C to Part 222",
+                  "label_description": "Model Forms for Opt-Out Notices\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2019-08-14T20:06:51-0400",
+                  "size": 10207
+                },
+                {
+                  "identifier": "Appendix D to Part 222",
+                  "label": "Appendix D to Part 222 [Reserved]\n",
+                  "label_level": "Appendix D to Part 222",
+                  "label_description": "Appendix D to Part 222 [Reserved]\n",
+                  "reserved": true,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 296
+                },
+                {
+                  "identifier": "Appendix E to Part 222",
+                  "label": "Appendix E to Part 222 - Interagency Guidelines Concerning the Accuracy and Integrity of Information Furnished to Consumer Reporting Agencies\n",
+                  "label_level": "Appendix E to Part 222",
+                  "label_description": "Interagency Guidelines Concerning the Accuracy and Integrity of Information Furnished to Consumer Reporting Agencies\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 9271
+                },
+                {
+                  "identifier": "Appendixes F-G to Part 222",
+                  "label": "Appendixes F-G to Part 222 [Reserved]\n",
+                  "label_level": "Appendixes F-G to Part 222",
+                  "label_description": "Appendixes F-G to Part 222 [Reserved]\n",
+                  "reserved": true,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 312
+                },
+                {
+                  "identifier": "Appendix H to Part 222",
+                  "label": "Appendix H to Part 222 - Model Forms for Risk-Based Pricing and Credit Score Disclosure Exception Notices\n",
+                  "label_level": "Appendix H to Part 222",
+                  "label_description": "Model Forms for Risk-Based Pricing and Credit Score Disclosure Exception Notices\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5531
+                },
+                {
+                  "identifier": "Appendix I to Part 222",
+                  "label": "Appendix I to Part 222 [Reserved]\n",
+                  "label_level": "Appendix I to Part 222",
+                  "label_description": "Appendix I to Part 222 [Reserved]\n",
+                  "reserved": true,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 296
+                },
+                {
+                  "identifier": "Appendix J to Part 222",
+                  "label": "Appendix J to Part 222 - Interagency Guidelines on Identity Theft Detection, Prevention, and Mitigation\n",
+                  "label_level": "Appendix J to Part 222",
+                  "label_description": "Interagency Guidelines on Identity Theft Detection, Prevention, and Mitigation\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 16617
+                }
+              ],
+              "descendant_range": "222.1 \u2013 222.91"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

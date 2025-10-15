@@ -1,0 +1,133 @@
+
+<div class="part" id="part-746"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-10-30/title-12/part-746&quot;,&quot;citation&quot;:&quot;12 CFR Part 746&quot;}">PART 746—APPEALS PROCEDURES
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/1766" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1766</a>, <a href="https://www.govinfo.gov/link/uscode/12/1787" class="usc external" target="_blank" rel="noopener noreferrer">1787</a>, and <a href="https://www.govinfo.gov/link/uscode/12/1789" class="usc external" target="_blank" rel="noopener noreferrer">1789</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/82-FR-50281" class="fr-reference" data-reference="82 FR 50281">82 FR 50281</a>, Oct. 30, 2017, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-10-30/title-12/part-746/subpart-A&quot;,&quot;citation&quot;:&quot;12 CFR Part 746 Subpart A&quot;}">Subpart A—Procedures for Appealing Material Supervisory Determinations</h2>
+<div class="section" id="746.101">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-10-30/title-12/section-746.101","citation":"12 CFR 746.101"}'>§ 746.101 Authority, purpose, and scope.</h4>
+<div id="p-746.101(a)">
+<p class="indent-1" data-title="746.101(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Authority.</em>  This subpart is issued pursuant to section 309 of the Riegle Community Development and Regulatory Improvement Act of 1994 (<a href="https://www.govinfo.gov/link/uscode/12/4806" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 4806</a>), which requires the NCUA Board to establish an independent intra-agency appeals process to review appeals of material supervisory determinations made by NCUA staff, and sections 120 and 209 of the Federal Credit Union Act (<a href="https://www.govinfo.gov/link/uscode/12/1766" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1766</a>, <a href="https://www.govinfo.gov/link/uscode/12/1789" class="usc external" target="_blank" rel="noopener noreferrer">1789</a>).</p>
+</div>
+<div id="p-746.101(b)">
+<p class="indent-1" data-title="746.101(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Purpose.</em>  The purpose of this subpart is to establish an expeditious review process for insured credit unions to appeal material supervisory determinations made by NCUA staff to an independent supervisory panel and, if applicable, to the NCUA Board. This subpart is also intended to establish appropriate safeguards for protecting insured credit unions from retaliation by NCUA staff.</p>
+</div>
+<div id="p-746.101(c)"><p class="indent-1" data-title="746.101(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Scope.</em>  This subpart applies to the appeal of material supervisory determinations made by NCUA staff. This subpart does not apply to the appeal of determinations for which an independent right to appeal exists such as a decision to appoint a conservator or liquidating agent for an insured credit union or to take prompt corrective action pursuant to section 216 of the Federal Credit Union Act (<a href="https://www.govinfo.gov/link/uscode/12/1790d" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1790d</a>) and <a href="/on/2024-10-30/title-12/part-702" class="cfr external">part 702 of this chapter</a>. This subpart also does not apply to enforcement-related actions and decisions, including determinations and the underlying facts and circumstances that form the basis of a pending enforcement action.</p></div>
+</div>
+
+<div class="section" id="746.102">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-10-30/title-12/section-746.102","citation":"12 CFR 746.102"}'>§ 746.102 Definitions.</h4>
+<p>For purposes of this subpart:</p>
+<div id="p-746.102(Board)">
+<p class="indent-1" data-title="746.102 “Board”" data-term="true"><em class="paragraph-hierarchy">Board</em>   means the NCUA Board.</p>
+</div>
+<div id="p-746.102(Committee)">
+<p class="indent-1" data-title="746.102 “Committee”" data-term="true"><em class="paragraph-hierarchy">Committee</em>   means the Supervisory Review Committee.</p>
+</div>
+<div id="p-746.102(Director%20of%20the%20Office%20of%20Examination%20and%20Insurance)">
+<p class="indent-1" data-title="746.102 “Director of the Office of Examination and Insurance”" data-term="true"><em class="paragraph-hierarchy">Director of the Office of Examination and Insurance</em>   has the same meaning as used in <a href="/on/2024-10-30/title-12/section-790.2" class="cfr external">§ 790.2 of this chapter</a> but also includes individuals designated by the Director of the Office of Examination and Insurance from among senior staff in the Office of Examination and Insurance to handle requests for review pursuant to <a href="/on/2024-10-30/title-12/part-746/section-746.106" class="cfr external">§ 746.106 of this subpart</a>.</p>
+</div>
+<div id="p-746.102(Material%20Supervisory%20Determination)">
+<p class="indent-1" data-title="746.102 “Material Supervisory Determination”" data-term="true"><em class="paragraph-hierarchy">Material Supervisory Determination</em>   is defined in <a href="/on/2024-10-30/title-12/part-746/section-746.103" class="cfr external">§ 746.103 of this subpart</a>.</p>
+</div>
+<div id="p-746.102(Program%20office)">
+<p class="indent-1" data-title="746.102 “Program office”" data-term="true"><em class="paragraph-hierarchy">Program office</em>   means the office within NCUA responsible for rendering a material supervisory determination.</p>
+</div>
+<div id="p-746.102(Special%20Counsel%20to%20the%20General%20Counsel%20or%20Special%20Counsel)"><p class="indent-1" data-title="746.102 “Special Counsel to the General Counsel or Special Counsel”" data-term="true"><span class="paragraph-hierarchy"><em>Special Counsel to the General Counsel</em> or <em>Special Counsel</em></span>   means an individual within the Office of General Counsel providing legal or procedural advice to the Committee in accordance with the procedures set forth in this subpart.</p></div>
+</div>
+
+<div class="section" id="746.103">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-10-30/title-12/section-746.103","citation":"12 CFR 746.103"}'>§ 746.103 Material supervisory determinations.</h4>
+<div id="p-746.103(a)">
+<p class="indent-1" data-title="746.103(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Material supervisory determination.</em>  The term “material supervisory determination” means a written decision by a program office (unless ineligible for appeal) that may significantly affect the capital, earnings, operating flexibility, or that may otherwise affect the nature or level of supervisory oversight of an insured credit union. The term includes, but is not limited to:</p>
+<div id="p-746.103(a)(1)">
+<p class="indent-2" data-title="746.103(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A composite examination rating of 3, 4, or 5;</p>
+</div>
+<div id="p-746.103(a)(2)">
+<p class="indent-2" data-title="746.103(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> A determination relating to the adequacy of loan loss reserve provisions;</p>
+</div>
+<div id="p-746.103(a)(3)">
+<p class="indent-2" data-title="746.103(a)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> The classification of loans and other assets that are significant to an insured credit union;</p>
+</div>
+<div id="p-746.103(a)(4)">
+<p class="indent-2" data-title="746.103(a)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> A determination regarding an insured credit union's compliance with Federal consumer financial law;</p>
+</div>
+<div id="p-746.103(a)(5)">
+<p class="indent-2" data-title="746.103(a)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> A determination on a waiver request or an application for additional authority where independent appeal procedures have not been specified in other NCUA regulations; and</p>
+</div>
+<div id="p-746.103(a)(6)">
+<p class="indent-2" data-title="746.103(a)(6)"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> A determination by the relevant reviewing authority that an appeal filed under this subchapter does not raise a material supervisory determination.</p>
+</div>
+</div>
+<div id="p-746.103(b)">
+<p class="indent-1" data-title="746.103(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Exclusions from coverage.</em>  The term “material supervisory determination” does not include:</p>
+<div id="p-746.103(b)(1)">
+<p class="indent-2" data-title="746.103(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A composite examination rating of 1 or 2;</p>
+</div>
+<div id="p-746.103(b)(2)">
+<p class="indent-2" data-title="746.103(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> A component examination rating unless the component rating has a significant adverse effect on the nature or level of supervisory oversight of an insured credit union;</p>
+</div>
+<div id="p-746.103(b)(3)">
+<p class="indent-2" data-title="746.103(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> The scope and timing of supervisory contacts;</p>
+</div>
+<div id="p-746.103(b)(4)">
+<p class="indent-2" data-title="746.103(b)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> A decision to appoint a conservator or liquidating agent for an insured credit union;</p>
+</div>
+<div id="p-746.103(b)(5)">
+<p class="indent-2" data-title="746.103(b)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> A decision to take prompt corrective action pursuant to section 216 of the Federal Credit Union Act (<a href="https://www.govinfo.gov/link/uscode/12/1790d" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1790d</a>) and <a href="/on/2024-10-30/title-12/part-702" class="cfr external">part 702 of this chapter</a>;</p>
+</div>
+<div id="p-746.103(b)(6)">
+<p class="indent-2" data-title="746.103(b)(6)"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> Enforcement-related actions and decisions, including determinations and the underlying facts and circumstances that form the basis of a pending enforcement action;</p>
+</div>
+<div id="p-746.103(b)(7)">
+<p class="indent-2" data-title="746.103(b)(7)"><span class="paragraph-hierarchy"><span class="paren">(</span>7<span class="paren">)</span></span> Preliminary examination conclusions communicated to an insured credit union before a final exam report or other written communication is issued;</p>
+</div>
+<div id="p-746.103(b)(8)">
+<p class="indent-2" data-title="746.103(b)(8)"><span class="paragraph-hierarchy"><span class="paren">(</span>8<span class="paren">)</span></span> Formal and informal rulemakings pursuant to the Administrative Procedure Act (<a href="https://www.govinfo.gov/link/uscode/5/500" class="usc external" target="_blank" rel="noopener noreferrer">5 U.S.C. 500</a> <em>et seq.</em>);</p>
+</div>
+<div id="p-746.103(b)(9)">
+<p class="indent-2" data-title="746.103(b)(9)"><span class="paragraph-hierarchy"><span class="paren">(</span>9<span class="paren">)</span></span> Requests for NCUA records or information under the Freedom of Information Act (<a href="https://www.govinfo.gov/link/uscode/5/552" class="usc external" target="_blank" rel="noopener noreferrer">5 U.S.C. 552</a>) and <a href="/on/2024-10-30/title-12/part-792" class="cfr external">part 792 of this chapter</a> and the submission of information to NCUA that is governed by this statute and this regulation; and</p>
+</div>
+<div id="p-746.103(b)(10)"><p class="indent-2" data-title="746.103(b)(10)"><span class="paragraph-hierarchy"><span class="paren">(</span>10<span class="paren">)</span></span> Determinations for which other appeals procedures exist.</p></div>
+</div>
+</div>
+
+<div class="section" id="746.104">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-10-30/title-12/section-746.104","citation":"12 CFR 746.104"}'>§ 746.104 General provisions.</h4>
+<div id="p-746.104(a)">
+<p class="indent-1" data-title="746.104(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Standard of review.</em>  Each reviewing authority shall make an independent decision regarding whether a material supervisory determination by the program office subject to appeal was appropriate. The reviewing authority shall give no deference to the legal or factual conclusions of the program office or a subordinate reviewing authority; <em>provided, however,</em> that the burden of showing an error in a material supervisory determination shall rest solely with the insured credit union. An insured credit union shall not be prejudiced in any respect by electing to forgo optional review by the Director of the Office of Examination and Insurance pursuant to <a href="/on/2024-10-30/title-12/part-746/section-746.106" class="cfr external">§ 746.106 of this subpart</a>.</p>
+</div>
+<div id="p-746.104(b)">
+<p class="indent-1" data-title="746.104(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Dismissal and withdrawal.</em>  Any appeal under this subpart may be dismissed by written notice if it is not timely filed; if the basis for the appeal is not discernable; if an insured credit union asks to withdraw the request in writing; if an insured credit union fails to provide additional information requested pursuant to any authority granted in this subpart; if an insured credit union engages in bad faith; if the appeal fails to state a material supervisory determination as defined in <a href="/on/2024-10-30/title-12/part-746/section-746.103" class="cfr external">§ 746.103 of this subpart</a>; or for reasons deemed appropriate by the reviewing authority.</p>
+</div>
+<div id="p-746.104(c)">
+<p class="indent-1" data-title="746.104(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Discovery.</em>  No provision of this subpart is intended to create any right to discovery or similar process.</p>
+</div>
+<div id="p-746.104(d)">
+<p class="indent-1" data-title="746.104(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Supervisory or enforcement actions not affected.</em>  No provision of this subpart is intended to affect, delay, or impede any formal or informal supervisory or enforcement action in progress or affect NCUA's authority to take any supervisory or enforcement action against an insured credit union. For purposes of this subpart, a supervisory or enforcement action is considered to be commenced when NCUA provides an insured credit union with written notice of a recommended or proposed enforcement action under the Federal Credit Union Act or other applicable law.</p>
+</div>
+<div id="p-746.104(e)">
+<p class="indent-1" data-title="746.104(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <em class="paragraph-heading">Additional authority and waiver requests during the pendency of an appeal.</em>  A program office will not consider a waiver request or an application for additional authority that could be affected by the outcome of an appeal of a material supervisory determination unless specifically requested by an insured credit union appealing the material supervisory determination. Any deadline for a program office to decide a waiver request or an application for additional authority set forth in any part of this chapter shall be suspended until an insured credit union appealing a material supervisory determination has exhausted its administrative remedies under this subpart or may no longer appeal the material supervisory determination, whichever is later.</p>
+</div>
+<div id="p-746.104(f)"><p class="indent-1" data-title="746.104(f)"><span class="paragraph-hierarchy"><span class="paren">(</span>f<span class="paren">)</span></span> <em class="paragraph-heading">Administrative record.</em>  A decision by the reviewing authority pursuant to this subpart shall be based exclusively on the administrative record. The administrative record shall consist of all written submissions by an insured credit union and a program office, decisions by subordinate reviewing authorities, and (where applicable) transcripts of an oral hearing before the SRC. For appeals where consultation with the appropriate State supervisory authority is required pursuant to <a href="/on/2024-10-30/title-12/section-746.113" class="cfr external">§ 746.113</a>, the administrative record shall also consist of any written submissions by the State supervisory authority.</p></div>
+</div>
+
+<div class="section" id="746.105">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-10-30/title-12/section-746.105","citation":"12 CFR 746.105"}'>§ 746.105 Procedures for reconsideration from the appropriate program office.</h4>
+<div id="p-746.105(a)">
+<p class="indent-1" data-title="746.105(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Reconsideration.</em>  An insured credit union must make a written request for reconsideration from the appropriate program office prior to requesting review by the Director of the Office of Examination and Insurance pursuant to <a href="/on/2024-10-30/title-12/section-746.106" class="cfr external">§ 746.106</a> or filing an appeal with the Committee pursuant to <a href="/on/2024-10-30/title-12/section-746.107" class="cfr external">§ 746.107</a>. Such a request must be made within 30 calendar days after receiving an examination report containing a material supervisory determination or other official written communication of a material supervisory determination. A request for reconsideration must be in writing and filed with the appropriate program office.</p>
+</div>
+<div id="p-746.105(b)">
+<p class="indent-1" data-title="746.105(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Content of request.</em>  Any request for reconsideration must include:</p>
+<div id="p-746.105(b)(1)">
+<p class="indent-2" data-title="746.105(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A statement of the facts on which the request for reconsideration is based;</p>
+</div>
+<div id="p-746.105(b)(2)">
+<p class="indent-2" data-title="746.105(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> A statement of the basis for the material supervisory determination to which the insured credit union objects and the alleged error in such determination; and</p>
+</div>
+<div id=

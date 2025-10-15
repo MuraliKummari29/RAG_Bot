@@ -1,0 +1,128 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2016-12-31",
+      "identifier": "16.00",
+      "name": "\u00a7 16.00   Clearing member reports.",
+      "part": "16",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2016-12-31",
+      "identifier": "16.01",
+      "name": "\u00a7 16.01   Publication of market data on futures, swaps and options thereon: trading volume, open contracts, prices, and critical dates.",
+      "part": "16",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2016-12-31",
+      "identifier": "16.02",
+      "name": "\u00a7 16.02   Daily trade and supporting data reports.",
+      "part": "16",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2016-12-31",
+      "identifier": "16.03-16.05",
+      "name": "\u00a7\u00a7 16.03-16.05   [Reserved]",
+      "part": "16",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2016-12-31",
+      "identifier": "16.06",
+      "name": "\u00a7 16.06   Errors or omissions.",
+      "part": "16",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2016-12-31",
+      "identifier": "16.07",
+      "name": "\u00a7 16.07   Delegation of authority to the Director of the Division of Market Oversight.",
+      "part": "16",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2017-05-30",
+      "amendment_date": "2017-05-30",
+      "issue_date": "2017-05-30",
+      "identifier": "16.01",
+      "name": "\u00a7 16.01   Publication of market data on futures, swaps and options thereon: trading volume, open contracts, prices, and critical dates.",
+      "part": "16",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2017-06-26",
+      "amendment_date": "2017-06-26",
+      "issue_date": "2017-06-26",
+      "identifier": "16.07",
+      "name": "\u00a7 16.07   Delegation of authority to the Director of the Office of Data and Technology and to the Director of the Division of Market Oversight.",
+      "part": "16",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2024-09-04",
+      "amendment_date": "2024-09-04",
+      "issue_date": "2024-09-04",
+      "identifier": "16.07",
+      "name": "\u00a7 16.07   Delegation of authority to the Director of the Division of Data and to the Director of the Division of Market Oversight.",
+      "part": "16",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "17",
+    "part": "16",
+    "result_count": "9",
+    "latest_amendment_date": "2024-09-04",
+    "latest_issue_date": "2024-09-04"
+  }
+}

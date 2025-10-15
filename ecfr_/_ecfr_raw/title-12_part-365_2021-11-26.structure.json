@@ -1,0 +1,115 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36686935,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5120144,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4291994,
+          "children": [
+            {
+              "identifier": "365",
+              "label": "Part 365 - Real Estate Lending Standards",
+              "label_level": "Part 365",
+              "label_description": "Real Estate Lending Standards",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "6"
+              ],
+              "size": 27240,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Real Estate Lending Standards",
+                  "label_level": "Subpart A",
+                  "label_description": "Real Estate Lending Standards",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "6"
+                  ],
+                  "size": 27240,
+                  "children": [
+                    {
+                      "identifier": "365.1",
+                      "label": "\u00a7 365.1 Purpose and scope.",
+                      "label_level": "\u00a7 365.1",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2019-08-08T23:54:47-0400",
+                      "size": 845
+                    },
+                    {
+                      "identifier": "365.2",
+                      "label": "\u00a7 365.2 Real estate lending standards.",
+                      "label_level": "\u00a7 365.2",
+                      "label_description": "Real estate lending standards.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2019-08-08T23:54:47-0400",
+                      "size": 1929
+                    },
+                    {
+                      "identifier": "Appendix A to Subpart A of Part 365",
+                      "label": "Appendix A to Subpart A of Part 365 - Interagency Guidelines for Real Estate Lending Policies\n",
+                      "label_level": "Appendix A to Subpart A of Part 365",
+                      "label_description": "Interagency Guidelines for Real Estate Lending Policies\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2021-11-29T21:11:14-0500",
+                      "size": 24466
+                    }
+                  ],
+                  "descendant_range": "365.1 \u2013 365.2"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B [Reserved]",
+                  "label_level": "Subpart B",
+                  "label_description": "Subpart B [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                }
+              ],
+              "descendant_range": "365.1 \u2013 365.2"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

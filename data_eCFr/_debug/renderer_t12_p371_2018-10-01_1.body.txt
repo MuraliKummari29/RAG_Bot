@@ -1,0 +1,150 @@
+
+<div class="part" id="part-371"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2018-10-01/title-12/part-371&quot;,&quot;citation&quot;:&quot;12 CFR Part 371&quot;}">PART 371 - RECORDKEEPING REQUIREMENTS FOR QUALIFIED FINANCIAL CONTRACTS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/1819" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1819(a)(Tenth)</a>; 1820(g); 1821(e)(8)(D) and (H); 1831g; 1831i; and 1831s.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/82-FR-35599" class="fr-reference" data-reference="82 FR 35599">82 FR 35599</a>, July 31, 2017, unless otherwise noted.
+</p></div>
+<div class="section" id="371.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2018-10-01/title-12/section-371.1","citation":"12 CFR 371.1"}'>§ 371.1 Scope, purpose, and compliance dates.</h4>
+<div id="p-371.1(a)">
+<p class="indent-1" data-title="371.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Scope.</em>  This part applies to each insured depository institution that qualifies as a “records entity” under the definition set forth in <a href="/on/2018-10-01/title-12/section-371.2#p-371.2(r)" class="cfr external">§ 371.2(r)</a>.</p>
+</div>
+<div id="p-371.1(b)">
+<p class="indent-1" data-title="371.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Purpose.</em>  This part establishes recordkeeping requirements with respect to qualified financial contracts for insured depository institutions that are in a troubled condition.</p>
+</div>
+<div id="p-371.1(c)">
+<p class="indent-1" data-title="371.1(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Compliance dates.</em> </p>
+<div id="p-371.1(c)(1)">
+<p class="indent-2" data-title="371.1(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Within 3 business days of becoming a records entity, the records entity shall provide to the FDIC, in writing, the name and contact information for the person at the records entity who is responsible for recordkeeping under this part and, unless not required to maintain files in electronic form pursuant to <a href="/on/2018-10-01/title-12/section-371.4#p-371.4(d)" class="cfr external">§ 371.4(d)</a>, a directory of the electronic files that will be used to maintain the information required to be kept by this part.</p>
+</div>
+<div id="p-371.1(c)(2)">
+<p class="indent-2" data-title="371.1(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Except as provided in <a href="/on/2018-10-01/title-12/section-371.6" class="cfr external">§ 371.6</a>:</p>
+<div id="p-371.1(c)(2)(i)">
+<p class="indent-3" data-title="371.1(c)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> A records entity, other than an accelerated records entity, shall comply with all applicable recordkeeping requirements of this part within 270 days after it becomes a records entity.</p>
+</div>
+<div id="p-371.1(c)(2)(ii)">
+<p class="indent-3" data-title="371.1(c)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> An accelerated records entity shall comply with all applicable recordkeeping requirements of this part within 60 days after it becomes a records entity.</p>
+</div>
+<div id="p-371.1(c)(2)(iii)">
+<p class="indent-3" data-title="371.1(c)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Notwithstanding <a href="/on/2018-10-01/title-12/section-371.1#p-371.1(c)(2)(i)" class="cfr external">paragraphs (c)(2)(i)</a> and <a href="/on/2018-10-01/title-12/section-371.1#p-371.1(c)(2)(ii)" class="cfr external">(ii)</a> of this section, a records entity that becomes an accelerated records entity after it became a records entity shall comply with all applicable recordkeeping requirements of this part within 60 days after it becomes an accelerated records entity or its original 270 day compliance period, whichever time period is shorter.</p>
+</div>
+</div>
+</div>
+<div id="p-371.1(d)">
+<p class="indent-1" data-title="371.1(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Extensions of time to comply.</em>  The FDIC may, in its discretion, grant one or more extensions of time for compliance with the recordkeeping requirements of this part.</p>
+<div id="p-371.1(d)(1)">
+<p class="indent-2" data-title="371.1(d)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Except as provided in <a href="/on/2018-10-01/title-12/section-371.1#p-371.1(d)(2)" class="cfr external">paragraph (d)(2)</a> of this section, no single extension for a records entity shall be for a period of more than 120 days.</p>
+</div>
+<div id="p-371.1(d)(2)">
+<p class="indent-2" data-title="371.1(d)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> For a records entity that is an accelerated records entity at the time of a request for an extension, no single extension shall be for a period of more than 30 days.</p>
+</div>
+<div id="p-371.1(d)(3)"><p class="indent-2" data-title="371.1(d)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> A records entity may request an extension of time by submitting a written request to the FDIC at least 15 days prior to the deadline for its compliance with the recordkeeping requirements of this part. The written request for an extension must contain a statement of the reasons why the records entity cannot comply by the deadline for compliance, a project plan (including timeline) for achieving compliance, and a progress report describing the steps taken to achieve compliance.</p></div>
+</div>
+</div>
+
+<div class="section" id="371.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2018-10-01/title-12/section-371.2","citation":"12 CFR 371.2"}'>§ 371.2 Definitions.</h4>
+<p>For purposes of this part:</p>
+<div id="p-371.2(a)">
+<p class="indent-1" data-title="371.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Accelerated records entity</em>  means a records entity that:</p>
+<div id="p-371.2(a)(1)">
+<p class="indent-2" data-title="371.2(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Has a composite rating, as determined by its appropriate Federal banking agency in its most recent report of examination, of 4 or 5 under the Uniform Financial Institution Rating System, or in the case of an insured branch of a foreign bank, an equivalent rating; or</p>
+</div>
+<div id="p-371.2(a)(2)">
+<p class="indent-2" data-title="371.2(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Is determined by the appropriate Federal banking agency or by the FDIC in consultation with the appropriate Federal banking agency to be experiencing a significant deterioration of capital or significant funding difficulties or liquidity stress, notwithstanding the composite rating of the institution by its appropriate Federal banking agency in its most recent report of examination.</p>
+</div>
+</div>
+<div id="p-371.2(b)">
+<p class="indent-1" data-title="371.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Affiliate</em>  means any entity that controls, is controlled by, or is under common control with another entity.</p>
+</div>
+<div id="p-371.2(c)">
+<p class="indent-1" data-title="371.2(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Appropriate Federal banking agency</em>  means the agency or agencies designated under <a href="https://www.govinfo.gov/link/uscode/12/1813" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1813(q)</a>.</p>
+</div>
+<div id="p-371.2(d)">
+<p class="indent-1" data-title="371.2(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Business day</em>  means any day other than any Saturday, Sunday or any day on which either the New York Stock Exchange or the Federal Reserve Bank of New York is closed.</p>
+</div>
+<div id="p-371.2(e)">
+<p class="indent-1" data-title="371.2(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <em class="paragraph-heading">Control.</em>  An entity controls another entity if:</p>
+<div id="p-371.2(e)(1)">
+<p class="indent-2" data-title="371.2(e)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The entity directly or indirectly or acting through one or more persons owns, controls, or has power to vote 25 per centum or more of any class of voting securities of the other entity;</p>
+</div>
+<div id="p-371.2(e)(2)">
+<p class="indent-2" data-title="371.2(e)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The entity controls in any manner the election of a majority of the directors or trustees of the other entity; or</p>
+</div>
+<div id="p-371.2(e)(3)">
+<p class="indent-2" data-title="371.2(e)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> The Board of Governors of the Federal Reserve System has determined, after notice and opportunity for hearing in accordance with <a href="/on/2018-10-01/title-12/section-225.31" class="cfr external">12 CFR 225.31</a>, that the entity directly or indirectly exercises a controlling influence over the management or policies of the other entity.</p>
+</div>
+</div>
+<div id="p-371.2(f)">
+<p class="indent-1" data-title="371.2(f)"><span class="paragraph-hierarchy"><span class="paren">(</span>f<span class="paren">)</span></span> <em class="paragraph-heading">Corporate group</em>  means an entity and all affiliates of that entity.</p>
+</div>
+<div id="p-371.2(g)">
+<p class="indent-1" data-title="371.2(g)"><span class="paragraph-hierarchy"><span class="paren">(</span>g<span class="paren">)</span></span> <em class="paragraph-heading">Counterparty</em>  means any natural person or entity (or separate non-U.S. branch of any entity) that is a party to a QFC with a records entity or, if the records entity is required or chooses to maintain the records specified in <a href="/on/2018-10-01/title-12/section-371.4#p-371.4(b)" class="cfr external">§ 371.4(b)</a>, a reportable subsidiary of such records entity.</p>
+<div id="p-371.2(g)((h)%20Effective%20date)">
+<p class="indent-2" data-title="371.2(g) “(h) Effective date”" data-term="true"><em class="paragraph-hierarchy">(h) Effective date</em>   means October 1, 2017.</p>
+</div>
+</div>
+<div id="p-371.2(i)">
+<p class="indent-1" data-title="371.2(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> <em class="paragraph-heading">Full scope entity</em>  means a records entity that has total consolidated assets equal to or greater than $50 billion or that is a Part 148 affiliate.</p>
+</div>
+<div id="p-371.2(j)">
+<p class="indent-1" data-title="371.2(j)"><span class="paragraph-hierarchy"><span class="paren">(</span>j<span class="paren">)</span></span> <em class="paragraph-heading">Insured depository institution</em>  means any bank or savings association, as defined in <a href="https://www.govinfo.gov/link/uscode/12/1813" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1813</a>, the deposits of which are insured by the FDIC.</p>
+</div>
+<div id="p-371.2(k)">
+<p class="indent-1" data-title="371.2(k)"><span class="paragraph-hierarchy"><span class="paren">(</span>k<span class="paren">)</span></span> <span class="paragraph-heading"><em>Legal entity identifier</em> or <em>LEI</em></span>  for an entity means the global legal entity identifier maintained for such entity by a utility accredited by the Global LEI Foundation or by a utility endorsed by the Regulatory Oversight Committee. As used in this definition:</p>
+<div id="p-371.2(k)(1)">
+<p class="indent-2" data-title="371.2(k)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Regulatory Oversight Committee</em>  means the Regulatory Oversight Committee (of the Global LEI System), whose charter was set forth by the Finance Ministers and Central Bank Governors of the Group of Twenty and the Financial Stability Board, or any successor thereof; and</p>
+</div>
+<div id="p-371.2(k)(2)">
+<p class="indent-2" data-title="371.2(k)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Global LEI Foundation</em>  means the not-for-profit organization organized under Swiss law by the Financial Stability Board in 2014, or any successor thereof.</p>
+</div>
+</div>
+<div id="p-371.2(l)">
+<p class="indent-1" data-title="371.2(l)"><span class="paragraph-hierarchy"><span class="paren">(</span>l<span class="paren">)</span></span> <em class="paragraph-heading">Limited scope entity</em>  means a records entity that is not a full scope entity.</p>
+</div>
+<div id="p-371.2(m)">
+<p class="indent-1" data-title="371.2(m)"><span class="paragraph-hierarchy"><span class="paren">(</span>m<span class="paren">)</span></span> <em class="paragraph-heading">Parent entity</em>  with respect to an entity means an entity that controls that entity.</p>
+</div>
+<div id="p-371.2(n)">
+<p class="indent-1" data-title="371.2(n)"><span class="paragraph-hierarchy"><span class="paren">(</span>n<span class="paren">)</span></span> <em class="paragraph-heading">Part 148</em>  means <a href="/on/2018-10-01/title-31/part-148" class="cfr external">31 CFR part 148</a>.</p>
+</div>
+<div id="p-371.2(o)">
+<p class="indent-1" data-title="371.2(o)"><span class="paragraph-hierarchy"><span class="paren">(</span>o<span class="paren">)</span></span> <em class="paragraph-heading">Part 148 affiliate</em>  means a records entity that, on financial statements prepared in accordance with U.S. generally accepted accounting principles or other applicable accounting standards, consolidates, or is consolidated by or with (or is required to consolidate or be consolidated by or with), a member of a corporate group one or more members of which are required to maintain QFC records pursuant to Part 148.</p>
+</div>
+<div id="p-371.2(p)">
+<p class="indent-1" data-title="371.2(p)"><span class="paragraph-hierarchy"><span class="paren">(</span>p<span class="paren">)</span></span> <em class="paragraph-heading">Position</em>  means an individual transaction under a qualified financial contract and includes the rights and obligations of a person or entity as a party to an individual transaction under a qualified financial contract.</p>
+</div>
+<div id="p-371.2(q)">
+<p class="indent-1" data-title="371.2(q)"><span class="paragraph-hierarchy"><span class="paren">(</span>q<span class="paren">)</span></span> <span class="paragraph-heading"><em>Qualified financial contract</em> or <em>QFC</em></span>  means any qualified financial contract as defined in <a href="https://www.govinfo.gov/link/uscode/12/1821" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1821(e)(8)(D)</a>, and any agreement or transaction that the FDIC determines by regulation, resolution, or order to be a QFC, including without limitation, any securities contract, commodity contract, forward contract, repurchase agreement, and swap agreement.</p>
+</div>
+<div id="p-371.2(r)">
+<p class="indent-1" data-title="371.2(r)"><span class="paragraph-hierarchy"><span class="paren">(</span>r<span class="paren">)</span></span> <em class="paragraph-heading">Records entity</em>  means any insured depository institution that has received written notice from the institution's appropriate Federal banking agency or the FDIC that it is in a troubled condition and written notice from the FDIC that it is subject to the recordkeeping requirements of this part.</p>
+</div>
+<div id="p-371.2(s)">
+<p class="indent-1" data-title="371.2(s)"><span class="paragraph-hierarchy"><span class="paren">(</span>s<span class="paren">)</span></span> <em class="paragraph-heading">Reportable subsidiary</em>  means any subsidiary of a records entity that is incorporated or organized under U.S. federal law or the laws of any State that is not:</p>
+<div id="p-371.2(s)(1)">
+<p class="indent-2" data-title="371.2(s)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A functionally regulated subsidiary as defined in <a href="https://www.govinfo.gov/link/uscode/12/1844" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1844(c)(5)</a>;</p>
+</div>
+<div id="p-371.2(s)(2)">
+<p class="indent-2" data-title="371.2(s)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> A security-based swap dealer as defined in <a href="https://www.govinfo.gov/link/uscode/15/78c" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78c(a)(71)</a>; or</p>
+</div>
+<div id="p-371.2(s)(3)">
+<p class="indent-2" data-title="371.2(s)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> A major security-based swap participant as defined in <a href="https://www.govinfo.gov/link/uscode/15/78c" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78c(a)(67)</a>.</p>
+</div>
+</div>
+<div id="p-371.2(t)">
+<p class="indent-1" data-title="371.2(t)"><span class="paragraph-hierarchy"><span class="paren">(</span>t<span class="paren">)</span></span> <em class="paragraph-heading">State</em>  means any state, commonwealth, territory or possession of the United States, the District of Columbia, the Commonwealth of Puerto Rico, the Commonwealth of the Northern Mariana Islands, American Samoa, Guam or the United States Virgin Islands.</p>
+</div>
+<div id="p-371.2(u)">
+<p class="indent-1" data-title="371.2(u)"><span class="paragraph-hierarchy"><span class="paren">(</span>u<span class="paren">)</span></span> <em class="paragraph-heading">Subsidiary,</em>  with respect to another entity, means an entity that is, or is required to be, consolidated by such other entity on such other entity's financial statements prepared in accordance with U.S. generally accepted accounting principles or other applicable accounting standards.</p>
+</div>
+<div id="p-371.2(v)">
+<p class="indent-1" data-title="371.2(v)"><span class="paragraph-hierarchy"><span class="paren">(</span>v<span class="paren">)</span></span> <em class="paragraph-heading">Total consolidated assets</em>  means the total consolidated assets of a records entity and its consolidated subsidiaries as reported in the records entity's most recent year-end audited consolidated statement of financial condition filed with the appropriate Federal banking agency.</p>
+</div>
+<div id="p-371.2(w)">
+<p class="indent-1" data-title="371.2(w)"><span class="paragraph-hierarchy"><span class="paren">(</span>w<span class="paren">)</span></span> <em class="paragraph-heading">Troubled condition</em>  means an insured depository institution that:</p>
+<div id="p-371.2(w)(1)">
+<p class="indent-2" data-

@@ -1,0 +1,158 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36756304,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5097199,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4313591,
+          "children": [
+            {
+              "identifier": "326",
+              "label": "Part 326 - Minimum Security Devices and Procedures and Bank Secrecy Act\n\n Compliance",
+              "label_level": "Part 326",
+              "label_description": "Minimum Security Devices and Procedures and Bank Secrecy Act\n\n Compliance",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 8104,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Minimum Security Procedures",
+                  "label_level": "Subpart A",
+                  "label_description": "Minimum Security Procedures",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 6149,
+                  "children": [
+                    {
+                      "identifier": "326.0",
+                      "label": "\u00a7 326.0 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 326.0",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2018-05-04T01:00:00-0400",
+                      "size": 881
+                    },
+                    {
+                      "identifier": "326.1",
+                      "label": "\u00a7 326.1 Definitions.",
+                      "label_level": "\u00a7 326.1",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2020-03-04T21:02:34-0500",
+                      "size": 1610
+                    },
+                    {
+                      "identifier": "326.2",
+                      "label": "\u00a7 326.2 Designation of security officer.",
+                      "label_level": "\u00a7 326.2",
+                      "label_description": "Designation of security officer.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2018-05-04T01:00:00-0400",
+                      "size": 588
+                    },
+                    {
+                      "identifier": "326.3",
+                      "label": "\u00a7 326.3 Security program.",
+                      "label_level": "\u00a7 326.3",
+                      "label_description": "Security program.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2018-05-04T01:00:00-0400",
+                      "size": 2654
+                    },
+                    {
+                      "identifier": "326.4",
+                      "label": "\u00a7 326.4 Reports.",
+                      "label_level": "\u00a7 326.4",
+                      "label_description": "Reports.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2018-05-04T01:00:00-0400",
+                      "size": 416
+                    }
+                  ],
+                  "descendant_range": "326.0 \u2013 326.4"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Procedures for Monitoring Bank Secrecy Act Compliance",
+                  "label_level": "Subpart B",
+                  "label_description": "Procedures for Monitoring Bank Secrecy Act Compliance",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 1955,
+                  "children": [
+                    {
+                      "identifier": "326.8",
+                      "label": "\u00a7 326.8 Bank Secrecy Act compliance.",
+                      "label_level": "\u00a7 326.8",
+                      "label_description": "Bank Secrecy Act compliance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2020-03-04T21:02:34-0500",
+                      "size": 1955
+                    }
+                  ],
+                  "descendant_range": "326.8"
+                }
+              ],
+              "descendant_range": "326.0 \u2013 326.8"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

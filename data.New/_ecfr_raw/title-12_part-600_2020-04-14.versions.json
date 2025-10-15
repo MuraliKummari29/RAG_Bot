@@ -1,0 +1,102 @@
+{
+  "content_versions": [
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "600.1",
+      "name": "\u00a7 600.1   The Farm Credit Act.",
+      "part": "600",
+      "substantive": true,
+      "removed": false,
+      "subpart": "A",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "600.2",
+      "name": "\u00a7 600.2   Farm Credit Administration.",
+      "part": "600",
+      "substantive": true,
+      "removed": false,
+      "subpart": "A",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "600.3",
+      "name": "\u00a7 600.3   Farm Credit Administration Board.",
+      "part": "600",
+      "substantive": true,
+      "removed": false,
+      "subpart": "A",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "600.4",
+      "name": "\u00a7 600.4   Organization of the Farm Credit Administration.",
+      "part": "600",
+      "substantive": true,
+      "removed": false,
+      "subpart": "A",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "600.10",
+      "name": "\u00a7 600.10   Service of Process.",
+      "part": "600",
+      "substantive": true,
+      "removed": false,
+      "subpart": "B",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2020-02-05",
+      "amendment_date": "2020-02-05",
+      "issue_date": "2020-02-05",
+      "identifier": "600.4",
+      "name": "\u00a7 600.4   Organization of the Farm Credit Administration.",
+      "part": "600",
+      "substantive": true,
+      "removed": false,
+      "subpart": "A",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2020-04-14",
+      "amendment_date": "2020-04-14",
+      "issue_date": "2020-04-14",
+      "identifier": "600.4",
+      "name": "\u00a7 600.4   Organization of the Farm Credit Administration.",
+      "part": "600",
+      "substantive": true,
+      "removed": false,
+      "subpart": "A",
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "600",
+    "result_count": "7",
+    "latest_amendment_date": "2020-04-14",
+    "latest_issue_date": "2020-04-14"
+  }
+}

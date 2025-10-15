@@ -1,0 +1,224 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39604334,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5270439,
+      "children": [
+        {
+          "identifier": "6",
+          "label": "Part 6\u2014Prompt Corrective Action",
+          "label_level": "Part 6",
+          "label_description": "Prompt Corrective Action",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 43258,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014Capital Categories",
+              "label_level": "Subpart A",
+              "label_description": "Capital Categories",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 35970,
+              "children": [
+                {
+                  "identifier": "6.1",
+                  "label": "\u00a7 6.1 Authority, purpose, scope, other supervisory authority, disclosure of capital categories, and transition procedures.",
+                  "label_level": "\u00a7 6.1",
+                  "label_description": "Authority, purpose, scope, other supervisory authority, disclosure of capital categories, and transition procedures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-01-07T03:30:06-0500",
+                  "size": 3910
+                },
+                {
+                  "identifier": "6.2",
+                  "label": "\u00a7 6.2 Definitions.",
+                  "label_level": "\u00a7 6.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-01-07T03:30:06-0500",
+                  "size": 5215
+                },
+                {
+                  "identifier": "6.3",
+                  "label": "\u00a7 6.3 Notice of capital category.",
+                  "label_level": "\u00a7 6.3",
+                  "label_description": "Notice of capital category.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2649
+                },
+                {
+                  "identifier": "6.4",
+                  "label": "\u00a7 6.4 Capital measures and capital categories.",
+                  "label_level": "\u00a7 6.4",
+                  "label_description": "Capital measures and capital categories.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 10428
+                },
+                {
+                  "identifier": "6.5",
+                  "label": "\u00a7 6.5 Capital restoration plan.",
+                  "label_level": "\u00a7 6.5",
+                  "label_description": "Capital restoration plan.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 9553
+                },
+                {
+                  "identifier": "6.6",
+                  "label": "\u00a7 6.6 Mandatory and discretionary supervisory actions.",
+                  "label_level": "\u00a7 6.6",
+                  "label_description": "Mandatory and discretionary supervisory actions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 4215
+                }
+              ],
+              "descendant_range": "6.1 \u2013 6.6"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Directives To Take Prompt Corrective Action",
+              "label_level": "Subpart B",
+              "label_description": "Directives To Take Prompt Corrective Action",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 7288,
+              "children": [
+                {
+                  "identifier": "6.20",
+                  "label": "\u00a7 6.20 Scope.",
+                  "label_level": "\u00a7 6.20",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 577
+                },
+                {
+                  "identifier": "6.21",
+                  "label": "\u00a7 6.21 Notice of intent to issue a directive.",
+                  "label_level": "\u00a7 6.21",
+                  "label_description": "Notice of intent to issue a directive.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2709
+                },
+                {
+                  "identifier": "6.22",
+                  "label": "\u00a7 6.22 Response to notice.",
+                  "label_level": "\u00a7 6.22",
+                  "label_description": "Response to notice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1469
+                },
+                {
+                  "identifier": "6.23",
+                  "label": "\u00a7 6.23 Decision and issuance of a prompt corrective action directive.",
+                  "label_level": "\u00a7 6.23",
+                  "label_description": "Decision and issuance of a prompt corrective action directive.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 716
+                },
+                {
+                  "identifier": "6.24",
+                  "label": "\u00a7 6.24 Request for modification or rescission of directive.",
+                  "label_level": "\u00a7 6.24",
+                  "label_description": "Request for modification or rescission of directive.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 650
+                },
+                {
+                  "identifier": "6.25",
+                  "label": "\u00a7 6.25 Enforcement of directive.",
+                  "label_level": "\u00a7 6.25",
+                  "label_description": "Enforcement of directive.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1167
+                }
+              ],
+              "descendant_range": "6.20 \u2013 6.25"
+            }
+          ],
+          "descendant_range": "6.1 \u2013 6.25"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

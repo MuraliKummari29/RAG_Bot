@@ -1,0 +1,3010 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17237204,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10972668,
+      "children": [
+        {
+          "identifier": "230",
+          "label": "Part 230\u2014General Rules and Regulations, Securities Act of 1933",
+          "label_level": "Part 230",
+          "label_description": "General Rules and Regulations, Securities Act of 1933",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "3"
+          ],
+          "size": 1041273,
+          "children": [
+            {
+              "label": "General",
+              "label_level": "General",
+              "label_description": "General",
+              "reserved": false,
+              "type": "hed1",
+              "size": 0
+            },
+            {
+              "identifier": "230.100",
+              "label": "\u00a7 230.100 Definitions of terms used in the rules and regulations.",
+              "label_level": "\u00a7 230.100",
+              "label_description": "Definitions of terms used in the rules and regulations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2028
+            },
+            {
+              "identifier": "230.110",
+              "label": "\u00a7 230.110 Business hours of the Commission.",
+              "label_level": "\u00a7 230.110",
+              "label_description": "Business hours of the Commission.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2023-03-21T21:50:27-0400",
+              "size": 1925
+            },
+            {
+              "identifier": "230.111",
+              "label": "\u00a7 230.111 Payment of filing fees.",
+              "label_level": "\u00a7 230.111",
+              "label_description": "Payment of filing fees.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2022-06-01T22:00:06-0400",
+              "size": 631
+            },
+            {
+              "identifier": "230.120",
+              "label": "\u00a7 230.120 Inspection of registration statements.",
+              "label_level": "\u00a7 230.120",
+              "label_description": "Inspection of registration statements.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 762
+            },
+            {
+              "identifier": "230.122",
+              "label": "\u00a7 230.122 Non-disclosure of information obtained in the course of examinations and investigations.",
+              "label_level": "\u00a7 230.122",
+              "label_description": "Non-disclosure of information obtained in the course of examinations and investigations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1882
+            },
+            {
+              "identifier": "230.130",
+              "label": "\u00a7 230.130 Definition of \u201crules and regulations\u201d as used in certain sections of the Act.",
+              "label_level": "\u00a7 230.130",
+              "label_description": "Definition of \u201crules and regulations\u201d as used in certain sections of the Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 563
+            },
+            {
+              "identifier": "230.131",
+              "label": "\u00a7 230.131 Definition of security issued under governmental obligations.",
+              "label_level": "\u00a7 230.131",
+              "label_description": "Definition of security issued under governmental obligations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1964
+            },
+            {
+              "identifier": "230.132",
+              "label": "\u00a7 230.132 Definition of \u201ccommon trust fund\u201d as used in section 3(a)(2) of the Act.",
+              "label_level": "\u00a7 230.132",
+              "label_description": "Definition of \u201ccommon trust fund\u201d as used in section 3(a)(2) of the Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1412
+            },
+            {
+              "identifier": "230.133",
+              "label": "\u00a7 230.133 Definition for purposes of section 5 of the Act, of \u201csale\u201d, \u201coffer\u201d, \u201coffer to sell\u201d, and \u201coffer for sale\u201d.",
+              "label_level": "\u00a7 230.133",
+              "label_description": "Definition for purposes of section 5 of the Act, of \u201csale\u201d, \u201coffer\u201d, \u201coffer to sell\u201d, and \u201coffer for sale\u201d.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 7710
+            },
+            {
+              "identifier": "230.134",
+              "label": "\u00a7 230.134 Communications not deemed a prospectus.",
+              "label_level": "\u00a7 230.134",
+              "label_description": "Communications not deemed a prospectus.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2020-08-04T20:00:13-0400",
+              "size": 10253
+            },
+            {
+              "identifier": "230.134a",
+              "label": "\u00a7 230.134a Options material not deemed a prospectus.",
+              "label_level": "\u00a7 230.134a",
+              "label_description": "Options material not deemed a prospectus.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1895
+            },
+            {
+              "identifier": "230.134b",
+              "label": "\u00a7 230.134b Statements of additional information.",
+              "label_level": "\u00a7 230.134b",
+              "label_description": "Statements of additional information.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1015
+            },
+            {
+              "identifier": "230.135",
+              "label": "\u00a7 230.135 Notice of proposed registered offerings.",
+              "label_level": "\u00a7 230.135",
+              "label_description": "Notice of proposed registered offerings.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3605
+            },
+            {
+              "identifier": "230.135a",
+              "label": "\u00a7 230.135a Generic advertising.",
+              "label_level": "\u00a7 230.135a",
+              "label_description": "Generic advertising.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2527
+            },
+            {
+              "identifier": "230.135b",
+              "label": "\u00a7 230.135b Materials not deemed an offer to sell or offer to buy nor a prospectus.",
+              "label_level": "\u00a7 230.135b",
+              "label_description": "Materials not deemed an offer to sell or offer to buy nor a prospectus.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 849
+            },
+            {
+              "identifier": "230.135c",
+              "label": "\u00a7 230.135c Notice of certain proposed unregistered offerings.",
+              "label_level": "\u00a7 230.135c",
+              "label_description": "Notice of certain proposed unregistered offerings.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4170
+            },
+            {
+              "identifier": "230.135d",
+              "label": "\u00a7 230.135d Communications involving security-based swaps.",
+              "label_level": "\u00a7 230.135d",
+              "label_description": "Communications involving security-based swaps.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2018-01-18T00:00:00-0500",
+              "size": 2766
+            },
+            {
+              "identifier": "230.135e",
+              "label": "\u00a7 230.135e Offshore press conferences, meetings with issuer representatives conducted offshore, and press-related materials released offshore.",
+              "label_level": "\u00a7 230.135e",
+              "label_description": "Offshore press conferences, meetings with issuer representatives conducted offshore, and press-related materials released offshore.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2904
+            },
+            {
+              "identifier": "230.136",
+              "label": "\u00a7 230.136 Definition of certain terms in relation to assessable stock.",
+              "label_level": "\u00a7 230.136",
+              "label_description": "Definition of certain terms in relation to assessable stock.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1792
+            },
+            {
+              "identifier": "230.137",
+              "label": "\u00a7 230.137 Publications or distributions of research reports by brokers or dealers that are not participating in an issuer's registered distribution of securities.",
+              "label_level": "\u00a7 230.137",
+              "label_description": "Publications or distributions of research reports by brokers or dealers that are not participating in an issuer's registered distribution of securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3242
+            },
+            {
+              "identifier": "230.138",
+              "label": "\u00a7 230.138 Publications or distributions of research reports by brokers or dealers about securities other than those they are distributing.",
+              "label_level": "\u00a7 230.138",
+              "label_description": "Publications or distributions of research reports by brokers or dealers about securities other than those they are distributing.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2020-08-04T20:00:13-0400",
+              "size": 5899
+            },
+            {
+              "identifier": "230.139",
+              "label": "\u00a7 230.139 Publications or distributions of research reports by brokers or dealers distributing securities.",
+              "label_level": "\u00a7 230.139",
+              "label_description": "Publications or distributions of research reports by brokers or dealers distributing securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2019-02-14T11:00:18-0500",
+              "size": 8018
+            },
+            {
+              "identifier": "230.139a",
+              "label": "\u00a7 230.139a Publications by brokers or dealers distributing asset-backed securities.",
+              "label_level": "\u00a7 230.139a",
+              "label_description": "Publications by brokers or dealers distributing asset-backed securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2802
+            },
+            {
+              "identifier": "230.139b",
+              "label": "\u00a7 230.139b Publications or distributions of covered investment fund research reports by brokers or dealers distributing securities.",
+              "label_level": "\u00a7 230.139b",
+              "label_description": "Publications or distributions of covered investment fund research reports by brokers or dealers distributing securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2020-05-05T20:30:04-0400",
+              "size": 10249
+            },
+            {
+              "identifier": "230.140",
+              "label": "\u00a7 230.140 Definition of \u201cdistribution\u201d in section 2(11) for certain transactions.",
+              "label_level": "\u00a7 230.140",
+              "label_description": "Definition of \u201cdistribution\u201d in section 2(11) for certain transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 939
+            },
+            {
+              "identifier": "230.141",
+              "label": "\u00a7 230.141 Definition of \u201ccommission from an underwriter or dealer not in excess of the usual and customary distributors' or sellers' commissions\u201d in section 2(11), for certain transactions.",
+              "label_level": "\u00a7 230.141",
+              "label_description": "Definition of \u201ccommission from an underwriter or dealer not in excess of the usual and customary distributors' or sellers' commissions\u201d in section 2(11), for certain transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1966
+            },
+            {
+              "identifier": "230.142",
+              "label": "\u00a7 230.142 Definition of \u201cparticipates\u201d and \u201cparticipation,\u201d as used in section 2(11), in relation to certain transactions.",
+              "label_level": "\u00a7 230.142",
+              "label_description": "Definition of \u201cparticipates\u201d and \u201cparticipation,\u201d as used in section 2(11), in relation to certain transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2188
+            },
+            {
+              "identifier": "230.143",
+              "label": "\u00a7 230.143 Definition of \u201chas purchased\u201d, \u201csells for\u201d, \u201cparticipates\u201d, and \u201cparticipation\u201d, as used in section 2(11), in relation to certain transactions of foreign governments for war purposes.",
+              "label_level": "\u00a7 230.143",
+              "label_description": "Definition of \u201chas purchased\u201d, \u201csells for\u201d, \u201cparticipates\u201d, and \u201cparticipation\u201d, as used in section 2(11), in relation to certain transactions of foreign governments for war purposes.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1254
+            },
+            {
+              "identifier": "230.144",
+              "label": "\u00a7 230.144 Persons deemed not to be engaged in a distribution and therefore not underwriters.",
+              "label_level": "\u00a7 230.144",
+              "label_description": "Persons deemed not to be engaged in a distribution and therefore not underwriters.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2022-07-12T22:00:13-0400",
+              "size": 39271
+            },
+            {
+              "identifier": "230.144A",
+              "label": "\u00a7 230.144A Private resales of securities to institutions.",
+              "label_level": "\u00a7 230.144A",
+              "label_description": "Private resales of securities to institutions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2020-12-09T21:20:04-0500",
+              "size": 18474
+            },
+            {
+              "identifier": "230.145",
+              "label": "\u00a7 230.145 Reclassification of securities, mergers, consolidations and acquisitions of assets.",
+              "label_level": "\u00a7 230.145",
+              "label_description": "Reclassification of securities, mergers, consolidations and acquisitions of assets.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 8002
+            },
+            {
+              "identifier": "230.145a",
+              "label": "\u00a7 230.145a Business combinations with reporting shell companies.",
+              "label_level": "\u00a7 230.145a",
+              "label_description": "Business combinations with reporting shell companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2024-07-02T19:30:30-0400",
+              "size": 1373
+            },
+            {
+              "identifier": "230.146",
+              "label": "\u00a7 230.146 Rules under section 18 of the Act.",
+              "label_level": "\u00a7 230.146",
+              "label_description": "Rules under section 18 of the Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-12-01T00:00:00-0500",
+              "size": 2027
+            },
+            {
+              "identifier": "230.147",
+              "label": "\u00a7 230.147 Intrastate offers and sales.",
+              "label_level": "\u00a7 230.147",
+              "label_description": "Intrastate offers and sales.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2021-03-16T22:00:06-0400",
+              "size": 9630
+            },
+            {
+              "identifier": "230.147A",
+              "label": "\u00a7 230.147A Intrastate sales exemption.",
+              "label_level": "\u00a7 230.147A",
+              "label_description": "Intrastate sales exemption.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2021-03-16T22:00:06-0400",
+              "size": 9050
+            },
+            {
+              "identifier": "230.148",
+              "label": "\u00a7 230.148 Exemption from general solicitation or general advertising.",
+              "label_level": "\u00a7 230.148",
+              "label_description": "Exemption from general solicitation or general advertising.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2021-03-16T22:00:06-0400",
+              "size": 3074
+            },
+            {
+              "identifier": "230.149",
+              "label": "\u00a7 230.149 Definition of \u201cexchanged\u201d in section 3(a)(9), for certain transactions.",
+              "label_level": "\u00a7 230.149",
+              "label_description": "Definition of \u201cexchanged\u201d in section 3(a)(9), for certain transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1068
+            },
+            {
+              "identifier": "230.150",
+              "label": "\u00a7 230.150 Definition of \u201ccommission or other remuneration\u201d in section 3(a)(9), for certain transactions.",
+              "label_level": "\u00a7 230.150",
+              "label_description": "Definition of \u201ccommission or other remuneration\u201d in section 3(a)(9), for certain transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 682
+            },
+            {
+              "identifier": "230.151",
+              "label": "\u00a7 230.151 Safe harbor definition of certain \u201cannuity contracts or optional annuity contracts\u201d within the meaning of section 3(a)(8).",
+              "label_level": "\u00a7 230.151",
+              "label_description": "Safe harbor definition of certain \u201cannuity contracts or optional annuity contracts\u201d within the meaning of section 3(a)(8).",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2601
+            },
+            {
+              "identifier": "230.152",
+              "label": "\u00a7 230.152 Integration.",
+              "label_level": "\u00a7 230.152",
+              "label_description": "Integration.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2021-06-10T21:50:05-0400",
+              "size": 10292
+            },
+            {
+              "identifier": "230.152a",
+              "label": "\u00a7 230.152a Offer or sale of certain fractional interests.",
+              "label_level": "\u00a7 230.152a",
+              "label_description": "Offer or sale of certain fractional interests.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1365
+            },
+            {
+              "identifier": "230.153",
+              "label": "\u00a7 230.153 Definition of \u201cpreceded by a prospectus\u201d as used in section 5(b)(2) of the Act, in relation to certain transactions.",
+              "label_level": "\u00a7 230.153",
+              "label_description": "Definition of \u201cpreceded by a prospectus\u201d as used in section 5(b)(2) of the Act, in relation to certain transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2910
+            },
+            {
+              "identifier": "230.153a",
+              "label": "\u00a7 230.153a Definition of \u201cpreceded by a prospectus\u201d as used in section 5(b)(2) of the Act, in relation to certain transactions requiring approval of security holders.",
+              "label_level": "\u00a7 230.153a",
+              "label_description": "Definition of \u201cpreceded by a prospectus\u201d as used in section 5(b)(2) of the Act, in relation to certain transactions requiring approval of security holders.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1183
+            },
+            {
+              "identifier": "230.153b",
+              "label": "\u00a7 230.153b Definition of \u201cpreceded by a prospectus\u201d, as used in section 5(b)(2), in connection with certain transactions in standardized options.",
+              "label_level": "\u00a7 230.153b",
+              "label_description": "Definition of \u201cpreceded by a prospectus\u201d, as used in section 5(b)(2), in connection with certain transactions in standardized options.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1456
+            },
+            {
+              "identifier": "230.154",
+              "label": "\u00a7 230.154 Delivery of prospectuses to investors at the same address.",
+              "label_level": "\u00a7 230.154",
+              "label_description": "Delivery of prospectuses to investors at the same address.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4395
+            },
+            {
+              "identifier": "230.155",
+              "label": "\u00a7 230.155 [Reserved]",
+              "label_level": "\u00a7 230.155",
+              "label_description": "\u00a7 230.155 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2021-03-16T22:00:06-0400",
+              "size": 224
+            },
+            {
+              "identifier": "230.156",
+              "label": "\u00a7 230.156 Investment company and registered non-variable annuity sales literature.",
+              "label_level": "\u00a7 230.156",
+              "label_description": "Investment company and registered non-variable annuity sales literature.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2024-09-24T18:41:15-0400",
+              "size": 5288
+            },
+            {
+              "identifier": "230.157",
+              "label": "\u00a7 230.157 Small entities under the Securities Act for purposes of the Regulatory Flexibility Act.",
+              "label_level": "\u00a7 230.157",
+              "label_description": "Small entities under the Securities Act for purposes of the Regulatory Flexibility Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1514
+            },
+            {
+              "identifier": "230.158",
+              "label": "\u00a7 230.158 Definitions of certain terms in the last paragraph of section 11(a).",
+              "label_level": "\u00a7 230.158",
+              "label_description": "Definitions of certain terms in the last paragraph of section 11(a).",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2022-07-12T22:00:13-0400",
+              "size": 5345
+            },
+            {
+              "identifier": "230.159",
+              "label": "\u00a7 230.159 Information available to purchaser at time of contract of sale.",
+              "label_level": "\u00a7 230.159",
+              "label_description": "Information available to purchaser at time of contract of sale.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1808
+            },
+            {
+              "identifier": "230.159A",
+              "label": "\u00a7 230.159A Certain definitions for purposes of section 12(a)(2) of the Act.",
+              "label_level": "\u00a7 230.159A",
+              "label_description": "Certain definitions for purposes of section 12(a)(2) of the Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2020-07-02T22:30:07-0400",
+              "size": 4606
+            },
+            {
+              "identifier": "230.160",
+              "label": "\u00a7 230.160 Registered investment company exemption from Section 101(c)(1) of the Electronic Signatures in Global and National Commerce Act.",
+              "label_level": "\u00a7 230.160",
+              "label_description": "Registered investment company exemption from Section 101(c)(1) of the Electronic Signatures in Global and National Commerce Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 815
+            },
+            {
+              "identifier": "230.161",
+              "label": "\u00a7 230.161 Amendments to rules and regulations governing exemptions.",
+              "label_level": "\u00a7 230.161",
+              "label_description": "Amendments to rules and regulations governing exemptions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1017
+            },
+            {
+              "identifier": "230.162",
+              "label": "\u00a7 230.162 Submission of tenders in registered exchange offers.",
+              "label_level": "\u00a7 230.162",
+              "label_description": "Submission of tenders in registered exchange offers.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2759
+            },
+            {
+              "identifier": "230.163",
+              "label": "\u00a7 230.163 Exemption from section 5(c) of the Act for certain communications by or on behalf of well-known seasoned issuers.",
+              "label_level": "\u00a7 230.163",
+              "label_description": "Exemption from section 5(c) of the Act for certain communications by or on behalf of well-known seasoned issuers.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 6772
+            },
+            {
+              "identifier": "230.163A",
+              "label": "\u00a7 230.163A Exemption from section 5(c) of the Act for certain communications made by or on behalf of issuers more than 30 days before a registration statement is filed.",
+              "label_level": "\u00a7 230.163A",
+              "label_description": "Exemption from section 5(c) of the Act for certain communications made by or on behalf of issuers more than 30 days before a registration statement is filed.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2020-08-04T20:00:13-0400",
+              "size": 3380
+            },
+            {
+              "identifier": "230.163B",
+              "label": "\u00a7 230.163B Exemption from section 5(b)(1) and section 5(c) of the Act for certain communications to qualified institutional buyers or institutional accredited investors.",
+              "label_level": "\u00a7 230.163B",
+              "label_description": "Exemption from section 5(b)(1) and section 5(c) of the Act for certain communications to qualified institutional buyers or institutional accredited investors.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2020-12-09T21:20:04-0500",
+              "size": 2687
+            },
+            {
+              "identifier": "230.164",
+              "label": "\u00a7 230.164 Post-filing free writing prospectuses in connection with certain registered offerings.",
+              "label_level": "\u00a7 230.164",
+              "label_description": "Post-filing free writing prospectuses in connection with certain registered offerings.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2020-08-04T20:00:13-0400",
+              "size": 6083
+            },
+            {
+              "identifier": "230.165",
+              "label": "\u00a7 230.165 Offers made in connection with a business combination transaction.",
+              "label_level": "\u00a7 230.165",
+              "label_description": "Offers made in connection with a business combination transaction.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4186
+            },
+            {
+              "identifier": "230.166",
+              "label": "\u00a7 230.166 Exemption from section 5(c) for certain communications in connection with business combination transactions.",
+              "label_level": "\u00a7 230.166",
+              "label_description": "Exemption from section 5(c) for certain communications in connection with business combination transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1563
+            },
+            {
+              "identifier": "230.167",
+              "label": "\u00a7 230.167 Communications in connection with certain registered offerings of asset-backed securities.",
+              "label_level": "\u00a7 230.167",
+              "label_description": "Communications in connection with certain registered offerings of asset-backed securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3545
+            },
+            {
+              "identifier": "230.168",
+              "label": "\u00a7 230.168 Exemption from sections 2(a)(10) and 5(c) of the Act for certain communications of regularly released factual business information and forward-looking information.",
+              "label_level": "\u00a7 230.168",
+              "label_description": "Exemption from sections 2(a)(10) and 5(c) of the Act for certain communications of regularly released factual business information and forward-looking information.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2020-08-04T20:00:13-0400",
+              "size": 7473
+            },
+            {
+              "identifier": "230.169",
+              "label": "\u00a7 230.169 Exemption from sections 2(a)(10) and 5(c) of the Act for certain communications of regularly released factual business information.",
+              "label_level": "\u00a7 230.169",
+              "label_description": "Exemption from sections 2(a)(10) and 5(c) of the Act for certain communications of regularly released factual business information.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2020-08-04T20:00:13-0400",
+              "size": 3929
+            },
+            {
+              "identifier": "230.170",
+              "label": "\u00a7 230.170 Prohibition of use of certain financial statements.",
+              "label_level": "\u00a7 230.170",
+              "label_description": "Prohibition of use of certain financial statements.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1140
+            },
+            {
+              "identifier": "230.171",
+              "label": "\u00a7 230.171 Disclosure detrimental to the national defense or foreign policy.",
+              "label_level": "\u00a7 230.171",
+              "label_description": "Disclosure detrimental to the national defense or foreign policy.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2544
+            },
+            {
+              "identifier": "230.172",
+              "label": "\u00a7 230.172 Delivery of prospectuses.",
+              "label_level": "\u00a7 230.172",
+              "label_description": "Delivery of prospectuses.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2024-09-24T18:41:15-0400",
+              "size": 3182
+            },
+            {
+              "identifier": "230.173",
+              "label": "\u00a7 230.173 Notice of registration.",
+              "label_level": "\u00a7 230.173",
+              "label_description": "Notice of registration.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2020-08-04T20:00:13-0400",
+              "size": 2317
+            },
+            {
+              "identifier": "230.174",
+              "label": "\u00a7 230.174 Delivery of prospectus by dealers; exemptions under section 4(3) of the Act.",
+              "label_level": "\u00a7 230.174",
+              "label_description": "Delivery of prospectus by dealers; exemptions under section 4(3) of the Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4111
+            },
+            {
+              "identifier": "230.175",
+              "label": "\u00a7 230.175 Liability for certain statements by issuers.",
+              "label_level": "\u00a7 230.175",
+              "label_description": "Liability for certain statements by issuers.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 5596
+            },
+            {
+              "identifier": "230.176",
+              "label": "\u00a7 230.176 Circumstances affecting the determination of what constitutes reasonable investigation and reasonable grounds for belief under section 11 of the Securities Act.",
+              "label_level": "\u00a7 230.176",
+              "label_description": "Circumstances affecting the determination of what constitutes reasonable investigation and reasonable grounds for belief under section 11 of the Securities Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1684
+            },
+            {
+              "identifier": "230.180",
+              "label": "\u00a7 230.180 Exemption from registration of interests and participations issued in connection with certain H.R. 10 plans.",
+              "label_level": "\u00a7 230.180",
+              "label_description": "Exemption from registration of interests and participations issued in connection with certain H.R. 10 plans.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2914
+            },
+            {
+              "identifier": "230.190",
+              "label": "\u00a7 230.190 Registration of underlying securities in asset-backed securities transactions.",
+              "label_level": "\u00a7 230.190",
+              "label_description": "Registration of underlying securities in asset-backed securities transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 6626
+            },
+            {
+              "identifier": "230.191",
+              "label": "\u00a7 230.191 Definition of \u201cissuer\u201d in section 2(a)(4) of the Act in relation to asset-backed securities.",
+              "label_level": "\u00a7 230.191",
+              "label_description": "Definition of \u201cissuer\u201d in section 2(a)(4) of the Act in relation to asset-backed securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1020
+            },
+            {
+              "identifier": "230.192",
+              "label": "\u00a7 230.192 Conflicts of interest relating to certain securitizations.",
+              "label_level": "\u00a7 230.192",
+              "label_description": "Conflicts of interest relating to certain securitizations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2024-02-06T20:50:07-0500",
+              "size": 11941
+            },
+            {
+              "identifier": "230.193",
+              "label": "\u00a7 230.193 Review of underlying assets in asset-backed securities transactions.",
+              "label_level": "\u00a7 230.193",
+              "label_description": "Review of underlying assets in asset-backed securities transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1929
+            },
+            {
+              "identifier": "230.194",
+              "label": "\u00a7 230.194 Definitions of the terms \u201cswap\u201d and \u201csecurity-based swap\u201d as used in the Act.",
+              "label_level": "\u00a7 230.194",
+              "label_description": "Definitions of the terms \u201cswap\u201d and \u201csecurity-based swap\u201d as used in the Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 869
+            },
+            {
+              "identifier": "230.215",
+              "label": "\u00a7 230.215 Accredited investor.",
+              "label_level": "\u00a7 230.215",
+              "label_description": "Accredited investor.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2020-12-09T21:20:04-0500",
+              "size": 526
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR6e1bce42879fbb1",
+              "label": "Regulation A-R\u2014Special Exemptions",
+              "label_level": "Regulation A-R\u2014Special Exemptions",
+              "label_description": "Regulation A-R\u2014Special Exemptions",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 14249,
+              "children": [
+                {
+                  "identifier": "230.236",
+                  "label": "\u00a7 230.236 Exemption of shares offered in connection with certain transactions.",
+                  "label_level": "\u00a7 230.236",
+                  "label_description": "Exemption of shares offered in connection with certain transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2312
+                },
+                {
+                  "identifier": "230.237",
+                  "label": "\u00a7 230.237 Exemption for offers and sales to certain Canadian tax-deferred retirement savings accounts.",
+                  "label_level": "\u00a7 230.237",
+                  "label_description": "Exemption for offers and sales to certain Canadian tax-deferred retirement savings accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3951
+                },
+                {
+                  "identifier": "230.238",
+                  "label": "\u00a7 230.238 Exemption for standardized options.",
+                  "label_level": "\u00a7 230.238",
+                  "label_description": "Exemption for standardized options.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1484
+                },
+                {
+                  "identifier": "230.239",
+                  "label": "\u00a7 230.239 Exemption for offers and sales of certain security-based swaps.",
+                  "label_level": "\u00a7 230.239",
+                  "label_description": "Exemption for offers and sales of certain security-based swaps.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3031
+                },
+                {
+                  "identifier": "230.240",
+                  "label": "\u00a7 230.240 Exemption for certain security-based swaps.",
+                  "label_level": "\u00a7 230.240",
+                  "label_description": "Exemption for certain security-based swaps.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-03-15T01:00:00-0400",
+                  "size": 1148
+                },
+                {
+                  "identifier": "230.241",
+                  "label": "\u00a7 230.241 Solicitations of interest.",
+                  "label_level": "\u00a7 230.241",
+                  "label_description": "Solicitations of interest.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-03-16T22:00:06-0400",
+                  "size": 2323
+                }
+              ],
+              "descendant_range": "230.236 \u2013 230.241"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR68d879261fb42fb",
+              "label": "Regulation A\u2014Conditional Small Issues Exemption",
+              "label_level": "Regulation A\u2014Conditional Small Issues Exemption",
+              "label_description": "Regulation A\u2014Conditional Small Issues Exemption",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 60930,
+              "children": [
+                {
+                  "identifier": "230.251",
+                  "label": "\u00a7 230.251 Scope of exemption.",
+                  "label_level": "\u00a7 230.251",
+                  "label_description": "Scope of exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 13842
+                },
+                {
+                  "identifier": "230.252",
+                  "label": "\u00a7 230.252 Offering statement.",
+                  "label_level": "\u00a7 230.252",
+                  "label_description": "Offering statement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3882
+                },
+                {
+                  "identifier": "230.253",
+                  "label": "\u00a7 230.253 Offering circular.",
+                  "label_level": "\u00a7 230.253",
+                  "label_description": "Offering circular.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 8220
+                },
+                {
+                  "identifier": "230.254",
+                  "label": "\u00a7 230.254 Preliminary offering circular.",
+                  "label_level": "\u00a7 230.254",
+                  "label_description": "Preliminary offering circular.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2135
+                },
+                {
+                  "identifier": "230.255",
+                  "label": "\u00a7 230.255 Solicitations of interest and other communications.",
+                  "label_level": "\u00a7 230.255",
+                  "label_description": "Solicitations of interest and other communications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-03-16T22:00:06-0400",
+                  "size": 3737
+                },
+                {
+                  "identifier": "230.256",
+                  "label": "\u00a7 230.256 Definition of \u201cqualified purchaser\u201d.",
+                  "label_level": "\u00a7 230.256",
+                  "label_description": "Definition of \u201cqualified purchaser\u201d.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 527
+                },
+                {
+                  "identifier": "230.257",
+                  "label": "\u00a7 230.257 Periodic and current reporting; exit report.",
+                  "label_level": "\u00a7 230.257",
+                  "label_description": "Periodic and current reporting; exit report.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-01-08T01:20:05-0500",
+                  "size": 9267
+                },
+                {
+                  "identifier": "230.258",
+                  "label": "\u00a7 230.258 Suspension of the exemption.",
+                  "label_level": "\u00a7 230.258",
+                  "label_description": "Suspension of the exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3657
+                },
+                {
+                  "identifier": "230.259",
+                  "label": "\u00a7 230.259 Withdrawal or abandonment of offering statements.",
+                  "label_level": "\u00a7 230.259",
+                  "label_description": "Withdrawal or abandonment of offering statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-03-16T22:00:06-0400",
+                  "size": 1411
+                },
+                {
+                  "identifier": "230.260",
+                  "label": "\u00a7 230.260 Insignificant deviations from a term, condition or requirement of Regulation A.",
+                  "label_level": "\u00a7 230.260",
+                  "label_description": "Insignificant deviations from a term, condition or requirement of Regulation A.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1746
+                },
+                {
+                  "identifier": "230.261",
+                  "label": "\u00a7 230.261 Definitions.",
+                  "label_level": "\u00a7 230.261",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2160
+                },
+                {
+                  "identifier": "230.262",
+                  "label": "\u00a7 230.262 Disqualification provisions.",
+                  "label_level": "\u00a7 230.262",
+                  "label_description": "Disqualification provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-03-16T22:00:06-0400",
+                  "size": 9218
+                },
+                {
+                  "identifier": "230.263",
+                  "label": "\u00a7 230.263 Consent to service of process.",
+                  "label_level": "\u00a7 230.263",
+                  "label_description": "Consent to service of process.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 870
+                },
+                {
+                  "identifier": "230.300-230.346",
+                  "label": "\u00a7\u00a7 230.300-230.346 [Reserved]",
+                  "label_level": "\u00a7\u00a7 230.300-230.346",
+                  "label_description": "\u00a7\u00a7 230.300-230.346 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 258
+                }
+              ],
+              "descendant_range": "230.251 \u2013 230.346"
+            },
+            {
+              "label": "Regulation C\u2014Registration",
+              "label_level": "Regulation C\u2014Registration",
+              "label_description": "Regulation C\u2014Registration",
+              "reserved": false,
+              "type": "hed1",
+              "size": 0
+            },
+            {
+              "identifier": "230.400",
+              "label": "\u00a7 230.400 Application of \u00a7\u00a7 230.400 to 230.494, inclusive.",
+              "label_level": "\u00a7 230.400",
+              "label_description": "Application of \u00a7\u00a7 230.400 to 230.494, inclusive.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 716
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR3ba3c08ffc29ca2",
+              "label": "General Requirements",
+              "label_level": "General Requirements",
+              "label_description": "General Requirements",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 125828,
+              "children": [
+                {
+                  "identifier": "230.401",
+                  "label": "\u00a7 230.401 Requirements as to proper form.",
+                  "label_level": "\u00a7 230.401",
+                  "label_description": "Requirements as to proper form.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 5179
+                },
+                {
+                  "identifier": "230.401a",
+                  "label": "\u00a7 230.401a Requirements as to proper form.",
+                  "label_level": "\u00a7 230.401a",
+                  "label_description": "Requirements as to proper form.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 733
+                },
+                {
+                  "identifier": "230.402",
+                  "label": "\u00a7 230.402 Number of copies; binding; signatures.",
+                  "label_level": "\u00a7 230.402",
+                  "label_description": "Number of copies; binding; signatures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2020-12-07T21:00:07-0500",
+                  "size": 4013
+                },
+                {
+                  "identifier": "230.403",
+                  "label": "\u00a7 230.403 Requirements as to paper, printing, language and pagination.",
+                  "label_level": "\u00a7 230.403",
+                  "label_description": "Requirements as to paper, printing, language and pagination.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 5291
+                },
+                {
+                  "identifier": "230.404",
+                  "label": "\u00a7 230.404 Preparation of registration statement.",
+                  "label_level": "\u00a7 230.404",
+                  "label_description": "Preparation of registration statement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2650
+                },
+                {
+                  "identifier": "230.405",
+                  "label": "\u00a7 230.405 Definitions of terms.",
+                  "label_level": "\u00a7 230.405",
+                  "label_description": "Definitions of terms.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-09-24T18:41:15-0400",
+                  "size": 53661
+                },
+                {
+                  "identifier": "230.406",
+                  "label": "\u00a7 230.406 Confidential treatment of information filed with the Commission.",
+                  "label_level": "\u00a7 230.406",
+                  "label_description": "Confidential treatment of information filed with the Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-04-15T18:50:23-0400",
+                  "size": 7841
+                },
+                {
+                  "identifier": "230.408",
+                  "label": "\u00a7 230.408 Additional information.",
+                  "label_level": "\u00a7 230.408",
+                  "label_description": "Additional information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1099
+                },
+                {
+                  "identifier": "230.409",
+                  "label": "\u00a7 230.409 Information unknown or not reasonably available.",
+                  "label_level": "\u00a7 230.409",
+                  "label_description": "Information unknown or not reasonably available.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1296
+                },
+                {
+                  "identifier": "230.410",
+                  "label": "\u00a7 230.410 Disclaimer of control.",
+                  "label_level": "\u00a7 230.410",
+                  "label_description": "Disclaimer of control.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 572
+                },
+                {
+                  "identifier": "230.411",
+                  "label": "\u00a7 230.411 Incorporation by reference.",
+                  "label_level": "\u00a7 230.411",
+                  "label_description": "Incorporation by reference.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2019-05-03T19:30:04-0400",
+                  "size": 4167
+                },
+                {
+                  "identifier": "230.412",
+                  "label": "\u00a7 230.412 Modified or superseded documents.",
+                  "label_level": "\u00a7 230.412",
+                  "label_description": "Modified or superseded documents.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2669
+                },
+                {
+                  "identifier": "230.413",
+                  "label": "\u00a7 230.413 Registration of additional securities and additional classes of securities.",
+                  "label_level": "\u00a7 230.413",
+                  "label_description": "Registration of additional securities and additional classes of securities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1479
+                },
+                {
+                  "identifier": "230.414",
+                  "label": "\u00a7 230.414 Registration by certain successor issuers.",
+                  "label_level": "\u00a7 230.414",
+                  "label_description": "Registration by certain successor issuers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2334
+                },
+                {
+                  "identifier": "230.415",
+                  "label": "\u00a7 230.415 Delayed or continuous offering and sale of securities.",
+                  "label_level": "\u00a7 230.415",
+                  "label_description": "Delayed or continuous offering and sale of securities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-09-24T18:41:15-0400",
+                  "size": 8009
+                },
+                {
+                  "identifier": "230.416",
+                  "label": "\u00a7 230.416 Securities to be issued as a result of stock splits, stock dividends and anti-dilution provisions and interests to be issued pursuant to certain employee benefit plans.",
+                  "label_level": "\u00a7 230.416",
+                  "label_description": "Securities to be issued as a result of stock splits, stock dividends and anti-dilution provisions and interests to be issued pursuant to certain employee benefit plans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2321
+                },
+                {
+                  "identifier": "230.417",
+                  "label": "\u00a7 230.417 Date of financial statements.",
+                  "label_level": "\u00a7 230.417",
+                  "label_description": "Date of financial statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 655
+                },
+                {
+                  "identifier": "230.418",
+                  "label": "\u00a7 230.418 Supplemental information.",
+                  "label_level": "\u00a7 230.418",
+                  "label_description": "Supplemental information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2020-08-04T20:00:13-0400",
+                  "size": 5723
+                },
+                {
+                  "identifier": "230.419",
+                  "label": "\u00a7 230.419 Offerings by blank check companies.",
+                  "label_level": "\u00a7 230.419",
+                  "label_description": "Offerings by blank check companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 16136
+                }
+              ],
+              "descendant_range": "230.401 \u2013 230.419"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRb0116042526d15d",
+              "label": "Form and Content of Prospectuses",
+              "label_level": "Form and Content of Prospectuses",
+              "label_description": "Form and Content of Prospectuses",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 104701,
+              "children": [
+                {
+                  "identifier": "230.420",
+                  "label": "\u00a7 230.420 Legibility of prospectus.",
+                  "label_level": "\u00a7 230.420",
+                  "label_description": "Legibility of prospectus.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1319
+                },
+                {
+                  "identifier": "230.421",
+                  "label": "\u00a7 230.421 Presentation of information in prospectuses.",
+                  "label_level": "\u00a7 230.421",
+                  "label_description": "Presentation of information in prospectuses.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4354
+                },
+                {
+                  "identifier": "230.423",
+                  "label": "\u00a7 230.423 Date of prospectuses.",
+                  "label_level": "\u00a7 230.423",
+                  "label_description": "Date of prospectuses.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1062
+                },
+                {
+                  "identifier": "230.424",
+                  "label": "\u00a7 230.424 Filing of prospectuses, number of copies.",
+                  "label_level": "\u00a7 230.424",
+                  "label_description": "Filing of prospectuses, number of copies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-09-24T18:41:15-0400",
+                  "size": 13992
+                },
+                {
+                  "identifier": "230.425",
+                  "label": "\u00a7 230.425 Filing of certain prospectuses and communications under \u00a7 230.135 in connection with business combination transactions.",
+                  "label_level": "\u00a7 230.425",
+                  "label_description": "Filing of certain prospectuses and communications under \u00a7 230.135 in connection with business combination transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2293
+                },
+                {
+                  "identifier": "230.426",
+                  "label": "\u00a7 230.426 Filing of certain prospectuses under \u00a7 230.167 in connection with certain offerings of asset-backed securities.",
+                  "label_level": "\u00a7 230.426",
+                  "label_description": "Filing of certain prospectuses under \u00a7 230.167 in connection with certain offerings of asset-backed securities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4494
+                },
+                {
+                  "identifier": "230.427",
+                  "label": "\u00a7 230.427 Contents of prospectus used after nine months.",
+                  "label_level": "\u00a7 230.427",
+                  "label_description": "Contents of prospectus used after nine months.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 764
+                },
+                {
+                  "identifier": "230.428",
+                  "label": "\u00a7 230.428 Documents constituting a section 10(a) prospectus for Form S-8 registration statement; requirements relating to offerings of securities registered on Form S-8.",
+                  "label_level": "\u00a7 230.428",
+                  "label_description": "Documents constituting a section 10(a) prospectus for Form S-8 registration statement; requirements relating to offerings of securities registered on Form S-8.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 8859
+                },
+                {
+                  "identifier": "230.429",
+                  "label": "\u00a7 230.429 Prospectus relating to several registration statements.",
+                  "label_level": "\u00a7 230.429",
+                  "label_description": "Prospectus relating to several registration statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1546
+                },
+                {
+                  "identifier": "230.430",
+                  "label": "\u00a7 230.430 Prospectus for use prior to effective date.",
+                  "label_level": "\u00a7 230.430",
+                  "label_description": "Prospectus for use prior to effective date.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2507
+                },
+                {
+                  "identifier": "230.430A",
+                  "label": "\u00a7 230.430A Prospectus in a registration statement at the time of effectiveness.",
+                  "label_level": "\u00a7 230.430A",
+                  "label_description": "Prospectus in a registration statement at the time of effectiveness.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2020-08-04T20:00:13-0400",
+                  "size": 6271
+                },
+                {
+                  "identifier": "230.430B",
+                  "label": "\u00a7 230.430B Prospectus in a registration statement after effective date.",
+                  "label_level": "\u00a7 230.430B",
+                  "label_description": "Prospectus in a registration statement after effective date.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2020-08-04T20:00:13-0400",
+                  "size": 12066
+                },
+                {
+                  "identifier": "230.430C",
+                  "label": "\u00a7 230.430C Prospectus in a registration statement pertaining to an offering other than pursuant to Rule 430A or Rule 430B after the effective date.",
+                  "label_level": "\u00a7 230.430C",
+                  "label_description": "Prospectus in a registration statement pertaining to an offering other than pursuant to Rule 430A or Rule 430B after the effective date.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2020
+                },
+                {
+                  "identifier": "230.430D",
+                  "label": "\u00a7 230.430D Prospectus in a registration statement after effective date for asset-backed securities offerings.",
+                  "label_level": "\u00a7 230.430D",
+                  "label_description": "Prospectus in a registration statement after effective date for asset-backed securities offerings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 11043
+                },
+                {
+                  "identifier": "230.431",
+                  "label": "\u00a7 230.431 Summary prospectuses.",
+                  "label_level": "\u00a7 230.431",
+                  "label_description": "Summary prospectuses.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2020-07-02T22:30:07-0400",
+                  "size": 6541
+                },
+                {
+                  "identifier": "230.432",
+                  "label": "\u00a7 230.432 Additional information required to be included in prospectuses relating to tender offers.",
+                  "label_level": "\u00a7 230.432",
+                  "label_description": "Additional information required to be included in prospectuses relating to tender offers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 921
+                },
+                {
+                  "identifier": "230.433",
+                  "label": "\u00a7 230.433 Conditions to permissible post-filing free writing prospectuses.",
+                  "label_level": "\u00a7 230.433",
+                  "label_description": "Conditions to permissible post-filing free writing prospectuses.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-09-24T18:41:15-0400",
+                  "size": 24649
+                }
+              ],
+              "descendant_range": "230.420 \u2013 230.433"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRd2807e8d0abc81e",
+              "label": "Written Consents",
+              "label_level": "Written Consents",
+              "label_description": "Written Consents",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 9313,
+              "children": [
+                {
+                  "identifier": "230.436",
+                  "label": "\u00a7 230.436 Consents required in special cases.",
+                  "label_level": "\u00a7 230.436",
+                  "label_description": "Consents required in special cases.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-04-15T18:50:23-0400",
+                  "size": 4486
+                },
+                {
+                  "identifier": "230.437",
+                  "label": "\u00a7 230.437 Application to dispense with consent.",
+                  "label_level": "\u00a7 230.437",
+                  "label_description": "Application to dispense with consent.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 772
+                },
+                {
+                  "identifier": "230.437a",
+                  "label": "\u00a7 230.437a Written consents.",
+                  "label_level": "\u00a7 230.437a",
+                  "label_description": "Written consents.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1299
+                },
+                {
+                  "identifier": "230.438",
+                  "label": "\u00a7 230.438 Consents of persons about to become directors.",
+                  "label_level": "\u00a7 230.438",
+                  "label_description": "Consents of persons about to become directors.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 840
+                },
+                {
+                  "identifier": "230.439",
+                  "label": "\u00a7 230.439 Consent to use of material incorporated by reference.",
+                  "label_level": "\u00a7 230.439",
+                  "label_description": "Consent to use of material incorporated by reference.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1658
+                },
+                {
+                  "identifier": "230.445-230.447",
+                  "label": "\u00a7\u00a7 230.445-230.447 [Reserved]",
+                  "label_level": "\u00a7\u00a7 230.445-230.447",
+                  "label_description": "\u00a7\u00a7 230.445-230.447 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 258
+                }
+              ],
+              "descendant_range": "230.436 \u2013 230.447"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRbb835bc991fe974",
+              "label": "Filings; Fees; Effective Date",
+              "label_level": "Filings; Fees; Effective Date",
+              "label_description": "Filings; Fees; Effective Date",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 58742,
+              "children": [
+                {
+                  "identifier": "230.455",
+                  "label": "\u00a7 230.455 Place of filing.",
+                  "label_level": "\u00a7 230.455",
+                  "label_description": "Place of filing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 673
+                },
+                {
+                  "identifier": "230.456",
+                  "label": "\u00a7 230.456 Date of filing; timing of fee payment.",
+                  "label_level": "\u00a7 230.456",
+                  "label_description": "Date of filing; timing of fee payment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-09-24T18:41:15-0400",
+                  "size": 14675
+                },
+                {
+                  "identifier": "230.457",
+                  "label": "\u00a7 230.457 Computation of fee.",
+                  "label_level": "\u00a7 230.457",
+                  "label_description": "Computation of fee.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-09-24T18:41:15-0400",
+                  "size": 17285
+                },
+                {
+                  "identifier": "230.459",
+                  "label": "\u00a7 230.459 Calculation of effective date.",
+                  "label_level": "\u00a7 230.459",
+                  "label_description": "Calculation of effective date.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 789
+                },
+                {
+                  "identifier": "230.460",
+                  "label": "\u00a7 230.460 Distribution of preliminary prospectus.",
+                  "label_level": "\u00a7 230.460",
+                  "label_description": "Distribution of preliminary prospectus.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3929
+                },
+                {
+                  "identifier": "230.461",
+                  "label": "\u00a7 230.461 Acceleration of effective date.",
+                  "label_level": "\u00a7 230.461",
+                  "label_description": "Acceleration of effective date.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-07-12T18:40:27-0400",
+                  "size": 7092
+                },
+                {
+                  "identifier": "230.462",
+                  "label": "\u00a7 230.462 Immediate effectiveness of certain registration statements and post-effective amendments.",
+                  "label_level": "\u00a7 230.462",
+                  "label_description": "Immediate effectiveness of certain registration statements and post-effective amendments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2020-08-04T20:00:13-0400",
+                  "size": 3137
+                },
+                {
+                  "identifier": "230.463",
+                  "label": "\u00a7 230.463 Report of offering of securities and use of proceeds therefrom.",
+                  "label_level": "\u00a7 230.463",
+                  "label_description": "Report of offering of securities and use of proceeds therefrom.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3050
+                },
+                {
+                  "identifier": "230.464",
+                  "label": "\u00a7 230.464 Effective date of post-effective amendments to registration statements filed on Form S-8 and on certain Forms S-3, S-4, F-2 and F-3.",
+                  "label_level": "\u00a7 230.464",
+                  "label_description": "Effective date of post-effective amendments to registration statements filed on Form S-8 and on certain Forms S-3, S-4, F-2 and F-3.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2550
+                },
+                {
+                  "identifier": "230.466",
+                  "label": "\u00a7 230.466 Effective date of certain registration statements on Form F-6.",
+                  "label_level": "\u00a7 230.466",
+                  "label_description": "Effective date of certain registration statements on Form F-6.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3551
+                },
+                {
+                  "identifier": "230.467",
+                  "label": "\u00a7 230.467 Effectiveness of registration statements and post-effective amendments thereto made on Forms F-7, F-8, F-10 and F-80.",
+                  "label_level": "\u00a7 230.467",
+                  "label_description": "Effectiveness of registration statements and post-effective amendments thereto made on Forms F-7, F-8, F-10 and F-80.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2011
+                }
+              ],
+              "descendant_range": "230.455 \u2013 230.467"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRdd19ee6995b0c88",
+              "label": "Amendments; Withdrawals",
+              "label_level": "Amendments; Withdrawals",
+              "label_description": "Amendments; Withdrawals",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 18279,
+              "children": [
+                {
+                  "identifier": "230.470",
+                  "label": "\u00a7 230.470 Formal requirements for amendments.",
+                  "label_level": "\u00a7 230.470",
+                  "label_description": "Formal requirements for amendments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 742
+                },
+                {
+                  "identifier": "230.471",
+                  "label": "\u00a7 230.471 Signatures to amendments.",
+                  "label_level": "\u00a7 230.471",
+                  "label_description": "Signatures to amendments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2020-12-07T21:00:07-0500",
+                  "size": 1719
+                },
+                {
+                  "identifier": "230.472",
+                  "label": "\u00a7 230.472 Filing of amendments; number of copies.",
+                  "label_level": "\u00a7 230.472",
+                  "label_description": "Filing of amendments; number of copies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3404
+                },
+                {
+                  "identifier": "230.473",
+                  "label": "\u00a7 230.473 Delaying amendments.",
+                  "label_level": "\u00a7 230.473",
+                  "label_description": "Delaying amendments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2022-02-02T01:00:05-0500",
+                  "size": 3375
+                },
+                {
+                  "identifier": "230.474",
+                  "label": "\u00a7 230.474 Date of filing of amendments.",
+                  "label_level": "\u00a7 230.474",
+                  "label_description": "Date of filing of amendments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 512
+                },
+                {
+                  "identifier": "230.475",
+                  "label": "\u00a7 230.475 Amendment filed with consent of Commission.",
+                  "label_level": "\u00a7 230.475",
+                  "label_description": "Amendment filed with consent of Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 849
+                },
+                {
+                  "identifier": "230.475a",
+                  "label": "\u00a7 230.475a Certain pre-effective amendments deemed filed with the consent of the Commission.",
+                  "label_level": "\u00a7 230.475a",
+                  "label_description": "Certain pre-effective amendments deemed filed with the consent of the Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 789
+                },
+                {
+                  "identifier": "230.476",
+                  "label": "\u00a7 230.476 Amendment filed pursuant to order of Commission.",
+                  "label_level": "\u00a7 230.476",
+                  "label_description": "Amendment filed pursuant to order of Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 742
+                },
+                {
+                  "identifier": "230.477",
+                  "label": "\u00a7 230.477 Withdrawal of registration statement or amendment.",
+                  "label_level": "\u00a7 230.477",
+                  "label_description": "Withdrawal of registration statement or amendment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2276
+                },
+                {
+                  "identifier": "230.478",
+                  "label": "\u00a7 230.478 Powers to amend or withdraw registration statement.",
+                  "label_level": "\u00a7 230.478",
+                  "label_description": "Powers to amend or withdraw registration statement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1500
+                },
+                {
+                  "identifier": "230.479",
+                  "label": "\u00a7 230.479 Procedure with respect to abandoned registration statements and post-effective amendments.",
+                  "label_level": "\u00a7 230.479",
+                  "label_description": "Procedure with respect to abandoned registration statements and post-effective amendments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-02-17T21:00:05-0500",
+                  "size": 2371
+                }
+              ],
+              "descendant_range": "230.470 \u2013 230.479"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR3fbf6e4d949e5c6",
+              "label": "Investment Companies; Business Development Companies",
+              "label_level": "Investment Companies; Business Development Companies",
+              "label_description": "Investment Companies; Business Development Companies",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "230.480",
+              "label": "\u00a7 230.480 Title of securities.",
+              "label_level": "\u00a7 230.480",
+              "label_description": "Title of securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1487
+            },
+            {
+              "identifier": "230.481",
+              "label": "\u00a7 230.481 Information required in prospectuses.",
+              "label_level": "\u00a7 230.481",
+              "label_description": "Information required in prospectuses.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 8059
+            },
+            {
+              "identifier": "230.482",
+              "label": "\u00a7 230.482 Advertising by an investment company as satisfying requirements of section 10.",
+              "label_level": "\u00a7 230.482",
+              "label_description": "Advertising by an investment company as satisfying requirements of section 10.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2024-11-19T18:52:38-0500",
+              "size": 22822
+            },
+            {
+              "identifier": "230.483",
+              "label": "\u00a7 230.483 Exhibits for certain registration statements.",
+              "label_level": "\u00a7 230.483",
+              "label_description": "Exhibits for certain registration statements.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 5021
+            },
+            {
+              "identifier": "230.484",
+              "label": "\u00a7 230.484 Undertaking required in certain registration statements.",
+              "label_level": "\u00a7 230.484",
+              "label_description": "Undertaking required in certain registration statements.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2646
+            },
+            {
+              "identifier": "230.485",
+              "label": "\u00a7 230.485 Effective date of post-effective amendments filed by certain registered investment companies or issuers offering registered non-variable annuities.",
+              "label_level": "\u00a7 230.485",
+              "label_description": "Effective date of post-effective amendments filed by certain registered investment companies or issuers offering registered non-variable annuities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2024-09-24T18:41:15-0400",
+              "size": 12437
+            },
+            {
+              "identifier": "230.486",
+              "label": "\u00a7 230.486 Effective date of post-effective amendments and registration statements filed by certain closed-end management investment companies.",
+              "label_level": "\u00a7 230.486",
+              "label_description": "Effective date of post-effective amendments and registration statements filed by certain closed-end management investment companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2020-08-04T20:00:13-0400",
+              "size": 11204
+            },
+            {
+              "identifier": "230.487",
+              "label": "\u00a7 230.487 Effectiveness of registration statements filed by certain unit investment trusts.",
+              "label_level": "\u00a7 230.487",
+              "label_description": "Effectiveness of registration statements filed by certain unit investment trusts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 5540
+            },
+            {
+              "identifier": "230.488",
+              "label": "\u00a7 230.488 Effective date of registration statements relating to securities to be issued in certain business combination transactions.",
+              "label_level": "\u00a7 230.488",
+              "label_description": "Effective date of registration statements relating to securities to be issued in certain business combination transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3223
+            },
+            {
+              "identifier": "230.489",
+              "label": "\u00a7 230.489 Filing of form by foreign banks and insurance companies and certain of their holding companies and finance subsidiaries.",
+              "label_level": "\u00a7 230.489",
+              "label_description": "Filing of form by foreign banks and insurance companies and certain of their holding companies and finance subsidiaries.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2013
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR503bf91e47b67cd",
+              "label": "Registration by Foreign Governments or Political Subdivisions Thereof",
+              "label_level": "Registration by Foreign Governments or Political Subdivisions Thereof",
+              "label_description": "Registration by Foreign Governments or Political Subdivisions Thereof",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 76062,
+              "children": [
+                {
+                  "identifier": "230.490",
+                  "label": "\u00a7 230.490 Information to be furnished under paragraph (3) of Schedule B.",
+                  "label_level": "\u00a7 230.490",
+                  "label_description": "Information to be furnished under paragraph (3) of Schedule B.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 844
+                },
+                {
+                  "identifier": "230.491",
+                  "label": "\u00a7 230.491 Information to be furnished under paragraph (6) of Schedule B.",
+                  "label_level": "\u00a7 230.491",
+                  "label_description": "Information to be furnished under paragraph (6) of Schedule B.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2019-05-03T19:30:04-0400",
+                  "size": 781
+                },
+                {
+                  "identifier": "230.492",
+                  "label": "\u00a7 230.492 Omissions from prospectuses.",
+                  "label_level": "\u00a7 230.492",
+                  "label_description": "Omissions from prospectuses.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1254
+                },
+                {
+                  "identifier": "230.493",
+                  "label": "\u00a7 230.493 Additional Schedule B disclosure and filing requirements.",
+                  "label_level": "\u00a7 230.493",
+                  "label_description": "Additional Schedule B disclosure and filing requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1388
+                },
+                {
+                  "identifier": "230.494",
+                  "label": "\u00a7 230.494 Newspaper prospectuses.",
+                  "label_level": "\u00a7 230.494",
+                  "label_description": "Newspaper prospectuses.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 6104
+                },
+                {
+                  "identifier": "230.495",
+                  "label": "\u00a7 230.495 Preparation of registration statement.",
+                  "label_level": "\u00a7 230.495",
+                  "label_description": "Preparation of registration statement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3885
+                },
+                {
+                  "identifier": "230.496",
+                  "label": "\u00a7 230.496 Contents of prospectus and statement of additional information used after nine months.",
+                  "label_level": "\u00a7 230.496",
+                  "label_description": "Contents of prospectus and statement of additional information used after nine months.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-06-10T21:50:05-0400",
+                  "size": 1483
+                },
+                {
+                  "identifier": "230.497",
+                  "label": "\u00a7 230.497 Filing of investment company or registered non-variable annuity prospectuses\u2014number of copies.",
+                  "label_level": "\u00a7 230.497",
+                  "label_description": "Filing of investment company or registered non-variable annuity prospectuses\u2014number of copies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-09-24T18:41:15-0400",
+                  "size": 7782
+                },
+                {
+                  "identifier": "230.498",
+                  "label": "\u00a7 230.498 Summary Prospectuses for open-end management investment companies.",
+                  "label_level": "\u00a7 230.498",
+                  "label_description": "Summary Prospectuses for open-end management investment companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-05-31T20:00:26-0400",
+                  "size": 17867
+                },
+                {
+                  "identifier": "230.498A",
+                  "label": "\u00a7 230.498A Summary prospectuses for separate accounts offering variable annuity and variable life insurance contracts and for offering registered non-variable annuity contracts.",
+                  "label_level": "\u00a7 230.498A",
+                  "label_description": "Summary prospectuses for separate accounts offering variable annuity and variable life insurance contracts and for offering registered non-variable annuity contracts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-09-24T18:41:15-0400",
+                  "size": 34674
+                }
+              ],
+              "descendant_range": "230.490 \u2013 230.498A"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR6e651a4c86c0174",
+              "label": "Regulation D\u2014Rules Governing the Limited Offer and Sale of Securities Without Registration Under the Securities Act of 1933",
+              "label_level": "Regulation D\u2014Rules Governing the Limited Offer and Sale of Securities Without Registration Under the Securities Act of 1933",
+              "label_description": "Regulation D\u2014Rules Governing the Limited Offer and Sale of Securities Without Registration Under the Securities Act of 1933",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 61423,
+              "children": [
+                {
+                  "identifier": "230.500",
+                  "label": "\u00a7 230.500 Use of Regulation D.",
+                  "label_level": "\u00a7 230.500",
+                  "label_description": "Use of Regulation D.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-03-16T22:00:06-0400",
+                  "size": 3916
+                },
+                {
+                  "identifier": "230.501",
+                  "label": "\u00a7 230.501 Definitions and terms used in Regulation D.",
+                  "label_level": "\u00a7 230.501",
+                  "label_description": "Definitions and terms used in Regulation D.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2025-02-19T18:40:08-0500",
+                  "size": 18698
+                },
+                {
+                  "identifier": "230.502",
+                  "label": "\u00a7 230.502 General conditions to be met.",
+                  "label_level": "\u00a7 230.502",
+                  "label_description": "General conditions to be met.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 12434
+                },
+                {
+                  "identifier": "230.503",
+                  "label": "\u00a7 230.503 Filing of notice of sales.",
+                  "label_level": "\u00a7 230.503",
+                  "label_description": "Filing of notice of sales.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-05-25T01:00:00-0400",
+                  "size": 3922
+                },
+                {
+                  "identifier": "230.504",
+                  "label": "\u00a7 230.504 Exemption for limited offerings and sales of securities not exceeding $10,000,000.",
+                  "label_level": "\u00a7 230.504",
+                  "label_description": "Exemption for limited offerings and sales of securities not exceeding $10,000,000.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 4099
+                },
+                {
+                  "identifier": "230.505",
+                  "label": "\u00a7 230.505 [Reserved]",
+                  "label_level": "\u00a7 230.505",
+                  "label_description": "\u00a7 230.505 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-05-25T01:00:00-0400",
+                  "size": 224
+                },
+                {
+                  "identifier": "230.506",
+                  "label": "\u00a7 230.506 Exemption for limited offers and sales without regard to dollar amount of offering.",
+                  "label_level": "\u00a7 230.506",
+                  "label_description": "Exemption for limited offers and sales without regard to dollar amount of offering.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 15554
+                },
+                {
+                  "identifier": "230.507",
+                  "label": "\u00a7 230.507 Disqualifying provision relating to exemptions under \u00a7\u00a7 230.504 and 230.506.",
+                  "label_level": "\u00a7 230.507",
+                  "label_description": "Disqualifying provision relating to exemptions under \u00a7\u00a7 230.504 and 230.506.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-05-25T01:00:00-0400",
+                  "size": 916
+                },
+                {
+                  "identifier": "230.508",
+                  "label": "\u00a7 230.508 Insignificant deviations from a term, condition or requirement of Regulation D.",
+                  "label_level": "\u00a7 230.508",
+                  "label_description": "Insignificant deviations from a term, condition or requirement of Regulation D.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-05-25T01:00:00-0400",
+                  "size": 1660
+                }
+              ],
+              "descendant_range": "230.500 \u2013 230.508"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRf869934cea80bd4",
+              "label": "Regulation E\u2014Exemption for Securities of Small Business Investment Companies",
+              "label_level": "Regulation E\u2014Exemption for Securities of Small Business Investment Companies",
+              "label_description": "Regulation E\u2014Exemption for Securities of Small Business Investment Companies",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "230.601",
+              "label": "\u00a7 230.601 Definitions of terms used in \u00a7\u00a7 230.601 to 230.610a.",
+              "label_level": "\u00a7 230.601",
+              "label_description": "Definitions of terms used in \u00a7\u00a7 230.601 to 230.610a.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1162
+            },
+            {
+              "identifier": "230.602",
+              "label": "\u00a7 230.602 Securities exempted.",
+              "label_level": "\u00a7 230.602",
+              "label_description": "Securities exempted.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 5976
+            },
+            {
+              "identifier": "230.603",
+              "label": "\u00a7 230.603 Amount of securities exempted.",
+              "label_level": "\u00a7 230.603",
+              "label_description": "Amount of securities exempted.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2347
+            },
+            {
+              "identifier": "230.604",
+              "label": "\u00a7 230.604 Filing of notification on Form 1-E.",
+              "label_level": "\u00a7 230.604",
+              "label_description": "Filing of notification on Form 1-E.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2372
+            },
+            {
+              "identifier": "230.605",
+              "label": "\u00a7 230.605 Filing and use of the offering circular.",
+              "label_level": "\u00a7 230.605",
+              "label_description": "Filing and use of the offering circular.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 7282
+            },
+            {
+              "identifier": "230.606",
+              "label": "\u00a7 230.606 Offering not in excess of $100,000.",
+              "label_level": "\u00a7 230.606",
+              "label_description": "Offering not in excess of $100,000.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1658
+            },
+            {
+              "identifier": "230.607",
+              "label": "\u00a7 230.607 Sales material to be filed.",
+              "label_level": "\u00a7 230.607",
+              "label_description": "Sales material to be filed.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1064
+            },
+            {
+              "identifier": "230.608",
+              "label": "\u00a7 230.608 Prohibition of certain statements.",
+              "label_level": "\u00a7 230.608",
+              "label_description": "Prohibition of certain statements.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 783
+            },
+            {
+              "identifier": "230.609",
+              "label": "\u00a7 230.609 Reports of sales hereunder.",
+              "label_level": "\u00a7 230.609",
+              "label_description": "Reports of sales hereunder.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2022-06-02T21:50:10-0400",
+              "size": 851
+            },
+            {
+              "identifier": "230.610",
+              "label": "\u00a7 230.610 Suspension of exemption.",
+              "label_level": "\u00a7 230.610",
+              "label_description": "Suspension of exemption.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3835
+            },
+            {
+              "identifier": "230.610a",
+              "label": "\u00a7 230.610a Schedule A: Contents of offering circular for small business investment companies; Schedule B: Contents of offering circular for business development companies.",
+              "label_level": "\u00a7 230.610a",
+              "label_description": "Schedule A: Contents of offering circular for small business investment companies; Schedule B: Contents of offering circular for business development companies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2024-06-04T18:40:25-0400",
+              "size": 25070
+            },
+            {
+              "identifier": "230.651-230.656",
+              "label": "\u00a7\u00a7 230.651-230.656 [Reserved]",
+              "label_level": "\u00a7\u00a7 230.651-230.656",
+              "label_description": "\u00a7\u00a7 230.651-230.656 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 258
+            },
+            {
+              "identifier": "230.701",
+              "label": "\u00a7 230.701 Exemption for offers and sales of securities pursuant to certain compensatory benefit plans and contracts relating to compensation.",
+              "label_level": "\u00a7 230.701",
+              "label_description": "Exemption for offers and sales of securities pursuant to certain compensatory benefit plans and contracts relating to compensation.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 12835
+            },
+            {
+              "identifier": "230.702(T)-230.703(T)",
+              "label": "\u00a7\u00a7 230.702(T)-230.703(T) [Reserved]",
+              "label_level": "\u00a7\u00a7 230.702(T)-230.703(T)",
+              "label_description": "\u00a7\u00a7 230.702(T)-230.703(T) [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 282
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR56814972d55a3d0",
+              "label": "Exemptions for Cross-Border Rights Offerings, Exchange Offers and Business Combinations",
+              "label_level": "Exemptions for Cross-Border Rights Offerings, Exchange Offers and Business Combinations",
+              "label_description": "Exemptions for Cross-Border Rights Offerings, Exchange Offers and Business Combinations",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "230.800",
+              "label": "\u00a7 230.800 Definitions for \u00a7\u00a7 230.800, 230.801 and 230.802.",
+              "label_level": "\u00a7 230.800",
+              "label_description": "Definitions for \u00a7\u00a7 230.800, 230.801 and 230.802.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 8410
+            },
+            {
+              "identifier": "230.801",
+              "label": "\u00a7 230.801 Exemption in connection with a rights offering.",
+              "label_level": "\u00a7 230.801",
+              "label_description": "Exemption in connection with a rights offering.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 3898
+            },
+            {
+              "identifier": "230.802",
+              "label": "\u00a7 230.802 Exemption for offerings in connection with an exchange offer or business combination for the securities of foreign private issuers.",
+              "label_level": "\u00a7 230.802",
+              "label_description": "Exemption for offerings in connection with an exchange offer or business combination for the securities of foreign private issuers.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 4634
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR69201f82e35ad1c",
+              "label": "Regulation S\u2014Rules Governing Offers and Sales Made Outside the United States Without Registration Under the Securities Act of 1933",
+              "label_level": "Regulation S\u2014Rules Governing Offers and Sales Made Outside the United States Without Registration Under the Securities Act of 1933",
+              "label_description": "Regulation S\u2014Rules Governing Offers and Sales Made Outside the United States Without Registration Under the Securities Act of 1933",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "230.901",
+              "label": "\u00a7 230.901 General statement.",
+              "label_level": "\u00a7 230.901",
+              "label_description": "General statement.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 550
+            },
+            {
+              "identifier": "230.902",
+              "label": "\u00a7 230.902 Definitions.",
+              "label_level": "\u00a7 230.902",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 22327
+            },
+            {
+              "identifier": "230.903",
+              "label": "\u00a7 230.903 Offers or sales of securities by the issuer, a distributor, any of their respective affiliates, or any person acting on behalf of any of the foregoing; conditions relating to specific securities.",
+              "label_level": "\u00a7 230.903",
+              "label_description": "Offers or sales of securities by the issuer, a distributor, any of their respective affiliates, or any person acting on behalf of any of the foregoing; conditions relating to specific securities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 11289
+            },
+            {
+              "identifier": "230.904",
+              "label": "\u00a7 230.904 Offshore resales.",
+              "label_level": "\u00a7 230.904",
+              "label_description": "Offshore resales.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 2800
+            },
+            {
+              "identifier": "230.905",
+              "label": "\u00a7 230.905 Resale limitations.",
+              "label_level": "\u00a7 230.905",
+              "label_description": "Resale limitations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1065
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR4201a6c69acde52",
+              "label": "Regulation CE\u2014Coordinated Exemptions for Certain Issues of Securities Exempt Under State Law",
+              "label_level": "Regulation CE\u2014Coordinated Exemptions for Certain Issues of Securities Exempt Under State Law",
+              "label_description": "Regulation CE\u2014Coordinated Exemptions for Certain Issues of Securities Exempt Under State Law",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 2374,
+              "children": [
+                {
+                  "identifier": "230.1001",
+                  "label": "\u00a7 230.1001 Exemption for transactions exempt from qualification under \u00a7 25102(n) of the California Corporations Code.",
+                  "label_level": "\u00a7 230.1001",
+                  "label_description": "Exemption for transactions exempt from qualification under \u00a7 25102(n) of the California Corporations Code.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2374
+                }
+              ],
+              "descendant_range": "230.1001"
+            }
+          ],
+          "descendant_range": "230.100 \u2013 230.1001"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

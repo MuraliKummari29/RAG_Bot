@@ -1,0 +1,11 @@
+input_name,status,title,part,latest_date,pdf_path,error
+FHFA Part 1209 Rules of Practice and Procedure.pdf,skipped_pdf_exists,12,1209,2025-01-16,data/FHFA Part 1209 Rules of Practice and Procedure_2025-01-16.pdf,
+"OCC Part 5 Rules, Policies, and Procedures for Corporate Activities.pdf",skipped_pdf_exists,12,5,2025-05-15,"data/OCC Part 5 Rules, Policies, and Procedures for Corporate Activities_2025-05-15.pdf",
+CFPB Part 1091 Procedures for Supervisory Designation Proceedings.pdf,skipped_pdf_exists,12,1091,2024-04-23,data/CFPB Part 1091 Procedures for Supervisory Designation Proceedings_2024-04-23.pdf,
+FHFA Part 1225 Minimum Capital—Temporary Increase.pdf,skipped_pdf_exists,16,1225,2022-06-01,data/FHFA Part 1225 Minimum Capital—Temporary Increase_2022-06-01.pdf,
+FDIC Part 335 Securities of State Nonmember Banks and State Savings Associations.pdf,skipped_pdf_exists,12,335,2016-12-28,data/FDIC Part 335 Securities of State Nonmember Banks and State Savings Associations_2016-12-28.pdf,
+FDIC Part 326 Minimum Security Devices and Procedures and BSA Compliance.pdf,skipped_pdf_exists,12,326,2020-02-20,data/FDIC Part 326 Minimum Security Devices and Procedures and BSA Compliance_2020-02-20.pdf,
+SEC Part 243 Regulation FD.pdf,skipped_pdf_exists,17,243,2020-08-03,data/SEC Part 243 Regulation FD_2020-08-03.pdf,
+FDIC Part 337 Unsafe and Unsound Banking Practices.pdf,skipped_pdf_exists,12,337,2021-04-01,data/FDIC Part 337 Unsafe and Unsound Banking Practices_2021-04-01.pdf,
+FHFA Part 1242 Resolution Planning.pdf,skipped_pdf_exists,16,1242,2025-05-05,data/FHFA Part 1242 Resolution Planning_2025-05-05.pdf,
+FDIC Part 381 Resolution Plans.pdf,skipped_pdf_exists,12,381,2019-12-31,data/FDIC Part 381 Resolution Plans_2019-12-31.pdf,

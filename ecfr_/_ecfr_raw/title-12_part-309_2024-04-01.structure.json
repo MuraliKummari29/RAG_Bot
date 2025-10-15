@@ -1,0 +1,141 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39604334,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III\u2014Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5655208,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Procedure and Rules of Practice",
+          "label_level": "Subchapter A",
+          "label_description": "Procedure and Rules of Practice",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 934783,
+          "children": [
+            {
+              "identifier": "309",
+              "label": "Part 309\u2014Disclosure of Information",
+              "label_level": "Part 309",
+              "label_description": "Disclosure of Information",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 63579,
+              "children": [
+                {
+                  "identifier": "309.1",
+                  "label": "\u00a7 309.1 Purpose and scope.",
+                  "label_level": "\u00a7 309.1",
+                  "label_description": "Purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1488
+                },
+                {
+                  "identifier": "309.2",
+                  "label": "\u00a7 309.2 Definitions.",
+                  "label_level": "\u00a7 309.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3446
+                },
+                {
+                  "identifier": "309.3",
+                  "label": "\u00a7 309.3 Federal Register publication.",
+                  "label_level": "\u00a7 309.3",
+                  "label_description": "Federal Register publication.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1298
+                },
+                {
+                  "identifier": "309.4",
+                  "label": "\u00a7 309.4 Publicly available records.",
+                  "label_level": "\u00a7 309.4",
+                  "label_description": "Publicly available records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 3872
+                },
+                {
+                  "identifier": "309.5",
+                  "label": "\u00a7 309.5 Procedures for requesting records.",
+                  "label_level": "\u00a7 309.5",
+                  "label_description": "Procedures for requesting records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 28483
+                },
+                {
+                  "identifier": "309.6",
+                  "label": "\u00a7 309.6 Disclosure of exempt records.",
+                  "label_level": "\u00a7 309.6",
+                  "label_description": "Disclosure of exempt records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2022-05-31T22:10:09-0400",
+                  "size": 21607
+                },
+                {
+                  "identifier": "309.7",
+                  "label": "\u00a7 309.7 Service of process.",
+                  "label_level": "\u00a7 309.7",
+                  "label_description": "Service of process.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3385
+                }
+              ],
+              "descendant_range": "309.1 \u2013 309.7"
+            }
+          ],
+          "descendant_range": "300 \u2013 313"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17262107,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5981800,
+      "children": [
+        {
+          "identifier": "143",
+          "label": "Part 143\u2014Collection of Claims Owed the United States Arising from Activities Under the Commission's Jurisdiction",
+          "label_level": "Part 143",
+          "label_description": "Collection of Claims Owed the United States Arising from Activities Under the Commission's Jurisdiction",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "2"
+          ],
+          "size": 17736,
+          "children": [
+            {
+              "identifier": "143.1",
+              "label": "\u00a7 143.1 Purpose.",
+              "label_level": "\u00a7 143.1",
+              "label_description": "Purpose.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1577
+            },
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General Provisions",
+              "label_level": "Subpart A",
+              "label_description": "General Provisions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "2"
+              ],
+              "size": 13890,
+              "children": [
+                {
+                  "identifier": "143.2",
+                  "label": "\u00a7 143.2 Notice of claim.",
+                  "label_level": "\u00a7 143.2",
+                  "label_description": "Notice of claim.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1204
+                },
+                {
+                  "identifier": "143.3",
+                  "label": "\u00a7 143.3 Interest, penalty charges, and administrative costs.",
+                  "label_level": "\u00a7 143.3",
+                  "label_description": "Interest, penalty charges, and administrative costs.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1591
+                },
+                {
+                  "identifier": "143.4",
+                  "label": "\u00a7 143.4 Collection by offset.",
+                  "label_level": "\u00a7 143.4",
+                  "label_description": "Collection by offset.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 853
+                },
+                {
+                  "identifier": "143.5",
+                  "label": "\u00a7 143.5 Collection by compromise.",
+                  "label_level": "\u00a7 143.5",
+                  "label_description": "Collection by compromise.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 946
+                },
+                {
+                  "identifier": "143.6",
+                  "label": "\u00a7 143.6 Referral for litigation.",
+                  "label_level": "\u00a7 143.6",
+                  "label_description": "Referral for litigation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 446
+                },
+                {
+                  "identifier": "143.7",
+                  "label": "\u00a7 143.7 Delegation of authority to the Executive Director.",
+                  "label_level": "\u00a7 143.7",
+                  "label_description": "Delegation of authority to the Executive Director.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 904
+                },
+                {
+                  "identifier": "143.8",
+                  "label": "\u00a7 143.8 Inflation-adjusted civil monetary penalties.",
+                  "label_level": "\u00a7 143.8",
+                  "label_description": "Inflation-adjusted civil monetary penalties.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2025-01-27T18:30:12-0500",
+                  "size": 7946
+                }
+              ],
+              "descendant_range": "143.2 \u2013 143.8"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Administrative Wage Garnishment",
+              "label_level": "Subpart B",
+              "label_description": "Administrative Wage Garnishment",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "2"
+              ],
+              "size": 2269,
+              "children": [
+                {
+                  "identifier": "143.9",
+                  "label": "\u00a7 143.9 Administrative wage garnishment orders.",
+                  "label_level": "\u00a7 143.9",
+                  "label_description": "Administrative wage garnishment orders.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 864
+                },
+                {
+                  "identifier": "143.10",
+                  "label": "\u00a7 143.10 Garnishment hearings.",
+                  "label_level": "\u00a7 143.10",
+                  "label_description": "Garnishment hearings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1405
+                }
+              ],
+              "descendant_range": "143.9 \u2013 143.10"
+            }
+          ],
+          "descendant_range": "143.1 \u2013 143.10"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

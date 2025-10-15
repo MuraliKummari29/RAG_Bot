@@ -1,0 +1,988 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39843054,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8268937,
+      "children": [
+        {
+          "identifier": "1022",
+          "label": "Part 1022\u2014Fair Credit Reporting (Regulation V)",
+          "label_level": "Part 1022",
+          "label_description": "Fair Credit Reporting (Regulation V)",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "8"
+          ],
+          "size": 266105,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General Provisions",
+              "label_level": "Subpart A",
+              "label_description": "General Provisions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 12544,
+              "children": [
+                {
+                  "identifier": "1022.1",
+                  "label": "\u00a7 1022.1 Purpose, scope, and model forms and disclosures.",
+                  "label_level": "\u00a7 1022.1",
+                  "label_description": "Purpose, scope, and model forms and disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2741
+                },
+                {
+                  "identifier": "1022.2",
+                  "label": "\u00a7 1022.2 Examples.",
+                  "label_level": "\u00a7 1022.2",
+                  "label_description": "Examples.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 508
+                },
+                {
+                  "identifier": "1022.3",
+                  "label": "\u00a7 1022.3 Definitions.",
+                  "label_level": "\u00a7 1022.3",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2025-03-18T17:40:24-0400",
+                  "size": 9295
+                }
+              ],
+              "descendant_range": "1022.1 \u2013 1022.3"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B [Reserved]",
+              "label_level": "Subpart B",
+              "label_description": "Subpart B [Reserved]",
+              "reserved": true,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Affiliate Marketing",
+              "label_level": "Subpart C",
+              "label_description": "Affiliate Marketing",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 57667,
+              "children": [
+                {
+                  "identifier": "1022.20",
+                  "label": "\u00a7 1022.20 Coverage and definitions.",
+                  "label_level": "\u00a7 1022.20",
+                  "label_description": "Coverage and definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 10226
+                },
+                {
+                  "identifier": "1022.21",
+                  "label": "\u00a7 1022.21 Affiliate marketing opt-out and exceptions.",
+                  "label_level": "\u00a7 1022.21",
+                  "label_description": "Affiliate marketing opt-out and exceptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 23640
+                },
+                {
+                  "identifier": "1022.22",
+                  "label": "\u00a7 1022.22 Scope and duration of opt-out.",
+                  "label_level": "\u00a7 1022.22",
+                  "label_description": "Scope and duration of opt-out.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5963
+                },
+                {
+                  "identifier": "1022.23",
+                  "label": "\u00a7 1022.23 Contents of opt-out notice; consolidated and equivalent notices.",
+                  "label_level": "\u00a7 1022.23",
+                  "label_description": "Contents of opt-out notice; consolidated and equivalent notices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5245
+                },
+                {
+                  "identifier": "1022.24",
+                  "label": "\u00a7 1022.24 Reasonable opportunity to opt out.",
+                  "label_level": "\u00a7 1022.24",
+                  "label_description": "Reasonable opportunity to opt out.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3110
+                },
+                {
+                  "identifier": "1022.25",
+                  "label": "\u00a7 1022.25 Reasonable and simple methods of opting out.",
+                  "label_level": "\u00a7 1022.25",
+                  "label_description": "Reasonable and simple methods of opting out.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2362
+                },
+                {
+                  "identifier": "1022.26",
+                  "label": "\u00a7 1022.26 Delivery of opt-out notices.",
+                  "label_level": "\u00a7 1022.26",
+                  "label_description": "Delivery of opt-out notices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1904
+                },
+                {
+                  "identifier": "1022.27",
+                  "label": "\u00a7 1022.27 Renewal of opt-out.",
+                  "label_level": "\u00a7 1022.27",
+                  "label_description": "Renewal of opt-out.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5217
+                }
+              ],
+              "descendant_range": "1022.20 \u2013 1022.27"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Medical Information",
+              "label_level": "Subpart D",
+              "label_description": "Medical Information",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 22866,
+              "children": [
+                {
+                  "identifier": "1022.30",
+                  "label": "\u00a7 1022.30 Obtaining or using medical information in connection with a determination of eligibility for credit.",
+                  "label_level": "\u00a7 1022.30",
+                  "label_description": "Obtaining or using medical information in connection with a determination of eligibility for credit.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2025-03-18T17:40:24-0400",
+                  "size": 18284
+                },
+                {
+                  "identifier": "1022.31",
+                  "label": "\u00a7 1022.31 Limits on redisclosure of information.",
+                  "label_level": "\u00a7 1022.31",
+                  "label_description": "Limits on redisclosure of information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 961
+                },
+                {
+                  "identifier": "1022.32",
+                  "label": "\u00a7 1022.32 Sharing medical information with affiliates.",
+                  "label_level": "\u00a7 1022.32",
+                  "label_description": "Sharing medical information with affiliates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2259
+                },
+                {
+                  "identifier": "1022.33-1022.37",
+                  "label": "\u00a7\u00a7 1022.33-1022.37 [Reserved]",
+                  "label_level": "\u00a7\u00a7 1022.33-1022.37",
+                  "label_description": "\u00a7\u00a7 1022.33-1022.37 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2025-01-15T18:30:54-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "1022.38",
+                  "label": "\u00a7 1022.38 Duty of consumer reporting agencies regarding medical debt information.",
+                  "label_level": "\u00a7 1022.38",
+                  "label_description": "Duty of consumer reporting agencies regarding medical debt information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2025-03-18T17:40:24-0400",
+                  "size": 1104
+                }
+              ],
+              "descendant_range": "1022.30 \u2013 1022.38"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E\u2014Duties of Furnishers of Information",
+              "label_level": "Subpart E",
+              "label_description": "Duties of Furnishers of Information",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 11884,
+              "children": [
+                {
+                  "identifier": "1022.40",
+                  "label": "\u00a7 1022.40 Scope.",
+                  "label_level": "\u00a7 1022.40",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 563
+                },
+                {
+                  "identifier": "1022.41",
+                  "label": "\u00a7 1022.41 Definitions.",
+                  "label_level": "\u00a7 1022.41",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2829
+                },
+                {
+                  "identifier": "1022.42",
+                  "label": "\u00a7 1022.42 Reasonable policies and procedures concerning the accuracy and integrity of furnished information.",
+                  "label_level": "\u00a7 1022.42",
+                  "label_description": "Reasonable policies and procedures concerning the accuracy and integrity of furnished information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1146
+                },
+                {
+                  "identifier": "1022.43",
+                  "label": "\u00a7 1022.43 Direct disputes.",
+                  "label_level": "\u00a7 1022.43",
+                  "label_description": "Direct disputes.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 7346
+                }
+              ],
+              "descendant_range": "1022.40 \u2013 1022.43"
+            },
+            {
+              "identifier": "F",
+              "label": "Subpart F\u2014Duties of Users Regarding Obtaining and Using Consumer Reports",
+              "label_level": "Subpart F",
+              "label_description": "Duties of Users Regarding Obtaining and Using Consumer Reports",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 6014,
+              "children": [
+                {
+                  "identifier": "1022.50-1022.53",
+                  "label": "\u00a7\u00a7 1022.50-1022.53 [Reserved]",
+                  "label_level": "\u00a7\u00a7 1022.50-1022.53",
+                  "label_description": "\u00a7\u00a7 1022.50-1022.53 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "1022.54",
+                  "label": "\u00a7 1022.54 Duties of users making written firm offers of credit or insurance based on information contained in consumer files.",
+                  "label_level": "\u00a7 1022.54",
+                  "label_description": "Duties of users making written firm offers of credit or insurance based on information contained in consumer files.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2024-03-12T19:21:20-0400",
+                  "size": 5498
+                },
+                {
+                  "identifier": "1022.55-1022.59",
+                  "label": "\u00a7\u00a7 1022.55-1022.59 [Reserved]",
+                  "label_level": "\u00a7\u00a7 1022.55-1022.59",
+                  "label_description": "\u00a7\u00a7 1022.55-1022.59 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 258
+                }
+              ],
+              "descendant_range": "1022.50 \u2013 1022.59"
+            },
+            {
+              "identifier": "G",
+              "label": "Subpart G [Reserved]",
+              "label_level": "Subpart G",
+              "label_description": "Subpart G [Reserved]",
+              "reserved": true,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "H",
+              "label": "Subpart H\u2014Duties of Users Regarding Risk-Based Pricing",
+              "label_level": "Subpart H",
+              "label_description": "Duties of Users Regarding Risk-Based Pricing",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 59076,
+              "children": [
+                {
+                  "identifier": "1022.70",
+                  "label": "\u00a7 1022.70 Scope.",
+                  "label_level": "\u00a7 1022.70",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1449
+                },
+                {
+                  "identifier": "1022.71",
+                  "label": "\u00a7 1022.71 Definitions.",
+                  "label_level": "\u00a7 1022.71",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4264
+                },
+                {
+                  "identifier": "1022.72",
+                  "label": "\u00a7 1022.72 General requirements for risk-based pricing notices.",
+                  "label_level": "\u00a7 1022.72",
+                  "label_description": "General requirements for risk-based pricing notices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 16775
+                },
+                {
+                  "identifier": "1022.73",
+                  "label": "\u00a7 1022.73 Content, form, and timing of risk-based pricing notices.",
+                  "label_level": "\u00a7 1022.73",
+                  "label_description": "Content, form, and timing of risk-based pricing notices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 12039
+                },
+                {
+                  "identifier": "1022.74",
+                  "label": "\u00a7 1022.74 Exceptions.",
+                  "label_level": "\u00a7 1022.74",
+                  "label_description": "Exceptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 19463
+                },
+                {
+                  "identifier": "1022.75",
+                  "label": "\u00a7 1022.75 Rules of construction.",
+                  "label_level": "\u00a7 1022.75",
+                  "label_description": "Rules of construction.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5086
+                }
+              ],
+              "descendant_range": "1022.70 \u2013 1022.75"
+            },
+            {
+              "identifier": "I",
+              "label": "Subpart I\u2014Duties of Users of Consumer Reports Regarding Identity Theft",
+              "label_level": "Subpart I",
+              "label_description": "Duties of Users of Consumer Reports Regarding Identity Theft",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 4087,
+              "children": [
+                {
+                  "identifier": "1022.80-1022.81",
+                  "label": "\u00a7\u00a7 1022.80-1022.81 [Reserved]",
+                  "label_level": "\u00a7\u00a7 1022.80-1022.81",
+                  "label_description": "\u00a7\u00a7 1022.80-1022.81 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "1022.82",
+                  "label": "\u00a7 1022.82 Duties of users regarding address discrepancies.",
+                  "label_level": "\u00a7 1022.82",
+                  "label_description": "Duties of users regarding address discrepancies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 3829
+                }
+              ],
+              "descendant_range": "1022.80 \u2013 1022.82"
+            },
+            {
+              "identifier": "J-L",
+              "label": "Subparts J-L [Reserved]",
+              "label_level": "Subparts J-L",
+              "label_description": "Subparts J-L [Reserved]",
+              "reserved": true,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "M",
+              "label": "Subpart M\u2014Duties of Consumer Reporting Agencies Regarding Identity Theft",
+              "label_level": "Subpart M",
+              "label_description": "Duties of Consumer Reporting Agencies Regarding Identity Theft",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 2703,
+              "children": [
+                {
+                  "identifier": "1022.120",
+                  "label": "\u00a7 1022.120 [Reserved]",
+                  "label_level": "\u00a7 1022.120",
+                  "label_description": "\u00a7 1022.120 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 228
+                },
+                {
+                  "identifier": "1022.121",
+                  "label": "\u00a7 1022.121 Active duty alerts.",
+                  "label_level": "\u00a7 1022.121",
+                  "label_description": "Active duty alerts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 326
+                },
+                {
+                  "identifier": "1022.122",
+                  "label": "\u00a7 1022.122 [Reserved]",
+                  "label_level": "\u00a7 1022.122",
+                  "label_description": "\u00a7 1022.122 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 228
+                },
+                {
+                  "identifier": "1022.123",
+                  "label": "\u00a7 1022.123 Appropriate proof of identity.",
+                  "label_level": "\u00a7 1022.123",
+                  "label_description": "Appropriate proof of identity.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1655
+                },
+                {
+                  "identifier": "1022.124-1022.129",
+                  "label": "\u00a7\u00a7 1022.124-1022.129 [Reserved]",
+                  "label_level": "\u00a7\u00a7 1022.124-1022.129",
+                  "label_description": "\u00a7\u00a7 1022.124-1022.129 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 266
+                }
+              ],
+              "descendant_range": "1022.120 \u2013 1022.129"
+            },
+            {
+              "identifier": "N",
+              "label": "Subpart N\u2014Duties of Consumer Reporting Agencies Regarding Disclosures to Consumers",
+              "label_level": "Subpart N",
+              "label_description": "Duties of Consumer Reporting Agencies Regarding Disclosures to Consumers",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 33890,
+              "children": [
+                {
+                  "identifier": "1022.130",
+                  "label": "\u00a7 1022.130 Definitions.",
+                  "label_level": "\u00a7 1022.130",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2024-03-12T19:21:20-0400",
+                  "size": 2819
+                },
+                {
+                  "identifier": "1022.131-1022.135",
+                  "label": "\u00a7\u00a7 1022.131-1022.135 [Reserved]",
+                  "label_level": "\u00a7\u00a7 1022.131-1022.135",
+                  "label_description": "\u00a7\u00a7 1022.131-1022.135 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 266
+                },
+                {
+                  "identifier": "1022.136",
+                  "label": "\u00a7 1022.136 Centralized source for requesting annual file disclosures from nationwide consumer reporting agencies.",
+                  "label_level": "\u00a7 1022.136",
+                  "label_description": "Centralized source for requesting annual file disclosures from nationwide consumer reporting agencies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 12259
+                },
+                {
+                  "identifier": "1022.137",
+                  "label": "\u00a7 1022.137 Streamlined process for requesting annual file disclosures from nationwide specialty consumer reporting agencies.",
+                  "label_level": "\u00a7 1022.137",
+                  "label_description": "Streamlined process for requesting annual file disclosures from nationwide specialty consumer reporting agencies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 8956
+                },
+                {
+                  "identifier": "1022.138",
+                  "label": "\u00a7 1022.138 Prevention of deceptive marketing of free credit reports.",
+                  "label_level": "\u00a7 1022.138",
+                  "label_description": "Prevention of deceptive marketing of free credit reports.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2019-08-14T20:06:51-0400",
+                  "size": 9362
+                },
+                {
+                  "identifier": "1022.139",
+                  "label": "\u00a7 1022.139 [Reserved]",
+                  "label_level": "\u00a7 1022.139",
+                  "label_description": "\u00a7 1022.139 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 228
+                }
+              ],
+              "descendant_range": "1022.130 \u2013 1022.139"
+            },
+            {
+              "identifier": "O",
+              "label": "Subpart O\u2014Miscellaneous Duties of Consumer Reporting Agencies",
+              "label_level": "Subpart O",
+              "label_description": "Miscellaneous Duties of Consumer Reporting Agencies",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 18607,
+              "children": [
+                {
+                  "identifier": "1022.140",
+                  "label": "\u00a7 1022.140 Prohibition against circumventing or evading treatment as a consumer reporting agency.",
+                  "label_level": "\u00a7 1022.140",
+                  "label_description": "Prohibition against circumventing or evading treatment as a consumer reporting agency.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2024-03-12T19:21:20-0400",
+                  "size": 4800
+                },
+                {
+                  "identifier": "1022.141",
+                  "label": "\u00a7 1022.141 Reasonable charges for certain disclosures.",
+                  "label_level": "\u00a7 1022.141",
+                  "label_description": "Reasonable charges for certain disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2019-02-22T20:30:06-0500",
+                  "size": 580
+                },
+                {
+                  "identifier": "1022.142",
+                  "label": "\u00a7 1022.142 Prohibition on inclusion of adverse information in consumer reporting in cases of human trafficking.",
+                  "label_level": "\u00a7 1022.142",
+                  "label_description": "Prohibition on inclusion of adverse information in consumer reporting in cases of human trafficking.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 13227
+                }
+              ],
+              "descendant_range": "1022.140 \u2013 1022.142"
+            },
+            {
+              "identifier": "Appendix A to Part 1022",
+              "label": "Appendix A to Part 1022 [Reserved]\n",
+              "label_level": "Appendix A to Part 1022",
+              "label_description": "Appendix A to Part 1022 [Reserved]\n",
+              "reserved": true,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 301
+            },
+            {
+              "identifier": "Appendix B to Part 1022",
+              "label": "Appendix B to Part 1022\u2014Model Notices of Furnishing Negative Information\n",
+              "label_level": "Appendix B to Part 1022",
+              "label_description": "Model Notices of Furnishing Negative Information\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 2456
+            },
+            {
+              "identifier": "Appendix C to Part 1022",
+              "label": "Appendix C to Part 1022\u2014Model Forms for Opt-Out Notices\n",
+              "label_level": "Appendix C to Part 1022",
+              "label_description": "Model Forms for Opt-Out Notices\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 10080
+            },
+            {
+              "identifier": "Appendix D to Part 1022",
+              "label": "Appendix D to Part 1022\u2014Model Forms for Firm Offers of Credit or Insurance\n",
+              "label_level": "Appendix D to Part 1022",
+              "label_description": "Model Forms for Firm Offers of Credit or Insurance\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 819
+            },
+            {
+              "identifier": "Appendix E to Part 1022",
+              "label": "Appendix E to Part 1022\u2014Interagency Guidelines Concerning the Accuracy and Integrity of Information Furnished to Consumer Reporting Agencies\n",
+              "label_level": "Appendix E to Part 1022",
+              "label_description": "Interagency Guidelines Concerning the Accuracy and Integrity of Information Furnished to Consumer Reporting Agencies\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 9201
+            },
+            {
+              "identifier": "Appendixes F-G to Part 1022",
+              "label": "Appendixes F-G to Part 1022 [Reserved]\n",
+              "label_level": "Appendixes F-G to Part 1022",
+              "label_description": "Appendixes F-G to Part 1022 [Reserved]\n",
+              "reserved": true,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 317
+            },
+            {
+              "identifier": "Appendix H to Part 1022",
+              "label": "Appendix H to Part 1022\u2014Model Forms for Risk-Based Pricing and Credit Score Disclosure Exception Notices\n",
+              "label_level": "Appendix H to Part 1022",
+              "label_description": "Model Forms for Risk-Based Pricing and Credit Score Disclosure Exception Notices\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 6353
+            },
+            {
+              "identifier": "Appendix I to Part 1022",
+              "label": "Appendix I to Part 1022\u2014Summary of Consumer Identity Theft Rights\n",
+              "label_level": "Appendix I to Part 1022",
+              "label_description": "Summary of Consumer Identity Theft Rights\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 1035
+            },
+            {
+              "identifier": "Appendix J to Part 1022",
+              "label": "Appendix J to Part 1022 [Reserved]\n",
+              "label_level": "Appendix J to Part 1022",
+              "label_description": "Appendix J to Part 1022 [Reserved]\n",
+              "reserved": true,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 301
+            },
+            {
+              "identifier": "Appendix K to Part 1022",
+              "label": "Appendix K to Part 1022\u2014Summary of Consumer Rights\n",
+              "label_level": "Appendix K to Part 1022",
+              "label_description": "Summary of Consumer Rights\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2024-03-12T19:21:20-0400",
+              "size": 1288
+            },
+            {
+              "identifier": "Appendix L to Part 1022",
+              "label": "Appendix L to Part 1022\u2014Standardized Form for Requesting Annual File Disclosures\n",
+              "label_level": "Appendix L to Part 1022",
+              "label_description": "Standardized Form for Requesting Annual File Disclosures\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 439
+            },
+            {
+              "identifier": "Appendix M to Part 1022",
+              "label": "Appendix M to Part 1022\u2014Notice of Furnisher Responsibilities\n",
+              "label_level": "Appendix M to Part 1022",
+              "label_description": "Notice of Furnisher Responsibilities\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 894
+            },
+            {
+              "identifier": "Appendix N to Part 1022",
+              "label": "Appendix N to Part 1022\u2014Notice of User Responsibilities\n",
+              "label_level": "Appendix N to Part 1022",
+              "label_description": "Notice of User Responsibilities\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 1103
+            },
+            {
+              "identifier": "Appendix O to Part 1022",
+              "label": "Appendix O to Part 1022\u2014Reasonable Charges for Certain Disclosures\n",
+              "label_level": "Appendix O to Part 1022",
+              "label_description": "Reasonable Charges for Certain Disclosures\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2025-01-02T20:50:15-0500",
+              "size": 2180
+            }
+          ],
+          "descendant_range": "1022.1 \u2013 1022.142"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

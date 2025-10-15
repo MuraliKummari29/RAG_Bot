@@ -1,0 +1,102 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38232630,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII - Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1763276,
+      "children": [
+        {
+          "identifier": "D",
+          "label": "Subchapter D - Federal Home Loan Banks",
+          "label_level": "Subchapter D",
+          "label_description": "Federal Home Loan Banks",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 413188,
+          "children": [
+            {
+              "identifier": "1267",
+              "label": "Part 1267 - Federal Home Loan Bank Investments",
+              "label_level": "Part 1267",
+              "label_description": "Federal Home Loan Bank Investments",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 11992,
+              "children": [
+                {
+                  "identifier": "1267.1",
+                  "label": "\u00a7 1267.1 Definitions.",
+                  "label_level": "\u00a7 1267.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3585
+                },
+                {
+                  "identifier": "1267.2",
+                  "label": "\u00a7 1267.2 Authorized investments and transactions.",
+                  "label_level": "\u00a7 1267.2",
+                  "label_description": "Authorized investments and transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-24T00:00:00-0500",
+                  "size": 1880
+                },
+                {
+                  "identifier": "1267.3",
+                  "label": "\u00a7 1267.3 Prohibited investments and prudential rules.",
+                  "label_level": "\u00a7 1267.3",
+                  "label_description": "Prohibited investments and prudential rules.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4363
+                },
+                {
+                  "identifier": "1267.4",
+                  "label": "\u00a7 1267.4 Limitations and prudential requirements on use of derivative instruments.",
+                  "label_level": "\u00a7 1267.4",
+                  "label_description": "Limitations and prudential requirements on use of derivative instruments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2164
+                }
+              ],
+              "descendant_range": "1267.1 \u2013 1267.4"
+            }
+          ],
+          "descendant_range": "1260 \u2013 1278"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

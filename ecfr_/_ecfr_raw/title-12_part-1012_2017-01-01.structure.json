@@ -1,0 +1,285 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X - Bureau of Consumer Financial Protection",
+      "label_level": " Chapter X",
+      "label_description": "Bureau of Consumer Financial Protection",
+      "reserved": false,
+      "type": "chapter",
+      "size": 6371290,
+      "children": [
+        {
+          "identifier": "1012",
+          "label": "Part 1012 - Special Rules of Practice (Regulation L)",
+          "label_level": "Part 1012",
+          "label_description": "Special Rules of Practice (Regulation L)",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "8"
+          ],
+          "size": 17822,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A [Reserved]",
+              "label_level": "Subpart A",
+              "label_description": "Subpart A [Reserved]",
+              "reserved": true,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B - Filing Assistance",
+              "label_level": "Subpart B",
+              "label_description": "Filing Assistance",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 2841,
+              "children": [
+                {
+                  "identifier": "1012.30",
+                  "label": "\u00a7 1012.30 Scope of this subpart.",
+                  "label_level": "\u00a7 1012.30",
+                  "label_description": "Scope of this subpart.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 430
+                },
+                {
+                  "identifier": "1012.35",
+                  "label": "\u00a7 1012.35 Prefiling assistance.",
+                  "label_level": "\u00a7 1012.35",
+                  "label_description": "Prefiling assistance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 805
+                },
+                {
+                  "identifier": "1012.40",
+                  "label": "\u00a7 1012.40 Processing of filings.",
+                  "label_level": "\u00a7 1012.40",
+                  "label_description": "Processing of filings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1606
+                }
+              ],
+              "descendant_range": "1012.30 \u2013 1012.40"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C [Reserved]",
+              "label_level": "Subpart C",
+              "label_description": "Subpart C [Reserved]",
+              "reserved": true,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D - Adjudicatory Proceedings",
+              "label_level": "Subpart D",
+              "label_description": "Adjudicatory Proceedings",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 14981,
+              "children": [
+                {
+                  "identifier": "1012.105-1012.200",
+                  "label": "\u00a7\u00a7 1012.105-1012.200 [Reserved]",
+                  "label_level": "\u00a7\u00a7 1012.105-1012.200",
+                  "label_description": "\u00a7\u00a7 1012.105-1012.200 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 266
+                },
+                {
+                  "identifier": "1012.205",
+                  "label": "\u00a7 1012.205 Suspension notice prior to effective date.",
+                  "label_level": "\u00a7 1012.205",
+                  "label_description": "Suspension notice prior to effective date.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1101
+                },
+                {
+                  "identifier": "1012.210",
+                  "label": "\u00a7 1012.210 Hearings - suspension notice prior to effective date.",
+                  "label_level": "\u00a7 1012.210",
+                  "label_description": "Hearings - suspension notice prior to effective date.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2525
+                },
+                {
+                  "identifier": "1012.215",
+                  "label": "\u00a7 1012.215 Notice of proceedings subsequent to effective date.",
+                  "label_level": "\u00a7 1012.215",
+                  "label_description": "Notice of proceedings subsequent to effective date.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1221
+                },
+                {
+                  "identifier": "1012.220",
+                  "label": "\u00a7 1012.220 Hearings - notice of proceedings subsequent to effective date.",
+                  "label_level": "\u00a7 1012.220",
+                  "label_description": "Hearings - notice of proceedings subsequent to effective date.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1444
+                },
+                {
+                  "identifier": "1012.225",
+                  "label": "\u00a7 1012.225 Suspension order for failure to cooperate.",
+                  "label_level": "\u00a7 1012.225",
+                  "label_description": "Suspension order for failure to cooperate.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 755
+                },
+                {
+                  "identifier": "1012.230",
+                  "label": "\u00a7 1012.230 Suspension order pending amendments.",
+                  "label_level": "\u00a7 1012.230",
+                  "label_description": "Suspension order pending amendments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 930
+                },
+                {
+                  "identifier": "1012.235",
+                  "label": "\u00a7 1012.235 Hearings - suspension orders for failure to cooperate and pending amendments.",
+                  "label_level": "\u00a7 1012.235",
+                  "label_description": "Hearings - suspension orders for failure to cooperate and pending amendments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1278
+                },
+                {
+                  "identifier": "1012.236",
+                  "label": "\u00a7 1012.236 Notice of proceedings to withdraw a State's certification.",
+                  "label_level": "\u00a7 1012.236",
+                  "label_description": "Notice of proceedings to withdraw a State's certification.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1213
+                },
+                {
+                  "identifier": "1012.237",
+                  "label": "\u00a7 1012.237 Hearings - notice of proceedings pursuant to withdrawal of state certification.",
+                  "label_level": "\u00a7 1012.237",
+                  "label_description": "Hearings - notice of proceedings pursuant to withdrawal of state certification.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1360
+                },
+                {
+                  "identifier": "1012.238",
+                  "label": "\u00a7 1012.238 Notices of proceedings to terminate exemptions.",
+                  "label_level": "\u00a7 1012.238",
+                  "label_description": "Notices of proceedings to terminate exemptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1564
+                },
+                {
+                  "identifier": "1012.239",
+                  "label": "\u00a7 1012.239 Hearings - notice of proceedings pursuant to exemptions.",
+                  "label_level": "\u00a7 1012.239",
+                  "label_description": "Hearings - notice of proceedings pursuant to exemptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1324
+                }
+              ],
+              "descendant_range": "1012.105 \u2013 1012.239"
+            }
+          ],
+          "descendant_range": "1012.30 \u2013 1012.239"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

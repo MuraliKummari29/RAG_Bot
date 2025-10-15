@@ -1,0 +1,167 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37274309,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10968720,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 10912671,
+          "children": [
+            {
+              "identifier": "212",
+              "label": "Part 212 - Management Official Interlocks",
+              "label_level": "Part 212",
+              "label_description": "Management Official Interlocks",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 20111,
+              "children": [
+                {
+                  "identifier": "212.1",
+                  "label": "\u00a7 212.1 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 212.1",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 853
+                },
+                {
+                  "identifier": "212.2",
+                  "label": "\u00a7 212.2 Definitions.",
+                  "label_level": "\u00a7 212.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2020-12-03T21:20:07-0500",
+                  "size": 8824
+                },
+                {
+                  "identifier": "212.3",
+                  "label": "\u00a7 212.3 Prohibitions.",
+                  "label_level": "\u00a7 212.3",
+                  "label_description": "Prohibitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2019-10-11T20:00:07-0400",
+                  "size": 1894
+                },
+                {
+                  "identifier": "212.4",
+                  "label": "\u00a7 212.4 Interlocking relationships permitted by statute.",
+                  "label_level": "\u00a7 212.4",
+                  "label_description": "Interlocking relationships permitted by statute.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3081
+                },
+                {
+                  "identifier": "212.5",
+                  "label": "\u00a7 212.5 Small market share exemption.",
+                  "label_level": "\u00a7 212.5",
+                  "label_description": "Small market share exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1142
+                },
+                {
+                  "identifier": "212.6",
+                  "label": "\u00a7 212.6 General exemption.",
+                  "label_level": "\u00a7 212.6",
+                  "label_description": "General exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1668
+                },
+                {
+                  "identifier": "212.7",
+                  "label": "\u00a7 212.7 Change in circumstances.",
+                  "label_level": "\u00a7 212.7",
+                  "label_description": "Change in circumstances.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1261
+                },
+                {
+                  "identifier": "212.8",
+                  "label": "\u00a7 212.8 Enforcement.",
+                  "label_level": "\u00a7 212.8",
+                  "label_description": "Enforcement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 860
+                },
+                {
+                  "identifier": "212.9",
+                  "label": "\u00a7 212.9 Effect of Interlocks Act on Clayton Act.",
+                  "label_level": "\u00a7 212.9",
+                  "label_description": "Effect of Interlocks Act on Clayton Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 528
+                }
+              ],
+              "descendant_range": "212.1 \u2013 212.9"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

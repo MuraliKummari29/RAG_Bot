@@ -1,0 +1,1062 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36669716,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4793368,
+      "children": [
+        {
+          "identifier": "7",
+          "label": "Part 7 - Activities and Operations",
+          "label_level": "Part 7",
+          "label_description": "Activities and Operations",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 154698,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A - National Bank and Federal Savings Association Powers",
+              "label_level": "Subpart A",
+              "label_description": "National Bank and Federal Savings Association Powers",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 72746,
+              "children": [
+                {
+                  "identifier": "7.1000",
+                  "label": "\u00a7 7.1000 Activities that are part of, or incidental to, the business of banking.",
+                  "label_level": "\u00a7 7.1000",
+                  "label_description": "Activities that are part of, or incidental to, the business of banking.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 3148
+                },
+                {
+                  "identifier": "7.1001",
+                  "label": "\u00a7 7.1001 National bank acting as general insurance agent.",
+                  "label_level": "\u00a7 7.1001",
+                  "label_description": "National bank acting as general insurance agent.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-06-11T21:00:17-0400",
+                  "size": 744
+                },
+                {
+                  "identifier": "7.1002",
+                  "label": "\u00a7 7.1002 National bank and Federal savings association acting as finder.",
+                  "label_level": "\u00a7 7.1002",
+                  "label_description": "National bank and Federal savings association acting as finder.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 4035
+                },
+                {
+                  "identifier": "7.1003",
+                  "label": "\u00a7 7.1003 Money lent by a national bank at banking offices or at facilities other than banking offices.",
+                  "label_level": "\u00a7 7.1003",
+                  "label_description": "Money lent by a national bank at banking offices or at facilities other than banking offices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 2105
+                },
+                {
+                  "identifier": "7.1004",
+                  "label": "\u00a7 7.1004 Establishment of a loan production office by a national bank.",
+                  "label_level": "\u00a7 7.1004",
+                  "label_description": "Establishment of a loan production office by a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 1252
+                },
+                {
+                  "identifier": "7.1005",
+                  "label": "\u00a7 7.1005 [Reserved]",
+                  "label_level": "\u00a7 7.1005",
+                  "label_description": "\u00a7 7.1005 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 220
+                },
+                {
+                  "identifier": "7.1006",
+                  "label": "\u00a7 7.1006 Loan agreement providing for a national bank or Federal savings association share in profits, income, or earnings or for stock warrants.",
+                  "label_level": "\u00a7 7.1006",
+                  "label_description": "Loan agreement providing for a national bank or Federal savings association share in profits, income, or earnings or for stock warrants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 1122
+                },
+                {
+                  "identifier": "7.1007",
+                  "label": "\u00a7 7.1007 National Bank Acceptances.",
+                  "label_level": "\u00a7 7.1007",
+                  "label_description": "National Bank Acceptances.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 495
+                },
+                {
+                  "identifier": "7.1008",
+                  "label": "\u00a7 7.1008 Preparation by a national bank of income tax returns for customers or public.",
+                  "label_level": "\u00a7 7.1008",
+                  "label_description": "Preparation by a national bank of income tax returns for customers or public.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 453
+                },
+                {
+                  "identifier": "7.1009",
+                  "label": "\u00a7 7.1009 [Reserved]",
+                  "label_level": "\u00a7 7.1009",
+                  "label_description": "\u00a7 7.1009 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 220
+                },
+                {
+                  "identifier": "7.1010",
+                  "label": "\u00a7 7.1010 Postal services by national banks and Federal savings associations.",
+                  "label_level": "\u00a7 7.1010",
+                  "label_description": "Postal services by national banks and Federal savings associations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 1356
+                },
+                {
+                  "identifier": "7.1011",
+                  "label": "\u00a7 7.1011 National bank acting as payroll issuer.",
+                  "label_level": "\u00a7 7.1011",
+                  "label_description": "National bank acting as payroll issuer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 599
+                },
+                {
+                  "identifier": "7.1012",
+                  "label": "\u00a7 7.1012 Establishment, operation, or use of a messenger service by a national bank.",
+                  "label_level": "\u00a7 7.1012",
+                  "label_description": "Establishment, operation, or use of a messenger service by a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 4951
+                },
+                {
+                  "identifier": "7.1014",
+                  "label": "\u00a7 7.1014 Sale of money orders at nonbanking outlets by a national bank.",
+                  "label_level": "\u00a7 7.1014",
+                  "label_description": "Sale of money orders at nonbanking outlets by a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 735
+                },
+                {
+                  "identifier": "7.1015",
+                  "label": "\u00a7 7.1015 National bank and Federal savings association investments in small business investment companies.",
+                  "label_level": "\u00a7 7.1015",
+                  "label_description": "National bank and Federal savings association investments in small business investment companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 1934
+                },
+                {
+                  "identifier": "7.1016",
+                  "label": "\u00a7 7.1016 Independent undertakings issued by a national bank or Federal savings association to pay against documents.",
+                  "label_level": "\u00a7 7.1016",
+                  "label_description": "Independent undertakings issued by a national bank or Federal savings association to pay against documents.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 5564
+                },
+                {
+                  "identifier": "7.1017",
+                  "label": "\u00a7 7.1017 National bank as guarantor or surety on indemnity bond.",
+                  "label_level": "\u00a7 7.1017",
+                  "label_description": "National bank as guarantor or surety on indemnity bond.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2520
+                },
+                {
+                  "identifier": "7.1018",
+                  "label": "\u00a7 7.1018 National bank automatic payment plan accounts.",
+                  "label_level": "\u00a7 7.1018",
+                  "label_description": "National bank automatic payment plan accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 655
+                },
+                {
+                  "identifier": "7.1020",
+                  "label": "\u00a7 7.1020 Purchase of open accounts by a national bank.",
+                  "label_level": "\u00a7 7.1020",
+                  "label_description": "Purchase of open accounts by a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 652
+                },
+                {
+                  "identifier": "7.1021",
+                  "label": "\u00a7 7.1021 Financial literacy programs not branches of national banks.",
+                  "label_level": "\u00a7 7.1021",
+                  "label_description": "Financial literacy programs not branches of national banks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 1384
+                },
+                {
+                  "identifier": "7.1022",
+                  "label": "\u00a7 7.1022 National banks' authority to buy and sell exchange, coin, and bullion.",
+                  "label_level": "\u00a7 7.1022",
+                  "label_description": "National banks' authority to buy and sell exchange, coin, and bullion.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 2473
+                },
+                {
+                  "identifier": "7.1023",
+                  "label": "\u00a7 7.1023 Federal savings associations, prohibition on industrial or commercial metal dealing or investing.",
+                  "label_level": "\u00a7 7.1023",
+                  "label_description": "Federal savings associations, prohibition on industrial or commercial metal dealing or investing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 1579
+                },
+                {
+                  "identifier": "7.1024",
+                  "label": "\u00a7 7.1024 National bank or Federal savings association ownership of property.",
+                  "label_level": "\u00a7 7.1024",
+                  "label_description": "National bank or Federal savings association ownership of property.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 5111
+                },
+                {
+                  "identifier": "7.1025",
+                  "label": "\u00a7 7.1025 Tax equity finance transactions by national banks and Federal savings associations.",
+                  "label_level": "\u00a7 7.1025",
+                  "label_description": "Tax equity finance transactions by national banks and Federal savings associations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 5816
+                },
+                {
+                  "identifier": "7.1026",
+                  "label": "\u00a7 7.1026 National bank and Federal savings association payment system memberships.",
+                  "label_level": "\u00a7 7.1026",
+                  "label_description": "National bank and Federal savings association payment system memberships.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 13449
+                },
+                {
+                  "identifier": "7.1027",
+                  "label": "\u00a7 7.1027 Establishment and operation of a remote service unit by a national bank.",
+                  "label_level": "\u00a7 7.1027",
+                  "label_description": "Establishment and operation of a remote service unit by a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 1124
+                },
+                {
+                  "identifier": "7.1028",
+                  "label": "\u00a7 7.1028 Establishment and operation of a deposit production office by a national bank.",
+                  "label_level": "\u00a7 7.1028",
+                  "label_description": "Establishment and operation of a deposit production office by a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 1335
+                },
+                {
+                  "identifier": "7.1029",
+                  "label": "\u00a7 7.1029 Combination of national bank loan production office, deposit production office, and remote service unit.",
+                  "label_level": "\u00a7 7.1029",
+                  "label_description": "Combination of national bank loan production office, deposit production office, and remote service unit.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 900
+                },
+                {
+                  "identifier": "7.1030",
+                  "label": "\u00a7 7.1030 Permissible derivatives activities for national banks.",
+                  "label_level": "\u00a7 7.1030",
+                  "label_description": "Permissible derivatives activities for national banks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 6815
+                }
+              ],
+              "descendant_range": "7.1000 \u2013 7.1030"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B - Corporate Practices",
+              "label_level": "Subpart B",
+              "label_description": "Corporate Practices",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 38650,
+              "children": [
+                {
+                  "identifier": "7.2000",
+                  "label": "\u00a7 7.2000 National bank corporate governance.",
+                  "label_level": "\u00a7 7.2000",
+                  "label_description": "National bank corporate governance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 2590
+                },
+                {
+                  "identifier": "7.2001",
+                  "label": "\u00a7 7.2001 National bank adoption of anti-takeover provisions.",
+                  "label_level": "\u00a7 7.2001",
+                  "label_description": "National bank adoption of anti-takeover provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 7574
+                },
+                {
+                  "identifier": "7.2002",
+                  "label": "\u00a7 7.2002 National bank director or attorney as proxy.",
+                  "label_level": "\u00a7 7.2002",
+                  "label_description": "National bank director or attorney as proxy.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 682
+                },
+                {
+                  "identifier": "7.2003",
+                  "label": "\u00a7 7.2003 National bank shareholder meetings; Board of directors meetings.",
+                  "label_level": "\u00a7 7.2003",
+                  "label_description": "National bank shareholder meetings; Board of directors meetings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 2203
+                },
+                {
+                  "identifier": "7.2004",
+                  "label": "\u00a7 7.2004 Honorary national bank directors or advisory boards.",
+                  "label_level": "\u00a7 7.2004",
+                  "label_description": "Honorary national bank directors or advisory boards.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 621
+                },
+                {
+                  "identifier": "7.2005",
+                  "label": "\u00a7 7.2005 Ownership of stock necessary to qualify as director of a national bank.",
+                  "label_level": "\u00a7 7.2005",
+                  "label_description": "Ownership of stock necessary to qualify as director of a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 4611
+                },
+                {
+                  "identifier": "7.2006",
+                  "label": "\u00a7 7.2006 Cumulative voting in election of national bank directors.",
+                  "label_level": "\u00a7 7.2006",
+                  "label_description": "Cumulative voting in election of national bank directors.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 967
+                },
+                {
+                  "identifier": "7.2007",
+                  "label": "\u00a7 7.2007 Filling vacancies and increasing board of directors of a national bank other than by shareholder action.",
+                  "label_level": "\u00a7 7.2007",
+                  "label_description": "Filling vacancies and increasing board of directors of a national bank other than by shareholder action.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 1368
+                },
+                {
+                  "identifier": "7.2008",
+                  "label": "\u00a7 7.2008 Oath of national bank directors.",
+                  "label_level": "\u00a7 7.2008",
+                  "label_description": "Oath of national bank directors.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 1473
+                },
+                {
+                  "identifier": "7.2009",
+                  "label": "\u00a7 7.2009 Quorum of a national bank board of directors; proxies not permissible.",
+                  "label_level": "\u00a7 7.2009",
+                  "label_description": "Quorum of a national bank board of directors; proxies not permissible.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 629
+                },
+                {
+                  "identifier": "7.2010",
+                  "label": "\u00a7 7.2010 National bank directors' responsibilities.",
+                  "label_level": "\u00a7 7.2010",
+                  "label_description": "National bank directors' responsibilities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 594
+                },
+                {
+                  "identifier": "7.2011",
+                  "label": "\u00a7 7.2011 National bank compensation plans.",
+                  "label_level": "\u00a7 7.2011",
+                  "label_description": "National bank compensation plans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 909
+                },
+                {
+                  "identifier": "7.2012",
+                  "label": "\u00a7 7.2012 President as director of a national bank.",
+                  "label_level": "\u00a7 7.2012",
+                  "label_description": "President as director of a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 593
+                },
+                {
+                  "identifier": "7.2013",
+                  "label": "\u00a7 7.2013 Fidelity bonds covering national bank officers and employees.",
+                  "label_level": "\u00a7 7.2013",
+                  "label_description": "Fidelity bonds covering national bank officers and employees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 1378
+                },
+                {
+                  "identifier": "7.2014",
+                  "label": "\u00a7 7.2014 Indemnification of national bank and Federal savings association institution-affiliated parties.",
+                  "label_level": "\u00a7 7.2014",
+                  "label_description": "Indemnification of national bank and Federal savings association institution-affiliated parties.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 2508
+                },
+                {
+                  "identifier": "7.2015",
+                  "label": "\u00a7 7.2015 National bank cashier.",
+                  "label_level": "\u00a7 7.2015",
+                  "label_description": "National bank cashier.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 459
+                },
+                {
+                  "identifier": "7.2016",
+                  "label": "\u00a7 7.2016 Restricting transfer of national bank stock and record dates; stock certificates.",
+                  "label_level": "\u00a7 7.2016",
+                  "label_description": "Restricting transfer of national bank stock and record dates; stock certificates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 2231
+                },
+                {
+                  "identifier": "7.2019",
+                  "label": "\u00a7 7.2019 Loans secured by a national bank's own shares.",
+                  "label_level": "\u00a7 7.2019",
+                  "label_description": "Loans secured by a national bank's own shares.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 991
+                },
+                {
+                  "identifier": "7.2021",
+                  "label": "\u00a7 7.2021 National bank preemptive rights.",
+                  "label_level": "\u00a7 7.2021",
+                  "label_description": "National bank preemptive rights.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 555
+                },
+                {
+                  "identifier": "7.2022",
+                  "label": "\u00a7 7.2022 National bank voting trusts.",
+                  "label_level": "\u00a7 7.2022",
+                  "label_description": "National bank voting trusts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 600
+                },
+                {
+                  "identifier": "7.2023",
+                  "label": "\u00a7 7.2023 National bank reverse stock splits.",
+                  "label_level": "\u00a7 7.2023",
+                  "label_description": "National bank reverse stock splits.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 828
+                },
+                {
+                  "identifier": "7.2024",
+                  "label": "\u00a7 7.2024 Staggered terms for national bank directors and size of bank board.",
+                  "label_level": "\u00a7 7.2024",
+                  "label_description": "Staggered terms for national bank directors and size of bank board.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 1211
+                },
+                {
+                  "identifier": "7.2025",
+                  "label": "\u00a7 7.2025 Capital stock-related activities of a national bank.",
+                  "label_level": "\u00a7 7.2025",
+                  "label_description": "Capital stock-related activities of a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 3075
+                }
+              ],
+              "descendant_range": "7.2000 \u2013 7.2025"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C - National Bank and Federal Savings Association Operations",
+              "label_level": "Subpart C",
+              "label_description": "National Bank and Federal Savings Association Operations",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 8055,
+              "children": [
+                {
+                  "identifier": "7.3000",
+                  "label": "\u00a7 7.3000 National bank and Federal savings association operating hours and closings.",
+                  "label_level": "\u00a7 7.3000",
+                  "label_description": "National bank and Federal savings association operating hours and closings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 3630
+                },
+                {
+                  "identifier": "7.3001",
+                  "label": "\u00a7 7.3001 Sharing national bank or Federal association space and employees.",
+                  "label_level": "\u00a7 7.3001",
+                  "label_description": "Sharing national bank or Federal association space and employees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 4425
+                }
+              ],
+              "descendant_range": "7.3000 \u2013 7.3001"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D - Preemption",
+              "label_level": "Subpart D",
+              "label_description": "Preemption",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 19398,
+              "children": [
+                {
+                  "identifier": "7.4000",
+                  "label": "\u00a7 7.4000 Visitorial powers with respect to national banks.",
+                  "label_level": "\u00a7 7.4000",
+                  "label_description": "Visitorial powers with respect to national banks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4654
+                },
+                {
+                  "identifier": "7.4001",
+                  "label": "\u00a7 7.4001 Charging interest by national banks at rates permitted competing institutions; charging interest to corporate borrowers.",
+                  "label_level": "\u00a7 7.4001",
+                  "label_description": "Charging interest by national banks at rates permitted competing institutions; charging interest to corporate borrowers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-08-04T20:00:15-0400",
+                  "size": 3468
+                },
+                {
+                  "identifier": "7.4002",
+                  "label": "\u00a7 7.4002 National bank charges.",
+                  "label_level": "\u00a7 7.4002",
+                  "label_description": "National bank charges.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2142
+                },
+                {
+                  "identifier": "7.4006",
+                  "label": "\u00a7 7.4006 [Reserved]",
+                  "label_level": "\u00a7 7.4006",
+                  "label_description": "\u00a7 7.4006 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 220
+                },
+                {
+                  "identifier": "7.4007",
+                  "label": "\u00a7 7.4007 Deposit-taking by national banks.",
+                  "label_level": "\u00a7 7.4007",
+                  "label_description": "Deposit-taking by national banks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3232
+                },
+                {
+                  "identifier": "7.4008",
+                  "label": "\u00a7 7.4008 Lending by national banks.",
+                  "label_level": "\u00a7 7.4008",
+                  "label_description": "Lending by national banks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4359
+                },
+                {
+                  "identifier": "7.4009",
+                  "label": "\u00a7 7.4009 [Reserved]",
+                  "label_level": "\u00a7 7.4009",
+                  "label_description": "\u00a7 7.4009 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 220
+                },
+                {
+                  "identifier": "7.4010",
+                  "label": "\u00a7 7.4010 Applicability of state law and visitorial powers to Federal savings associations and subsidiaries.",
+                  "label_level": "\u00a7 7.4010",
+                  "label_description": "Applicability of state law and visitorial powers to Federal savings associations and subsidiaries.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1103
+                }
+              ],
+              "descendant_range": "7.4000 \u2013 7.4010"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E - National Bank Electronic Activities",
+              "label_level": "Subpart E",
+              "label_description": "National Bank Electronic Activities",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 15849,
+              "children": [
+                {
+                  "identifier": "7.5000",
+                  "label": "\u00a7 7.5000 Scope.",
+                  "label_level": "\u00a7 7.5000",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 354
+                },
+                {
+                  "identifier": "7.5001",
+                  "label": "\u00a7 7.5001 Electronic activities that are incidental to the business of banking.",
+                  "label_level": "\u00a7 7.5001",
+                  "label_description": "Electronic activities that are incidental to the business of banking.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 1476
+                },
+                {
+                  "identifier": "7.5002",
+                  "label": "\u00a7 7.5002 Furnishing of products and services by electronic means and facilities.",
+                  "label_level": "\u00a7 7.5002",
+                  "label_description": "Furnishing of products and services by electronic means and facilities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4147
+                },
+                {
+                  "identifier": "7.5003",
+                  "label": "\u00a7 7.5003 Composite authority to engage in electronic activities.",
+                  "label_level": "\u00a7 7.5003",
+                  "label_description": "Composite authority to engage in electronic activities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 561
+                },
+                {
+                  "identifier": "7.5004",
+                  "label": "\u00a7 7.5004 Sale of excess electronic capacity and by-products.",
+                  "label_level": "\u00a7 7.5004",
+                  "label_description": "Sale of excess electronic capacity and by-products.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2880
+                },
+                {
+                  "identifier": "7.5005",
+                  "label": "\u00a7 7.5005 National bank acting as digital certification authority.",
+                  "label_level": "\u00a7 7.5005",
+                  "label_description": "National bank acting as digital certification authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1564
+                },
+                {
+                  "identifier": "7.5006",
+                  "label": "\u00a7 7.5006 Data processing.",
+                  "label_level": "\u00a7 7.5006",
+                  "label_description": "Data processing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1741
+                },
+                {
+                  "identifier": "7.5007",
+                  "label": "\u00a7 7.5007 Correspondent services.",
+                  "label_level": "\u00a7 7.5007",
+                  "label_description": "Correspondent services.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1429
+                },
+                {
+                  "identifier": "7.5008",
+                  "label": "\u00a7 7.5008 Location of a national bank conducting electronic activities.",
+                  "label_level": "\u00a7 7.5008",
+                  "label_description": "Location of a national bank conducting electronic activities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 562
+                },
+                {
+                  "identifier": "7.5009",
+                  "label": "\u00a7 7.5009 Location under 12 U.S.C. 85 of national banks operating exclusively through the Internet.",
+                  "label_level": "\u00a7 7.5009",
+                  "label_description": "Location under 12 U.S.C. 85 of national banks operating exclusively through the Internet.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 549
+                },
+                {
+                  "identifier": "7.5010",
+                  "label": "\u00a7 7.5010 Shared electronic space.",
+                  "label_level": "\u00a7 7.5010",
+                  "label_description": "Shared electronic space.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 586
+                }
+              ],
+              "descendant_range": "7.5000 \u2013 7.5010"
+            }
+          ],
+          "descendant_range": "7.1000 \u2013 7.5010"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

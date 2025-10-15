@@ -1,0 +1,128 @@
+{
+  "content_versions": [
+    {
+      "date": "2017-01-23",
+      "amendment_date": "2017-01-23",
+      "issue_date": "2017-01-24",
+      "identifier": "51.1",
+      "name": "\u00a7 51.1   Purpose and scope.",
+      "part": "51",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-23",
+      "amendment_date": "2017-01-23",
+      "issue_date": "2017-01-24",
+      "identifier": "51.2",
+      "name": "\u00a7 51.2   Appointment of receiver.",
+      "part": "51",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-23",
+      "amendment_date": "2017-01-23",
+      "issue_date": "2017-01-24",
+      "identifier": "51.3",
+      "name": "\u00a7 51.3   Notice of appointment of receiver.",
+      "part": "51",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-23",
+      "amendment_date": "2017-01-23",
+      "issue_date": "2017-01-24",
+      "identifier": "51.4",
+      "name": "\u00a7 51.4   Claims.",
+      "part": "51",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-23",
+      "amendment_date": "2017-01-23",
+      "issue_date": "2017-01-24",
+      "identifier": "51.5",
+      "name": "\u00a7 51.5   Order of priorities.",
+      "part": "51",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-23",
+      "amendment_date": "2017-01-23",
+      "issue_date": "2017-01-24",
+      "identifier": "51.6",
+      "name": "\u00a7 51.6   Administrative expenses of receiver.",
+      "part": "51",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-23",
+      "amendment_date": "2017-01-23",
+      "issue_date": "2017-01-24",
+      "identifier": "51.7",
+      "name": "\u00a7 51.7   Powers and duties of receiver; disposition of fiduciary and custodial accounts.",
+      "part": "51",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-23",
+      "amendment_date": "2017-01-23",
+      "issue_date": "2017-01-24",
+      "identifier": "51.8",
+      "name": "\u00a7 51.8   Payment of claims and dividends to shareholders.",
+      "part": "51",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-23",
+      "amendment_date": "2017-01-23",
+      "issue_date": "2017-01-24",
+      "identifier": "51.9",
+      "name": "\u00a7 51.9   Termination of receivership.",
+      "part": "51",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "51",
+    "result_count": "9",
+    "latest_amendment_date": "2017-01-23",
+    "latest_issue_date": "2017-01-24"
+  }
+}

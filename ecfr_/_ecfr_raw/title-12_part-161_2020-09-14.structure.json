@@ -1,0 +1,506 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37123182,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4714179,
+      "children": [
+        {
+          "identifier": "161",
+          "label": "Part 161 - Definitions for Regulations Affecting All Savings Associations",
+          "label_level": "Part 161",
+          "label_description": "Definitions for Regulations Affecting All Savings Associations",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 23372,
+          "children": [
+            {
+              "identifier": "161.1",
+              "label": "\u00a7 161.1 When do the definitions in this part apply?",
+              "label_level": "\u00a7 161.1",
+              "label_description": "When do the definitions in this part apply?",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 408
+            },
+            {
+              "identifier": "161.2",
+              "label": "\u00a7 161.2 Account.",
+              "label_level": "\u00a7 161.2",
+              "label_description": "Account.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 533
+            },
+            {
+              "identifier": "161.3",
+              "label": "\u00a7 161.3 [Reserved]",
+              "label_level": "\u00a7 161.3",
+              "label_description": "\u00a7 161.3 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-08-14T20:00:11-0400",
+              "size": 216
+            },
+            {
+              "identifier": "161.4",
+              "label": "\u00a7 161.4 Affiliate.",
+              "label_level": "\u00a7 161.4",
+              "label_description": "Affiliate.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1425
+            },
+            {
+              "identifier": "161.5",
+              "label": "\u00a7 161.5 Affiliated person.",
+              "label_level": "\u00a7 161.5",
+              "label_description": "Affiliated person.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2481
+            },
+            {
+              "identifier": "161.6",
+              "label": "\u00a7 161.6 [Reserved]",
+              "label_level": "\u00a7 161.6",
+              "label_description": "\u00a7 161.6 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-08-14T20:00:11-0400",
+              "size": 216
+            },
+            {
+              "identifier": "161.7",
+              "label": "\u00a7 161.7 Appropriate Federal banking agency.",
+              "label_level": "\u00a7 161.7",
+              "label_description": "Appropriate Federal banking agency.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 386
+            },
+            {
+              "identifier": "161.8",
+              "label": "\u00a7 161.8 [Reserved]",
+              "label_level": "\u00a7 161.8",
+              "label_description": "\u00a7 161.8 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 216
+            },
+            {
+              "identifier": "161.9",
+              "label": "\u00a7 161.9 Certificate account.",
+              "label_level": "\u00a7 161.9",
+              "label_description": "Certificate account.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 367
+            },
+            {
+              "identifier": "161.10",
+              "label": "\u00a7 161.10 Comptroller.",
+              "label_level": "\u00a7 161.10",
+              "label_description": "Comptroller.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 296
+            },
+            {
+              "identifier": "161.12",
+              "label": "\u00a7 161.12 Consumer credit.",
+              "label_level": "\u00a7 161.12",
+              "label_description": "Consumer credit.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1225
+            },
+            {
+              "identifier": "161.14",
+              "label": "\u00a7 161.14 Controlling person.",
+              "label_level": "\u00a7 161.14",
+              "label_description": "Controlling person.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1348
+            },
+            {
+              "identifier": "161.15",
+              "label": "\u00a7 161.15 Corporation.",
+              "label_level": "\u00a7 161.15",
+              "label_description": "Corporation.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 322
+            },
+            {
+              "identifier": "161.16",
+              "label": "\u00a7 161.16 Demand accounts.",
+              "label_level": "\u00a7 161.16",
+              "label_description": "Demand accounts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 526
+            },
+            {
+              "identifier": "161.18",
+              "label": "\u00a7 161.18 Director.",
+              "label_level": "\u00a7 161.18",
+              "label_description": "Director.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 614
+            },
+            {
+              "identifier": "161.19",
+              "label": "\u00a7 161.19 Financial institution.",
+              "label_level": "\u00a7 161.19",
+              "label_description": "Financial institution.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 375
+            },
+            {
+              "identifier": "161.24",
+              "label": "\u00a7 161.24 Immediate family.",
+              "label_level": "\u00a7 161.24",
+              "label_description": "Immediate family.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 609
+            },
+            {
+              "identifier": "161.26-161.31",
+              "label": "\u00a7\u00a7 161.26-161.31 [Reserved]",
+              "label_level": "\u00a7\u00a7 161.26-161.31",
+              "label_description": "\u00a7\u00a7 161.26-161.31 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-08-14T20:00:11-0400",
+              "size": 250
+            },
+            {
+              "identifier": "161.33",
+              "label": "\u00a7 161.33 Note account.",
+              "label_level": "\u00a7 161.33",
+              "label_description": "Note account.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 500
+            },
+            {
+              "identifier": "161.34",
+              "label": "\u00a7 161.34 OCC.",
+              "label_level": "\u00a7 161.34",
+              "label_description": "OCC.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 290
+            },
+            {
+              "identifier": "161.35",
+              "label": "\u00a7 161.35 Officer.",
+              "label_level": "\u00a7 161.35",
+              "label_description": "Officer.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 868
+            },
+            {
+              "identifier": "161.37",
+              "label": "\u00a7 161.37 Parent company; subsidiary.",
+              "label_level": "\u00a7 161.37",
+              "label_description": "Parent company; subsidiary.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-09-15T19:20:08-0400",
+              "size": 581
+            },
+            {
+              "identifier": "161.38",
+              "label": "\u00a7 161.38 Political subdivision.",
+              "label_level": "\u00a7 161.38",
+              "label_description": "Political subdivision.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1008
+            },
+            {
+              "identifier": "161.39",
+              "label": "\u00a7 161.39 [Reserved]",
+              "label_level": "\u00a7 161.39",
+              "label_description": "\u00a7 161.39 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-08-14T20:00:11-0400",
+              "size": 220
+            },
+            {
+              "identifier": "161.40",
+              "label": "\u00a7 161.40 Public unit.",
+              "label_level": "\u00a7 161.40",
+              "label_description": "Public unit.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 476
+            },
+            {
+              "identifier": "161.41",
+              "label": "\u00a7 161.41 [Reserved]",
+              "label_level": "\u00a7 161.41",
+              "label_description": "\u00a7 161.41 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 220
+            },
+            {
+              "identifier": "161.42",
+              "label": "\u00a7 161.42 Savings account.",
+              "label_level": "\u00a7 161.42",
+              "label_description": "Savings account.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 499
+            },
+            {
+              "identifier": "161.43",
+              "label": "\u00a7 161.43 Savings association.",
+              "label_level": "\u00a7 161.43",
+              "label_description": "Savings association.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1121
+            },
+            {
+              "identifier": "161.44",
+              "label": "\u00a7 161.44 Security.",
+              "label_level": "\u00a7 161.44",
+              "label_description": "Security.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 967
+            },
+            {
+              "identifier": "161.45",
+              "label": "\u00a7 161.45 [Reserved]",
+              "label_level": "\u00a7 161.45",
+              "label_description": "\u00a7 161.45 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-08-14T20:00:11-0400",
+              "size": 220
+            },
+            {
+              "identifier": "161.50",
+              "label": "\u00a7 161.50 State.",
+              "label_level": "\u00a7 161.50",
+              "label_description": "State.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-08-14T20:00:11-0400",
+              "size": 529
+            },
+            {
+              "identifier": "161.51",
+              "label": "\u00a7 161.51 [Reserved]",
+              "label_level": "\u00a7 161.51",
+              "label_description": "\u00a7 161.51 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-08-14T20:00:11-0400",
+              "size": 220
+            },
+            {
+              "identifier": "161.52",
+              "label": "\u00a7 161.52 Tax and loan account.",
+              "label_level": "\u00a7 161.52",
+              "label_description": "Tax and loan account.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 515
+            },
+            {
+              "identifier": "161.53",
+              "label": "\u00a7 161.53 United States Treasury General Account.",
+              "label_level": "\u00a7 161.53",
+              "label_description": "United States Treasury General Account.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 607
+            },
+            {
+              "identifier": "161.54",
+              "label": "\u00a7 161.54 United States Treasury Time Deposit Open Account.",
+              "label_level": "\u00a7 161.54",
+              "label_description": "United States Treasury Time Deposit Open Account.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 652
+            },
+            {
+              "identifier": "161.55",
+              "label": "\u00a7 161.55 With recourse.",
+              "label_level": "\u00a7 161.55",
+              "label_description": "With recourse.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-01-07T03:30:06-0500",
+              "size": 2066
+            }
+          ],
+          "descendant_range": "161.1 \u2013 161.55"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

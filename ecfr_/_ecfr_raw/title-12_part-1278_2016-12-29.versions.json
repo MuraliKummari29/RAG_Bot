@@ -1,0 +1,141 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1278.1",
+      "name": "\u00a7 1278.1   Definitions.",
+      "part": "1278",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1278.2",
+      "name": "\u00a7 1278.2   Authority.",
+      "part": "1278",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1278.3",
+      "name": "\u00a7 1278.3   Merger agreement.",
+      "part": "1278",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1278.4",
+      "name": "\u00a7 1278.4   Merger application.",
+      "part": "1278",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1278.5",
+      "name": "\u00a7 1278.5   Approval by Director.",
+      "part": "1278",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1278.6",
+      "name": "\u00a7 1278.6   Ratification by Bank Members.",
+      "part": "1278",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1278.7",
+      "name": "\u00a7 1278.7   Consummation of the merger.",
+      "part": "1278",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2023-03-29",
+      "identifier": "1278.3",
+      "name": "\u00a7 1278.3   Merger agreement.",
+      "part": "1278",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2023-03-29",
+      "identifier": "1278.4",
+      "name": "\u00a7 1278.4   Merger application.",
+      "part": "1278",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2023-03-29",
+      "identifier": "1278.6",
+      "name": "\u00a7 1278.6   Ratification by Bank Members.",
+      "part": "1278",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "1278",
+    "result_count": "10",
+    "latest_amendment_date": "2016-12-29",
+    "latest_issue_date": "2023-03-29"
+  }
+}

@@ -1,0 +1,1675 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39718874,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III\u2014Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5692864,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Procedure and Rules of Practice",
+          "label_level": "Subchapter A",
+          "label_description": "Procedure and Rules of Practice",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 940665,
+          "children": [
+            {
+              "identifier": "303",
+              "label": "Part 303\u2014Filing Procedures",
+              "label_level": "Part 303",
+              "label_description": "Filing Procedures",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 248356,
+              "children": [
+                {
+                  "identifier": "303.0",
+                  "label": "\u00a7 303.0 Scope.",
+                  "label_level": "\u00a7 303.0",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 967
+                },
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014Rules of General Applicability",
+                  "label_level": "Subpart A",
+                  "label_description": "Rules of General Applicability",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 45231,
+                  "children": [
+                    {
+                      "identifier": "303.1",
+                      "label": "\u00a7 303.1 Scope.",
+                      "label_level": "\u00a7 303.1",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 730
+                    },
+                    {
+                      "identifier": "303.2",
+                      "label": "\u00a7 303.2 Definitions.",
+                      "label_level": "\u00a7 303.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2020-12-16T21:20:05-0500",
+                      "size": 9673
+                    },
+                    {
+                      "identifier": "303.3",
+                      "label": "\u00a7 303.3 General filing procedures.",
+                      "label_level": "\u00a7 303.3",
+                      "label_description": "General filing procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 752
+                    },
+                    {
+                      "identifier": "303.4",
+                      "label": "\u00a7 303.4 Computation of time.",
+                      "label_level": "\u00a7 303.4",
+                      "label_description": "Computation of time.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 755
+                    },
+                    {
+                      "identifier": "303.5",
+                      "label": "\u00a7 303.5 Effect of Community Reinvestment Act performance on filings.",
+                      "label_level": "\u00a7 303.5",
+                      "label_description": "Effect of Community Reinvestment Act performance on filings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 732
+                    },
+                    {
+                      "identifier": "303.6",
+                      "label": "\u00a7 303.6 Investigations and examinations.",
+                      "label_level": "\u00a7 303.6",
+                      "label_description": "Investigations and examinations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 465
+                    },
+                    {
+                      "identifier": "303.7",
+                      "label": "\u00a7 303.7 Public notice requirements.",
+                      "label_level": "\u00a7 303.7",
+                      "label_description": "Public notice requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-03-08T21:00:08-0500",
+                      "size": 4938
+                    },
+                    {
+                      "identifier": "303.8",
+                      "label": "\u00a7 303.8 Public access to filing.",
+                      "label_level": "\u00a7 303.8",
+                      "label_description": "Public access to filing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2660
+                    },
+                    {
+                      "identifier": "303.9",
+                      "label": "\u00a7 303.9 Comments.",
+                      "label_level": "\u00a7 303.9",
+                      "label_description": "Comments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 1561
+                    },
+                    {
+                      "identifier": "303.10",
+                      "label": "\u00a7 303.10 Hearings and other meetings.",
+                      "label_level": "\u00a7 303.10",
+                      "label_description": "Hearings and other meetings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 7390
+                    },
+                    {
+                      "identifier": "303.11",
+                      "label": "\u00a7 303.11 Decisions.",
+                      "label_level": "\u00a7 303.11",
+                      "label_description": "Decisions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 9429
+                    },
+                    {
+                      "identifier": "303.12",
+                      "label": "\u00a7 303.12 Waivers.",
+                      "label_level": "\u00a7 303.12",
+                      "label_description": "Waivers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 817
+                    },
+                    {
+                      "identifier": "303.13",
+                      "label": "\u00a7 303.13 [Reserved]",
+                      "label_level": "\u00a7 303.13",
+                      "label_description": "\u00a7 303.13 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 220
+                    },
+                    {
+                      "identifier": "303.14",
+                      "label": "\u00a7 303.14 Being \u201cengaged in the business of receiving deposits other than trust funds.\u201d",
+                      "label_level": "\u00a7 303.14",
+                      "label_description": "Being \u201cengaged in the business of receiving deposits other than trust funds.\u201d",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1990
+                    },
+                    {
+                      "identifier": "303.15",
+                      "label": "\u00a7 303.15 Certain limited liability companies deemed incorporated under State law.",
+                      "label_level": "\u00a7 303.15",
+                      "label_description": "Certain limited liability companies deemed incorporated under State law.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-03-08T21:00:08-0500",
+                      "size": 2869
+                    },
+                    {
+                      "identifier": "303.16-303.19",
+                      "label": "\u00a7\u00a7 303.16-303.19 [Reserved]",
+                      "label_level": "\u00a7\u00a7 303.16-303.19",
+                      "label_description": "\u00a7\u00a7 303.16-303.19 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 250
+                    }
+                  ],
+                  "descendant_range": "303.1 \u2013 303.19"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Deposit Insurance",
+                  "label_level": "Subpart B",
+                  "label_description": "Deposit Insurance",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 9755,
+                  "children": [
+                    {
+                      "identifier": "303.20",
+                      "label": "\u00a7 303.20 Scope.",
+                      "label_level": "\u00a7 303.20",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1066
+                    },
+                    {
+                      "identifier": "303.21",
+                      "label": "\u00a7 303.21 Filing procedures.",
+                      "label_level": "\u00a7 303.21",
+                      "label_description": "Filing procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1178
+                    },
+                    {
+                      "identifier": "303.22",
+                      "label": "\u00a7 303.22 Processing.",
+                      "label_level": "\u00a7 303.22",
+                      "label_description": "Processing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2073
+                    },
+                    {
+                      "identifier": "303.23",
+                      "label": "\u00a7 303.23 Public notice requirements.",
+                      "label_level": "\u00a7 303.23",
+                      "label_description": "Public notice requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1395
+                    },
+                    {
+                      "identifier": "303.24",
+                      "label": "\u00a7 303.24 Application for deposit insurance for an interim institution.",
+                      "label_level": "\u00a7 303.24",
+                      "label_description": "Application for deposit insurance for an interim institution.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1716
+                    },
+                    {
+                      "identifier": "303.25",
+                      "label": "\u00a7 303.25 Continuation of deposit insurance upon withdrawing from membership in the Federal Reserve System.",
+                      "label_level": "\u00a7 303.25",
+                      "label_description": "Continuation of deposit insurance upon withdrawing from membership in the Federal Reserve System.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2077
+                    },
+                    {
+                      "identifier": "303.26-303.39",
+                      "label": "\u00a7\u00a7 303.26-303.39 [Reserved]",
+                      "label_level": "\u00a7\u00a7 303.26-303.39",
+                      "label_description": "\u00a7\u00a7 303.26-303.39 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 250
+                    }
+                  ],
+                  "descendant_range": "303.20 \u2013 303.39"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Establishment and Relocation of Domestic Branches and Offices",
+                  "label_level": "Subpart C",
+                  "label_description": "Establishment and Relocation of Domestic Branches and Offices",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 14118,
+                  "children": [
+                    {
+                      "identifier": "303.40",
+                      "label": "\u00a7 303.40 Scope.",
+                      "label_level": "\u00a7 303.40",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1588
+                    },
+                    {
+                      "identifier": "303.41",
+                      "label": "\u00a7 303.41 Definitions.",
+                      "label_level": "\u00a7 303.41",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3415
+                    },
+                    {
+                      "identifier": "303.42",
+                      "label": "\u00a7 303.42 Filing procedures.",
+                      "label_level": "\u00a7 303.42",
+                      "label_description": "Filing procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2020-12-16T21:20:05-0500",
+                      "size": 2393
+                    },
+                    {
+                      "identifier": "303.43",
+                      "label": "\u00a7 303.43 Processing.",
+                      "label_level": "\u00a7 303.43",
+                      "label_description": "Processing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1676
+                    },
+                    {
+                      "identifier": "303.44",
+                      "label": "\u00a7 303.44 Public notice requirements.",
+                      "label_level": "\u00a7 303.44",
+                      "label_description": "Public notice requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1750
+                    },
+                    {
+                      "identifier": "303.45",
+                      "label": "\u00a7 303.45 Special provisions.",
+                      "label_level": "\u00a7 303.45",
+                      "label_description": "Special provisions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1764
+                    },
+                    {
+                      "identifier": "303.46",
+                      "label": "\u00a7 303.46 Financial education programs that include the provision of bank products and services.",
+                      "label_level": "\u00a7 303.46",
+                      "label_description": "Financial education programs that include the provision of bank products and services.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1282
+                    },
+                    {
+                      "identifier": "303.47-303.59",
+                      "label": "\u00a7\u00a7 303.47-303.59 [Reserved]",
+                      "label_level": "\u00a7\u00a7 303.47-303.59",
+                      "label_description": "\u00a7\u00a7 303.47-303.59 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 250
+                    }
+                  ],
+                  "descendant_range": "303.40 \u2013 303.59"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014Merger Transactions",
+                  "label_level": "Subpart D",
+                  "label_description": "Merger Transactions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 14660,
+                  "children": [
+                    {
+                      "identifier": "303.60",
+                      "label": "\u00a7 303.60 Scope.",
+                      "label_level": "\u00a7 303.60",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 613
+                    },
+                    {
+                      "identifier": "303.61",
+                      "label": "\u00a7 303.61 Definitions.",
+                      "label_level": "\u00a7 303.61",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1788
+                    },
+                    {
+                      "identifier": "303.62",
+                      "label": "\u00a7 303.62 Transactions requiring prior approval.",
+                      "label_level": "\u00a7 303.62",
+                      "label_description": "Transactions requiring prior approval.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2020-03-04T21:02:34-0500",
+                      "size": 3651
+                    },
+                    {
+                      "identifier": "303.63",
+                      "label": "\u00a7 303.63 Filing procedures.",
+                      "label_level": "\u00a7 303.63",
+                      "label_description": "Filing procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1153
+                    },
+                    {
+                      "identifier": "303.64",
+                      "label": "\u00a7 303.64 Processing.",
+                      "label_level": "\u00a7 303.64",
+                      "label_description": "Processing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3983
+                    },
+                    {
+                      "identifier": "303.65",
+                      "label": "\u00a7 303.65 Public notice requirements.",
+                      "label_level": "\u00a7 303.65",
+                      "label_description": "Public notice requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3222
+                    },
+                    {
+                      "identifier": "303.66-303.79",
+                      "label": "\u00a7\u00a7 303.66-303.79 [Reserved]",
+                      "label_level": "\u00a7\u00a7 303.66-303.79",
+                      "label_description": "\u00a7\u00a7 303.66-303.79 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 250
+                    }
+                  ],
+                  "descendant_range": "303.60 \u2013 303.79"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E\u2014Change in Bank Control",
+                  "label_level": "Subpart E",
+                  "label_description": "Change in Bank Control",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 25785,
+                  "children": [
+                    {
+                      "identifier": "303.80",
+                      "label": "\u00a7 303.80 Scope.",
+                      "label_level": "\u00a7 303.80",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 652
+                    },
+                    {
+                      "identifier": "303.81",
+                      "label": "\u00a7 303.81 Definitions.",
+                      "label_level": "\u00a7 303.81",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4448
+                    },
+                    {
+                      "identifier": "303.82",
+                      "label": "\u00a7 303.82 Transactions that require prior notice.",
+                      "label_level": "\u00a7 303.82",
+                      "label_description": "Transactions that require prior notice.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4490
+                    },
+                    {
+                      "identifier": "303.83",
+                      "label": "\u00a7 303.83 Transactions that require notice, but not prior notice.",
+                      "label_level": "\u00a7 303.83",
+                      "label_description": "Transactions that require notice, but not prior notice.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2499
+                    },
+                    {
+                      "identifier": "303.84",
+                      "label": "\u00a7 303.84 Transactions that do not require notice.",
+                      "label_level": "\u00a7 303.84",
+                      "label_description": "Transactions that do not require notice.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2816
+                    },
+                    {
+                      "identifier": "303.85",
+                      "label": "\u00a7 303.85 Filing procedures.",
+                      "label_level": "\u00a7 303.85",
+                      "label_description": "Filing procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1559
+                    },
+                    {
+                      "identifier": "303.86",
+                      "label": "\u00a7 303.86 Processing.",
+                      "label_level": "\u00a7 303.86",
+                      "label_description": "Processing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1385
+                    },
+                    {
+                      "identifier": "303.87",
+                      "label": "\u00a7 303.87 Public notice requirements.",
+                      "label_level": "\u00a7 303.87",
+                      "label_description": "Public notice requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2879
+                    },
+                    {
+                      "identifier": "303.88",
+                      "label": "\u00a7 303.88 Reporting of stock loans and changes in chief executive officers and directors.",
+                      "label_level": "\u00a7 303.88",
+                      "label_description": "Reporting of stock loans and changes in chief executive officers and directors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4807
+                    },
+                    {
+                      "identifier": "303.89-303.99",
+                      "label": "\u00a7\u00a7 303.89-303.99 [Reserved]",
+                      "label_level": "\u00a7\u00a7 303.89-303.99",
+                      "label_description": "\u00a7\u00a7 303.89-303.99 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 250
+                    }
+                  ],
+                  "descendant_range": "303.80 \u2013 303.99"
+                },
+                {
+                  "identifier": "F",
+                  "label": "Subpart F\u2014Change of Director or Senior Executive Officer",
+                  "label_level": "Subpart F",
+                  "label_description": "Change of Director or Senior Executive Officer",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 9793,
+                  "children": [
+                    {
+                      "identifier": "303.100",
+                      "label": "\u00a7 303.100 Scope.",
+                      "label_level": "\u00a7 303.100",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2020-03-04T21:02:34-0500",
+                      "size": 580
+                    },
+                    {
+                      "identifier": "303.101",
+                      "label": "\u00a7 303.101 Definitions.",
+                      "label_level": "\u00a7 303.101",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2020-03-04T21:02:34-0500",
+                      "size": 3036
+                    },
+                    {
+                      "identifier": "303.102",
+                      "label": "\u00a7 303.102 Filing procedures and waiver of prior notice.",
+                      "label_level": "\u00a7 303.102",
+                      "label_description": "Filing procedures and waiver of prior notice.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3643
+                    },
+                    {
+                      "identifier": "303.103",
+                      "label": "\u00a7 303.103 Processing.",
+                      "label_level": "\u00a7 303.103",
+                      "label_description": "Processing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2276
+                    },
+                    {
+                      "identifier": "303.104-303.119",
+                      "label": "\u00a7\u00a7 303.104-303.119 [Reserved]",
+                      "label_level": "\u00a7\u00a7 303.104-303.119",
+                      "label_description": "\u00a7\u00a7 303.104-303.119 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 258
+                    }
+                  ],
+                  "descendant_range": "303.100 \u2013 303.119"
+                },
+                {
+                  "identifier": "G",
+                  "label": "Subpart G\u2014Activities of Insured State Banks",
+                  "label_level": "Subpart G",
+                  "label_description": "Activities of Insured State Banks",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 5389,
+                  "children": [
+                    {
+                      "identifier": "303.120",
+                      "label": "\u00a7 303.120 Scope.",
+                      "label_level": "\u00a7 303.120",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 988
+                    },
+                    {
+                      "identifier": "303.121",
+                      "label": "\u00a7 303.121 Filing procedures.",
+                      "label_level": "\u00a7 303.121",
+                      "label_description": "Filing procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-02-22T21:00:13-0500",
+                      "size": 2154
+                    },
+                    {
+                      "identifier": "303.122",
+                      "label": "\u00a7 303.122 Processing.",
+                      "label_level": "\u00a7 303.122",
+                      "label_description": "Processing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1989
+                    },
+                    {
+                      "identifier": "303.123-303.139",
+                      "label": "\u00a7\u00a7 303.123-303.139 [Reserved]",
+                      "label_level": "\u00a7\u00a7 303.123-303.139",
+                      "label_description": "\u00a7\u00a7 303.123-303.139 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 258
+                    }
+                  ],
+                  "descendant_range": "303.120 \u2013 303.139"
+                },
+                {
+                  "identifier": "H",
+                  "label": "Subpart H\u2014Activities of Insured Savings Associations",
+                  "label_level": "Subpart H",
+                  "label_description": "Activities of Insured Savings Associations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 5506,
+                  "children": [
+                    {
+                      "identifier": "303.140",
+                      "label": "\u00a7 303.140 Scope.",
+                      "label_level": "\u00a7 303.140",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 803
+                    },
+                    {
+                      "identifier": "303.141",
+                      "label": "\u00a7 303.141 Filing procedures.",
+                      "label_level": "\u00a7 303.141",
+                      "label_description": "Filing procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2199
+                    },
+                    {
+                      "identifier": "303.142",
+                      "label": "\u00a7 303.142 Processing.",
+                      "label_level": "\u00a7 303.142",
+                      "label_description": "Processing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2246
+                    },
+                    {
+                      "identifier": "303.143-303.159",
+                      "label": "\u00a7\u00a7 303.143-303.159 [Reserved]",
+                      "label_level": "\u00a7\u00a7 303.143-303.159",
+                      "label_description": "\u00a7\u00a7 303.143-303.159 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 258
+                    }
+                  ],
+                  "descendant_range": "303.140 \u2013 303.159"
+                },
+                {
+                  "identifier": "I",
+                  "label": "Subpart I\u2014Mutual-To-Stock Conversions",
+                  "label_level": "Subpart I",
+                  "label_description": "Mutual-To-Stock Conversions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 10250,
+                  "children": [
+                    {
+                      "identifier": "303.160",
+                      "label": "\u00a7 303.160 Scope.",
+                      "label_level": "\u00a7 303.160",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 490
+                    },
+                    {
+                      "identifier": "303.161",
+                      "label": "\u00a7 303.161 Filing procedures.",
+                      "label_level": "\u00a7 303.161",
+                      "label_description": "Filing procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3968
+                    },
+                    {
+                      "identifier": "303.162",
+                      "label": "\u00a7 303.162 Waiver from compliance.",
+                      "label_level": "\u00a7 303.162",
+                      "label_description": "Waiver from compliance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1287
+                    },
+                    {
+                      "identifier": "303.163",
+                      "label": "\u00a7 303.163 Processing.",
+                      "label_level": "\u00a7 303.163",
+                      "label_description": "Processing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4247
+                    },
+                    {
+                      "identifier": "303.164-303.179",
+                      "label": "\u00a7\u00a7 303.164-303.179 [Reserved]",
+                      "label_level": "\u00a7\u00a7 303.164-303.179",
+                      "label_description": "\u00a7\u00a7 303.164-303.179 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 258
+                    }
+                  ],
+                  "descendant_range": "303.160 \u2013 303.179"
+                },
+                {
+                  "identifier": "J",
+                  "label": "Subpart J\u2014International Banking",
+                  "label_level": "Subpart J",
+                  "label_description": "International Banking",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 24360,
+                  "children": [
+                    {
+                      "identifier": "303.180",
+                      "label": "\u00a7 303.180 Scope.",
+                      "label_level": "\u00a7 303.180",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 493
+                    },
+                    {
+                      "identifier": "303.181",
+                      "label": "\u00a7 303.181 Definitions.",
+                      "label_level": "\u00a7 303.181",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2018-04-26T01:00:00-0400",
+                      "size": 2672
+                    },
+                    {
+                      "identifier": "303.182",
+                      "label": "\u00a7 303.182 Establishing, moving or closing a foreign branch of an insured state nonmember bank.",
+                      "label_level": "\u00a7 303.182",
+                      "label_description": "Establishing, moving or closing a foreign branch of an insured state nonmember bank.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3381
+                    },
+                    {
+                      "identifier": "303.183",
+                      "label": "\u00a7 303.183 Investment by insured state nonmember banks in foreign organization.",
+                      "label_level": "\u00a7 303.183",
+                      "label_description": "Investment by insured state nonmember banks in foreign organization.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4150
+                    },
+                    {
+                      "identifier": "303.184",
+                      "label": "\u00a7 303.184 Moving an insured branch of a foreign bank.",
+                      "label_level": "\u00a7 303.184",
+                      "label_description": "Moving an insured branch of a foreign bank.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 6473
+                    },
+                    {
+                      "identifier": "303.185",
+                      "label": "\u00a7 303.185 Merger transactions involving foreign banks or foreign organizations.",
+                      "label_level": "\u00a7 303.185",
+                      "label_description": "Merger transactions involving foreign banks or foreign organizations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2029
+                    },
+                    {
+                      "identifier": "303.186",
+                      "label": "\u00a7 303.186 Exemptions from insurance requirements for a state branch of a foreign bank.",
+                      "label_level": "\u00a7 303.186",
+                      "label_description": "Exemptions from insurance requirements for a state branch of a foreign bank.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 1719
+                    },
+                    {
+                      "identifier": "303.187",
+                      "label": "\u00a7 303.187 Approval for an insured state branch of a foreign bank to conduct activities not permissible for federal branches.",
+                      "label_level": "\u00a7 303.187",
+                      "label_description": "Approval for an insured state branch of a foreign bank to conduct activities not permissible for federal branches.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3185
+                    },
+                    {
+                      "identifier": "303.188-303.199",
+                      "label": "\u00a7\u00a7 303.188-303.199 [Reserved]",
+                      "label_level": "\u00a7\u00a7 303.188-303.199",
+                      "label_description": "\u00a7\u00a7 303.188-303.199 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 258
+                    }
+                  ],
+                  "descendant_range": "303.180 \u2013 303.199"
+                },
+                {
+                  "identifier": "K",
+                  "label": "Subpart K\u2014Prompt Corrective Action",
+                  "label_level": "Subpart K",
+                  "label_description": "Prompt Corrective Action",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 11565,
+                  "children": [
+                    {
+                      "identifier": "303.200",
+                      "label": "\u00a7 303.200 Scope.",
+                      "label_level": "\u00a7 303.200",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2020-03-04T21:02:34-0500",
+                      "size": 1470
+                    },
+                    {
+                      "identifier": "303.201",
+                      "label": "\u00a7 303.201 Filing procedures.",
+                      "label_level": "\u00a7 303.201",
+                      "label_description": "Filing procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 779
+                    },
+                    {
+                      "identifier": "303.202",
+                      "label": "\u00a7 303.202 Processing.",
+                      "label_level": "\u00a7 303.202",
+                      "label_description": "Processing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 370
+                    },
+                    {
+                      "identifier": "303.203",
+                      "label": "\u00a7 303.203 Applications for capital distributions.",
+                      "label_level": "\u00a7 303.203",
+                      "label_description": "Applications for capital distributions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2020-03-04T21:02:34-0500",
+                      "size": 1388
+                    },
+                    {
+                      "identifier": "303.204",
+                      "label": "\u00a7 303.204 Applications for acquisitions, branching, and new lines of business.",
+                      "label_level": "\u00a7 303.204",
+                      "label_description": "Applications for acquisitions, branching, and new lines of business.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-03-08T21:00:08-0500",
+                      "size": 1826
+                    },
+                    {
+                      "identifier": "303.205",
+                      "label": "\u00a7 303.205 Applications for bonuses and increased compensation for senior executive officers.",
+                      "label_level": "\u00a7 303.205",
+                      "label_description": "Applications for bonuses and increased compensation for senior executive officers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-03-08T21:00:08-0500",
+                      "size": 1363
+                    },
+                    {
+                      "identifier": "303.206",
+                      "label": "\u00a7 303.206 Application for payment of principal or interest on subordinated debt.",
+                      "label_level": "\u00a7 303.206",
+                      "label_description": "Application for payment of principal or interest on subordinated debt.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1034
+                    },
+                    {
+                      "identifier": "303.207",
+                      "label": "\u00a7 303.207 Restricted activities for critically undercapitalized institutions.",
+                      "label_level": "\u00a7 303.207",
+                      "label_description": "Restricted activities for critically undercapitalized institutions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3077
+                    },
+                    {
+                      "identifier": "303.208-303.219",
+                      "label": "\u00a7\u00a7 303.208-303.219 [Reserved]",
+                      "label_level": "\u00a7\u00a7 303.208-303.219",
+                      "label_description": "\u00a7\u00a7 303.208-303.219 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 258
+                    }
+                  ],
+                  "descendant_range": "303.200 \u2013 303.219"
+                },
+                {
+                  "identifier": "L",
+                  "label": "Subpart L\u2014Section 19 of the Federal Deposit Insurance Act (Consent To Service of Persons Convicted of, or Who Have Program Entries for, Certain Criminal Offenses)",
+                  "label_level": "Subpart L",
+                  "label_description": "Section 19 of the Federal Deposit Insurance Act (Consent To Service of Persons Convicted of, or Who Have Program Entries for, Certain Criminal Offenses)",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 31971,
+                  "children": [
+                    {
+                      "identifier": "303.220",
+                      "label": "\u00a7 303.220 What is section 19 of the Federal Deposit Insurance Act?",
+                      "label_level": "\u00a7 303.220",
+                      "label_description": "What is section 19 of the Federal Deposit Insurance Act?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-10-02T21:51:12-0400",
+                      "size": 2898
+                    },
+                    {
+                      "identifier": "303.221",
+                      "label": "\u00a7 303.221 Who is covered by section 19?",
+                      "label_level": "\u00a7 303.221",
+                      "label_description": "Who is covered by section 19?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-10-02T21:51:12-0400",
+                      "size": 3711
+                    },
+                    {
+                      "identifier": "303.222",
+                      "label": "\u00a7 303.222 Which offenses qualify as \u201cCovered Offenses\u201d under section 19?",
+                      "label_level": "\u00a7 303.222",
+                      "label_description": "Which offenses qualify as \u201cCovered Offenses\u201d under section 19?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-10-02T21:51:12-0400",
+                      "size": 4207
+                    },
+                    {
+                      "identifier": "303.223",
+                      "label": "\u00a7 303.223 What constitutes a conviction under section 19?",
+                      "label_level": "\u00a7 303.223",
+                      "label_description": "What constitutes a conviction under section 19?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-10-02T21:51:12-0400",
+                      "size": 2401
+                    },
+                    {
+                      "identifier": "303.224",
+                      "label": "\u00a7 303.224 What constitutes a pretrial diversion or similar program under section 19?",
+                      "label_level": "\u00a7 303.224",
+                      "label_description": "What constitutes a pretrial diversion or similar program under section 19?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-10-02T21:51:12-0400",
+                      "size": 1445
+                    },
+                    {
+                      "identifier": "303.225",
+                      "label": "\u00a7 303.225 What are the types of applications that can be filed?",
+                      "label_level": "\u00a7 303.225",
+                      "label_description": "What are the types of applications that can be filed?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-10-02T21:51:12-0400",
+                      "size": 1061
+                    },
+                    {
+                      "identifier": "303.226",
+                      "label": "\u00a7 303.226 When may an application be filed?",
+                      "label_level": "\u00a7 303.226",
+                      "label_description": "When may an application be filed?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-10-02T21:51:12-0400",
+                      "size": 1089
+                    },
+                    {
+                      "identifier": "303.227",
+                      "label": "\u00a7 303.227 De minimis Exemption.",
+                      "label_level": "\u00a7 303.227",
+                      "label_description": "De minimis Exemption.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-10-02T21:51:12-0400",
+                      "size": 6070
+                    },
+                    {
+                      "identifier": "303.228",
+                      "label": "\u00a7 303.228 How to file an application.",
+                      "label_level": "\u00a7 303.228",
+                      "label_description": "How to file an application.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-10-02T21:51:12-0400",
+                      "size": 960
+                    },
+                    {
+                      "identifier": "303.229",
+                      "label": "\u00a7 303.229 How an application is evaluated.",
+                      "label_level": "\u00a7 303.229",
+                      "label_description": "How an application is evaluated.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-10-02T21:51:12-0400",
+                      "size": 5741
+                    },
+                    {
+                      "identifier": "303.230",
+                      "label": "\u00a7 303.230 What will the FDIC do if the application is denied?",
+                      "label_level": "\u00a7 303.230",
+                      "label_description": "What will the FDIC do if the application is denied?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-10-02T21:51:12-0400",
+                      "size": 976
+                    },
+                    {
+                      "identifier": "303.231",
+                      "label": "\u00a7 303.231 Waiting time for a subsequent application if an application is denied.",
+                      "label_level": "\u00a7 303.231",
+                      "label_description": "Waiting time for a subsequent application if an application is denied.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-10-02T21:51:12-0400",
+                      "size": 1412
+                    }
+                  ],
+                  "descendant_range": "303.220 \u2013 303.231"
+                },
+                {
+                  "identifier": "M",
+                  "label": "Subpart M\u2014Other Filings",
+                  "label_level": "Subpart M",
+                  "label_description": "Other Filings",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 39006,
+                  "children": [
+                    {
+                      "identifier": "303.240",
+                      "label": "\u00a7 303.240 General.",
+                      "label_level": "\u00a7 303.240",
+                      "label_description": "General.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 662
+                    },
+                    {
+                      "identifier": "303.241",
+                      "label": "\u00a7 303.241 Reduce or retire capital stock or capital debt instruments.",
+                      "label_level": "\u00a7 303.241",
+                      "label_description": "Reduce or retire capital stock or capital debt instruments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4056
+                    },
+                    {
+                      "identifier": "303.242",
+                      "label": "\u00a7 303.242 Exercise of trust powers.",
+                      "label_level": "\u00a7 303.242",
+                      "label_description": "Exercise of trust powers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 2355
+                    },
+                    {
+                      "identifier": "303.243",
+                      "label": "\u00a7 303.243 Brokered deposits.",
+                      "label_level": "\u00a7 303.243",
+                      "label_description": "Brokered deposits.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 16209
+                    },
+                    {
+                      "identifier": "303.244",
+                      "label": "\u00a7 303.244 Golden parachute and severance plan payments.",
+                      "label_level": "\u00a7 303.244",
+                      "label_description": "Golden parachute and severance plan payments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3061
+                    },
+                    {
+                      "identifier": "303.245",
+                      "label": "\u00a7 303.245 Waiver of liability for commonly controlled depository institutions.",
+                      "label_level": "\u00a7 303.245",
+                      "label_description": "Waiver of liability for commonly controlled depository institutions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2873
+                    },
+                    {
+                      "identifier": "303.246",
+                      "label": "\u00a7 303.246 Conversion with diminution of capital.",
+                      "label_level": "\u00a7 303.246",
+                      "label_description": "Conversion with diminution of capital.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1639
+                    },
+                    {
+                      "identifier": "303.247",
+                      "label": "\u00a7 303.247 Continue or resume status as an insured institution following termination under section 8 of the FDI Act.",
+                      "label_level": "\u00a7 303.247",
+                      "label_description": "Continue or resume status as an insured institution following termination under section 8 of the FDI Act.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1818
+                    },
+                    {
+                      "identifier": "303.248",
+                      "label": "\u00a7 303.248 Truth in Lending Act\u2014Relief from reimbursement.",
+                      "label_level": "\u00a7 303.248",
+                      "label_description": "Truth in Lending Act\u2014Relief from reimbursement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 1853
+                    },
+                    {
+                      "identifier": "303.249",
+                      "label": "\u00a7 303.249 Management official interlocks.",
+                      "label_level": "\u00a7 303.249",
+                      "label_description": "Management official interlocks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-03-08T21:00:08-0500",
+                      "size": 1637
+                    },
+                    {
+                      "identifier": "303.250",
+                      "label": "\u00a7 303.250 Modification of conditions.",
+                      "label_level": "\u00a7 303.250",
+                      "label_description": "Modification of conditions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1228
+                    },
+                    {
+                      "identifier": "303.251",
+                      "label": "\u00a7 303.251 Extension of time.",
+                      "label_level": "\u00a7 303.251",
+                      "label_description": "Extension of time.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1357
+                    },
+                    {
+                      "identifier": "303.252-303.259",
+                      "label": "\u00a7\u00a7 303.252-303.259 [Reserved]",
+                      "label_level": "\u00a7\u00a7 303.252-303.259",
+                      "label_description": "\u00a7\u00a7 303.252-303.259 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 258
+                    }
+                  ],
+                  "descendant_range": "303.240 \u2013 303.259"
+                }
+              ],
+              "descendant_range": "303.0 \u2013 303.259"
+            }
+          ],
+          "descendant_range": "300 \u2013 313"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

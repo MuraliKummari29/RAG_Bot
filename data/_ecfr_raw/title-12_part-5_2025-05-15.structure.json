@@ -1,0 +1,830 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39825992,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5262444,
+      "children": [
+        {
+          "identifier": "5",
+          "label": "Part 5\u2014Rules, Policies, and Procedures for Corporate Activities",
+          "label_level": "Part 5",
+          "label_description": "Rules, Policies, and Procedures for Corporate Activities",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 522679,
+          "children": [
+            {
+              "identifier": "5.1",
+              "label": "\u00a7 5.1 Scope.",
+              "label_level": "\u00a7 5.1",
+              "label_description": "Scope.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 730
+            },
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014Rules of General Applicability",
+              "label_level": "Subpart A",
+              "label_description": "Rules of General Applicability",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 35334,
+              "children": [
+                {
+                  "identifier": "5.2",
+                  "label": "\u00a7 5.2 Rules of general applicability.",
+                  "label_level": "\u00a7 5.2",
+                  "label_description": "Rules of general applicability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-01-13T01:20:07-0500",
+                  "size": 1182
+                },
+                {
+                  "identifier": "5.3",
+                  "label": "\u00a7 5.3 Definitions.",
+                  "label_level": "\u00a7 5.3",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-01-13T01:20:07-0500",
+                  "size": 8992
+                },
+                {
+                  "identifier": "5.4",
+                  "label": "\u00a7 5.4 Filing required.",
+                  "label_level": "\u00a7 5.4",
+                  "label_description": "Filing required.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-01-13T01:20:07-0500",
+                  "size": 2950
+                },
+                {
+                  "identifier": "5.5",
+                  "label": "\u00a7 5.5 Filing fees.",
+                  "label_level": "\u00a7 5.5",
+                  "label_description": "Filing fees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-01-13T01:20:07-0500",
+                  "size": 830
+                },
+                {
+                  "identifier": "5.6",
+                  "label": "\u00a7 5.6 [Reserved]",
+                  "label_level": "\u00a7 5.6",
+                  "label_description": "\u00a7 5.6 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 208
+                },
+                {
+                  "identifier": "5.7",
+                  "label": "\u00a7 5.7 Investigations.",
+                  "label_level": "\u00a7 5.7",
+                  "label_description": "Investigations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-01-13T01:20:07-0500",
+                  "size": 927
+                },
+                {
+                  "identifier": "5.8",
+                  "label": "\u00a7 5.8 Public notice.",
+                  "label_level": "\u00a7 5.8",
+                  "label_description": "Public notice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-01-28T21:00:09-0500",
+                  "size": 3489
+                },
+                {
+                  "identifier": "5.9",
+                  "label": "\u00a7 5.9 Public availability.",
+                  "label_level": "\u00a7 5.9",
+                  "label_description": "Public availability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-01-13T01:20:07-0500",
+                  "size": 2438
+                },
+                {
+                  "identifier": "5.10",
+                  "label": "\u00a7 5.10 Comments.",
+                  "label_level": "\u00a7 5.10",
+                  "label_description": "Comments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1533
+                },
+                {
+                  "identifier": "5.11",
+                  "label": "\u00a7 5.11 Hearings and other meetings.",
+                  "label_level": "\u00a7 5.11",
+                  "label_description": "Hearings and other meetings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 4904
+                },
+                {
+                  "identifier": "5.12",
+                  "label": "\u00a7 5.12 Computation of time.",
+                  "label_level": "\u00a7 5.12",
+                  "label_description": "Computation of time.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-01-13T01:20:07-0500",
+                  "size": 681
+                },
+                {
+                  "identifier": "5.13",
+                  "label": "\u00a7 5.13 Decisions.",
+                  "label_level": "\u00a7 5.13",
+                  "label_description": "Decisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-01-13T01:20:07-0500",
+                  "size": 7200
+                }
+              ],
+              "descendant_range": "5.2 \u2013 5.13"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Initial Activities",
+              "label_level": "Subpart B",
+              "label_description": "Initial Activities",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 134710,
+              "children": [
+                {
+                  "identifier": "5.20",
+                  "label": "\u00a7 5.20 Organizing a national bank or Federal savings association.",
+                  "label_level": "\u00a7 5.20",
+                  "label_description": "Organizing a national bank or Federal savings association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 26793
+                },
+                {
+                  "identifier": "5.21",
+                  "label": "\u00a7 5.21 Federal mutual savings association charter and bylaws.",
+                  "label_level": "\u00a7 5.21",
+                  "label_description": "Federal mutual savings association charter and bylaws.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 26796
+                },
+                {
+                  "identifier": "5.22",
+                  "label": "\u00a7 5.22 Federal stock savings association charter and bylaws.",
+                  "label_level": "\u00a7 5.22",
+                  "label_description": "Federal stock savings association charter and bylaws.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 45896
+                },
+                {
+                  "identifier": "5.23",
+                  "label": "\u00a7 5.23 Conversion to become a Federal savings association.",
+                  "label_level": "\u00a7 5.23",
+                  "label_description": "Conversion to become a Federal savings association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 11528
+                },
+                {
+                  "identifier": "5.24",
+                  "label": "\u00a7 5.24 Conversion to become a national bank.",
+                  "label_level": "\u00a7 5.24",
+                  "label_description": "Conversion to become a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 9278
+                },
+                {
+                  "identifier": "5.25",
+                  "label": "\u00a7 5.25 Conversion from a national bank or Federal savings association to a State bank or State savings association.",
+                  "label_level": "\u00a7 5.25",
+                  "label_description": "Conversion from a national bank or Federal savings association to a State bank or State savings association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 3955
+                },
+                {
+                  "identifier": "5.26",
+                  "label": "\u00a7 5.26 Fiduciary powers of national banks and Federal savings associations.",
+                  "label_level": "\u00a7 5.26",
+                  "label_description": "Fiduciary powers of national banks and Federal savings associations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 10464
+                }
+              ],
+              "descendant_range": "5.20 \u2013 5.26"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Expansion of Activities",
+              "label_level": "Subpart C",
+              "label_description": "Expansion of Activities",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 177156,
+              "children": [
+                {
+                  "identifier": "5.30",
+                  "label": "\u00a7 5.30 Establishment, acquisition, and relocation of a branch of a national bank.",
+                  "label_level": "\u00a7 5.30",
+                  "label_description": "Establishment, acquisition, and relocation of a branch of a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 10118
+                },
+                {
+                  "identifier": "5.31",
+                  "label": "\u00a7 5.31 Establishment, acquisition, and relocation of a branch and establishment of an agency office of a Federal savings association.",
+                  "label_level": "\u00a7 5.31",
+                  "label_description": "Establishment, acquisition, and relocation of a branch and establishment of an agency office of a Federal savings association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 10085
+                },
+                {
+                  "identifier": "5.32",
+                  "label": "\u00a7 5.32 Expedited procedures for certain reorganizations of a national bank.",
+                  "label_level": "\u00a7 5.32",
+                  "label_description": "Expedited procedures for certain reorganizations of a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 4880
+                },
+                {
+                  "identifier": "5.33",
+                  "label": "\u00a7 5.33 Business combinations involving a national bank or Federal savings association.",
+                  "label_level": "\u00a7 5.33",
+                  "label_description": "Business combinations involving a national bank or Federal savings association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2025-05-16T17:30:08-0400",
+                  "size": 59321
+                },
+                {
+                  "identifier": "5.34",
+                  "label": "\u00a7 5.34 Operating subsidiaries of a national bank.",
+                  "label_level": "\u00a7 5.34",
+                  "label_description": "Operating subsidiaries of a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 24479
+                },
+                {
+                  "identifier": "5.35",
+                  "label": "\u00a7 5.35 Bank service company investments by a national bank or Federal savings association.",
+                  "label_level": "\u00a7 5.35",
+                  "label_description": "Bank service company investments by a national bank or Federal savings association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 9962
+                },
+                {
+                  "identifier": "5.36",
+                  "label": "\u00a7 5.36 Other equity investments by a national bank.",
+                  "label_level": "\u00a7 5.36",
+                  "label_description": "Other equity investments by a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 11299
+                },
+                {
+                  "identifier": "5.37",
+                  "label": "\u00a7 5.37 Investment in national bank or Federal savings association premises.",
+                  "label_level": "\u00a7 5.37",
+                  "label_description": "Investment in national bank or Federal savings association premises.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 6661
+                },
+                {
+                  "identifier": "5.38",
+                  "label": "\u00a7 5.38 Operating subsidiaries of a Federal savings association.",
+                  "label_level": "\u00a7 5.38",
+                  "label_description": "Operating subsidiaries of a Federal savings association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 19579
+                },
+                {
+                  "identifier": "5.39",
+                  "label": "\u00a7 5.39 Financial subsidiaries of a national bank.",
+                  "label_level": "\u00a7 5.39",
+                  "label_description": "Financial subsidiaries of a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 20772
+                }
+              ],
+              "descendant_range": "5.30 \u2013 5.39"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Other Changes in Activities and Operations",
+              "label_level": "Subpart D",
+              "label_description": "Other Changes in Activities and Operations",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 163365,
+              "children": [
+                {
+                  "identifier": "5.40",
+                  "label": "\u00a7 5.40 Change in location of a main office of a national bank or home office of a Federal savings association.",
+                  "label_level": "\u00a7 5.40",
+                  "label_description": "Change in location of a main office of a national bank or home office of a Federal savings association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5696
+                },
+                {
+                  "identifier": "5.42",
+                  "label": "\u00a7 5.42 Corporate title of a national bank or Federal savings association.",
+                  "label_level": "\u00a7 5.42",
+                  "label_description": "Corporate title of a national bank or Federal savings association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2110
+                },
+                {
+                  "identifier": "5.43",
+                  "label": "\u00a7 5.43 National bank director residency and citizenship waivers.",
+                  "label_level": "\u00a7 5.43",
+                  "label_description": "National bank director residency and citizenship waivers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5501
+                },
+                {
+                  "identifier": "5.45",
+                  "label": "\u00a7 5.45 Increases in permanent capital of a Federal stock savings association.",
+                  "label_level": "\u00a7 5.45",
+                  "label_description": "Increases in permanent capital of a Federal stock savings association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5447
+                },
+                {
+                  "identifier": "5.46",
+                  "label": "\u00a7 5.46 Changes in permanent capital of a national bank.",
+                  "label_level": "\u00a7 5.46",
+                  "label_description": "Changes in permanent capital of a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 9144
+                },
+                {
+                  "identifier": "5.47",
+                  "label": "\u00a7 5.47 Subordinated debt issued by a national bank.",
+                  "label_level": "\u00a7 5.47",
+                  "label_description": "Subordinated debt issued by a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 17997
+                },
+                {
+                  "identifier": "5.48",
+                  "label": "\u00a7 5.48 Voluntary liquidation of a national bank or Federal savings association.",
+                  "label_level": "\u00a7 5.48",
+                  "label_description": "Voluntary liquidation of a national bank or Federal savings association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 6683
+                },
+                {
+                  "identifier": "5.50",
+                  "label": "\u00a7 5.50 Change in control of a national bank or Federal savings association; reporting of stock loans.",
+                  "label_level": "\u00a7 5.50",
+                  "label_description": "Change in control of a national bank or Federal savings association; reporting of stock loans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 31140
+                },
+                {
+                  "identifier": "5.51",
+                  "label": "\u00a7 5.51 Changes in directors and senior executive officers of a national bank or Federal savings association.",
+                  "label_level": "\u00a7 5.51",
+                  "label_description": "Changes in directors and senior executive officers of a national bank or Federal savings association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 14655
+                },
+                {
+                  "identifier": "5.52",
+                  "label": "\u00a7 5.52 Change of address of a national bank or Federal savings association.",
+                  "label_level": "\u00a7 5.52",
+                  "label_description": "Change of address of a national bank or Federal savings association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-01-13T01:20:07-0500",
+                  "size": 1392
+                },
+                {
+                  "identifier": "5.53",
+                  "label": "\u00a7 5.53 Substantial asset change by a national bank or Federal savings association.",
+                  "label_level": "\u00a7 5.53",
+                  "label_description": "Substantial asset change by a national bank or Federal savings association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5435
+                },
+                {
+                  "identifier": "5.55",
+                  "label": "\u00a7 5.55 Capital distributions by Federal savings associations.",
+                  "label_level": "\u00a7 5.55",
+                  "label_description": "Capital distributions by Federal savings associations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 11338
+                },
+                {
+                  "identifier": "5.56",
+                  "label": "\u00a7 5.56 Inclusion of subordinated debt securities and mandatorily redeemable preferred stock as Federal savings association supplementary (tier 2) capital.",
+                  "label_level": "\u00a7 5.56",
+                  "label_description": "Inclusion of subordinated debt securities and mandatorily redeemable preferred stock as Federal savings association supplementary (tier 2) capital.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 11758
+                },
+                {
+                  "identifier": "5.58",
+                  "label": "\u00a7 5.58 Pass-through investments by a Federal savings association.",
+                  "label_level": "\u00a7 5.58",
+                  "label_description": "Pass-through investments by a Federal savings association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 13804
+                },
+                {
+                  "identifier": "5.59",
+                  "label": "\u00a7 5.59 Service corporations of Federal savings associations.",
+                  "label_level": "\u00a7 5.59",
+                  "label_description": "Service corporations of Federal savings associations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 21265
+                }
+              ],
+              "descendant_range": "5.40 \u2013 5.59"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E\u2014Payment of Dividends by National Banks",
+              "label_level": "Subpart E",
+              "label_description": "Payment of Dividends by National Banks",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 8785,
+              "children": [
+                {
+                  "identifier": "5.60",
+                  "label": "\u00a7 5.60 Authority, scope, and exceptions to rules of general applicability.",
+                  "label_level": "\u00a7 5.60",
+                  "label_description": "Authority, scope, and exceptions to rules of general applicability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 750
+                },
+                {
+                  "identifier": "5.61",
+                  "label": "\u00a7 5.61 Definitions.",
+                  "label_level": "\u00a7 5.61",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 556
+                },
+                {
+                  "identifier": "5.62",
+                  "label": "\u00a7 5.62 Date of declaration of dividend.",
+                  "label_level": "\u00a7 5.62",
+                  "label_description": "Date of declaration of dividend.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-01-13T01:20:07-0500",
+                  "size": 454
+                },
+                {
+                  "identifier": "5.63",
+                  "label": "\u00a7 5.63 Capital limitation under 12 U.S.C. 56.",
+                  "label_level": "\u00a7 5.63",
+                  "label_description": "Capital limitation under 12 U.S.C. 56.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 885
+                },
+                {
+                  "identifier": "5.64",
+                  "label": "\u00a7 5.64 Earnings limitation under 12 U.S.C. 60.",
+                  "label_level": "\u00a7 5.64",
+                  "label_description": "Earnings limitation under 12 U.S.C. 60.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 3699
+                },
+                {
+                  "identifier": "5.65",
+                  "label": "\u00a7 5.65 Restrictions on undercapitalized institutions.",
+                  "label_level": "\u00a7 5.65",
+                  "label_description": "Restrictions on undercapitalized institutions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 470
+                },
+                {
+                  "identifier": "5.66",
+                  "label": "\u00a7 5.66 Dividends payable in property other than cash.",
+                  "label_level": "\u00a7 5.66",
+                  "label_description": "Dividends payable in property other than cash.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-01-13T01:20:07-0500",
+                  "size": 1029
+                },
+                {
+                  "identifier": "5.67",
+                  "label": "\u00a7 5.67 Fractional shares.",
+                  "label_level": "\u00a7 5.67",
+                  "label_description": "Fractional shares.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-01-13T01:20:07-0500",
+                  "size": 942
+                }
+              ],
+              "descendant_range": "5.60 \u2013 5.67"
+            },
+            {
+              "identifier": "F",
+              "label": "Subpart F\u2014Federal Branches and Agencies",
+              "label_level": "Subpart F",
+              "label_description": "Federal Branches and Agencies",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 2599,
+              "children": [
+                {
+                  "identifier": "5.70",
+                  "label": "\u00a7 5.70 Federal branches and agencies.",
+                  "label_level": "\u00a7 5.70",
+                  "label_description": "Federal branches and agencies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2599
+                }
+              ],
+              "descendant_range": "5.70"
+            }
+          ],
+          "descendant_range": "5.1 \u2013 5.70"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

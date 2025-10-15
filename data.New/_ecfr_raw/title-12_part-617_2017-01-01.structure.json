@@ -1,0 +1,636 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941318,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1747557,
+          "children": [
+            {
+              "identifier": "617",
+              "label": "Part 617 - Borrower Rights",
+              "label_level": "Part 617",
+              "label_description": "Borrower Rights",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 61064,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - General",
+                  "label_level": "Subpart A",
+                  "label_description": "General",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 10919,
+                  "children": [
+                    {
+                      "identifier": "617.7000",
+                      "label": "\u00a7 617.7000 Definitions.",
+                      "label_level": "\u00a7 617.7000",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4992
+                    },
+                    {
+                      "identifier": "617.7005",
+                      "label": "\u00a7 617.7005 When may electronic communications be used in the borrower rights process?",
+                      "label_level": "\u00a7 617.7005",
+                      "label_description": "When may electronic communications be used in the borrower rights process?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 965
+                    },
+                    {
+                      "identifier": "617.7010",
+                      "label": "\u00a7 617.7010 May borrower rights be waived?",
+                      "label_level": "\u00a7 617.7010",
+                      "label_description": "May borrower rights be waived?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1809
+                    },
+                    {
+                      "identifier": "617.7015",
+                      "label": "\u00a7 617.7015 What happens to borrower rights when a loan is sold?",
+                      "label_level": "\u00a7 617.7015",
+                      "label_description": "What happens to borrower rights when a loan is sold?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3153
+                    }
+                  ],
+                  "descendant_range": "617.7000 \u2013 617.7015"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Disclosure of Effective Interest Rates",
+                  "label_level": "Subpart B",
+                  "label_description": "Disclosure of Effective Interest Rates",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 10508,
+                  "children": [
+                    {
+                      "identifier": "617.7100",
+                      "label": "\u00a7 617.7100 Who must make and who is entitled to receive an effective interest rate disclosure?",
+                      "label_level": "\u00a7 617.7100",
+                      "label_description": "Who must make and who is entitled to receive an effective interest rate disclosure?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 903
+                    },
+                    {
+                      "identifier": "617.7105",
+                      "label": "\u00a7 617.7105 When must a qualified lender disclose the effective interest rate to a borrower?",
+                      "label_level": "\u00a7 617.7105",
+                      "label_description": "When must a qualified lender disclose the effective interest rate to a borrower?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1365
+                    },
+                    {
+                      "identifier": "617.7110",
+                      "label": "\u00a7 617.7110 How should a qualified lender disclose the cost of borrower stock or participation certificates?",
+                      "label_level": "\u00a7 617.7110",
+                      "label_description": "How should a qualified lender disclose the cost of borrower stock or participation certificates?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 796
+                    },
+                    {
+                      "identifier": "617.7115",
+                      "label": "\u00a7 617.7115 How should a qualified lender disclose loan origination charges?",
+                      "label_level": "\u00a7 617.7115",
+                      "label_description": "How should a qualified lender disclose loan origination charges?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 767
+                    },
+                    {
+                      "identifier": "617.7120",
+                      "label": "\u00a7 617.7120 How should a qualified lender present the disclosures to a borrower?",
+                      "label_level": "\u00a7 617.7120",
+                      "label_description": "How should a qualified lender present the disclosures to a borrower?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 690
+                    },
+                    {
+                      "identifier": "617.7125",
+                      "label": "\u00a7 617.7125 How should a qualified lender determine the effective interest rate?",
+                      "label_level": "\u00a7 617.7125",
+                      "label_description": "How should a qualified lender determine the effective interest rate?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1393
+                    },
+                    {
+                      "identifier": "617.7130",
+                      "label": "\u00a7 617.7130 What initial disclosures must a qualified lender make to a borrower?",
+                      "label_level": "\u00a7 617.7130",
+                      "label_description": "What initial disclosures must a qualified lender make to a borrower?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2140
+                    },
+                    {
+                      "identifier": "617.7135",
+                      "label": "\u00a7 617.7135 What subsequent disclosures must a qualified lender make to a borrower?",
+                      "label_level": "\u00a7 617.7135",
+                      "label_description": "What subsequent disclosures must a qualified lender make to a borrower?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2454
+                    }
+                  ],
+                  "descendant_range": "617.7100 \u2013 617.7135"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Disclosure of Differential Interest Rates",
+                  "label_level": "Subpart C",
+                  "label_description": "Disclosure of Differential Interest Rates",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 999,
+                  "children": [
+                    {
+                      "identifier": "617.7200",
+                      "label": "\u00a7 617.7200 What disclosures must a qualified lender make to a borrower on loans offered with more than one rate of interest?",
+                      "label_level": "\u00a7 617.7200",
+                      "label_description": "What disclosures must a qualified lender make to a borrower on loans offered with more than one rate of interest?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 999
+                    }
+                  ],
+                  "descendant_range": "617.7200"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D - Actions on Applications; Review of Credit Decisions",
+                  "label_level": "Subpart D",
+                  "label_description": "Actions on Applications; Review of Credit Decisions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 7186,
+                  "children": [
+                    {
+                      "identifier": "617.7300",
+                      "label": "\u00a7 617.7300 When acting on a loan application, what are the notice requirements and review rights?",
+                      "label_level": "\u00a7 617.7300",
+                      "label_description": "When acting on a loan application, what are the notice requirements and review rights?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1440
+                    },
+                    {
+                      "identifier": "617.7305",
+                      "label": "\u00a7 617.7305 What is a CRC and who are the members?",
+                      "label_level": "\u00a7 617.7305",
+                      "label_description": "What is a CRC and who are the members?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 878
+                    },
+                    {
+                      "identifier": "617.7310",
+                      "label": "\u00a7 617.7310 What is the review process of the CRC?",
+                      "label_level": "\u00a7 617.7310",
+                      "label_description": "What is the review process of the CRC?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4359
+                    },
+                    {
+                      "identifier": "617.7315",
+                      "label": "\u00a7 617.7315 What records must the qualified lender maintain on behalf of the CRC?",
+                      "label_level": "\u00a7 617.7315",
+                      "label_description": "What records must the qualified lender maintain on behalf of the CRC?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 509
+                    }
+                  ],
+                  "descendant_range": "617.7300 \u2013 617.7315"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E - Distressed Loan Restructuring; State Agricultural Loan Mediation Programs",
+                  "label_level": "Subpart E",
+                  "label_description": "Distressed Loan Restructuring; State Agricultural Loan Mediation Programs",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 16871,
+                  "children": [
+                    {
+                      "identifier": "617.7400",
+                      "label": "\u00a7 617.7400 What protections exist for borrowers who meet all loan obligations?",
+                      "label_level": "\u00a7 617.7400",
+                      "label_description": "What protections exist for borrowers who meet all loan obligations?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1986
+                    },
+                    {
+                      "identifier": "617.7405",
+                      "label": "\u00a7 617.7405 On what policies are loan restructurings based?",
+                      "label_level": "\u00a7 617.7405",
+                      "label_description": "On what policies are loan restructurings based?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 421
+                    },
+                    {
+                      "identifier": "617.7410",
+                      "label": "\u00a7 617.7410 When and how does a qualified lender notify a borrower of the right to seek loan restructuring?",
+                      "label_level": "\u00a7 617.7410",
+                      "label_description": "When and how does a qualified lender notify a borrower of the right to seek loan restructuring?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4285
+                    },
+                    {
+                      "identifier": "617.7415",
+                      "label": "\u00a7 617.7415 How does a qualified lender decide to restructure a loan?",
+                      "label_level": "\u00a7 617.7415",
+                      "label_description": "How does a qualified lender decide to restructure a loan?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4705
+                    },
+                    {
+                      "identifier": "617.7420",
+                      "label": "\u00a7 617.7420 How will a decision on an application for restructuring be issued?",
+                      "label_level": "\u00a7 617.7420",
+                      "label_description": "How will a decision on an application for restructuring be issued?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1959
+                    },
+                    {
+                      "identifier": "617.7425",
+                      "label": "\u00a7 617.7425 What type of notice should be given to a borrower before foreclosure?",
+                      "label_level": "\u00a7 617.7425",
+                      "label_description": "What type of notice should be given to a borrower before foreclosure?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2297
+                    },
+                    {
+                      "identifier": "617.7430",
+                      "label": "\u00a7 617.7430 Are institutions required to participate in state agricultural loan mediation programs?",
+                      "label_level": "\u00a7 617.7430",
+                      "label_description": "Are institutions required to participate in state agricultural loan mediation programs?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1218
+                    }
+                  ],
+                  "descendant_range": "617.7400 \u2013 617.7430"
+                },
+                {
+                  "identifier": "F",
+                  "label": "Subpart F - Distressed Loan Restructuring Directive",
+                  "label_level": "Subpart F",
+                  "label_description": "Distressed Loan Restructuring Directive",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 4831,
+                  "children": [
+                    {
+                      "identifier": "617.7500",
+                      "label": "\u00a7 617.7500 What is a directive used for and what may it require?",
+                      "label_level": "\u00a7 617.7500",
+                      "label_description": "What is a directive used for and what may it require?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 977
+                    },
+                    {
+                      "identifier": "617.7505",
+                      "label": "\u00a7 617.7505 How will the qualified lender know when FCA is considering issuing a distressed loan restructuring directive?",
+                      "label_level": "\u00a7 617.7505",
+                      "label_description": "How will the qualified lender know when FCA is considering issuing a distressed loan restructuring directive?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 689
+                    },
+                    {
+                      "identifier": "617.7510",
+                      "label": "\u00a7 617.7510 What should the qualified lender do when it receives notice of a distressed loan restructuring directive?",
+                      "label_level": "\u00a7 617.7510",
+                      "label_description": "What should the qualified lender do when it receives notice of a distressed loan restructuring directive?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1423
+                    },
+                    {
+                      "identifier": "617.7515",
+                      "label": "\u00a7 617.7515 How does the FCA decide whether to issue a directive?",
+                      "label_level": "\u00a7 617.7515",
+                      "label_description": "How does the FCA decide whether to issue a directive?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 663
+                    },
+                    {
+                      "identifier": "617.7520",
+                      "label": "\u00a7 617.7520 How does the FCA issue a directive and when will it be effective?",
+                      "label_level": "\u00a7 617.7520",
+                      "label_description": "How does the FCA issue a directive and when will it be effective?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 537
+                    },
+                    {
+                      "identifier": "617.7525",
+                      "label": "\u00a7 617.7525 May FCA use other enforcement actions?",
+                      "label_level": "\u00a7 617.7525",
+                      "label_description": "May FCA use other enforcement actions?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 542
+                    }
+                  ],
+                  "descendant_range": "617.7500 \u2013 617.7525"
+                },
+                {
+                  "identifier": "G",
+                  "label": "Subpart G - Right of First Refusal",
+                  "label_level": "Subpart G",
+                  "label_description": "Right of First Refusal",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 9750,
+                  "children": [
+                    {
+                      "identifier": "617.7600",
+                      "label": "\u00a7 617.7600 What are the definitions used in this subpart?",
+                      "label_level": "\u00a7 617.7600",
+                      "label_description": "What are the definitions used in this subpart?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1223
+                    },
+                    {
+                      "identifier": "617.7605",
+                      "label": "\u00a7 617.7605 How should System institutions document whether the borrower had the financial resources to avoid foreclosure?",
+                      "label_level": "\u00a7 617.7605",
+                      "label_description": "How should System institutions document whether the borrower had the financial resources to avoid foreclosure?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 616
+                    },
+                    {
+                      "identifier": "617.7610",
+                      "label": "\u00a7 617.7610 What should the System institution do when it decides to sell acquired agricultural real estate?",
+                      "label_level": "\u00a7 617.7610",
+                      "label_description": "What should the System institution do when it decides to sell acquired agricultural real estate?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2924
+                    },
+                    {
+                      "identifier": "617.7615",
+                      "label": "\u00a7 617.7615 What should the System institution do when it decides to lease acquired agricultural real estate?",
+                      "label_level": "\u00a7 617.7615",
+                      "label_description": "What should the System institution do when it decides to lease acquired agricultural real estate?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2978
+                    },
+                    {
+                      "identifier": "617.7620",
+                      "label": "\u00a7 617.7620 What should the System institution do when it decides to sell acquired agricultural real estate at a public auction?",
+                      "label_level": "\u00a7 617.7620",
+                      "label_description": "What should the System institution do when it decides to sell acquired agricultural real estate at a public auction?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1117
+                    },
+                    {
+                      "identifier": "617.7625",
+                      "label": "\u00a7 617.7625 Whom should the System institution notify?",
+                      "label_level": "\u00a7 617.7625",
+                      "label_description": "Whom should the System institution notify?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 437
+                    },
+                    {
+                      "identifier": "617.7630",
+                      "label": "\u00a7 617.7630 Does this Federal requirement affect any state property laws?",
+                      "label_level": "\u00a7 617.7630",
+                      "label_description": "Does this Federal requirement affect any state property laws?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 455
+                    }
+                  ],
+                  "descendant_range": "617.7600 \u2013 617.7630"
+                }
+              ],
+              "descendant_range": "617.7000 \u2013 617.7630"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

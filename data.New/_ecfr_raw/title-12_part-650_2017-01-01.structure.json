@@ -1,0 +1,379 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941318,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1747557,
+          "children": [
+            {
+              "identifier": "650",
+              "label": "Part 650 - Federal Agricultural Mortgage Corporation General Provisions",
+              "label_level": "Part 650",
+              "label_description": "Federal Agricultural Mortgage Corporation General Provisions",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 32185,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Regulation, Examination and Enforcement",
+                  "label_level": "Subpart A",
+                  "label_description": "Regulation, Examination and Enforcement",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 6038,
+                  "children": [
+                    {
+                      "identifier": "650.1",
+                      "label": "\u00a7 650.1 Definitions.",
+                      "label_level": "\u00a7 650.1",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1659
+                    },
+                    {
+                      "identifier": "650.2",
+                      "label": "\u00a7 650.2 Regulatory authority.",
+                      "label_level": "\u00a7 650.2",
+                      "label_description": "Regulatory authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1301
+                    },
+                    {
+                      "identifier": "650.3",
+                      "label": "\u00a7 650.3 Supervision and enforcement.",
+                      "label_level": "\u00a7 650.3",
+                      "label_description": "Supervision and enforcement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1615
+                    },
+                    {
+                      "identifier": "650.4",
+                      "label": "\u00a7 650.4 Access to Corporation records and personnel.",
+                      "label_level": "\u00a7 650.4",
+                      "label_description": "Access to Corporation records and personnel.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 750
+                    },
+                    {
+                      "identifier": "650.5",
+                      "label": "\u00a7 650.5 Reports of examination.",
+                      "label_level": "\u00a7 650.5",
+                      "label_description": "Reports of examination.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 338
+                    },
+                    {
+                      "identifier": "650.6",
+                      "label": "\u00a7 650.6 Criminal referrals.",
+                      "label_level": "\u00a7 650.6",
+                      "label_description": "Criminal referrals.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 375
+                    }
+                  ],
+                  "descendant_range": "650.1 \u2013 650.6"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Conservators, Receivers, and Liquidations",
+                  "label_level": "Subpart B",
+                  "label_description": "Conservators, Receivers, and Liquidations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 26147,
+                  "children": [
+                    {
+                      "identifier": "650.10",
+                      "label": "\u00a7 650.10 Voluntary liquidation.",
+                      "label_level": "\u00a7 650.10",
+                      "label_description": "Voluntary liquidation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1467
+                    },
+                    {
+                      "identifier": "650.13",
+                      "label": "\u00a7 650.13 Grounds for appointment of a receiver or conservator.",
+                      "label_level": "\u00a7 650.13",
+                      "label_description": "Grounds for appointment of a receiver or conservator.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2547
+                    },
+                    {
+                      "identifier": "650.14",
+                      "label": "\u00a7 650.14 Action for removal of receiver or conservator.",
+                      "label_level": "\u00a7 650.14",
+                      "label_description": "Action for removal of receiver or conservator.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1156
+                    },
+                    {
+                      "identifier": "650.15",
+                      "label": "\u00a7 650.15 Appointment of a receiver.",
+                      "label_level": "\u00a7 650.15",
+                      "label_description": "Appointment of a receiver.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1221
+                    },
+                    {
+                      "identifier": "650.20",
+                      "label": "\u00a7 650.20 Powers and duties of the receiver.",
+                      "label_level": "\u00a7 650.20",
+                      "label_description": "Powers and duties of the receiver.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5224
+                    },
+                    {
+                      "identifier": "650.25",
+                      "label": "\u00a7 650.25 Report to Congress.",
+                      "label_level": "\u00a7 650.25",
+                      "label_description": "Report to Congress.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 505
+                    },
+                    {
+                      "identifier": "650.30",
+                      "label": "\u00a7 650.30 Preservation of equity.",
+                      "label_level": "\u00a7 650.30",
+                      "label_description": "Preservation of equity.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1211
+                    },
+                    {
+                      "identifier": "650.35",
+                      "label": "\u00a7 650.35 Notice to stockholders.",
+                      "label_level": "\u00a7 650.35",
+                      "label_description": "Notice to stockholders.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 795
+                    },
+                    {
+                      "identifier": "650.40",
+                      "label": "\u00a7 650.40 Creditor claims.",
+                      "label_level": "\u00a7 650.40",
+                      "label_description": "Creditor claims.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2258
+                    },
+                    {
+                      "identifier": "650.45",
+                      "label": "\u00a7 650.45 Priority of claims.",
+                      "label_level": "\u00a7 650.45",
+                      "label_description": "Priority of claims.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2444
+                    },
+                    {
+                      "identifier": "650.50",
+                      "label": "\u00a7 650.50 Payment of claims.",
+                      "label_level": "\u00a7 650.50",
+                      "label_description": "Payment of claims.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 854
+                    },
+                    {
+                      "identifier": "650.55",
+                      "label": "\u00a7 650.55 Inventory, audit, and reports.",
+                      "label_level": "\u00a7 650.55",
+                      "label_description": "Inventory, audit, and reports.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1007
+                    },
+                    {
+                      "identifier": "650.60",
+                      "label": "\u00a7 650.60 Final discharge and release of the receiver.",
+                      "label_level": "\u00a7 650.60",
+                      "label_description": "Final discharge and release of the receiver.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 562
+                    },
+                    {
+                      "identifier": "650.65",
+                      "label": "\u00a7 650.65 Appointment of a conservator.",
+                      "label_level": "\u00a7 650.65",
+                      "label_description": "Appointment of a conservator.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1592
+                    },
+                    {
+                      "identifier": "650.70",
+                      "label": "\u00a7 650.70 Powers and duties of the conservator.",
+                      "label_level": "\u00a7 650.70",
+                      "label_description": "Powers and duties of the conservator.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1724
+                    },
+                    {
+                      "identifier": "650.75",
+                      "label": "\u00a7 650.75 Inventory, examination, and reports to stockholders.",
+                      "label_level": "\u00a7 650.75",
+                      "label_description": "Inventory, examination, and reports to stockholders.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1062
+                    },
+                    {
+                      "identifier": "650.80",
+                      "label": "\u00a7 650.80 Final discharge and release of the conservator.",
+                      "label_level": "\u00a7 650.80",
+                      "label_description": "Final discharge and release of the conservator.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 518
+                    }
+                  ],
+                  "descendant_range": "650.10 \u2013 650.80"
+                }
+              ],
+              "descendant_range": "650.1 \u2013 650.80"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

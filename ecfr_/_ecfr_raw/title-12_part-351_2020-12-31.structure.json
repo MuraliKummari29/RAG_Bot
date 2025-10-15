@@ -1,0 +1,351 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36678589,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5105800,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4303112,
+          "children": [
+            {
+              "identifier": "351",
+              "label": "Part 351 - Proprietary Trading and Certain Interests in and Relationships with Covered Funds",
+              "label_level": "Part 351",
+              "label_description": "Proprietary Trading and Certain Interests in and Relationships with Covered Funds",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "6"
+              ],
+              "size": 208614,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Authority and Definitions",
+                  "label_level": "Subpart A",
+                  "label_description": "Authority and Definitions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "6"
+                  ],
+                  "size": 17794,
+                  "children": [
+                    {
+                      "identifier": "351.1",
+                      "label": "\u00a7 351.1 Authority, purpose, scope, and relationship to other authorities.",
+                      "label_level": "\u00a7 351.1",
+                      "label_description": "Authority, purpose, scope, and relationship to other authorities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2019-07-23T21:00:09-0400",
+                      "size": 2661
+                    },
+                    {
+                      "identifier": "351.2",
+                      "label": "\u00a7 351.2 Definitions.",
+                      "label_level": "\u00a7 351.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2020-01-07T03:30:06-0500",
+                      "size": 15133
+                    }
+                  ],
+                  "descendant_range": "351.1 \u2013 351.2"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Proprietary Trading",
+                  "label_level": "Subpart B",
+                  "label_description": "Proprietary Trading",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 59424,
+                  "children": [
+                    {
+                      "identifier": "351.3",
+                      "label": "\u00a7 351.3 Prohibition on proprietary trading.",
+                      "label_level": "\u00a7 351.3",
+                      "label_description": "Prohibition on proprietary trading.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2020-02-12T03:00:06-0500",
+                      "size": 19893
+                    },
+                    {
+                      "identifier": "351.4",
+                      "label": "\u00a7 351.4 Permitted underwriting and market making-related activities.",
+                      "label_level": "\u00a7 351.4",
+                      "label_description": "Permitted underwriting and market making-related activities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2020-01-07T03:30:06-0500",
+                      "size": 15290
+                    },
+                    {
+                      "identifier": "351.5",
+                      "label": "\u00a7 351.5 Permitted risk-mitigating hedging activities.",
+                      "label_level": "\u00a7 351.5",
+                      "label_description": "Permitted risk-mitigating hedging activities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2020-02-12T03:00:06-0500",
+                      "size": 8697
+                    },
+                    {
+                      "identifier": "351.6",
+                      "label": "\u00a7 351.6 Other permitted proprietary trading activities.",
+                      "label_level": "\u00a7 351.6",
+                      "label_description": "Other permitted proprietary trading activities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2020-10-02T22:00:14-0400",
+                      "size": 11507
+                    },
+                    {
+                      "identifier": "351.7",
+                      "label": "\u00a7 351.7 Limitations on permitted proprietary trading activities.",
+                      "label_level": "\u00a7 351.7",
+                      "label_description": "Limitations on permitted proprietary trading activities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3795
+                    },
+                    {
+                      "identifier": "351.8-351.9",
+                      "label": "\u00a7\u00a7 351.8-351.9 [Reserved]",
+                      "label_level": "\u00a7\u00a7 351.8-351.9",
+                      "label_description": "\u00a7\u00a7 351.8-351.9 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 242
+                    }
+                  ],
+                  "descendant_range": "351.3 \u2013 351.9"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Covered Funds Activities and Investments",
+                  "label_level": "Subpart C",
+                  "label_description": "Covered Funds Activities and Investments",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 97347,
+                  "children": [
+                    {
+                      "identifier": "351.10",
+                      "label": "\u00a7 351.10 Prohibition on acquiring or retaining an ownership interest in and having certain relationships with a covered fund.",
+                      "label_level": "\u00a7 351.10",
+                      "label_description": "Prohibition on acquiring or retaining an ownership interest in and having certain relationships with a covered fund.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2020-10-02T22:00:14-0400",
+                      "size": 46188
+                    },
+                    {
+                      "identifier": "351.11",
+                      "label": "\u00a7 351.11 Permitted organizing and offering, underwriting, and market making with respect to a covered fund.",
+                      "label_level": "\u00a7 351.11",
+                      "label_description": "Permitted organizing and offering, underwriting, and market making with respect to a covered fund.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2020-01-07T03:30:06-0500",
+                      "size": 7853
+                    },
+                    {
+                      "identifier": "351.12",
+                      "label": "\u00a7 351.12 Permitted investment in a covered fund.",
+                      "label_level": "\u00a7 351.12",
+                      "label_description": "Permitted investment in a covered fund.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2020-10-02T22:00:14-0400",
+                      "size": 21497
+                    },
+                    {
+                      "identifier": "351.13",
+                      "label": "\u00a7 351.13 Other permitted covered fund activities and investments.",
+                      "label_level": "\u00a7 351.13",
+                      "label_description": "Other permitted covered fund activities and investments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2020-10-02T22:00:14-0400",
+                      "size": 10882
+                    },
+                    {
+                      "identifier": "351.14",
+                      "label": "\u00a7 351.14 Limitations on relationships with a covered fund.",
+                      "label_level": "\u00a7 351.14",
+                      "label_description": "Limitations on relationships with a covered fund.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2020-10-02T22:00:14-0400",
+                      "size": 4762
+                    },
+                    {
+                      "identifier": "351.15",
+                      "label": "\u00a7 351.15 Other limitations on permitted covered fund activities.",
+                      "label_level": "\u00a7 351.15",
+                      "label_description": "Other limitations on permitted covered fund activities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3816
+                    },
+                    {
+                      "identifier": "351.16",
+                      "label": "\u00a7 351.16 Ownership of Interests in and Sponsorship of Issuers of Certain Collateralized Debt Obligations Backed by Trust-Preferred Securities.",
+                      "label_level": "\u00a7 351.16",
+                      "label_description": "Ownership of Interests in and Sponsorship of Issuers of Certain Collateralized Debt Obligations Backed by Trust-Preferred Securities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2099
+                    },
+                    {
+                      "identifier": "351.17-351.19",
+                      "label": "\u00a7\u00a7 351.17-351.19 [Reserved]",
+                      "label_level": "\u00a7\u00a7 351.17-351.19",
+                      "label_description": "\u00a7\u00a7 351.17-351.19 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 250
+                    }
+                  ],
+                  "descendant_range": "351.10 \u2013 351.19"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D - Compliance Program Requirement; Violations",
+                  "label_level": "Subpart D",
+                  "label_description": "Compliance Program Requirement; Violations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 13640,
+                  "children": [
+                    {
+                      "identifier": "351.20",
+                      "label": "\u00a7 351.20 Program for compliance; reporting.",
+                      "label_level": "\u00a7 351.20",
+                      "label_description": "Program for compliance; reporting.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2020-10-02T22:00:14-0400",
+                      "size": 12241
+                    },
+                    {
+                      "identifier": "351.21",
+                      "label": "\u00a7 351.21 Termination of activities or investments; penalties for violations.",
+                      "label_level": "\u00a7 351.21",
+                      "label_description": "Termination of activities or investments; penalties for violations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1399
+                    }
+                  ],
+                  "descendant_range": "351.20 \u2013 351.21"
+                },
+                {
+                  "identifier": "Appendix A to Part 351",
+                  "label": "Appendix A to Part 351 - Reporting and Recordkeeping Requirements for Covered Trading Activities\n",
+                  "label_level": "Appendix A to Part 351",
+                  "label_description": "Reporting and Recordkeeping Requirements for Covered Trading Activities\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2020-01-07T03:30:06-0500",
+                  "size": 20409
+                }
+              ],
+              "descendant_range": "351.1 \u2013 351.21"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

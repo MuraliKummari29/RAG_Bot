@@ -1,0 +1,180 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36800761,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2870587,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2611709,
+          "children": [
+            {
+              "identifier": "723",
+              "label": "Part 723 - Member Business Loans; Commercial Lending",
+              "label_level": "Part 723",
+              "label_description": "Member Business Loans; Commercial Lending",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 38966,
+              "children": [
+                {
+                  "identifier": "723.1",
+                  "label": "\u00a7 723.1 Purpose and scope.",
+                  "label_level": "\u00a7 723.1",
+                  "label_description": "Purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2022-01-05T01:10:06-0500",
+                  "size": 4281
+                },
+                {
+                  "identifier": "723.2",
+                  "label": "\u00a7 723.2 Definitions.",
+                  "label_level": "\u00a7 723.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-04-28T22:30:06-0400",
+                  "size": 9486
+                },
+                {
+                  "identifier": "723.3",
+                  "label": "\u00a7 723.3 Board of directors and management responsibilities.",
+                  "label_level": "\u00a7 723.3",
+                  "label_description": "Board of directors and management responsibilities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3780
+                },
+                {
+                  "identifier": "723.4",
+                  "label": "\u00a7 723.4 Commercial loan policy.",
+                  "label_level": "\u00a7 723.4",
+                  "label_description": "Commercial loan policy.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5069
+                },
+                {
+                  "identifier": "723.5",
+                  "label": "\u00a7 723.5 Collateral and security.",
+                  "label_level": "\u00a7 723.5",
+                  "label_description": "Collateral and security.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1527
+                },
+                {
+                  "identifier": "723.6",
+                  "label": "\u00a7 723.6 Construction and development loans.",
+                  "label_level": "\u00a7 723.6",
+                  "label_description": "Construction and development loans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5586
+                },
+                {
+                  "identifier": "723.7",
+                  "label": "\u00a7 723.7 Prohibited activities.",
+                  "label_level": "\u00a7 723.7",
+                  "label_description": "Prohibited activities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2022-01-05T01:10:06-0500",
+                  "size": 2724
+                },
+                {
+                  "identifier": "723.8",
+                  "label": "\u00a7 723.8 Aggregate member business loan limit; exclusions and exceptions.",
+                  "label_level": "\u00a7 723.8",
+                  "label_description": "Aggregate member business loan limit; exclusions and exceptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2018-06-07T01:00:00-0400",
+                  "size": 3842
+                },
+                {
+                  "identifier": "723.9",
+                  "label": "\u00a7 723.9 Transitional provisions.",
+                  "label_level": "\u00a7 723.9",
+                  "label_description": "Transitional provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1521
+                },
+                {
+                  "identifier": "723.10",
+                  "label": "\u00a7 723.10 State regulation of business lending.",
+                  "label_level": "\u00a7 723.10",
+                  "label_description": "State regulation of business lending.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1150
+                }
+              ],
+              "descendant_range": "723.1 \u2013 723.10"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

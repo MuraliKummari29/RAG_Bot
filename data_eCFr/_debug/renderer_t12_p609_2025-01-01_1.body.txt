@@ -1,0 +1,147 @@
+
+<div class="part" id="part-609"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2025-01-01/title-12/part-609&quot;,&quot;citation&quot;:&quot;12 CFR Part 609&quot;}">PART 609—CYBER RISK MANAGEMENT
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph">Sec. 5.9 of the Farm Credit Act (<a href="https://www.govinfo.gov/link/uscode/12/2243" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 2243</a>); <a href="https://www.govinfo.gov/link/uscode/5/301" class="usc external" target="_blank" rel="noopener noreferrer">5 U.S.C. 301</a>; <a href="https://www.govinfo.gov/link/plaw/106/public/229" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 106-229</a> (114 Stat. 464).
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/88-FR-85832" class="fr-reference" data-reference="88 FR 85832">88 FR 85832</a>, Dec. 11, 2023, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2025-01-01/title-12/part-609/subpart-A&quot;,&quot;citation&quot;:&quot;12 CFR Part 609 Subpart A&quot;}">Subpart A—General Rules</h2>
+<div class="section" id="609.905">
+<h4 data-hierarchy-metadata='{"path":"/on/2025-01-01/title-12/section-609.905","citation":"12 CFR 609.905"}'>§ 609.905 In general.</h4>
+<p>Farm Credit System (System) institutions must engage in appropriate risk management practices to ensure safety and soundness of their operations. A System institution's board and management must maintain and document effective policies, procedures, and controls to mitigate cyber risks. This includes establishing an appropriate vulnerability management program to monitor cyber threats, mitigate any known vulnerabilities, and establish appropriate reporting mechanisms to the institution's board and the Farm Credit Administration (FCA). The vulnerability management programs should be commensurate with the size, risk profile, and complexity of the institution and based on sound industry standards and practices.</p>
+</div>
+
+</div>
+
+<div class="subpart" id="subpart-B"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2025-01-01/title-12/part-609/subpart-B&quot;,&quot;citation&quot;:&quot;12 CFR Part 609 Subpart B&quot;}">Subpart B—Standards for Boards and Management</h2>
+<div class="section" id="609.930">
+<h4 data-hierarchy-metadata='{"path":"/on/2025-01-01/title-12/section-609.930","citation":"12 CFR 609.930"}'>§ 609.930 Cyber risk management.</h4>
+<div id="p-609.930(a)">
+<p class="indent-1" data-title="609.930(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Cyber risk management program.</em>  Each System institution must implement a comprehensive, written cyber risk management program consistent with the size, risk profile, and complexity of the institution's operations. The program must ensure controls exist to protect the security and confidentiality of current, former, and potential customer and employee information, protect against reasonably anticipated cyber threats or hazards to the security or integrity of such information, and protect against unauthorized access to or use of such information.</p>
+</div>
+<div id="p-609.930(b)">
+<p class="indent-1" data-title="609.930(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Role of the board.</em>  Each year, the board of directors of each System institution or an appropriate committee of the board must:</p>
+<div id="p-609.930(b)(1)">
+<p class="indent-2" data-title="609.930(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Approve a written cyber risk program. The program must be consistent with industry standards to ensure the institution's safety and soundness and compliance with law and regulations;</p>
+</div>
+<div id="p-609.930(b)(2)">
+<p class="indent-2" data-title="609.930(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Oversee the development, implementation, and maintenance of the institution's cyber risk program; and</p>
+</div>
+<div id="p-609.930(b)(3)">
+<p class="indent-2" data-title="609.930(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Determine necessary expertise for executing the cyber risk management plan and, where practical, delegate day-to-day responsibilities to management and employees.</p>
+</div>
+</div>
+<div id="p-609.930(c)">
+<p class="indent-1" data-title="609.930(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Cyber risk program.</em>  Each institution's cyber risk program must, at a minimum:</p>
+<div id="p-609.930(c)(1)">
+<p class="indent-2" data-title="609.930(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Include an annual risk assessment of the internal and external factors likely to affect the institution. The risk assessment, at a minimum, must:</p>
+<div id="p-609.930(c)(1)(i)">
+<p class="indent-3" data-title="609.930(c)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Identify and assess internal and external factors that could result in unauthorized disclosure, misuse, alteration, or destruction of current, former, and potential customer and employee information or information systems; and</p>
+</div>
+<div id="p-609.930(c)(1)(ii)">
+<p class="indent-3" data-title="609.930(c)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Assess the sufficiency of policies, procedures, internal controls, and other practices in place to mitigate risks.</p>
+</div>
+</div>
+<div id="p-609.930(c)(2)">
+<p class="indent-2" data-title="609.930(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Identify systems and software vulnerabilities, prioritize the vulnerabilities and the affected systems based on risk, and perform timely remediation. The particular security measures an institution adopts will depend upon the size, risk profile, and complexity of the institution's operations and activities.</p>
+</div>
+<div id="p-609.930(c)(3)">
+<p class="indent-2" data-title="609.930(c)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Maintain an incident response plan that contains procedures the institution must implement when it suspects or detects unauthorized access to current, former, or potential customer, employee, or other sensitive or confidential information. An institution's incident response plan must be reviewed and updated periodically, but at least annually, to address new threats, concerns, and evolving technology. The incident response plan must contain procedures for:</p>
+<div id="p-609.930(c)(3)(i)">
+<p class="indent-3" data-title="609.930(c)(3)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Assessing the nature and scope of an incident, and identifying what information systems and types of information have been accessed or misused;</p>
+</div>
+<div id="p-609.930(c)(3)(ii)">
+<p class="indent-3" data-title="609.930(c)(3)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Acting to contain the incident while preserving records and other evidence;</p>
+</div>
+<div id="p-609.930(c)(3)(iii)">
+<p class="indent-3" data-title="609.930(c)(3)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Resuming business activities during intrusion response;</p>
+</div>
+<div id="p-609.930(c)(3)(iv)">
+<p class="indent-3" data-title="609.930(c)(3)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> Notifying the institution's board of directors when the institution learns of an incident involving unauthorized access to or use of sensitive or confidential customer, and/or employee information, or unauthorized access to financial institution information including proprietary information;</p>
+</div>
+<div id="p-609.930(c)(3)(v)">
+<p class="indent-3" data-title="609.930(c)(3)(v)"><span class="paragraph-hierarchy"><span class="paren">(</span>v<span class="paren">)</span></span> Notifying FCA as soon as possible or no later than 36 hours after the institution determines that an incident has occurred; and</p>
+</div>
+<div id="p-609.930(c)(3)(vi)">
+<p class="indent-3" data-title="609.930(c)(3)(vi)"><span class="paragraph-hierarchy"><span class="paren">(</span>vi<span class="paren">)</span></span> Notifying former, current, or potential customers and employees and known visitors to your website of an incident when warranted, and in accordance with state and federal laws.</p>
+</div>
+</div>
+<div id="p-609.930(c)(4)">
+<p class="indent-2" data-title="609.930(c)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Describe the plan to train employees, vendors, contractors, and the institution board to implement the institution's cyber risk program.</p>
+</div>
+<div id="p-609.930(c)(5)">
+<p class="indent-2" data-title="609.930(c)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> Include policies for vendor management and oversight. Each institution, at a minimum, must:</p>
+<div id="p-609.930(c)(5)(i)">
+<p class="indent-3" data-title="609.930(c)(5)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Exercise appropriate due diligence in selecting vendors;</p>
+</div>
+<div id="p-609.930(c)(5)(ii)">
+<p class="indent-3" data-title="609.930(c)(5)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Negotiate contract provisions, when feasible, that facilitate effective risk management and oversight and specify the expectations and obligations of both parties;</p>
+</div>
+<div id="p-609.930(c)(5)(iii)">
+<p class="indent-3" data-title="609.930(c)(5)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Conduct a vendor risk assessment on all vendors; and</p>
+</div>
+<div id="p-609.930(c)(5)(iv)">
+<p class="indent-3" data-title="609.930(c)(5)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> Monitor its IT and cyber risk management related vendors to ensure they have satisfied agreed upon expectations and deliverables. Monitoring may include reviewing audits, summaries of test results, or other equivalent evaluations of its vendors.</p>
+</div>
+</div>
+<div id="p-609.930(c)(6)">
+<p class="indent-2" data-title="609.930(c)(6)"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> Maintain robust internal controls by regularly testing the key controls, systems, and procedures of the cyber risk management program.</p>
+<div id="p-609.930(c)(6)(i)">
+<p class="indent-3" data-title="609.930(c)(6)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> The frequency and nature of such tests are to be determined by the institution's risk assessment.</p>
+</div>
+<div id="p-609.930(c)(6)(ii)">
+<p class="indent-3" data-title="609.930(c)(6)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Tests must be conducted or reviewed by independent third parties or staff independent of those who develop or maintain the cyber risk management program.</p>
+</div>
+<div id="p-609.930(c)(6)(iii)">
+<p class="indent-3" data-title="609.930(c)(6)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Internal systems and controls must provide reasonable assurances that System institutions will prevent, detect, and remediate material deficiencies on a timely basis.</p>
+</div>
+</div>
+</div>
+<div id="p-609.930(d)">
+<p class="indent-1" data-title="609.930(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Privacy.</em>  Institutions must consider privacy and other legal compliance issues, including but not limited to, the privacy and security of System institution information; current, former, and potential borrower information; and employee information, as well as compliance with statutory requirements for the use of electronic media.</p>
+</div>
+<div id="p-609.930(e)"><p class="indent-1" data-title="609.930(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <em class="paragraph-heading">Board reporting requirements.</em>  At a minimum, each institution must report quarterly to its board or an appropriate committee of the board. The report must contain material matters related to the institution's cyber risk management program, including specific risks and threats.</p></div>
+</div>
+
+<div class="section" id="609.935">
+<h4 data-hierarchy-metadata='{"path":"/on/2025-01-01/title-12/section-609.935","citation":"12 CFR 609.935"}'>§ 609.935 Business planning.</h4>
+<p>The annually approved business plan required under <a href="/on/2025-01-01/title-12/part-618/subpart-J" class="cfr external">subpart J of part 618 of this chapter</a>, and <a href="/on/2025-01-01/title-12/section-652.60" class="cfr external">§ 652.60 of this chapter</a> for System institutions and the Federal Agricultural Mortgage Corporation, respectively, must include a technology plan that, at a minimum:</p>
+<div id="p-609.935(a)">
+<p class="indent-1" data-title="609.935(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> Describes the institution's intended technology goals, performance measures, and objectives;</p>
+</div>
+<div id="p-609.935(b)">
+<p class="indent-1" data-title="609.935(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> Details the technology budget;</p>
+</div>
+<div id="p-609.935(c)">
+<p class="indent-1" data-title="609.935(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> Identifies and assesses the adequacy of the institution's entire cyber risk management program, including proposed technology changes;</p>
+</div>
+<div id="p-609.935(d)">
+<p class="indent-1" data-title="609.935(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> Describes how the institution's technology and security support the current and planned business operations; and</p>
+</div>
+<div id="p-609.935(e)"><p class="indent-1" data-title="609.935(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> Reviews internal and external technology factors likely to affect the institution during the planning period.</p></div>
+</div>
+
+<div class="section" id="609.945">
+<h4 data-hierarchy-metadata='{"path":"/on/2025-01-01/title-12/section-609.945","citation":"12 CFR 609.945"}'>§ 609.945 Records retention.</h4>
+<p>Records stored electronically must be accurate, accessible, and reproducible for later reference.</p>
+</div>
+
+</div>
+
+<div class="subpart" id="subpart-D"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2025-01-01/title-12/part-609/subpart-D&quot;,&quot;citation&quot;:&quot;12 CFR Part 609 Subpart D&quot;}">Subpart D—General Requirements for Electronic Communications</h2>
+<div class="section" id="609.950">
+<h4 data-hierarchy-metadata='{"path":"/on/2025-01-01/title-12/section-609.950","citation":"12 CFR 609.950"}'>§ 609.950 Electronic communications.</h4>
+<div id="p-609.950(a)">
+<p class="indent-1" data-title="609.950(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Agreement.</em>  In accordance with E-SIGN, System institutions may communicate electronically in business, consumer, or commercial transactions. E-commerce transactions require the agreement of all parties when you do business.</p>
+</div>
+<div id="p-609.950(b)">
+<p class="indent-1" data-title="609.950(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Communications with consumers.</em>  E-SIGN and Federal Reserve Board Regulations B, M, and Z (<a href="/on/2025-01-01/title-12/part-202" class="cfr external">12 CFR parts 202</a>, <a href="/on/2025-01-01/title-12/part-213" class="cfr external">213</a>, and <a href="/on/2025-01-01/title-12/part-226" class="cfr external">226</a>) outline specific disclosure requirements for communications with consumers.</p>
+</div>
+<div id="p-609.950(c)"><p class="indent-1" data-title="609.950(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Communications with parties other than consumers.</em>  The consumer disclosure requirements of E-SIGN and of Federal Reserve Board Regulation B (<a href="/on/2025-01-01/title-12/part-202" class="cfr external">12 CFR part 202</a>) do not apply to your communications with parties other than consumers. (Federal Reserve Board Regulations M and Z (<a href="/on/2025-01-01/title-12/part-213" class="cfr external">12 CFR parts 213</a> and <a href="/on/2025-01-01/title-12/part-226" class="cfr external">226</a>) apply to consumers only.) Nonetheless, you must ensure that your communications, including those disclosures required under the Act and the regulations in this part, demonstrate good business practices in the delivery of credit and closely related services and in your obtaining goods and services.</p></div>
+</div>
+
+</div>
+</div><script type="application/json" id="source-and-authority-data">{"origins":[{"level":"part","identifier":"609","label_level":"Part 609","hierarchy":{"title":"12","chapter":"VI","subchapter":"B","part":"609"},"current":true,"authority":["Sec. 5.9 of the Farm Credit Act (\u003ca href=\"https://www.govinfo.gov/link/uscode/12/2243\" class=\"usc external\" target=\"_blank\" rel=\"noopener noreferrer\"\u003e12 U.S.C. 2243\u003c/a\u003e); \u003ca href=\"https://www.govinfo.gov/link/uscode/5/301\" class=\"usc external\" target=\"_blank\" rel=\"noopener noreferrer\"\u003e5 U.S.C. 301\u003c/a\u003e; \u003ca href=\"https://www.govinfo.gov/link/plaw/106/public/229\" class=\"publ external\" target=\"_blank\" rel=\"noopener noreferrer\"\u003ePub. L. 106-229\u003c/a\u003e (114 Stat. 464).\n"],"source":["\u003ca href=\"https://www.federalregister.gov/citation/88-FR-85832\" class=\"fr-reference\" data-reference=\"88 FR 85832\"\u003e88 FR 85832\u003c/a\u003e, Dec. 11, 2023, unless otherwise noted.\n"],"link":"/current/title-12/part-609","title":"Part 609"}]}</script>

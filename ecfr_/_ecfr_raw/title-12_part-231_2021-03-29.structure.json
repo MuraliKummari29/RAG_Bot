@@ -1,0 +1,89 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36361176,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10773555,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 10717548,
+          "children": [
+            {
+              "identifier": "231",
+              "label": "Part 231 - Netting Eligibility for Financial Institution (Regulation EE)",
+              "label_level": "Part 231",
+              "label_description": "Netting Eligibility for Financial Institution (Regulation EE)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "4"
+              ],
+              "size": 7259,
+              "children": [
+                {
+                  "identifier": "231.1",
+                  "label": "\u00a7 231.1 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 231.1",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1008
+                },
+                {
+                  "identifier": "231.2",
+                  "label": "\u00a7 231.2 Definitions.",
+                  "label_level": "\u00a7 231.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2021-03-30T22:00:07-0400",
+                  "size": 2121
+                },
+                {
+                  "identifier": "231.3",
+                  "label": "\u00a7 231.3 Qualification as a financial institution.",
+                  "label_level": "\u00a7 231.3",
+                  "label_description": "Qualification as a financial institution.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2021-03-30T22:00:07-0400",
+                  "size": 4130
+                }
+              ],
+              "descendant_range": "231.1 \u2013 231.3"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

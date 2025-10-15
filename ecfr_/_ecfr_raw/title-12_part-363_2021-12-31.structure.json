@@ -1,0 +1,154 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36889064,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5120243,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4292093,
+          "children": [
+            {
+              "identifier": "363",
+              "label": "Part 363 - Annual Independent Audits and Reporting Requirements",
+              "label_level": "Part 363",
+              "label_description": "Annual Independent Audits and Reporting Requirements",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 143685,
+              "children": [
+                {
+                  "identifier": "363.0",
+                  "label": "\u00a7 363.0 OMB control number.",
+                  "label_level": "\u00a7 363.0",
+                  "label_description": "OMB control number.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 379
+                },
+                {
+                  "identifier": "363.1",
+                  "label": "\u00a7 363.1 Scope and definitions.",
+                  "label_level": "\u00a7 363.1",
+                  "label_description": "Scope and definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2021-11-23T21:10:23-0500",
+                  "size": 5260
+                },
+                {
+                  "identifier": "363.2",
+                  "label": "\u00a7 363.2 Annual reporting requirements.",
+                  "label_level": "\u00a7 363.2",
+                  "label_description": "Annual reporting requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5159
+                },
+                {
+                  "identifier": "363.3",
+                  "label": "\u00a7 363.3 Independent public accountant.",
+                  "label_level": "\u00a7 363.3",
+                  "label_description": "Independent public accountant.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6869
+                },
+                {
+                  "identifier": "363.4",
+                  "label": "\u00a7 363.4 Filing and notice requirements.",
+                  "label_level": "\u00a7 363.4",
+                  "label_description": "Filing and notice requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6764
+                },
+                {
+                  "identifier": "363.5",
+                  "label": "\u00a7 363.5 Audit committees.",
+                  "label_level": "\u00a7 363.5",
+                  "label_description": "Audit committees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3712
+                },
+                {
+                  "identifier": "Appendix A to Part 363",
+                  "label": "Appendix A to Part 363 - Guidelines and Interpretations\n",
+                  "label_level": "Appendix A to Part 363",
+                  "label_description": "Guidelines and Interpretations\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-04-27T01:00:00-0400",
+                  "size": 59588
+                },
+                {
+                  "identifier": "Appendix B to Part 363",
+                  "label": "Appendix B to Part 363 - Illustrative Management Reports\n",
+                  "label_level": "Appendix B to Part 363",
+                  "label_description": "Illustrative Management Reports\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 55954
+                }
+              ],
+              "descendant_range": "363.0 \u2013 363.5"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

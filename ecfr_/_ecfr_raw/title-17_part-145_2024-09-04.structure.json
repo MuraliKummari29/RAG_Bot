@@ -1,0 +1,207 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17246626,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5974024,
+      "children": [
+        {
+          "identifier": "145",
+          "label": "Part 145\u2014Commission Records and Information",
+          "label_level": "Part 145",
+          "label_description": "Commission Records and Information",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "2"
+          ],
+          "size": 63562,
+          "children": [
+            {
+              "identifier": "145.0",
+              "label": "\u00a7 145.0 Definitions.",
+              "label_level": "\u00a7 145.0",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 1948
+            },
+            {
+              "identifier": "145.1",
+              "label": "\u00a7 145.1 Information published in the Federal Register.",
+              "label_level": "\u00a7 145.1",
+              "label_description": "Information published in the Federal Register.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1409
+            },
+            {
+              "identifier": "145.2",
+              "label": "\u00a7 145.2 Records available for public inspection and copying; documents published and indexed.",
+              "label_level": "\u00a7 145.2",
+              "label_description": "Records available for public inspection and copying; documents published and indexed.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 1874
+            },
+            {
+              "identifier": "145.3",
+              "label": "\u00a7 145.3 [Reserved]",
+              "label_level": "\u00a7 145.3",
+              "label_description": "\u00a7 145.3 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 216
+            },
+            {
+              "identifier": "145.4",
+              "label": "\u00a7 145.4 Public records available with identifying details deleted; nonpublic records available in abridged or summary form.",
+              "label_level": "\u00a7 145.4",
+              "label_description": "Public records available with identifying details deleted; nonpublic records available in abridged or summary form.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-07-22T01:00:00-0400",
+              "size": 958
+            },
+            {
+              "identifier": "145.5",
+              "label": "\u00a7 145.5 Disclosure of nonpublic records.",
+              "label_level": "\u00a7 145.5",
+              "label_description": "Disclosure of nonpublic records.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-07-22T01:00:00-0400",
+              "size": 9763
+            },
+            {
+              "identifier": "145.6",
+              "label": "\u00a7 145.6 Commission offices to contact for assistance; registration records available.",
+              "label_level": "\u00a7 145.6",
+              "label_description": "Commission offices to contact for assistance; registration records available.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 3312
+            },
+            {
+              "identifier": "145.7",
+              "label": "\u00a7 145.7 Requests for Commission records and copies thereof.",
+              "label_level": "\u00a7 145.7",
+              "label_description": "Requests for Commission records and copies thereof.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 13034
+            },
+            {
+              "identifier": "145.8",
+              "label": "\u00a7 145.8 Fees for records services.",
+              "label_level": "\u00a7 145.8",
+              "label_description": "Fees for records services.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 653
+            },
+            {
+              "identifier": "145.9",
+              "label": "\u00a7 145.9 Petition for confidential treatment of information submitted to the Commission.",
+              "label_level": "\u00a7 145.9",
+              "label_description": "Petition for confidential treatment of information submitted to the Commission.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 19755
+            },
+            {
+              "identifier": "Appendix A to Part 145",
+              "label": "Appendix A to Part 145\u2014Compilation of Commission Records Available to the Public\n",
+              "label_level": "Appendix A to Part 145",
+              "label_description": "Compilation of Commission Records Available to the Public\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 4396
+            },
+            {
+              "identifier": "Appendix B to Part 145",
+              "label": "Appendix B to Part 145\u2014Schedule of Fees\n",
+              "label_level": "Appendix B to Part 145",
+              "label_description": "Schedule of Fees\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 5948
+            },
+            {
+              "identifier": "Appendix C to Part 145",
+              "label": "Appendix C to Part 145 [Reserved]\n",
+              "label_level": "Appendix C to Part 145",
+              "label_description": "Appendix C to Part 145 [Reserved]\n",
+              "reserved": true,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 296
+            }
+          ],
+          "descendant_range": "145.0 \u2013 145.9"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

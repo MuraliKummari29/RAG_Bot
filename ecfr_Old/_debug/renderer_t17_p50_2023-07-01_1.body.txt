@@ -1,0 +1,353 @@
+
+<div class="part" id="part-50"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2023-07-01/title-17/part-50&quot;,&quot;citation&quot;:&quot;17 CFR Part 50&quot;}">PART 50—CLEARING REQUIREMENT AND RELATED RULES
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/7/2" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 2(h)</a>, <a href="https://www.govinfo.gov/link/uscode/7/6" class="usc external" target="_blank" rel="noopener noreferrer">6(c)</a>, and <a href="https://www.govinfo.gov/link/uscode/7/7a-1" class="usc external" target="_blank" rel="noopener noreferrer">7a-1</a>, as amended by <a href="https://www.govinfo.gov/link/plaw/111/public/203" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 111-203</a>, 124 Stat. 1376.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/77-FR-44455" class="fr-reference" data-reference="77 FR 44455">77 FR 44455</a>, July 30, 2012, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2023-07-01/title-17/part-50/subpart-A&quot;,&quot;citation&quot;:&quot;17 CFR Part 50 Subpart A&quot;}">Subpart A—Definitions and Clearing Requirement</h2>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/77-FR-74335" class="fr-reference" data-reference="77 FR 74335">77 FR 74335</a>, Dec. 13, 2012, unless otherwise noted.
+</p></div>
+<div class="section" id="50.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2023-07-01/title-17/section-50.1","citation":"17 CFR 50.1"}'>§ 50.1 Definitions.</h4>
+<p>For the purposes of this part,</p>
+<div id="p-50.1(Business%20day)">
+<p class="indent-1" data-title="50.1 “Business day”" data-term="true"><em class="paragraph-hierarchy">Business day</em>   means any day other than a Saturday, Sunday, or legal holiday.</p>
+</div>
+<div id="p-50.1(Day%20of%20execution)">
+<p class="indent-1" data-title="50.1 “Day of execution”" data-term="true"><em class="paragraph-hierarchy">Day of execution</em>   means the calendar day of the party to the swap that ends latest, provided that if a swap is:</p>
+<div id="p-50.1(Day%20of%20execution)(1)">
+<p class="indent-2" data-title="50.1 “Day of execution” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Entered into after 4:00 p.m. in the location of a party; or</p>
+</div>
+<div id="p-50.1(Day%20of%20execution)(2)"><p class="indent-2" data-title="50.1 “Day of execution” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Entered into on a day that is not a business day in the location of a party, then such swap shall be deemed to have been entered into by that party on the immediately succeeding business day of that party, and the day of execution shall be determined with reference to such business day.</p></div>
+</div>
+</div>
+
+<div class="section" id="50.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2023-07-01/title-17/section-50.2","citation":"17 CFR 50.2"}'>§ 50.2 Treatment of swaps subject to a clearing requirement.</h4>
+<div id="p-50.2(a)">
+<p class="indent-1" data-title="50.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> All persons executing a swap that:</p>
+<div id="p-50.2(a)(1)">
+<p class="indent-2" data-title="50.2(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Is not subject to an exception under section 2(h)(7) of the Act or <a href="/on/2023-07-01/title-17/part-50/section-50.50" class="cfr external">§ 50.50 of this part</a>; and</p>
+</div>
+<div id="p-50.2(a)(2)">
+<p class="indent-2" data-title="50.2(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Is included in a class of swaps identified in <a href="/on/2023-07-01/title-17/part-50/section-50.4" class="cfr external">§ 50.4 of this part</a>, shall submit such swap to any eligible derivatives clearing organization that accepts such swap for clearing as soon as technologically practicable after execution, but in any event by the end of the day of execution.</p>
+</div>
+</div>
+<div id="p-50.2(b)">
+<p class="indent-1" data-title="50.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> Each person subject to the requirements of <a href="/on/2023-07-01/title-17/section-50.2#p-50.2(a)" class="cfr external">paragraph (a)</a> of this section shall undertake reasonable efforts to verify whether a swap is required to be cleared.</p>
+</div>
+<div id="p-50.2(c)"><p class="indent-1" data-title="50.2(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> For purposes of <a href="/on/2023-07-01/title-17/section-50.2#p-50.2(a)" class="cfr external">paragraph (a)</a> of this section, persons that are not clearing members of an eligible derivatives clearing organization shall be deemed to have complied with <a href="/on/2023-07-01/title-17/section-50.2#p-50.2(a)" class="cfr external">paragraph (a)</a> of this section upon submission of such swap to a futures commission merchant or clearing member of a derivatives clearing organization, provided that submission occurs as soon as technologically practicable after execution, but in any event by the end of the day of execution.</p></div>
+</div>
+
+<div class="section" id="50.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2023-07-01/title-17/section-50.3","citation":"17 CFR 50.3"}'>§ 50.3 Notice to the public.</h4>
+<div id="p-50.3(a)">
+<p class="indent-1" data-title="50.3(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> In addition to its obligations under <a href="/on/2023-07-01/title-17/section-39.21#p-39.21(c)(1)" class="cfr external">§ 39.21(c)(1)</a>, each derivatives clearing organization shall make publicly available on its Web site a list of all swaps that it will accept for clearing and identify which swaps on the list are required to be cleared under section 2(h)(1) of the Act and this part.</p>
+</div>
+<div id="p-50.3(b)"><p class="indent-1" data-title="50.3(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> The Commission shall maintain a current list of all swaps that are required to be cleared and all derivatives clearing organizations that are eligible to clear such swaps on its Web site.</p></div>
+</div>
+
+<div class="section" id="50.4">
+<h4 data-hierarchy-metadata='{"path":"/on/2023-07-01/title-17/section-50.4","citation":"17 CFR 50.4"}'>§ 50.4 Classes of swaps required to be cleared.</h4>
+<div id="p-50.4(a)">
+<p class="indent-1" data-title="50.4(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Interest rate swaps.</em>  Swaps that have the following specifications are required to be cleared under section 2(h)(1) of the Act, and shall be cleared pursuant to the rules of any derivatives clearing organization eligible to clear such swaps under <a href="/on/2023-07-01/title-17/section-39.5#p-39.5(a)" class="cfr external">§ 39.5(a) of this chapter</a>.</p>
+<div class="table-wrapper">
+<div class="gpotbl_div"><table border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<caption><p class="title">Table 1 to Paragraph (<span class="standard">a</span>)</p></caption>
+<thead>
+</thead>
+<tbody>
+<tr>
+<td class="center border-bottom-single border-right-single">Specification</td>
+<td colspan="8" class="center border-bottom-single">Fixed-to-floating swap class</td>
+</tr>
+<tr>
+<td class="left border-right-single">1. Currency</td>
+<td class="left border-right-single">Australian Dollar (AUD)</td>
+<td class="left border-right-single">Canadian Dollar (CAD)</td>
+<td class="left border-right-single">Euro (EUR)</td>
+<td class="left border-right-single">Hong Kong Dollar (HKD)</td>
+<td class="left border-right-single">Mexican Peso (MXN)</td>
+<td class="left border-right-single">Norwegian Krone (NOK)</td>
+<td class="left border-right-single">Polish Zloty (PLN)</td>
+<td class="left">Swedish Krona (SEK).</td>
+</tr>
+<tr>
+<td class="left border-right-single">2. Floating Rate Indexes</td>
+<td class="left border-right-single">BBSW</td>
+<td class="left border-right-single">CDOR</td>
+<td class="left border-right-single">EURIBOR</td>
+<td class="left border-right-single">HIBOR</td>
+<td class="left border-right-single">TIIE-BANXICO</td>
+<td class="left border-right-single">NIBOR</td>
+<td class="left border-right-single">WIBOR</td>
+<td class="left">STIBOR.</td>
+</tr>
+<tr>
+<td class="left border-right-single">3. Stated Termination Date Range</td>
+<td class="left border-right-single">28 days to 30 years</td>
+<td class="left border-right-single">28 days to 30 years</td>
+<td class="left border-right-single">28 days to 50 years</td>
+<td class="left border-right-single">28 days to 10 years</td>
+<td class="left border-right-single">28 days to 21 years</td>
+<td class="left border-right-single">28 days to 10 years</td>
+<td class="left border-right-single">28 days to 10 years</td>
+<td class="left">28 days to 15 years.</td>
+</tr>
+<tr>
+<td class="left border-right-single">4. Optionality</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left">No.</td>
+</tr>
+<tr>
+<td class="left border-right-single">5. Dual Currencies</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left">No.</td>
+</tr>
+<tr>
+<td class="left border-bottom-single border-right-single">6. Conditional Notional Amounts</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single">No.</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="table-wrapper">
+<div class="gpotbl_div"><table border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<caption><p class="title">Table 2 to Paragraph (<span class="standard">a</span>)</p></caption>
+<thead>
+</thead>
+<tbody>
+<tr>
+<td class="center border-bottom-single border-right-single">Specification</td>
+<td colspan="2" class="center border-bottom-single">Basis swap class</td>
+</tr>
+<tr>
+<td class="left border-right-single">1. Currency</td>
+<td class="left border-right-single">Australian Dollar (AUD)</td>
+<td class="left">Euro (EUR).</td>
+</tr>
+<tr>
+<td class="left border-right-single">2. Floating Rate Indexes</td>
+<td class="left border-right-single">BBSW</td>
+<td class="left">EURIBOR.</td>
+</tr>
+<tr>
+<td class="left border-right-single">3. Stated Termination Date Range</td>
+<td class="left border-right-single">28 days to 30 years</td>
+<td class="left">28 days to 50 years.</td>
+</tr>
+<tr>
+<td class="left border-right-single">4. Optionality</td>
+<td class="left border-right-single">No</td>
+<td class="left">No.</td>
+</tr>
+<tr>
+<td class="left border-right-single">5. Dual Currencies</td>
+<td class="left border-right-single">No</td>
+<td class="left">No.</td>
+</tr>
+<tr>
+<td class="left border-bottom-single border-right-single">6. Conditional Notional Amounts</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single">No.</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="table-wrapper">
+<div class="gpotbl_div"><table border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<caption><p class="title">Table 3 to Paragraph (<span class="standard">a</span>)</p></caption>
+<thead>
+</thead>
+<tbody>
+<tr>
+<td class="center border-bottom-single border-right-single">Specification</td>
+<td colspan="4" class="center border-bottom-single">Forward rate agreement class</td>
+</tr>
+<tr>
+<td class="left border-right-single">1. Currency</td>
+<td class="left border-right-single">Euro (EUR)</td>
+<td class="left border-right-single">Polish Zloty (PLN)</td>
+<td class="left border-right-single">Norwegian Krone (NOK)</td>
+<td class="left">Swedish Krona (SEK).</td>
+</tr>
+<tr>
+<td class="left border-right-single">2. Floating Rate Indexes</td>
+<td class="left border-right-single">EURIBOR</td>
+<td class="left border-right-single">WIBOR</td>
+<td class="left border-right-single">NIBOR</td>
+<td class="left">STIBOR.</td>
+</tr>
+<tr>
+<td class="left border-right-single">3. Stated Termination Date Range</td>
+<td class="left border-right-single">3 days to 3 years</td>
+<td class="left border-right-single">3 days to 2 years</td>
+<td class="left border-right-single">3 days to 2 years</td>
+<td class="left">3 days to 3 years.</td>
+</tr>
+<tr>
+<td class="left border-right-single">4. Optionality</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left">No.</td>
+</tr>
+<tr>
+<td class="left border-right-single">5. Dual Currencies</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left">No.</td>
+</tr>
+<tr>
+<td class="left border-bottom-single border-right-single">6. Conditional Notional Amounts</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single">No.</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="table-wrapper">
+<div class="gpotbl_div"><table border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<caption><p class="title">Table 4 to Paragraph (<span class="standard">a</span>)</p></caption>
+<thead>
+</thead>
+<tbody>
+<tr>
+<td class="center border-bottom-single border-right-single">Specification</td>
+<td colspan="9" class="center border-bottom-single">Overnight index swap class</td>
+</tr>
+<tr>
+<td class="left border-right-single">1. Currency</td>
+<td class="left border-right-single">Australian Dollar (AUD)</td>
+<td class="left border-right-single">Canadian Dollar (CAD)</td>
+<td class="left border-right-single">Euro (EUR)</td>
+<td class="left border-right-single">Singapore Dollar (SGD)</td>
+<td class="left border-right-single">Sterling (GBP)</td>
+<td class="left border-right-single">Swiss Franc (CHF)</td>
+<td class="left border-right-single">U.S. Dollar (USD)</td>
+<td class="left border-right-single">U.S. Dollar (USD)</td>
+<td class="left">Yen (JPY).</td>
+</tr>
+<tr>
+<td class="left border-right-single">2. Floating Rate Indexes</td>
+<td class="left border-right-single">AONIA-OIS</td>
+<td class="left border-right-single">CORRA-OIS</td>
+<td class="left border-right-single">€STR</td>
+<td class="left border-right-single">SORA</td>
+<td class="left border-right-single">SONIA</td>
+<td class="left border-right-single">SARON</td>
+<td class="left border-right-single">FedFunds</td>
+<td class="left border-right-single">SOFR</td>
+<td class="left">TONA.</td>
+</tr>
+<tr>
+<td class="left border-right-single">3. Stated Termination Date Range</td>
+<td class="left border-right-single">7 days to 2 years</td>
+<td class="left border-right-single">7 days to 2 years</td>
+<td class="left border-right-single">7 days to 3 years</td>
+<td class="left border-right-single">7 days to 10 years</td>
+<td class="left border-right-single">7 days to 50 years</td>
+<td class="left border-right-single">7 days to 30 years</td>
+<td class="left border-right-single">7 days to 3 years</td>
+<td class="left border-right-single">7 days to 50 years</td>
+<td class="left">7 days to 30 years.</td>
+</tr>
+<tr>
+<td class="left border-right-single">4. Optionality</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left">No.</td>
+</tr>
+<tr>
+<td class="left border-right-single">5. Dual Currencies</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left border-right-single">No</td>
+<td class="left">No.</td>
+</tr>
+<tr>
+<td class="left border-bottom-single border-right-single">6. Conditional Notional Amounts</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single border-right-single">No</td>
+<td class="left border-bottom-single">No.</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+<div id="p-50.4(b)"><p class="indent-1" data-title="50.4(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Credit default swaps.</em>  Swaps that have the following specifications are required to be cleared under section 2(h)(1) of the Act, and shall be cleared pursuant to the rules of any derivatives clearing organization eligible to clear such swaps under <a href="/on/2023-07-01/title-17/section-39.5#p-39.5(a)" class="cfr external">§ 39.5(a) of this chapter</a>.</p></div>
+<div class="table-wrapper">
+<div class="gpotbl_div"><table border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<thead>
+<tr>
+<th class="center border-top-single border-bottom-single border-right-single">Specification</th>
+<th class="center border-top-single border-bottom-single">North American untranched CDS indices class</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="left border-right-single">Reference Entities</td>
+<td class="left">Corporate.</td>
+</tr>
+<tr>
+<td class="left border-right-single">Region</td>
+<td class="left">North America.</td>
+</tr>
+<tr>
+<td class="left border-right-single">Indices</td>
+<td class="left">CDX.NA.IG; CDX.NA.HY.</td>
+</tr>
+<tr>
+<td class="left border-right-single">Tenor</td>
+<td class="left">CDX.NA.IG: 3Y, 5Y, 7Y, 10Y; CDX.NA.HY: 5Y.</td>
+</tr>
+<tr>
+<td class="left border-right-single">Applicable Series</td>
+<td class="left">CDX.NA.IG 3Y: Series 15 and all subsequent Series, up to and including the current Series.</td>
+</tr>
+<tr>
+<td class="left border-right-

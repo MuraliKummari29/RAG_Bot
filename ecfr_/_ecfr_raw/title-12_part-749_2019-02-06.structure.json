@@ -1,0 +1,154 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 35847913,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2780475,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2528380,
+          "children": [
+            {
+              "identifier": "749",
+              "label": "Part 749 - Records Preservation Program and Appendices - Record Retention Guidelines; Catastrophic Act Preparedness Guidelines",
+              "label_level": "Part 749",
+              "label_description": "Records Preservation Program and Appendices - Record Retention Guidelines; Catastrophic Act Preparedness Guidelines",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 14530,
+              "children": [
+                {
+                  "identifier": "749.0",
+                  "label": "\u00a7 749.0 Purpose and scope.",
+                  "label_level": "\u00a7 749.0",
+                  "label_description": "Purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1426
+                },
+                {
+                  "identifier": "749.1",
+                  "label": "\u00a7 749.1 Definitions.",
+                  "label_level": "\u00a7 749.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1397
+                },
+                {
+                  "identifier": "749.2",
+                  "label": "\u00a7 749.2 Vital records preservation program.",
+                  "label_level": "\u00a7 749.2",
+                  "label_description": "Vital records preservation program.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1364
+                },
+                {
+                  "identifier": "749.3",
+                  "label": "\u00a7 749.3 Vital records center.",
+                  "label_level": "\u00a7 749.3",
+                  "label_description": "Vital records center.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 706
+                },
+                {
+                  "identifier": "749.4",
+                  "label": "\u00a7 749.4 Format for vital records preservation.",
+                  "label_level": "\u00a7 749.4",
+                  "label_description": "Format for vital records preservation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 635
+                },
+                {
+                  "identifier": "749.5",
+                  "label": "\u00a7 749.5 Format for records required by other NCUA regulations.",
+                  "label_level": "\u00a7 749.5",
+                  "label_description": "Format for records required by other NCUA regulations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 810
+                },
+                {
+                  "identifier": "Appendix A to Part 749",
+                  "label": "Appendix A to Part 749 - Record Retention Guidelines\n",
+                  "label_level": "Appendix A to Part 749",
+                  "label_description": "Record Retention Guidelines\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5742
+                },
+                {
+                  "identifier": "Appendix B to Part 749",
+                  "label": "Appendix B to Part 749 - Catastrophic Act Preparedness Guidelines\n",
+                  "label_level": "Appendix B to Part 749",
+                  "label_description": "Catastrophic Act Preparedness Guidelines\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-27T00:00:00-0500",
+                  "size": 2450
+                }
+              ],
+              "descendant_range": "749.0 \u2013 749.5"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

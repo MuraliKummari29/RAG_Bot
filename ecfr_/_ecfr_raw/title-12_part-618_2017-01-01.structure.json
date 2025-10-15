@@ -1,0 +1,381 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941318,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1747557,
+          "children": [
+            {
+              "identifier": "618",
+              "label": "Part 618 - General Provisions",
+              "label_level": "Part 618",
+              "label_description": "General Provisions",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 42379,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Related Services",
+                  "label_level": "Subpart A",
+                  "label_description": "Related Services",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 13678,
+                  "children": [
+                    {
+                      "identifier": "618.8000",
+                      "label": "\u00a7 618.8000 Definitions.",
+                      "label_level": "\u00a7 618.8000",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1352
+                    },
+                    {
+                      "identifier": "618.8005",
+                      "label": "\u00a7 618.8005 Eligibility.",
+                      "label_level": "\u00a7 618.8005",
+                      "label_description": "Eligibility.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1885
+                    },
+                    {
+                      "identifier": "618.8010",
+                      "label": "\u00a7 618.8010 Related services authorization process.",
+                      "label_level": "\u00a7 618.8010",
+                      "label_description": "Related services authorization process.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3923
+                    },
+                    {
+                      "identifier": "618.8015",
+                      "label": "\u00a7 618.8015 Policy guidelines.",
+                      "label_level": "\u00a7 618.8015",
+                      "label_description": "Policy guidelines.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1235
+                    },
+                    {
+                      "identifier": "618.8020",
+                      "label": "\u00a7 618.8020 Feasibility requirements.",
+                      "label_level": "\u00a7 618.8020",
+                      "label_description": "Feasibility requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1837
+                    },
+                    {
+                      "identifier": "618.8025",
+                      "label": "\u00a7 618.8025 Feasibility reviews.",
+                      "label_level": "\u00a7 618.8025",
+                      "label_description": "Feasibility reviews.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1522
+                    },
+                    {
+                      "identifier": "618.8030",
+                      "label": "\u00a7 618.8030 Out-of-territory related services.",
+                      "label_level": "\u00a7 618.8030",
+                      "label_description": "Out-of-territory related services.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1924
+                    }
+                  ],
+                  "descendant_range": "618.8000 \u2013 618.8030"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Member Insurance",
+                  "label_level": "Subpart B",
+                  "label_description": "Member Insurance",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 8120,
+                  "children": [
+                    {
+                      "identifier": "618.8040",
+                      "label": "\u00a7 618.8040 Authorized insurance services.",
+                      "label_level": "\u00a7 618.8040",
+                      "label_description": "Authorized insurance services.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 8120
+                    }
+                  ],
+                  "descendant_range": "618.8040"
+                },
+                {
+                  "identifier": "C-F",
+                  "label": "Subparts C-F [Reserved]",
+                  "label_level": "Subparts C-F",
+                  "label_description": "Subparts C-F [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "G",
+                  "label": "Subpart G - Releasing Information",
+                  "label_level": "Subpart G",
+                  "label_description": "Releasing Information",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 14527,
+                  "children": [
+                    {
+                      "identifier": "618.8300",
+                      "label": "\u00a7 618.8300 General regulation.",
+                      "label_level": "\u00a7 618.8300",
+                      "label_description": "General regulation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 749
+                    },
+                    {
+                      "identifier": "618.8310",
+                      "label": "\u00a7 618.8310 Lists of borrowers and stockholders.",
+                      "label_level": "\u00a7 618.8310",
+                      "label_description": "Lists of borrowers and stockholders.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3755
+                    },
+                    {
+                      "identifier": "618.8320",
+                      "label": "\u00a7 618.8320 Data regarding borrowers and loan applicants.",
+                      "label_level": "\u00a7 618.8320",
+                      "label_description": "Data regarding borrowers and loan applicants.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5343
+                    },
+                    {
+                      "identifier": "618.8325",
+                      "label": "\u00a7 618.8325 Disclosure of loan documents.",
+                      "label_level": "\u00a7 618.8325",
+                      "label_description": "Disclosure of loan documents.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3599
+                    },
+                    {
+                      "identifier": "618.8330",
+                      "label": "\u00a7 618.8330 Production of documents and testimony during litigation.",
+                      "label_level": "\u00a7 618.8330",
+                      "label_description": "Production of documents and testimony during litigation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 853
+                    },
+                    {
+                      "identifier": "618.8340",
+                      "label": "\u00a7 618.8340 [Reserved]",
+                      "label_level": "\u00a7 618.8340",
+                      "label_description": "\u00a7 618.8340 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 228
+                    }
+                  ],
+                  "descendant_range": "618.8300 \u2013 618.8340"
+                },
+                {
+                  "identifier": "H",
+                  "label": "Subpart H - Disposition of Obsolete Records",
+                  "label_level": "Subpart H",
+                  "label_description": "Disposition of Obsolete Records",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 456,
+                  "children": [
+                    {
+                      "identifier": "618.8360",
+                      "label": "\u00a7 618.8360 [Reserved]",
+                      "label_level": "\u00a7 618.8360",
+                      "label_description": "\u00a7 618.8360 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 228
+                    },
+                    {
+                      "identifier": "618.8370",
+                      "label": "\u00a7 618.8370 [Reserved]",
+                      "label_level": "\u00a7 618.8370",
+                      "label_description": "\u00a7 618.8370 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 228
+                    }
+                  ],
+                  "descendant_range": "618.8360 \u2013 618.8370"
+                },
+                {
+                  "identifier": "I",
+                  "label": "Subpart I [Reserved]",
+                  "label_level": "Subpart I",
+                  "label_description": "Subpart I [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "J",
+                  "label": "Subpart J - Internal Controls",
+                  "label_level": "Subpart J",
+                  "label_description": "Internal Controls",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 5598,
+                  "children": [
+                    {
+                      "identifier": "618.8430",
+                      "label": "\u00a7 618.8430 Internal controls.",
+                      "label_level": "\u00a7 618.8430",
+                      "label_description": "Internal controls.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1916
+                    },
+                    {
+                      "identifier": "618.8440",
+                      "label": "\u00a7 618.8440 Planning.",
+                      "label_level": "\u00a7 618.8440",
+                      "label_description": "Planning.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3682
+                    }
+                  ],
+                  "descendant_range": "618.8430 \u2013 618.8440"
+                }
+              ],
+              "descendant_range": "618.8000 \u2013 618.8440"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

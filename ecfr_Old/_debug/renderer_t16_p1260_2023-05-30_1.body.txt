@@ -1,0 +1,130 @@
+
+<div class="part" id="part-1260"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2023-05-30/title-16/part-1260&quot;,&quot;citation&quot;:&quot;16 CFR Part 1260&quot;}">PART 1260—SAFETY STANDARD FOR OPERATING CORDS ON CUSTOM WINDOW COVERINGS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/15/2056" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 2056</a>, <a href="https://www.govinfo.gov/link/uscode/15/2058" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 2058</a>, and <a href="https://www.govinfo.gov/link/uscode/5/553" class="usc external" target="_blank" rel="noopener noreferrer">5 U.S.C. 553</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/87-FR-73189" class="fr-reference" data-reference="87 FR 73189">87 FR 73189</a>, Nov. 28, 2022, unless otherwise noted.
+</p></div>
+<div class="section" id="1260.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2023-05-30/title-16/section-1260.1","citation":"16 CFR 1260.1"}'>§ 1260.1 Scope and definitions.</h4>
+<div id="p-1260.1(a)">
+<p class="indent-1" data-title="1260.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> This part establishes a consumer product safety standard for operating cords on custom window coverings. The effective date of this part is May 30, 2023.</p>
+</div>
+<div id="p-1260.1(b)">
+<p class="indent-1" data-title="1260.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> The consumer product safety standard in this part relies on the following definitions in section 3 of ANSI/WCMA A100.1—2018 (incorporated by reference, see <a href="/on/2023-05-30/title-16/section-1260.5" class="cfr external">§ 1260.5</a>):</p>
+<div id="p-1260.1(b)(1)">
+<p class="indent-2" data-title="1260.1(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Custom window covering</em>  (custom blinds, shades, and shadings) has the same meaning as defined in section 3, definition 5.01, of ANSI/WCMA A100.1—2018, as any window covering that is not classified as a stock window covering.</p>
+</div>
+<div id="p-1260.1(b)(2)">
+<p class="indent-2" data-title="1260.1(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Stock window covering</em>  (stock blinds, shades, and shadings) has the same meaning as defined in section 3, definition 5.02, of ANSI/WCMA A100.1—2018, as a window covering that is completely or substantially fabricated prior to being distributed in commerce and is a specific stock-keeping unit (SKU). Even when the seller, manufacturer, or distributor modifies a pre-assembled product by adjusting to size, attaching the top rail or bottom rail, or tying cords to secure the bottom rail, the product is still considered stock. Online sales of the product or the size of the order such as multi-family housing do not make the product a non-stock product. These examples are provided in ANSI/WCMA A100.1—2018 to clarify that as long as the product is “substantially fabricated” prior to distribution in commerce, subsequent changes to the product do not change its categorization.</p>
+</div>
+<div id="p-1260.1(b)(3)">
+<p class="indent-2" data-title="1260.1(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> <em class="paragraph-heading">Operating cord</em>  has the same meaning as defined in section 3, definition 2.19, of ANSI/WCMA A100.1—2018, as the portion of the cord that the user manipulates directly during operation (including lifting, lowering, tilting, rotating, and traversing).</p>
+</div>
+<div id="p-1260.1(b)(4)">
+<p class="indent-2" data-title="1260.1(b)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> <em class="paragraph-heading">Cord shroud</em>  has the same meaning as defined in section 3, definition 2.09, of ANSI/WCMA A100.1—2018, as a device or material added to limit the accessibility of a cord or formation of a hazardous loop.</p>
+</div>
+<div id="p-1260.1(b)(5)">
+<p class="indent-2" data-title="1260.1(b)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> <em class="paragraph-heading">Cord retraction device</em>  has the same meaning as defined in section 3, definition 2.08, of ANSI/WCMA A100.1—2018, as a passive device which winds and gathers cords when tension is no longer applied by the user.</p>
+</div>
+<div id="p-1260.1(b)(6)">
+<p class="indent-2" data-title="1260.1(b)(6)"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> <em class="paragraph-heading">Rigid cord shroud</em>  is a cord shroud that is constructed of inflexible material, rendering the cord inaccessible as defined in Appendix C of ANSI/WCMA A100.1—2018, to prevent a child from accessing a window covering cord.</p>
+</div>
+<div id="p-1260.1(b)(7)">
+<p class="indent-2" data-title="1260.1(b)(7)"><span class="paragraph-hierarchy"><span class="paren">(</span>7<span class="paren">)</span></span> <em class="paragraph-heading">Retractable cord</em>  is a cord that extends when pulled by a user, and fully retracts when the user releases the cord, rendering the cord inaccessible as defined in Appendix C of ANSI/WCMA A100.1—2018.</p>
+</div>
+<div id="p-1260.1(b)(8)">
+<p class="indent-2" data-title="1260.1(b)(8)"><span class="paragraph-hierarchy"><span class="paren">(</span>8<span class="paren">)</span></span> <em class="paragraph-heading">Loop cord and bead chain restraining device</em>  is a device, integrated to and installed on the window covering, that prevents the creation of hazardous loop from an accessible continuous operating cord.</p>
+</div>
+<div id="p-1260.1(b)(9)"><p class="indent-2" data-title="1260.1(b)(9)"><span class="paragraph-hierarchy"><span class="paren">(</span>9<span class="paren">)</span></span> <em class="paragraph-heading">Operating interface</em>  is the part of the window covering that the user physically touches or grasps by hand or a tool to operate the window covering, for example a wand to tilt the slats of the product or the bottom rail to raise or lower the product.</p></div>
+</div>
+</div>
+
+<div class="section" id="1260.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2023-05-30/title-16/section-1260.2","citation":"16 CFR 1260.2"}'>§ 1260.2 Requirements.</h4>
+<div id="p-1260.2(a)">
+<p class="indent-1" data-title="1260.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Requirements for operating cords.</em>  Each custom window covering shall comply with <a href="/on/2023-05-30/title-16/section-4.3.1" class="cfr external">section 4.3.1</a> or <a href="/on/2023-05-30/title-16/section-4.3.2.5.2" class="cfr external">4.3.2.5.2</a>, instead of <a href="/on/2023-05-30/title-16/section-4.3.2" class="cfr external">section 4.3.2</a>, of ANSI/WCMA A100.1—2018 (incorporated by reference, see <a href="/on/2023-05-30/title-16/section-1260.5" class="cfr external">§ 1260.5</a>).</p>
+</div>
+<div id="p-1260.2(b)">
+<p class="indent-1" data-title="1260.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Requirements for rigid cord shrouds.</em>  If a custom window covering complies with <a href="/on/2023-05-30/title-16/section-1260.2#p-1260.2(a)" class="cfr external">paragraph (a)</a> of this section by using a rigid cord shroud to make an operating cord inaccessible, the rigid cord shroud shall meet the requirements in <a href="/on/2023-05-30/title-16/section-6.3" class="cfr external">section 6.3</a>, of ANSI/WCMA A100.1—2018 and shall not have an accessible cord when tested for cord accessibility using the test methods defined in <a href="/on/2023-05-30/title-16/section-1260.2#p-1260.2(b)(1)" class="cfr external">paragraphs (b)(1)</a> and <a href="/on/2023-05-30/title-16/section-1260.2#p-1260.2(b)(2)" class="cfr external">(2)</a> of this section.</p>
+<div id="p-1260.2(b)(1)">
+<p class="indent-2" data-title="1260.2(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Test methods for rigid cord shrouds: Center load test.</em> </p>
+<div id="p-1260.2(b)(1)(i)">
+<p class="indent-3" data-title="1260.2(b)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Support each end of the rigid cord shroud, but do not restrict the rotation along the axial direction. Supports must be within 0.25 inches from the ends of the shroud as shown in figure 1 to this <a href="/on/2023-05-30/title-16/section-1260.2#p-1260.2(b)(1)(i)" class="cfr external">paragraph (b)(1)(i)</a>.</p>
+<p class="hd1-paragraph">Figure 1 to Paragraph (b)(1)(i)—Rigid Cord Shroud Test Set-Up
+</p>
+<a href="https://img.federalregister.gov/ER28NO22.018/ER28NO22.018_original_size.png"><img src="https://img.federalregister.gov/ER28NO22.018/ER28NO22.018_large.png" loading="lazy" style="height: 151px; width: 760px;"></a>
+</div>
+<div id="p-1260.2(b)(1)(ii)">
+<p class="indent-3" data-title="1260.2(b)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Apply a 5-pound force at the center of the rigid cord shroud for at least 5 seconds as shown in figure 2 to this <a href="/on/2023-05-30/title-16/section-1260.2#p-1260.2(b)(1)(ii)" class="cfr external">paragraph (b)(1)(ii)</a>.</p>
+<p class="hd1-paragraph">Figure 2 to Paragraph (b)(1)(ii)—Rigid Cord Shroud Center Load Test and Deflection Measurement
+</p>
+<a href="https://img.federalregister.gov/ER28NO22.019/ER28NO22.019_original_size.png"><img src="https://img.federalregister.gov/ER28NO22.019/ER28NO22.019_large.png" loading="lazy" style="height: 152px; width: 760px;"></a>
+</div>
+<div id="p-1260.2(b)(1)(iii)">
+<p class="indent-3" data-title="1260.2(b)(1)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Measure the maximum deflection of the shroud, while the 5-pound force is applied.</p>
+</div>
+<div id="p-1260.2(b)(1)(iv)">
+<p class="indent-3" data-title="1260.2(b)(1)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> For rigid cord shrouds that are ≤19 inches, the deflection shall not exceed 1 inch. For every additional 19 inches in shroud length, the shroud can deflect an additional inch. See figure 2 to <a href="/on/2023-05-30/title-16/section-1260.2#p-1260.2(b)(1)(ii)" class="cfr external">paragraph (b)(1)(ii)</a> of this section.</p>
+</div>
+<div id="p-1260.2(b)(1)(v)">
+<p class="indent-3" data-title="1260.2(b)(1)(v)"><span class="paragraph-hierarchy"><span class="paren">(</span>v<span class="paren">)</span></span> While continuing to apply the 5-pound force, determine if the cord(s) can be contacted by the cord shroud accessibility test probe shown in figure 3 to this <a href="/on/2023-05-30/title-16/section-1260.2#p-1260.2(b)(1)(v)" class="cfr external">paragraph (b)(1)(v)</a>. If the cord shroud accessibility test probe can touch any cord, the cord(s) are considered accessible.</p>
+<p class="hd1-paragraph">Figure 3 to Paragraph (b)(1)(v)—Cord Shroud Accessibility Test Probe
+</p>
+<a href="https://img.federalregister.gov/ER28NO22.020/ER28NO22.020_original_size.png"><img src="https://img.federalregister.gov/ER28NO22.020/ER28NO22.020_large.png" loading="lazy" style="height: 241px; width: 823px;"></a>
+</div>
+</div>
+<div id="p-1260.2(b)(2)">
+<p class="indent-2" data-title="1260.2(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Test methods for rigid cord shrouds: Axial torque test.</em> </p>
+<div id="p-1260.2(b)(2)(i)">
+<p class="indent-3" data-title="1260.2(b)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Mount one end of the rigid cord shroud and restrict the rotation along the axial direction.</p>
+</div>
+<div id="p-1260.2(b)(2)(ii)">
+<p class="indent-3" data-title="1260.2(b)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Apply a 4.4 in-lb. (0.5Nm) torque along the other end of the rigid cord shroud for 5 seconds.</p>
+</div>
+<div id="p-1260.2(b)(2)(iii)">
+<p class="indent-3" data-title="1260.2(b)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> While continuing to apply the torque, determine if the cord(s) can be contacted by the cord shroud accessibility test probe shown in figure 3 to <a href="/on/2023-05-30/title-16/section-1260.2#p-1260.2(b)(1)(v)" class="cfr external">paragraph (b)(1)(v)</a> of this section. If the cord shroud accessibility test probe can touch any cord, the cord(s) are considered accessible.</p>
+</div>
+</div>
+</div>
+<div id="p-1260.2(c)">
+<p class="indent-1" data-title="1260.2(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Requirements for cord retraction devices.</em>  If a custom window covering complies with <a href="/on/2023-05-30/title-16/section-1260.2#p-1260.2(a)" class="cfr external">paragraph (a)</a> of this section using a cord retraction device, the cord retraction device shall meet the requirements in <a href="/on/2023-05-30/title-16/section-1260.2#p-1260.2(c)(1)" class="cfr external">paragraphs (c)(1)</a> through <a href="/on/2023-05-30/title-16/section-1260.2#p-1260.2(c)(4)" class="cfr external">(4)</a> of this section.</p>
+<div id="p-1260.2(c)(1)">
+<p class="indent-2" data-title="1260.2(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> When a 30 grams mass is applied to the operating interface, the cord retraction device shall maintain full retraction of the retractable cord such that the retractable cord is not accessible per Appendix C of ANSI/WCMA A100.1—2018.</p>
+</div>
+<div id="p-1260.2(c)(2)">
+<p class="indent-2" data-title="1260.2(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The maximum stroke length for a cord retraction device is 12 inches measured from the bottom of the headrail.</p>
+</div>
+<div id="p-1260.2(c)(3)">
+<p class="indent-2" data-title="1260.2(c)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> The operating interface for cord retraction devices may not be a cord of any length including a short static or access cord. It may be a ring and pole, a wand or any other design that cannot bend on itself, eliminating the potential of creating a hazardous loop.</p>
+</div>
+<div id="p-1260.2(c)(4)">
+<p class="indent-2" data-title="1260.2(c)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> The cord retraction device shall have a service life of at least 5,000 cycles after exposed portions or components have been subjected to 500 hours of ultraviolet (UV) exposure per American Association of Textile Chemists and Colorists (AATCC) Test Method 16-2004, Option 3 of ANSI/WCMA A100.1—2018.</p>
+</div>
+</div>
+<div id="p-1260.2(d)">
+<p class="indent-1" data-title="1260.2(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Requirements for loop cord and bead chain restraining devices.</em>  If a custom window covering complies with <a href="/on/2023-05-30/title-16/section-1260.2#p-1260.2(a)" class="cfr external">paragraph (a)</a> of this section using a loop cord and bead chain restraining device, the loop cord and bead chain restraining device shall meet the requirements in <a href="/on/2023-05-30/title-16/section-6.5" class="cfr external">section 6.5</a>, of ANSI/WCMA A100.1—2018 with an additional test as defined in <a href="/on/2023-05-30/title-16/section-1260.2#p-1260.2(d)(l)" class="cfr external">paragraph (d)(l)</a> of this section, and shall not form a hazardous loop when tested for a hazardous loop using the test methods defined in <a href="/on/2023-05-30/title-16/section-1260.2#p-1260.2(d)(2)" class="cfr external">paragraphs (d)(2)</a> and <a href="/on/2023-05-30/title-16/section-1260.2#p-1260.2(d)(3)" class="cfr external">(3)</a> of this section.</p>
+<div id="p-1260.2(d)(1)">
+<p class="indent-2" data-title="1260.2(d)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Test methods for loop cord and bead chain restraining device: UV stability and operational cycle test.</em>  One sample loop cord and bead chain restraining device shall be tested to <a href="/on/2023-05-30/title-16/section-6.5.2.2" class="cfr external">section 6.5.2.2</a>, UV Stability, of ANSI/WCMA A100.1—2018, followed by <a href="/on/2023-05-30/title-16/section-6.5.2.1" class="cfr external">section 6.5.2.1</a>, Operational Cycle Test, of ANSI/WCMA A100.1—2018.</p>
+</div>
+<div id="p-1260.2(d)(2)">
+<p class="indent-2" data-title="1260.2(d)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Test methods for loop cord and bead chain restraining device: Center load test.</em> </p>
+<div id="p-1260.2(d)(2)(i)">
+<p class="indent-3" data-title="1260.2(d)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Support each end of the loop cord and bead chain restraining device, but do not restrict the rotation along the axial direction. Supports must be within 0.25 inches from the ends of the shroud as shown in figure 4 to this <a href="/on/2023-05-30/title-16/section-1260.2#p-1260.2(d)(2)(i)" class="cfr external">paragraph (d)(2)(i)</a>.</p>
+<p class="hd1-paragraph">Figure 4 to Paragraph (d)(2)(i)—Cord and Bead Chain Restraining Device Test Set-Up
+</p>
+<a href="https://img.federalregister.gov/ER28NO22.021/ER28NO22.021_original_size.png"><img src="https://img.federalregister.gov/ER28NO22.021/ER28NO22.021_large.png" loading="lazy" style="height: 143px; width: 820px;"></a>
+</div>
+<div id="p-1260.2(d)(2)(ii)">
+<p class="indent-3" data-title="1260.2(d)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Apply a 5-pound force at the center of the cord and bead chain restraining device for at least 5 seconds as shown in figure 5 to this <a href="/on/2023-05-30/title-16/section-1260.2#p-1260.2(d)(2)(ii)" class="cfr external">paragraph (d)(2)(ii)</a>.</p>
+<p class="hd1-paragraph">Figure 5 to Paragraph (d)(2)(ii)—Loop Cord and Bead Chain Restraining Device Center Load Test and Deflection Measurement
+</p>
+<a href="https://img.federalregister.gov/ER28NO22.022/ER28NO22.022_original_size.png"><img src="https://img.federalregister.gov/ER28NO22.022/ER28NO22.022_large.png" loading="lazy" style="height: 135px; width: 817px;"></a>
+</div>
+<div id="p-1260.2(d)(2)(iii)">
+<p class="indent-3" data-title="1260.2(d)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Measure the maximum deflection of the cord and bead chain restraining device, while the 5-pound force is applied.</p>
+</div>
+<div id="p-1260.2(d)(2)(iv)">
+<p class="indent-3" data-title="1260.2(d)(2)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> For cord and bead

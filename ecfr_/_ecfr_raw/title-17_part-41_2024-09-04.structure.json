@@ -1,0 +1,490 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17246626,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5974024,
+      "children": [
+        {
+          "identifier": "41",
+          "label": "Part 41\u2014Security Futures Products",
+          "label_level": "Part 41",
+          "label_description": "Security Futures Products",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "2"
+          ],
+          "size": 116058,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General Provisions",
+              "label_level": "Subpart A",
+              "label_description": "General Provisions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "2"
+              ],
+              "size": 7057,
+              "children": [
+                {
+                  "identifier": "41.1",
+                  "label": "\u00a7 41.1 Definitions.",
+                  "label_level": "\u00a7 41.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3113
+                },
+                {
+                  "identifier": "41.2",
+                  "label": "\u00a7 41.2 Required records.",
+                  "label_level": "\u00a7 41.2",
+                  "label_description": "Required records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 715
+                },
+                {
+                  "identifier": "41.3",
+                  "label": "\u00a7 41.3 Application for an exemptive order pursuant to section 4f(a)(4)(B) of the Act.",
+                  "label_level": "\u00a7 41.3",
+                  "label_description": "Application for an exemptive order pursuant to section 4f(a)(4)(B) of the Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 2995
+                },
+                {
+                  "identifier": "41.4-41.9",
+                  "label": "\u00a7\u00a7 41.4-41.9 [Reserved]",
+                  "label_level": "\u00a7\u00a7 41.4-41.9",
+                  "label_description": "\u00a7\u00a7 41.4-41.9 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 234
+                }
+              ],
+              "descendant_range": "41.1 \u2013 41.9"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Narrow-Based Security Indexes",
+              "label_level": "Subpart B",
+              "label_description": "Narrow-Based Security Indexes",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "2"
+              ],
+              "size": 20919,
+              "children": [
+                {
+                  "identifier": "41.11",
+                  "label": "\u00a7 41.11 Method for determining market capitalization and dollar value of average daily trading volume; application of the definition of narrow-based security index.",
+                  "label_level": "\u00a7 41.11",
+                  "label_description": "Method for determining market capitalization and dollar value of average daily trading volume; application of the definition of narrow-based security index.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 10247
+                },
+                {
+                  "identifier": "41.12",
+                  "label": "\u00a7 41.12 Indexes underlying futures contracts trading for fewer than 30 days.",
+                  "label_level": "\u00a7 41.12",
+                  "label_description": "Indexes underlying futures contracts trading for fewer than 30 days.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4005
+                },
+                {
+                  "identifier": "41.13",
+                  "label": "\u00a7 41.13 Futures contracts on security indexes trading on or subject to the rules of a foreign board of trade.",
+                  "label_level": "\u00a7 41.13",
+                  "label_description": "Futures contracts on security indexes trading on or subject to the rules of a foreign board of trade.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 679
+                },
+                {
+                  "identifier": "41.14",
+                  "label": "\u00a7 41.14 Transition period for indexes that cease being narrow-based security indexes.",
+                  "label_level": "\u00a7 41.14",
+                  "label_description": "Transition period for indexes that cease being narrow-based security indexes.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1423
+                },
+                {
+                  "identifier": "41.15",
+                  "label": "\u00a7 41.15 Exclusion from definition of narrow-based security index for indexes composed of debt securities.",
+                  "label_level": "\u00a7 41.15",
+                  "label_description": "Exclusion from definition of narrow-based security index for indexes composed of debt securities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4565
+                }
+              ],
+              "descendant_range": "41.11 \u2013 41.15"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Requirements and Standards for Listing Security Futures Products",
+              "label_level": "Subpart C",
+              "label_description": "Requirements and Standards for Listing Security Futures Products",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "2"
+              ],
+              "size": 35068,
+              "children": [
+                {
+                  "identifier": "41.21",
+                  "label": "\u00a7 41.21 Requirements for underlying securities.",
+                  "label_level": "\u00a7 41.21",
+                  "label_description": "Requirements for underlying securities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1967
+                },
+                {
+                  "identifier": "41.22",
+                  "label": "\u00a7 41.22 Required certifications.",
+                  "label_level": "\u00a7 41.22",
+                  "label_description": "Required certifications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4785
+                },
+                {
+                  "identifier": "41.23",
+                  "label": "\u00a7 41.23 Listing of security futures products for trading.",
+                  "label_level": "\u00a7 41.23",
+                  "label_description": "Listing of security futures products for trading.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2041
+                },
+                {
+                  "identifier": "41.24",
+                  "label": "\u00a7 41.24 Rule amendments to security futures products.",
+                  "label_level": "\u00a7 41.24",
+                  "label_description": "Rule amendments to security futures products.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2554
+                },
+                {
+                  "identifier": "41.25",
+                  "label": "\u00a7 41.25 Additional conditions for trading for security futures products.",
+                  "label_level": "\u00a7 41.25",
+                  "label_description": "Additional conditions for trading for security futures products.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2024-06-18T18:50:50-0400",
+                  "size": 11488
+                },
+                {
+                  "identifier": "41.27",
+                  "label": "\u00a7 41.27 Prohibition of dual trading in security futures products by floor brokers.",
+                  "label_level": "\u00a7 41.27",
+                  "label_description": "Prohibition of dual trading in security futures products by floor brokers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 7821
+                },
+                {
+                  "identifier": "Appendix A to Subpart C of Part 41",
+                  "label": "Appendix A to Subpart C of Part 41\u2014Guidance on and Acceptable Practices for Position Limits and Position Accountability for Security Futures Products\n",
+                  "label_level": "Appendix A to Subpart C of Part 41",
+                  "label_description": "Guidance on and Acceptable Practices for Position Limits and Position Accountability for Security Futures Products\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2024-06-18T18:50:50-0400",
+                  "size": 4412
+                }
+              ],
+              "descendant_range": "41.21 \u2013 41.27"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Notice-Designated Contract Markets in Security Futures Products",
+              "label_level": "Subpart D",
+              "label_description": "Notice-Designated Contract Markets in Security Futures Products",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "2"
+              ],
+              "size": 11262,
+              "children": [
+                {
+                  "identifier": "41.31",
+                  "label": "\u00a7 41.31 Notice-designation requirements.",
+                  "label_level": "\u00a7 41.31",
+                  "label_description": "Notice-designation requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 3145
+                },
+                {
+                  "identifier": "41.32",
+                  "label": "\u00a7 41.32 Continuing obligations.",
+                  "label_level": "\u00a7 41.32",
+                  "label_description": "Continuing obligations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 2250
+                },
+                {
+                  "identifier": "41.33",
+                  "label": "\u00a7 41.33 Applications for exemptive orders.",
+                  "label_level": "\u00a7 41.33",
+                  "label_description": "Applications for exemptive orders.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4902
+                },
+                {
+                  "identifier": "41.34",
+                  "label": "\u00a7 41.34 Exempt Provisions.",
+                  "label_level": "\u00a7 41.34",
+                  "label_description": "Exempt Provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 965
+                }
+              ],
+              "descendant_range": "41.31 \u2013 41.34"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E\u2014Customer Accounts and Margin Requirements",
+              "label_level": "Subpart E",
+              "label_description": "Customer Accounts and Margin Requirements",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "2"
+              ],
+              "size": 41752,
+              "children": [
+                {
+                  "identifier": "41.41",
+                  "label": "\u00a7 41.41 Security futures products accounts.",
+                  "label_level": "\u00a7 41.41",
+                  "label_description": "Security futures products accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-05-14T21:50:05-0400",
+                  "size": 5731
+                },
+                {
+                  "identifier": "41.42",
+                  "label": "\u00a7 41.42 Customer margin requirements for security futures\u2014authority, purpose, interpretation, and scope.",
+                  "label_level": "\u00a7 41.42",
+                  "label_description": "Customer margin requirements for security futures\u2014authority, purpose, interpretation, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 5281
+                },
+                {
+                  "identifier": "41.43",
+                  "label": "\u00a7 41.43 Definitions.",
+                  "label_level": "\u00a7 41.43",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-02-28T00:00:00-0500",
+                  "size": 12252
+                },
+                {
+                  "identifier": "41.44",
+                  "label": "\u00a7 41.44 General provisions.",
+                  "label_level": "\u00a7 41.44",
+                  "label_description": "General provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4434
+                },
+                {
+                  "identifier": "41.45",
+                  "label": "\u00a7 41.45 Required margin.",
+                  "label_level": "\u00a7 41.45",
+                  "label_description": "Required margin.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 1821
+                },
+                {
+                  "identifier": "41.46",
+                  "label": "\u00a7 41.46 Type, form and use of margin.",
+                  "label_level": "\u00a7 41.46",
+                  "label_description": "Type, form and use of margin.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 7265
+                },
+                {
+                  "identifier": "41.47",
+                  "label": "\u00a7 41.47 Withdrawal of margin.",
+                  "label_level": "\u00a7 41.47",
+                  "label_description": "Withdrawal of margin.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1782
+                },
+                {
+                  "identifier": "41.48",
+                  "label": "\u00a7 41.48 Undermargined accounts.",
+                  "label_level": "\u00a7 41.48",
+                  "label_description": "Undermargined accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1130
+                },
+                {
+                  "identifier": "41.49",
+                  "label": "\u00a7 41.49 Filing proposed margin rule changes with the Commission.",
+                  "label_level": "\u00a7 41.49",
+                  "label_description": "Filing proposed margin rule changes with the Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2056
+                }
+              ],
+              "descendant_range": "41.41 \u2013 41.49"
+            }
+          ],
+          "descendant_range": "41.1 \u2013 41.49"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

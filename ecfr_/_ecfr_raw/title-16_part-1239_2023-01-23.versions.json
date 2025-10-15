@@ -1,0 +1,102 @@
+{
+  "content_versions": [
+    {
+      "date": "2021-07-06",
+      "amendment_date": "2021-07-06",
+      "issue_date": "2021-07-06",
+      "identifier": "1239.1",
+      "name": "\u00a7 1239.1   Scope.",
+      "part": "1239",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2021-07-06",
+      "amendment_date": "2021-07-06",
+      "issue_date": "2021-07-06",
+      "identifier": "1239.2",
+      "name": "\u00a7 1239.2   Requirements for gates and enclosures.",
+      "part": "1239",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2021-09-28",
+      "amendment_date": "2021-09-28",
+      "issue_date": "2021-09-28",
+      "identifier": "1239.2",
+      "name": "\u00a7 1239.2   Requirements for gates and enclosures.",
+      "part": "1239",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2021-09-28",
+      "amendment_date": "2021-09-28",
+      "issue_date": "2021-11-15",
+      "identifier": "1239.2",
+      "name": "\u00a7 1239.2   Requirements for gates and enclosures.",
+      "part": "1239",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2022-01-02",
+      "amendment_date": "2022-01-02",
+      "issue_date": "2022-01-03",
+      "identifier": "1239.2",
+      "name": "\u00a7 1239.2   Requirements for gates and enclosures.",
+      "part": "1239",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2022-11-14",
+      "amendment_date": "2022-11-14",
+      "issue_date": "2022-11-14",
+      "identifier": "1239.2",
+      "name": "\u00a7 1239.2   Requirements for gates and enclosures.",
+      "part": "1239",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2023-01-23",
+      "amendment_date": "2023-01-23",
+      "issue_date": "2023-01-23",
+      "identifier": "1239.2",
+      "name": "\u00a7 1239.2   Requirements for gates and enclosures.",
+      "part": "1239",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "16",
+    "part": "1239",
+    "result_count": "7",
+    "latest_amendment_date": "2023-01-23",
+    "latest_issue_date": "2023-01-23"
+  }
+}

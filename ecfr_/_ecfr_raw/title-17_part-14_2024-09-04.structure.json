@@ -1,0 +1,168 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17246626,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5974024,
+      "children": [
+        {
+          "identifier": "14",
+          "label": "Part 14\u2014Rules Relating to Suspension or Disbarment from Appearance and Practice",
+          "label_level": "Part 14",
+          "label_description": "Rules Relating to Suspension or Disbarment from Appearance and Practice",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 13394,
+          "children": [
+            {
+              "identifier": "14.1",
+              "label": "\u00a7 14.1 Scope.",
+              "label_level": "\u00a7 14.1",
+              "label_description": "Scope.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 732
+            },
+            {
+              "identifier": "14.2",
+              "label": "\u00a7 14.2 Definitions of appearance and practice.",
+              "label_level": "\u00a7 14.2",
+              "label_description": "Definitions of appearance and practice.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1131
+            },
+            {
+              "identifier": "14.3",
+              "label": "\u00a7 14.3 Hearings.",
+              "label_level": "\u00a7 14.3",
+              "label_description": "Hearings.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 657
+            },
+            {
+              "identifier": "14.4",
+              "label": "\u00a7 14.4 Violation of Commodity Exchange Act.",
+              "label_level": "\u00a7 14.4",
+              "label_description": "Violation of Commodity Exchange Act.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 645
+            },
+            {
+              "identifier": "14.5",
+              "label": "\u00a7 14.5 Criminal conviction.",
+              "label_level": "\u00a7 14.5",
+              "label_description": "Criminal conviction.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 871
+            },
+            {
+              "identifier": "14.6",
+              "label": "\u00a7 14.6 Disbarment or suspension by licensing authority.",
+              "label_level": "\u00a7 14.6",
+              "label_description": "Disbarment or suspension by licensing authority.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1239
+            },
+            {
+              "identifier": "14.7",
+              "label": "\u00a7 14.7 Finding of violation of Commodity Exchange Act or Federal securities laws in another proceeding.",
+              "label_level": "\u00a7 14.7",
+              "label_description": "Finding of violation of Commodity Exchange Act or Federal securities laws in another proceeding.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4172
+            },
+            {
+              "identifier": "14.8",
+              "label": "\u00a7 14.8 Lack of requisite qualifications, character and integrity.",
+              "label_level": "\u00a7 14.8",
+              "label_description": "Lack of requisite qualifications, character and integrity.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1833
+            },
+            {
+              "identifier": "14.9",
+              "label": "\u00a7 14.9 Duty to file information concerning adverse judicial or administrative action.",
+              "label_level": "\u00a7 14.9",
+              "label_description": "Duty to file information concerning adverse judicial or administrative action.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 1438
+            },
+            {
+              "identifier": "14.10",
+              "label": "\u00a7 14.10 Reinstatement.",
+              "label_level": "\u00a7 14.10",
+              "label_description": "Reinstatement.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 676
+            }
+          ],
+          "descendant_range": "14.1 \u2013 14.10"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

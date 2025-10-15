@@ -1,0 +1,1400 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37784782,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI\u2014Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1938493,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1744277,
+          "children": [
+            {
+              "identifier": "614",
+              "label": "Part 614\u2014Loan Policies and Operations",
+              "label_level": "Part 614",
+              "label_description": "Loan Policies and Operations",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 214420,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014Lending Authorities",
+                  "label_level": "Subpart A",
+                  "label_description": "Lending Authorities",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 27785,
+                  "children": [
+                    {
+                      "identifier": "614.4000",
+                      "label": "\u00a7 614.4000 Farm Credit Banks.",
+                      "label_level": "\u00a7 614.4000",
+                      "label_description": "Farm Credit Banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5085
+                    },
+                    {
+                      "identifier": "614.4010",
+                      "label": "\u00a7 614.4010 Agricultural credit banks.",
+                      "label_level": "\u00a7 614.4010",
+                      "label_description": "Agricultural credit banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 7731
+                    },
+                    {
+                      "identifier": "614.4020",
+                      "label": "\u00a7 614.4020 Banks for cooperatives.",
+                      "label_level": "\u00a7 614.4020",
+                      "label_description": "Banks for cooperatives.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3426
+                    },
+                    {
+                      "identifier": "614.4030",
+                      "label": "\u00a7 614.4030 Federal land credit associations.",
+                      "label_level": "\u00a7 614.4030",
+                      "label_description": "Federal land credit associations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2819
+                    },
+                    {
+                      "identifier": "614.4040",
+                      "label": "\u00a7 614.4040 Production credit associations.",
+                      "label_level": "\u00a7 614.4040",
+                      "label_description": "Production credit associations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2020-12-23T01:00:07-0500",
+                      "size": 3224
+                    },
+                    {
+                      "identifier": "614.4050",
+                      "label": "\u00a7 614.4050 Agricultural credit associations.",
+                      "label_level": "\u00a7 614.4050",
+                      "label_description": "Agricultural credit associations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2020-12-23T01:00:07-0500",
+                      "size": 3762
+                    },
+                    {
+                      "identifier": "614.4055",
+                      "label": "\u00a7 614.4055 Federal Agricultural Mortgage Corporation loan participations.",
+                      "label_level": "\u00a7 614.4055",
+                      "label_description": "Federal Agricultural Mortgage Corporation loan participations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 963
+                    },
+                    {
+                      "identifier": "614.4060",
+                      "label": "\u00a7 614.4060 Affiliates established pursuant to section 8.5(e)(1) of the Farm Credit Act of 1971.",
+                      "label_level": "\u00a7 614.4060",
+                      "label_description": "Affiliates established pursuant to section 8.5(e)(1) of the Farm Credit Act of 1971.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 775
+                    }
+                  ],
+                  "descendant_range": "614.4000 \u2013 614.4060"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Chartered Territories",
+                  "label_level": "Subpart B",
+                  "label_description": "Chartered Territories",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 3888,
+                  "children": [
+                    {
+                      "identifier": "614.4070",
+                      "label": "\u00a7 614.4070 Loans and chartered territory\u2014Farm Credit Banks, agricultural credit banks, Federal land bank associations, Federal land credit associations, production credit associations, and agricultural credit associations.",
+                      "label_level": "\u00a7 614.4070",
+                      "label_description": "Loans and chartered territory\u2014Farm Credit Banks, agricultural credit banks, Federal land bank associations, Federal land credit associations, production credit associations, and agricultural credit associations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3265
+                    },
+                    {
+                      "identifier": "614.4080",
+                      "label": "\u00a7 614.4080 Loans and chartered territory\u2014banks for cooperatives.",
+                      "label_level": "\u00a7 614.4080",
+                      "label_description": "Loans and chartered territory\u2014banks for cooperatives.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 623
+                    }
+                  ],
+                  "descendant_range": "614.4070 \u2013 614.4080"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Bank/Association Lending Relationship",
+                  "label_level": "Subpart C",
+                  "label_description": "Bank/Association Lending Relationship",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 9995,
+                  "children": [
+                    {
+                      "identifier": "614.4100",
+                      "label": "\u00a7 614.4100 Policies governing lending through Federal land bank associations.",
+                      "label_level": "\u00a7 614.4100",
+                      "label_description": "Policies governing lending through Federal land bank associations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1547
+                    },
+                    {
+                      "identifier": "614.4110",
+                      "label": "\u00a7 614.4110 Transfer of direct lending authority to Federal land bank associations and agricultural credit associations.",
+                      "label_level": "\u00a7 614.4110",
+                      "label_description": "Transfer of direct lending authority to Federal land bank associations and agricultural credit associations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1319
+                    },
+                    {
+                      "identifier": "614.4120",
+                      "label": "\u00a7 614.4120 Policies governing extensions of credit to direct lender associations and OFIs.",
+                      "label_level": "\u00a7 614.4120",
+                      "label_description": "Policies governing extensions of credit to direct lender associations and OFIs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1674
+                    },
+                    {
+                      "identifier": "614.4125",
+                      "label": "\u00a7 614.4125 Funding and discount relationships between Farm Credit Banks or agricultural credit banks and direct lender associations.",
+                      "label_level": "\u00a7 614.4125",
+                      "label_description": "Funding and discount relationships between Farm Credit Banks or agricultural credit banks and direct lender associations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3945
+                    },
+                    {
+                      "identifier": "614.4130",
+                      "label": "\u00a7 614.4130 Funding and discount relationships between Farm Credit Banks or agricultural credit banks and OFIs.",
+                      "label_level": "\u00a7 614.4130",
+                      "label_description": "Funding and discount relationships between Farm Credit Banks or agricultural credit banks and OFIs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1510
+                    }
+                  ],
+                  "descendant_range": "614.4100 \u2013 614.4130"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014General Loan Policies for Banks and Associations",
+                  "label_level": "Subpart D",
+                  "label_description": "General Loan Policies for Banks and Associations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 15043,
+                  "children": [
+                    {
+                      "identifier": "614.4150",
+                      "label": "\u00a7 614.4150 Lending policies and loan underwriting standards.",
+                      "label_level": "\u00a7 614.4150",
+                      "label_description": "Lending policies and loan underwriting standards.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2101
+                    },
+                    {
+                      "identifier": "614.4155",
+                      "label": "\u00a7 614.4155 Interest rates.",
+                      "label_level": "\u00a7 614.4155",
+                      "label_description": "Interest rates.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1047
+                    },
+                    {
+                      "identifier": "614.4160",
+                      "label": "\u00a7 614.4160 Differential interest rate programs.",
+                      "label_level": "\u00a7 614.4160",
+                      "label_description": "Differential interest rate programs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1000
+                    },
+                    {
+                      "identifier": "614.4165",
+                      "label": "\u00a7 614.4165 Young, beginning, and small farmers and ranchers.",
+                      "label_level": "\u00a7 614.4165",
+                      "label_description": "Young, beginning, and small farmers and ranchers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-02-27T19:50:15-0500",
+                      "size": 6109
+                    },
+                    {
+                      "identifier": "614.4170",
+                      "label": "\u00a7 614.4170 General.",
+                      "label_level": "\u00a7 614.4170",
+                      "label_description": "General.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3390
+                    },
+                    {
+                      "identifier": "614.4175",
+                      "label": "\u00a7 614.4175 Uninsured voluntary and involuntary accounts.",
+                      "label_level": "\u00a7 614.4175",
+                      "label_description": "Uninsured voluntary and involuntary accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1396
+                    }
+                  ],
+                  "descendant_range": "614.4150 \u2013 614.4175"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E\u2014Loan Terms and Conditions",
+                  "label_level": "Subpart E",
+                  "label_description": "Loan Terms and Conditions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 8020,
+                  "children": [
+                    {
+                      "identifier": "614.4200",
+                      "label": "\u00a7 614.4200 General requirements.",
+                      "label_level": "\u00a7 614.4200",
+                      "label_description": "General requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2020-12-23T01:00:07-0500",
+                      "size": 4584
+                    },
+                    {
+                      "identifier": "614.4231",
+                      "label": "\u00a7 614.4231 Certain seasonal commodity loans to cooperatives.",
+                      "label_level": "\u00a7 614.4231",
+                      "label_description": "Certain seasonal commodity loans to cooperatives.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 823
+                    },
+                    {
+                      "identifier": "614.4232",
+                      "label": "\u00a7 614.4232 Loans to domestic lessors.",
+                      "label_level": "\u00a7 614.4232",
+                      "label_description": "Loans to domestic lessors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1130
+                    },
+                    {
+                      "identifier": "614.4233",
+                      "label": "\u00a7 614.4233 International loans.",
+                      "label_level": "\u00a7 614.4233",
+                      "label_description": "International loans.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1483
+                    }
+                  ],
+                  "descendant_range": "614.4200 \u2013 614.4233"
+                },
+                {
+                  "identifier": "F",
+                  "label": "Subpart F\u2014Collateral Evaluation Requirements",
+                  "label_level": "Subpart F",
+                  "label_description": "Collateral Evaluation Requirements",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 27137,
+                  "children": [
+                    {
+                      "identifier": "614.4240",
+                      "label": "\u00a7 614.4240 Collateral definitions.",
+                      "label_level": "\u00a7 614.4240",
+                      "label_description": "Collateral definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 9376
+                    },
+                    {
+                      "identifier": "614.4245",
+                      "label": "\u00a7 614.4245 Collateral evaluation policies.",
+                      "label_level": "\u00a7 614.4245",
+                      "label_description": "Collateral evaluation policies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1950
+                    },
+                    {
+                      "identifier": "614.4250",
+                      "label": "\u00a7 614.4250 Collateral evaluation standards.",
+                      "label_level": "\u00a7 614.4250",
+                      "label_description": "Collateral evaluation standards.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2380
+                    },
+                    {
+                      "identifier": "614.4255",
+                      "label": "\u00a7 614.4255 Independence requirements.",
+                      "label_level": "\u00a7 614.4255",
+                      "label_description": "Independence requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2881
+                    },
+                    {
+                      "identifier": "614.4260",
+                      "label": "\u00a7 614.4260 Evaluation requirements.",
+                      "label_level": "\u00a7 614.4260",
+                      "label_description": "Evaluation requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4800
+                    },
+                    {
+                      "identifier": "614.4265",
+                      "label": "\u00a7 614.4265 Real property evaluations.",
+                      "label_level": "\u00a7 614.4265",
+                      "label_description": "Real property evaluations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2645
+                    },
+                    {
+                      "identifier": "614.4266",
+                      "label": "\u00a7 614.4266 Personal and intangible property evaluations.",
+                      "label_level": "\u00a7 614.4266",
+                      "label_description": "Personal and intangible property evaluations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1899
+                    },
+                    {
+                      "identifier": "614.4267",
+                      "label": "\u00a7 614.4267 Professional association membership; competency.",
+                      "label_level": "\u00a7 614.4267",
+                      "label_description": "Professional association membership; competency.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1206
+                    }
+                  ],
+                  "descendant_range": "614.4240 \u2013 614.4267"
+                },
+                {
+                  "identifier": "G",
+                  "label": "Subpart G [Reserved]",
+                  "label_level": "Subpart G",
+                  "label_description": "Subpart G [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "H",
+                  "label": "Subpart H\u2014Loan Purchases and Sales",
+                  "label_level": "Subpart H",
+                  "label_description": "Loan Purchases and Sales",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 16858,
+                  "children": [
+                    {
+                      "identifier": "614.4325",
+                      "label": "\u00a7 614.4325 Purchase and sale of interests in loans.",
+                      "label_level": "\u00a7 614.4325",
+                      "label_description": "Purchase and sale of interests in loans.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 10953
+                    },
+                    {
+                      "identifier": "614.4330",
+                      "label": "\u00a7 614.4330 Loan participations.",
+                      "label_level": "\u00a7 614.4330",
+                      "label_description": "Loan participations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1911
+                    },
+                    {
+                      "identifier": "614.4335",
+                      "label": "\u00a7 614.4335 Borrower stock requirements.",
+                      "label_level": "\u00a7 614.4335",
+                      "label_description": "Borrower stock requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2680
+                    },
+                    {
+                      "identifier": "614.4337",
+                      "label": "\u00a7 614.4337 Disclosure to borrowers.",
+                      "label_level": "\u00a7 614.4337",
+                      "label_description": "Disclosure to borrowers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1314
+                    }
+                  ],
+                  "descendant_range": "614.4325 \u2013 614.4337"
+                },
+                {
+                  "identifier": "I",
+                  "label": "Subpart I\u2014Loss-Sharing Agreements",
+                  "label_level": "Subpart I",
+                  "label_description": "Loss-Sharing Agreements",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 2084,
+                  "children": [
+                    {
+                      "identifier": "614.4340",
+                      "label": "\u00a7 614.4340 General.",
+                      "label_level": "\u00a7 614.4340",
+                      "label_description": "General.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1556
+                    },
+                    {
+                      "identifier": "614.4345",
+                      "label": "\u00a7 614.4345 Guaranty agreements.",
+                      "label_level": "\u00a7 614.4345",
+                      "label_description": "Guaranty agreements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 528
+                    }
+                  ],
+                  "descendant_range": "614.4340 \u2013 614.4345"
+                },
+                {
+                  "identifier": "J",
+                  "label": "Subpart J\u2014Lending and Leasing Limits",
+                  "label_level": "Subpart J",
+                  "label_description": "Lending and Leasing Limits",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 28264,
+                  "children": [
+                    {
+                      "identifier": "614.4350",
+                      "label": "\u00a7 614.4350 Definitions.",
+                      "label_level": "\u00a7 614.4350",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2262
+                    },
+                    {
+                      "identifier": "614.4351",
+                      "label": "\u00a7 614.4351 Computation of lending and leasing limit base.",
+                      "label_level": "\u00a7 614.4351",
+                      "label_description": "Computation of lending and leasing limit base.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 1164
+                    },
+                    {
+                      "identifier": "614.4352",
+                      "label": "\u00a7 614.4352 Farm Credit Banks and agricultural credit banks.",
+                      "label_level": "\u00a7 614.4352",
+                      "label_description": "Farm Credit Banks and agricultural credit banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1272
+                    },
+                    {
+                      "identifier": "614.4353",
+                      "label": "\u00a7 614.4353 Direct lender associations.",
+                      "label_level": "\u00a7 614.4353",
+                      "label_description": "Direct lender associations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 600
+                    },
+                    {
+                      "identifier": "614.4354",
+                      "label": "\u00a7 614.4354 [Reserved]",
+                      "label_level": "\u00a7 614.4354",
+                      "label_description": "\u00a7 614.4354 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 228
+                    },
+                    {
+                      "identifier": "614.4355",
+                      "label": "\u00a7 614.4355 Banks for cooperatives.",
+                      "label_level": "\u00a7 614.4355",
+                      "label_description": "Banks for cooperatives.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1572
+                    },
+                    {
+                      "identifier": "614.4356",
+                      "label": "\u00a7 614.4356 Farm Credit Leasing Services Corporation.",
+                      "label_level": "\u00a7 614.4356",
+                      "label_description": "Farm Credit Leasing Services Corporation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 624
+                    },
+                    {
+                      "identifier": "614.4357",
+                      "label": "\u00a7 614.4357 Banks for cooperatives look-through notes.",
+                      "label_level": "\u00a7 614.4357",
+                      "label_description": "Banks for cooperatives look-through notes.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1672
+                    },
+                    {
+                      "identifier": "614.4358",
+                      "label": "\u00a7 614.4358 Computation of obligations.",
+                      "label_level": "\u00a7 614.4358",
+                      "label_description": "Computation of obligations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4279
+                    },
+                    {
+                      "identifier": "614.4359",
+                      "label": "\u00a7 614.4359 Attribution rules.",
+                      "label_level": "\u00a7 614.4359",
+                      "label_description": "Attribution rules.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 8128
+                    },
+                    {
+                      "identifier": "614.4360",
+                      "label": "\u00a7 614.4360 Lending and leasing limit violations.",
+                      "label_level": "\u00a7 614.4360",
+                      "label_description": "Lending and leasing limit violations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2969
+                    },
+                    {
+                      "identifier": "614.4361",
+                      "label": "\u00a7 614.4361 Transition.",
+                      "label_level": "\u00a7 614.4361",
+                      "label_description": "Transition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1273
+                    },
+                    {
+                      "identifier": "614.4362",
+                      "label": "\u00a7 614.4362 Loan and lease concentration risk mitigation policy.",
+                      "label_level": "\u00a7 614.4362",
+                      "label_description": "Loan and lease concentration risk mitigation policy.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2221
+                    }
+                  ],
+                  "descendant_range": "614.4350 \u2013 614.4362"
+                },
+                {
+                  "identifier": "K-L",
+                  "label": "Subparts K-L [Reserved]",
+                  "label_level": "Subparts K-L",
+                  "label_description": "Subparts K-L [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "M",
+                  "label": "Subpart M\u2014Loan Approval Requirements",
+                  "label_level": "Subpart M",
+                  "label_description": "Loan Approval Requirements",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 4523,
+                  "children": [
+                    {
+                      "identifier": "614.4450",
+                      "label": "\u00a7 614.4450 General requirements.",
+                      "label_level": "\u00a7 614.4450",
+                      "label_description": "General requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 379
+                    },
+                    {
+                      "identifier": "614.4460",
+                      "label": "\u00a7 614.4460 Loan approval responsibility.",
+                      "label_level": "\u00a7 614.4460",
+                      "label_description": "Loan approval responsibility.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2107
+                    },
+                    {
+                      "identifier": "614.4470",
+                      "label": "\u00a7 614.4470 Loans subject to bank approval.",
+                      "label_level": "\u00a7 614.4470",
+                      "label_description": "Loans subject to bank approval.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2037
+                    }
+                  ],
+                  "descendant_range": "614.4450 \u2013 614.4470"
+                },
+                {
+                  "identifier": "N",
+                  "label": "Subpart N [Reserved]",
+                  "label_level": "Subpart N",
+                  "label_description": "Subpart N [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "O",
+                  "label": "Subpart O\u2014Special Lending Programs",
+                  "label_level": "Subpart O",
+                  "label_description": "Special Lending Programs",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 4480,
+                  "children": [
+                    {
+                      "identifier": "614.4525",
+                      "label": "\u00a7 614.4525 General.",
+                      "label_level": "\u00a7 614.4525",
+                      "label_description": "General.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2531
+                    },
+                    {
+                      "identifier": "614.4530",
+                      "label": "\u00a7 614.4530 Special loans, production credit associations and agricultural credit associations.",
+                      "label_level": "\u00a7 614.4530",
+                      "label_description": "Special loans, production credit associations and agricultural credit associations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1949
+                    }
+                  ],
+                  "descendant_range": "614.4525 \u2013 614.4530"
+                },
+                {
+                  "identifier": "P",
+                  "label": "Subpart P\u2014Farm Credit Bank and Agricultural Credit Bank Financing of Other Financing Institutions",
+                  "label_level": "Subpart P",
+                  "label_description": "Farm Credit Bank and Agricultural Credit Bank Financing of Other Financing Institutions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 14240,
+                  "children": [
+                    {
+                      "identifier": "614.4540",
+                      "label": "\u00a7 614.4540 Other financing institution access to Farm Credit Banks and agricultural credit banks for funding, discount, and other similar financial assistance.",
+                      "label_level": "\u00a7 614.4540",
+                      "label_description": "Other financing institution access to Farm Credit Banks and agricultural credit banks for funding, discount, and other similar financial assistance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3749
+                    },
+                    {
+                      "identifier": "614.4550",
+                      "label": "\u00a7 614.4550 Place of discount.",
+                      "label_level": "\u00a7 614.4550",
+                      "label_description": "Place of discount.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 976
+                    },
+                    {
+                      "identifier": "614.4560",
+                      "label": "\u00a7 614.4560 Requirements for OFI funding relationships.",
+                      "label_level": "\u00a7 614.4560",
+                      "label_description": "Requirements for OFI funding relationships.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2497
+                    },
+                    {
+                      "identifier": "614.4570",
+                      "label": "\u00a7 614.4570 Recourse and security.",
+                      "label_level": "\u00a7 614.4570",
+                      "label_description": "Recourse and security.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1625
+                    },
+                    {
+                      "identifier": "614.4580",
+                      "label": "\u00a7 614.4580 Limitation on the extension of funding, discount and other similar financial assistance to an OFI.",
+                      "label_level": "\u00a7 614.4580",
+                      "label_description": "Limitation on the extension of funding, discount and other similar financial assistance to an OFI.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1232
+                    },
+                    {
+                      "identifier": "614.4590",
+                      "label": "\u00a7 614.4590 Equitable treatment of OFIs and Farm Credit System associations.",
+                      "label_level": "\u00a7 614.4590",
+                      "label_description": "Equitable treatment of OFIs and Farm Credit System associations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2441
+                    },
+                    {
+                      "identifier": "614.4595",
+                      "label": "\u00a7 614.4595 Public disclosure about OFIs.",
+                      "label_level": "\u00a7 614.4595",
+                      "label_description": "Public disclosure about OFIs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 757
+                    },
+                    {
+                      "identifier": "614.4600",
+                      "label": "\u00a7 614.4600 Insolvency of an OFI.",
+                      "label_level": "\u00a7 614.4600",
+                      "label_description": "Insolvency of an OFI.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 963
+                    }
+                  ],
+                  "descendant_range": "614.4540 \u2013 614.4600"
+                },
+                {
+                  "identifier": "Q",
+                  "label": "Subpart Q\u2014Banks for Cooperatives and Agricultural Credit Banks Financing International Trade",
+                  "label_level": "Subpart Q",
+                  "label_description": "Banks for Cooperatives and Agricultural Credit Banks Financing International Trade",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 12812,
+                  "children": [
+                    {
+                      "identifier": "614.4700",
+                      "label": "\u00a7 614.4700 Financing foreign trade receivables.",
+                      "label_level": "\u00a7 614.4700",
+                      "label_description": "Financing foreign trade receivables.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3666
+                    },
+                    {
+                      "identifier": "614.4710",
+                      "label": "\u00a7 614.4710 [Reserved]",
+                      "label_level": "\u00a7 614.4710",
+                      "label_description": "\u00a7 614.4710 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 228
+                    },
+                    {
+                      "identifier": "614.4720",
+                      "label": "\u00a7 614.4720 Letters of credit.",
+                      "label_level": "\u00a7 614.4720",
+                      "label_description": "Letters of credit.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1605
+                    },
+                    {
+                      "identifier": "614.4800",
+                      "label": "\u00a7 614.4800 Guarantees and contracts of suretyship.",
+                      "label_level": "\u00a7 614.4800",
+                      "label_description": "Guarantees and contracts of suretyship.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1237
+                    },
+                    {
+                      "identifier": "614.4810",
+                      "label": "\u00a7 614.4810 Standby letters of credit.",
+                      "label_level": "\u00a7 614.4810",
+                      "label_description": "Standby letters of credit.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1241
+                    },
+                    {
+                      "identifier": "614.4900",
+                      "label": "\u00a7 614.4900 Foreign exchange.",
+                      "label_level": "\u00a7 614.4900",
+                      "label_description": "Foreign exchange.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4835
+                    }
+                  ],
+                  "descendant_range": "614.4700 \u2013 614.4900"
+                },
+                {
+                  "identifier": "R",
+                  "label": "Subpart R\u2014Secondary Market Authorities",
+                  "label_level": "Subpart R",
+                  "label_description": "Secondary Market Authorities",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 879,
+                  "children": [
+                    {
+                      "identifier": "614.4910",
+                      "label": "\u00a7 614.4910 Basic authorities.",
+                      "label_level": "\u00a7 614.4910",
+                      "label_description": "Basic authorities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 879
+                    }
+                  ],
+                  "descendant_range": "614.4910"
+                },
+                {
+                  "identifier": "S",
+                  "label": "Subpart S\u2014Flood Insurance Requirements",
+                  "label_level": "Subpart S",
+                  "label_description": "Flood Insurance Requirements",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 38412,
+                  "children": [
+                    {
+                      "identifier": "614.4920",
+                      "label": "\u00a7 614.4920 Purpose and scope.",
+                      "label_level": "\u00a7 614.4920",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 789
+                    },
+                    {
+                      "identifier": "614.4925",
+                      "label": "\u00a7 614.4925 Definitions.",
+                      "label_level": "\u00a7 614.4925",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 6322
+                    },
+                    {
+                      "identifier": "614.4930",
+                      "label": "\u00a7 614.4930 Requirement to purchase flood insurance where available.",
+                      "label_level": "\u00a7 614.4930",
+                      "label_description": "Requirement to purchase flood insurance where available.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4398
+                    },
+                    {
+                      "identifier": "614.4932",
+                      "label": "\u00a7 614.4932 Exemptions.",
+                      "label_level": "\u00a7 614.4932",
+                      "label_description": "Exemptions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1525
+                    },
+                    {
+                      "identifier": "614.4935",
+                      "label": "\u00a7 614.4935 Escrow requirement.",
+                      "label_level": "\u00a7 614.4935",
+                      "label_description": "Escrow requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 7558
+                    },
+                    {
+                      "identifier": "614.4940",
+                      "label": "\u00a7 614.4940 Required use of standard flood hazard determination form.",
+                      "label_level": "\u00a7 614.4940",
+                      "label_description": "Required use of standard flood hazard determination form.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1094
+                    },
+                    {
+                      "identifier": "614.4945",
+                      "label": "\u00a7 614.4945 Force placement of flood insurance.",
+                      "label_level": "\u00a7 614.4945",
+                      "label_description": "Force placement of flood insurance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2806
+                    },
+                    {
+                      "identifier": "614.4950",
+                      "label": "\u00a7 614.4950 Determination fees.",
+                      "label_level": "\u00a7 614.4950",
+                      "label_description": "Determination fees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1869
+                    },
+                    {
+                      "identifier": "614.4955",
+                      "label": "\u00a7 614.4955 Notice of special flood hazards and availability of Federal disaster relief assistance.",
+                      "label_level": "\u00a7 614.4955",
+                      "label_description": "Notice of special flood hazards and availability of Federal disaster relief assistance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4064
+                    },
+                    {
+                      "identifier": "614.4960",
+                      "label": "\u00a7 614.4960 Notice of servicer's identity.",
+                      "label_level": "\u00a7 614.4960",
+                      "label_description": "Notice of servicer's identity.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1453
+                    },
+                    {
+                      "identifier": "Appendix A to Subpart S of Part 614",
+                      "label": "Appendix A to Subpart S of Part 614\u2014Sample Form of Notice of Special Flood Hazards and Availability of Federal Disaster Relief Assistance\n",
+                      "label_level": "Appendix A to Subpart S of Part 614",
+                      "label_description": "Sample Form of Notice of Special Flood Hazards and Availability of Federal Disaster Relief Assistance\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5034
+                    },
+                    {
+                      "identifier": "Appendix B to Subpart S of Part 614",
+                      "label": "Appendix B to Subpart S of Part 614\u2014Sample Clause for Option to Escrow for Outstanding Loans\n",
+                      "label_level": "Appendix B to Subpart S of Part 614",
+                      "label_description": "Sample Clause for Option to Escrow for Outstanding Loans\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 1500
+                    }
+                  ],
+                  "descendant_range": "614.4920 \u2013 614.4960"
+                }
+              ],
+              "descendant_range": "614.4000 \u2013 614.4960"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

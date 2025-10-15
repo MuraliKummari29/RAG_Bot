@@ -1,0 +1,154 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2644846,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2392769,
+          "children": [
+            {
+              "identifier": "711",
+              "label": "Part 711 - Management Official Interlocks",
+              "label_level": "Part 711",
+              "label_description": "Management Official Interlocks",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 18227,
+              "children": [
+                {
+                  "identifier": "711.1",
+                  "label": "\u00a7 711.1 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 711.1",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1242
+                },
+                {
+                  "identifier": "711.2",
+                  "label": "\u00a7 711.2 Definitions.",
+                  "label_level": "\u00a7 711.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 7409
+                },
+                {
+                  "identifier": "711.3",
+                  "label": "\u00a7 711.3 Prohibitions.",
+                  "label_level": "\u00a7 711.3",
+                  "label_description": "Prohibitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1752
+                },
+                {
+                  "identifier": "711.4",
+                  "label": "\u00a7 711.4 Interlocking relationships permitted by statute.",
+                  "label_level": "\u00a7 711.4",
+                  "label_description": "Interlocking relationships permitted by statute.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3117
+                },
+                {
+                  "identifier": "711.5",
+                  "label": "\u00a7 711.5 Small market share exemption.",
+                  "label_level": "\u00a7 711.5",
+                  "label_description": "Small market share exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1207
+                },
+                {
+                  "identifier": "711.6",
+                  "label": "\u00a7 711.6 General exemption.",
+                  "label_level": "\u00a7 711.6",
+                  "label_description": "General exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1708
+                },
+                {
+                  "identifier": "711.7",
+                  "label": "\u00a7 711.7 Change in circumstances.",
+                  "label_level": "\u00a7 711.7",
+                  "label_description": "Change in circumstances.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1237
+                },
+                {
+                  "identifier": "711.8",
+                  "label": "\u00a7 711.8 Enforcement.",
+                  "label_level": "\u00a7 711.8",
+                  "label_description": "Enforcement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 555
+                }
+              ],
+              "descendant_range": "711.1 \u2013 711.8"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

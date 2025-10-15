@@ -1,0 +1,128 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37834201,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 11377287,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 11313715,
+          "children": [
+            {
+              "identifier": "246",
+              "label": "Part 246\u2014Supervision and Regulation Assessments of Fees (Regulation TT)",
+              "label_level": "Part 246",
+              "label_description": "Supervision and Regulation Assessments of Fees (Regulation TT)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "4"
+              ],
+              "size": 26179,
+              "children": [
+                {
+                  "identifier": "246.1",
+                  "label": "\u00a7 246.1 Authority, purpose and scope.",
+                  "label_level": "\u00a7 246.1",
+                  "label_description": "Authority, purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2021-03-02T21:20:07-0500",
+                  "size": 2496
+                },
+                {
+                  "identifier": "246.2",
+                  "label": "\u00a7 246.2 Definitions.",
+                  "label_level": "\u00a7 246.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2021-01-08T21:00:06-0500",
+                  "size": 3001
+                },
+                {
+                  "identifier": "246.3",
+                  "label": "\u00a7 246.3 Assessed companies.",
+                  "label_level": "\u00a7 246.3",
+                  "label_description": "Assessed companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2021-01-08T21:00:06-0500",
+                  "size": 3251
+                },
+                {
+                  "identifier": "246.4",
+                  "label": "\u00a7 246.4 Assessments.",
+                  "label_level": "\u00a7 246.4",
+                  "label_description": "Assessments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2024-01-03T18:50:10-0500",
+                  "size": 14426
+                },
+                {
+                  "identifier": "246.5",
+                  "label": "\u00a7 246.5 Notice of assessment and appeal.",
+                  "label_level": "\u00a7 246.5",
+                  "label_description": "Notice of assessment and appeal.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1276
+                },
+                {
+                  "identifier": "246.6",
+                  "label": "\u00a7 246.6 Collection of assessments; payment of interest.",
+                  "label_level": "\u00a7 246.6",
+                  "label_description": "Collection of assessments; payment of interest.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1729
+                }
+              ],
+              "descendant_range": "246.1 \u2013 246.6"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39785295,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII\u2014Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2548189,
+      "children": [
+        {
+          "identifier": "C",
+          "label": "Subchapter C\u2014Enterprises",
+          "label_level": "Subchapter C",
+          "label_description": "Enterprises",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 617366,
+          "children": [
+            {
+              "identifier": "1250",
+              "label": "Part 1250\u2014Flood Insurance",
+              "label_level": "Part 1250",
+              "label_description": "Flood Insurance",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 4488,
+              "children": [
+                {
+                  "identifier": "1250.1",
+                  "label": "\u00a7 1250.1 Purpose.",
+                  "label_level": "\u00a7 1250.1",
+                  "label_description": "Purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 654
+                },
+                {
+                  "identifier": "1250.2",
+                  "label": "\u00a7 1250.2 Procedural requirements.",
+                  "label_level": "\u00a7 1250.2",
+                  "label_description": "Procedural requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1517
+                },
+                {
+                  "identifier": "1250.3",
+                  "label": "\u00a7 1250.3 Civil money penalties.",
+                  "label_level": "\u00a7 1250.3",
+                  "label_description": "Civil money penalties.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2025-01-17T20:51:20-0500",
+                  "size": 2317
+                }
+              ],
+              "descendant_range": "1250.1 \u2013 1250.3"
+            }
+          ],
+          "descendant_range": "1240 \u2013 1254"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

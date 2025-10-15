@@ -1,0 +1,747 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39785242,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI\u2014Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941550,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1747611,
+          "children": [
+            {
+              "identifier": "622",
+              "label": "Part 622\u2014Rules of Practice and Procedure",
+              "label_level": "Part 622",
+              "label_description": "Rules of Practice and Procedure",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 66677,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014Rules Applicable to Formal Hearings",
+                  "label_level": "Subpart A",
+                  "label_description": "Rules Applicable to Formal Hearings",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 41118,
+                  "children": [
+                    {
+                      "identifier": "622.1",
+                      "label": "\u00a7 622.1 Scope of regulations.",
+                      "label_level": "\u00a7 622.1",
+                      "label_description": "Scope of regulations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 994
+                    },
+                    {
+                      "identifier": "622.2",
+                      "label": "\u00a7 622.2 Definitions.",
+                      "label_level": "\u00a7 622.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1605
+                    },
+                    {
+                      "identifier": "622.3",
+                      "label": "\u00a7 622.3 Appearance and practice.",
+                      "label_level": "\u00a7 622.3",
+                      "label_description": "Appearance and practice.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2477
+                    },
+                    {
+                      "identifier": "622.4",
+                      "label": "\u00a7 622.4 Commencement of proceedings.",
+                      "label_level": "\u00a7 622.4",
+                      "label_description": "Commencement of proceedings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 983
+                    },
+                    {
+                      "identifier": "622.5",
+                      "label": "\u00a7 622.5 Answer.",
+                      "label_level": "\u00a7 622.5",
+                      "label_description": "Answer.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2439
+                    },
+                    {
+                      "identifier": "622.6",
+                      "label": "\u00a7 622.6 Opportunity for informal settlement.",
+                      "label_level": "\u00a7 622.6",
+                      "label_description": "Opportunity for informal settlement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 856
+                    },
+                    {
+                      "identifier": "622.7",
+                      "label": "\u00a7 622.7 Conduct of hearings.",
+                      "label_level": "\u00a7 622.7",
+                      "label_description": "Conduct of hearings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 8222
+                    },
+                    {
+                      "identifier": "622.8",
+                      "label": "\u00a7 622.8 Rules of evidence.",
+                      "label_level": "\u00a7 622.8",
+                      "label_description": "Rules of evidence.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1517
+                    },
+                    {
+                      "identifier": "622.9",
+                      "label": "\u00a7 622.9 Subpoenas.",
+                      "label_level": "\u00a7 622.9",
+                      "label_description": "Subpoenas.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3696
+                    },
+                    {
+                      "identifier": "622.10",
+                      "label": "\u00a7 622.10 Depositions.",
+                      "label_level": "\u00a7 622.10",
+                      "label_description": "Depositions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4040
+                    },
+                    {
+                      "identifier": "622.11",
+                      "label": "\u00a7 622.11 Motions.",
+                      "label_level": "\u00a7 622.11",
+                      "label_description": "Motions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2531
+                    },
+                    {
+                      "identifier": "622.12",
+                      "label": "\u00a7 622.12 Proposed findings and conclusions; recommended decision.",
+                      "label_level": "\u00a7 622.12",
+                      "label_description": "Proposed findings and conclusions; recommended decision.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1842
+                    },
+                    {
+                      "identifier": "622.13",
+                      "label": "\u00a7 622.13 Exceptions.",
+                      "label_level": "\u00a7 622.13",
+                      "label_description": "Exceptions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1199
+                    },
+                    {
+                      "identifier": "622.14",
+                      "label": "\u00a7 622.14 Briefs.",
+                      "label_level": "\u00a7 622.14",
+                      "label_description": "Briefs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 995
+                    },
+                    {
+                      "identifier": "622.15",
+                      "label": "\u00a7 622.15 Oral argument before the Board.",
+                      "label_level": "\u00a7 622.15",
+                      "label_description": "Oral argument before the Board.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 742
+                    },
+                    {
+                      "identifier": "622.16",
+                      "label": "\u00a7 622.16 Notice of submission to the Board.",
+                      "label_level": "\u00a7 622.16",
+                      "label_description": "Notice of submission to the Board.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 648
+                    },
+                    {
+                      "identifier": "622.17",
+                      "label": "\u00a7 622.17 Decision of the Board.",
+                      "label_level": "\u00a7 622.17",
+                      "label_description": "Decision of the Board.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 729
+                    },
+                    {
+                      "identifier": "622.18",
+                      "label": "\u00a7 622.18 Filing.",
+                      "label_level": "\u00a7 622.18",
+                      "label_description": "Filing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1525
+                    },
+                    {
+                      "identifier": "622.19",
+                      "label": "\u00a7 622.19 Service.",
+                      "label_level": "\u00a7 622.19",
+                      "label_description": "Service.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1455
+                    },
+                    {
+                      "identifier": "622.20",
+                      "label": "\u00a7 622.20 Documents in proceedings confidential.",
+                      "label_level": "\u00a7 622.20",
+                      "label_description": "Documents in proceedings confidential.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 808
+                    },
+                    {
+                      "identifier": "622.21",
+                      "label": "\u00a7 622.21 Computing time.",
+                      "label_level": "\u00a7 622.21",
+                      "label_description": "Computing time.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1202
+                    },
+                    {
+                      "identifier": "622.22",
+                      "label": "\u00a7 622.22 Retained authority.",
+                      "label_level": "\u00a7 622.22",
+                      "label_description": "Retained authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 363
+                    },
+                    {
+                      "identifier": "622.23-622.50",
+                      "label": "\u00a7\u00a7 622.23-622.50 [Reserved]",
+                      "label_level": "\u00a7\u00a7 622.23-622.50",
+                      "label_description": "\u00a7\u00a7 622.23-622.50 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 250
+                    }
+                  ],
+                  "descendant_range": "622.1 \u2013 622.50"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Rules and Procedures for Assessment and Collection of Civil Money Penalties",
+                  "label_level": "Subpart B",
+                  "label_description": "Rules and Procedures for Assessment and Collection of Civil Money Penalties",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 9363,
+                  "children": [
+                    {
+                      "identifier": "622.51",
+                      "label": "\u00a7 622.51 Definitions.",
+                      "label_level": "\u00a7 622.51",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 333
+                    },
+                    {
+                      "identifier": "622.52",
+                      "label": "\u00a7 622.52 Purpose and scope.",
+                      "label_level": "\u00a7 622.52",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 863
+                    },
+                    {
+                      "identifier": "622.53-622.54",
+                      "label": "\u00a7\u00a7 622.53-622.54 [Reserved]",
+                      "label_level": "\u00a7\u00a7 622.53-622.54",
+                      "label_description": "\u00a7\u00a7 622.53-622.54 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 250
+                    },
+                    {
+                      "identifier": "622.55",
+                      "label": "\u00a7 622.55 Notice of assessment of civil money penalty.",
+                      "label_level": "\u00a7 622.55",
+                      "label_description": "Notice of assessment of civil money penalty.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1374
+                    },
+                    {
+                      "identifier": "622.56",
+                      "label": "\u00a7 622.56 Request for formal hearing on assessment.",
+                      "label_level": "\u00a7 622.56",
+                      "label_description": "Request for formal hearing on assessment.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 563
+                    },
+                    {
+                      "identifier": "622.57",
+                      "label": "\u00a7 622.57 Waiver of hearing; consent.",
+                      "label_level": "\u00a7 622.57",
+                      "label_description": "Waiver of hearing; consent.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 777
+                    },
+                    {
+                      "identifier": "622.58",
+                      "label": "\u00a7 622.58 Hearing on assessment.",
+                      "label_level": "\u00a7 622.58",
+                      "label_description": "Hearing on assessment.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 785
+                    },
+                    {
+                      "identifier": "622.59",
+                      "label": "\u00a7 622.59 Assessment order.",
+                      "label_level": "\u00a7 622.59",
+                      "label_description": "Assessment order.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1294
+                    },
+                    {
+                      "identifier": "622.60",
+                      "label": "\u00a7 622.60 Payment of civil money penalty.",
+                      "label_level": "\u00a7 622.60",
+                      "label_description": "Payment of civil money penalty.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1540
+                    },
+                    {
+                      "identifier": "622.61",
+                      "label": "\u00a7 622.61 Adjustment of civil money penalties by the rate of inflation under the Federal Civil Penalties Inflation Adjustment Act of 1990, as amended.",
+                      "label_level": "\u00a7 622.61",
+                      "label_description": "Adjustment of civil money penalties by the rate of inflation under the Federal Civil Penalties Inflation Adjustment Act of 1990, as amended.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2025-01-16T19:50:52-0500",
+                      "size": 1334
+                    },
+                    {
+                      "identifier": "622.62-622.75",
+                      "label": "\u00a7\u00a7 622.62-622.75 [Reserved]",
+                      "label_level": "\u00a7\u00a7 622.62-622.75",
+                      "label_description": "\u00a7\u00a7 622.62-622.75 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 250
+                    }
+                  ],
+                  "descendant_range": "622.51 \u2013 622.75"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Rules and Procedures Applicable to Suspension or Removal of an Individual Where Certain Crimes Are Charged or Proven",
+                  "label_level": "Subpart C",
+                  "label_description": "Rules and Procedures Applicable to Suspension or Removal of an Individual Where Certain Crimes Are Charged or Proven",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 9818,
+                  "children": [
+                    {
+                      "identifier": "622.76",
+                      "label": "\u00a7 622.76 Definitions.",
+                      "label_level": "\u00a7 622.76",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 333
+                    },
+                    {
+                      "identifier": "622.77",
+                      "label": "\u00a7 622.77 Purpose and scope.",
+                      "label_level": "\u00a7 622.77",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 673
+                    },
+                    {
+                      "identifier": "622.78",
+                      "label": "\u00a7 622.78 Suspension, prohibition or removal.",
+                      "label_level": "\u00a7 622.78",
+                      "label_description": "Suspension, prohibition or removal.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1466
+                    },
+                    {
+                      "identifier": "622.79",
+                      "label": "\u00a7 622.79 Petition for informal hearing.",
+                      "label_level": "\u00a7 622.79",
+                      "label_description": "Petition for informal hearing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1366
+                    },
+                    {
+                      "identifier": "622.80",
+                      "label": "\u00a7 622.80 Informal hearing.",
+                      "label_level": "\u00a7 622.80",
+                      "label_description": "Informal hearing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2848
+                    },
+                    {
+                      "identifier": "622.81",
+                      "label": "\u00a7 622.81 Default.",
+                      "label_level": "\u00a7 622.81",
+                      "label_description": "Default.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 608
+                    },
+                    {
+                      "identifier": "622.82",
+                      "label": "\u00a7 622.82 Decision of the Board.",
+                      "label_level": "\u00a7 622.82",
+                      "label_description": "Decision of the Board.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2270
+                    },
+                    {
+                      "identifier": "622.83-622.100",
+                      "label": "\u00a7\u00a7 622.83-622.100 [Reserved]",
+                      "label_level": "\u00a7\u00a7 622.83-622.100",
+                      "label_description": "\u00a7\u00a7 622.83-622.100 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 254
+                    }
+                  ],
+                  "descendant_range": "622.76 \u2013 622.100"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014Rules and Procedures Applicable to Formal Investigations",
+                  "label_level": "Subpart D",
+                  "label_description": "Rules and Procedures Applicable to Formal Investigations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 6378,
+                  "children": [
+                    {
+                      "identifier": "622.101",
+                      "label": "\u00a7 622.101 Definitions.",
+                      "label_level": "\u00a7 622.101",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 337
+                    },
+                    {
+                      "identifier": "622.102",
+                      "label": "\u00a7 622.102 Scope.",
+                      "label_level": "\u00a7 622.102",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 594
+                    },
+                    {
+                      "identifier": "622.103",
+                      "label": "\u00a7 622.103 Formal investigations are confidential.",
+                      "label_level": "\u00a7 622.103",
+                      "label_description": "Formal investigations are confidential.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 460
+                    },
+                    {
+                      "identifier": "622.104",
+                      "label": "\u00a7 622.104 Order to conduct formal investigation.",
+                      "label_level": "\u00a7 622.104",
+                      "label_description": "Order to conduct formal investigation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 742
+                    },
+                    {
+                      "identifier": "622.105",
+                      "label": "\u00a7 622.105 Conduct of investigation.",
+                      "label_level": "\u00a7 622.105",
+                      "label_description": "Conduct of investigation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2101
+                    },
+                    {
+                      "identifier": "622.106",
+                      "label": "\u00a7 622.106 Service of subpoena and payment of witness fees.",
+                      "label_level": "\u00a7 622.106",
+                      "label_description": "Service of subpoena and payment of witness fees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1410
+                    },
+                    {
+                      "identifier": "622.107",
+                      "label": "\u00a7 622.107 Transcripts.",
+                      "label_level": "\u00a7 622.107",
+                      "label_description": "Transcripts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 734
+                    }
+                  ],
+                  "descendant_range": "622.101 \u2013 622.107"
+                }
+              ],
+              "descendant_range": "622.1 \u2013 622.107"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X - Bureau of Consumer Financial Protection",
+      "label_level": " Chapter X",
+      "label_description": "Bureau of Consumer Financial Protection",
+      "reserved": false,
+      "type": "chapter",
+      "size": 6371290,
+      "children": [
+        {
+          "identifier": "1008",
+          "label": "Part 1008 - S.A.F.E. Mortgage Licensing Act - State Compliance and Bureau Registration System (Regulation H)",
+          "label_level": "Part 1008",
+          "label_description": "S.A.F.E. Mortgage Licensing Act - State Compliance and Bureau Registration System (Regulation H)",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "8"
+          ],
+          "size": 66999,
+          "children": [
+            {
+              "identifier": "1008.1",
+              "label": "\u00a7 1008.1 Purpose.",
+              "label_level": "\u00a7 1008.1",
+              "label_description": "Purpose.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2506
+            },
+            {
+              "identifier": "1008.3",
+              "label": "\u00a7 1008.3 Confidentiality of information.",
+              "label_level": "\u00a7 1008.3",
+              "label_description": "Confidentiality of information.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2511
+            },
+            {
+              "identifier": "A",
+              "label": "Subpart A - General",
+              "label_level": "Subpart A",
+              "label_description": "General",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 7193,
+              "children": [
+                {
+                  "identifier": "1008.20",
+                  "label": "\u00a7 1008.20 Scope of this subpart.",
+                  "label_level": "\u00a7 1008.20",
+                  "label_description": "Scope of this subpart.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 362
+                },
+                {
+                  "identifier": "1008.23",
+                  "label": "\u00a7 1008.23 Definitions.",
+                  "label_level": "\u00a7 1008.23",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6831
+                }
+              ],
+              "descendant_range": "1008.20 \u2013 1008.23"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B - Determination of State Compliance With the S.A.F.E. Act",
+              "label_level": "Subpart B",
+              "label_description": "Determination of State Compliance With the S.A.F.E. Act",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 24045,
+              "children": [
+                {
+                  "identifier": "1008.101",
+                  "label": "\u00a7 1008.101 Scope of this subpart.",
+                  "label_level": "\u00a7 1008.101",
+                  "label_description": "Scope of this subpart.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 764
+                },
+                {
+                  "identifier": "1008.103",
+                  "label": "\u00a7 1008.103 Individuals required to be licensed by states.",
+                  "label_level": "\u00a7 1008.103",
+                  "label_description": "Individuals required to be licensed by states.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 8475
+                },
+                {
+                  "identifier": "1008.105",
+                  "label": "\u00a7 1008.105 Minimum loan originator license requirements.",
+                  "label_level": "\u00a7 1008.105",
+                  "label_description": "Minimum loan originator license requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3580
+                },
+                {
+                  "identifier": "1008.107",
+                  "label": "\u00a7 1008.107 Minimum annual license renewal requirements.",
+                  "label_level": "\u00a7 1008.107",
+                  "label_description": "Minimum annual license renewal requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1759
+                },
+                {
+                  "identifier": "1008.109",
+                  "label": "\u00a7 1008.109 Effective date of state requirements imposed on individuals.",
+                  "label_level": "\u00a7 1008.109",
+                  "label_description": "Effective date of state requirements imposed on individuals.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1689
+                },
+                {
+                  "identifier": "1008.111",
+                  "label": "\u00a7 1008.111 Other minimum requirements for state licensing systems.",
+                  "label_level": "\u00a7 1008.111",
+                  "label_description": "Other minimum requirements for state licensing systems.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3094
+                },
+                {
+                  "identifier": "1008.113",
+                  "label": "\u00a7 1008.113 Performance standards.",
+                  "label_level": "\u00a7 1008.113",
+                  "label_description": "Performance standards.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1404
+                },
+                {
+                  "identifier": "1008.115",
+                  "label": "\u00a7 1008.115 Determination of noncompliance.",
+                  "label_level": "\u00a7 1008.115",
+                  "label_description": "Determination of noncompliance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3280
+                }
+              ],
+              "descendant_range": "1008.101 \u2013 1008.115"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C - The Bureau's Loan Originator Licensing System and Nationwide Mortgage Licensing and Registry System",
+              "label_level": "Subpart C",
+              "label_description": "The Bureau's Loan Originator Licensing System and Nationwide Mortgage Licensing and Registry System",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 2189,
+              "children": [
+                {
+                  "identifier": "1008.201",
+                  "label": "\u00a7 1008.201 Scope of this subpart.",
+                  "label_level": "\u00a7 1008.201",
+                  "label_description": "Scope of this subpart.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 902
+                },
+                {
+                  "identifier": "1008.203",
+                  "label": "\u00a7 1008.203 The Bureau's establishment of loan originator licensing system.",
+                  "label_level": "\u00a7 1008.203",
+                  "label_description": "The Bureau's establishment of loan originator licensing system.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 754
+                },
+                {
+                  "identifier": "1008.205",
+                  "label": "\u00a7 1008.205 The Bureau's establishment of nationwide mortgage licensing system and registry.",
+                  "label_level": "\u00a7 1008.205",
+                  "label_description": "The Bureau's establishment of nationwide mortgage licensing system and registry.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 533
+                }
+              ],
+              "descendant_range": "1008.201 \u2013 1008.205"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D - Minimum Requirements for Administration of the NMLSR",
+              "label_level": "Subpart D",
+              "label_description": "Minimum Requirements for Administration of the NMLSR",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 5685,
+              "children": [
+                {
+                  "identifier": "1008.301",
+                  "label": "\u00a7 1008.301 Scope of this subpart.",
+                  "label_level": "\u00a7 1008.301",
+                  "label_description": "Scope of this subpart.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1677
+                },
+                {
+                  "identifier": "1008.303",
+                  "label": "\u00a7 1008.303 Financial reporting.",
+                  "label_level": "\u00a7 1008.303",
+                  "label_description": "Financial reporting.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1262
+                },
+                {
+                  "identifier": "1008.305",
+                  "label": "\u00a7 1008.305 Data security.",
+                  "label_level": "\u00a7 1008.305",
+                  "label_description": "Data security.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1120
+                },
+                {
+                  "identifier": "1008.307",
+                  "label": "\u00a7 1008.307 Fees.",
+                  "label_level": "\u00a7 1008.307",
+                  "label_description": "Fees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 665
+                },
+                {
+                  "identifier": "1008.309",
+                  "label": "\u00a7 1008.309 Absence of liability for good-faith administration.",
+                  "label_level": "\u00a7 1008.309",
+                  "label_description": "Absence of liability for good-faith administration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 961
+                }
+              ],
+              "descendant_range": "1008.301 \u2013 1008.309"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E - Enforcement of the Bureau's Licensing System",
+              "label_level": "Subpart E",
+              "label_description": "Enforcement of the Bureau's Licensing System",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 3338,
+              "children": [
+                {
+                  "identifier": "1008.401",
+                  "label": "\u00a7 1008.401 The Bureau's authority to examine loan originator records.",
+                  "label_level": "\u00a7 1008.401",
+                  "label_description": "The Bureau's authority to examine loan originator records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3072
+                },
+                {
+                  "identifier": "1008.403-1008.405",
+                  "label": "\u00a7\u00a7 1008.403-1008.405 [Reserved]",
+                  "label_level": "\u00a7\u00a7 1008.403-1008.405",
+                  "label_description": "\u00a7\u00a7 1008.403-1008.405 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 266
+                }
+              ],
+              "descendant_range": "1008.401 \u2013 1008.405"
+            },
+            {
+              "identifier": "Appendix A to Part 1008",
+              "label": "Appendix A to Part 1008 - Examples of Mortgage Loan Originator Activities\n",
+              "label_level": "Appendix A to Part 1008",
+              "label_description": "Examples of Mortgage Loan Originator Activities\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 8783
+            },
+            {
+              "identifier": "Appendix B to Part 1008",
+              "label": "Appendix B to Part 1008 - Engaging in the Business of a Loan Originator: Commercial Context and Habitualness\n",
+              "label_level": "Appendix B to Part 1008",
+              "label_description": "Engaging in the Business of a Loan Originator: Commercial Context and Habitualness\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 3538
+            },
+            {
+              "identifier": "Appendix C to Part 1008",
+              "label": "Appendix C to Part 1008 - Independent Contractors and Loan Processor and Underwriter Activities That Require a State Mortgage Loan Originator License\n",
+              "label_level": "Appendix C to Part 1008",
+              "label_description": "Independent Contractors and Loan Processor and Underwriter Activities That Require a State Mortgage Loan Originator License\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 5071
+            },
+            {
+              "identifier": "Appendix D to Part 1008",
+              "label": "Appendix D to Part 1008 - Attorneys: Circumstances That Require a State Mortgage Loan Originator License\n",
+              "label_level": "Appendix D to Part 1008",
+              "label_description": "Attorneys: Circumstances That Require a State Mortgage Loan Originator License\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2140
+            }
+          ],
+          "descendant_range": "1008.1 \u2013 1008.405"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

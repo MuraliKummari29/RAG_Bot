@@ -1,0 +1,115 @@
+{
+  "identifier": "16",
+  "label": "Title 16\u2014Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6655593,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3680929,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Consumer Product Safety Act Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Consumer Product Safety Act Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1468291,
+          "children": [
+            {
+              "identifier": "1272",
+              "label": "Part 1272\u2014Marking of Toy, Look-Alike, and Imitation Firearms",
+              "label_level": "Part 1272",
+              "label_description": "Marking of Toy, Look-Alike, and Imitation Firearms",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 7036,
+              "children": [
+                {
+                  "identifier": "1272.1",
+                  "label": "\u00a7 1272.1 Applicability.",
+                  "label_level": "\u00a7 1272.1",
+                  "label_description": "Applicability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-06-27T19:50:16-0400",
+                  "size": 2534
+                },
+                {
+                  "identifier": "1272.2",
+                  "label": "\u00a7 1272.2 Prohibitions.",
+                  "label_level": "\u00a7 1272.2",
+                  "label_description": "Prohibitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-06-27T19:50:16-0400",
+                  "size": 564
+                },
+                {
+                  "identifier": "1272.3",
+                  "label": "\u00a7 1272.3 Approved markings.",
+                  "label_level": "\u00a7 1272.3",
+                  "label_description": "Approved markings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-06-27T19:50:16-0400",
+                  "size": 2382
+                },
+                {
+                  "identifier": "1272.4",
+                  "label": "\u00a7 1272.4 Waiver.",
+                  "label_level": "\u00a7 1272.4",
+                  "label_description": "Waiver.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-06-27T19:50:16-0400",
+                  "size": 946
+                },
+                {
+                  "identifier": "1272.5",
+                  "label": "\u00a7 1272.5 Preemption.",
+                  "label_level": "\u00a7 1272.5",
+                  "label_description": "Preemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-06-27T19:50:16-0400",
+                  "size": 610
+                }
+              ],
+              "descendant_range": "1272.1 \u2013 1272.5"
+            }
+          ],
+          "descendant_range": "1101 \u2013 1460"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}

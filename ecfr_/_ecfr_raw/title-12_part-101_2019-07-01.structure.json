@@ -1,0 +1,142 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36340194,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4806431,
+      "children": [
+        {
+          "identifier": "101",
+          "label": "Part 101 - Covered Savings Associations",
+          "label_level": "Part 101",
+          "label_description": "Covered Savings Associations",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 11929,
+          "children": [
+            {
+              "identifier": "101.1",
+              "label": "\u00a7 101.1 Authority and purposes.",
+              "label_level": "\u00a7 101.1",
+              "label_description": "Authority and purposes.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2019-07-03T06:30:05-0400",
+              "size": 974
+            },
+            {
+              "identifier": "101.2",
+              "label": "\u00a7 101.2 Definitions and computation of time.",
+              "label_level": "\u00a7 101.2",
+              "label_description": "Definitions and computation of time.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2019-07-03T06:30:05-0400",
+              "size": 2072
+            },
+            {
+              "identifier": "101.3",
+              "label": "\u00a7 101.3 Procedures.",
+              "label_level": "\u00a7 101.3",
+              "label_description": "Procedures.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2019-07-03T06:30:05-0400",
+              "size": 1594
+            },
+            {
+              "identifier": "101.4",
+              "label": "\u00a7 101.4 Treatment of covered savings associations.",
+              "label_level": "\u00a7 101.4",
+              "label_description": "Treatment of covered savings associations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2019-07-03T06:30:05-0400",
+              "size": 2624
+            },
+            {
+              "identifier": "101.5",
+              "label": "\u00a7 101.5 Nonconforming subsidiaries, assets, and activities.",
+              "label_level": "\u00a7 101.5",
+              "label_description": "Nonconforming subsidiaries, assets, and activities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2019-07-03T06:30:05-0400",
+              "size": 1794
+            },
+            {
+              "identifier": "101.6",
+              "label": "\u00a7 101.6 Termination.",
+              "label_level": "\u00a7 101.6",
+              "label_description": "Termination.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2019-07-03T06:30:05-0400",
+              "size": 1450
+            },
+            {
+              "identifier": "101.7",
+              "label": "\u00a7 101.7 Reelection.",
+              "label_level": "\u00a7 101.7",
+              "label_description": "Reelection.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2019-07-03T06:30:05-0400",
+              "size": 959
+            },
+            {
+              "identifier": "101.8",
+              "label": "\u00a7 101.8 Evasion.",
+              "label_level": "\u00a7 101.8",
+              "label_description": "Evasion.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2019-07-03T06:30:05-0400",
+              "size": 462
+            }
+          ],
+          "descendant_range": "101.1 \u2013 101.8"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "identifier": "16",
+  "label": "Title 16\u2014Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6736181,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3723310,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Consumer Product Safety Act Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Consumer Product Safety Act Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1508578,
+          "children": [
+            {
+              "identifier": "1211",
+              "label": "Part 1211\u2014Safety Standard for Automatic Residential Garage Door Operators",
+              "label_level": "Part 1211",
+              "label_description": "Safety Standard for Automatic Residential Garage Door Operators",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 119119,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014The Standard",
+                  "label_level": "Subpart A",
+                  "label_description": "The Standard",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 105132,
+                  "children": [
+                    {
+                      "identifier": "1211.1",
+                      "label": "\u00a7 1211.1 Effective date.",
+                      "label_level": "\u00a7 1211.1",
+                      "label_description": "Effective date.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 367
+                    },
+                    {
+                      "identifier": "1211.2",
+                      "label": "\u00a7 1211.2 Definition.",
+                      "label_level": "\u00a7 1211.2",
+                      "label_description": "Definition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 735
+                    },
+                    {
+                      "identifier": "1211.3",
+                      "label": "\u00a7 1211.3 Units of measurement.",
+                      "label_level": "\u00a7 1211.3",
+                      "label_description": "Units of measurement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 499
+                    },
+                    {
+                      "identifier": "1211.4",
+                      "label": "\u00a7 1211.4 General requirements for protection against risk of injury.",
+                      "label_level": "\u00a7 1211.4",
+                      "label_description": "General requirements for protection against risk of injury.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2018-09-13T01:00:00-0400",
+                      "size": 1390
+                    },
+                    {
+                      "identifier": "1211.5",
+                      "label": "\u00a7 1211.5 General testing parameters.",
+                      "label_level": "\u00a7 1211.5",
+                      "label_description": "General testing parameters.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2018-09-13T01:00:00-0400",
+                      "size": 3599
+                    },
+                    {
+                      "identifier": "1211.6",
+                      "label": "\u00a7 1211.6 General entrapment protection requirements.",
+                      "label_level": "\u00a7 1211.6",
+                      "label_description": "General entrapment protection requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2018-09-13T01:00:00-0400",
+                      "size": 3722
+                    },
+                    {
+                      "identifier": "1211.7",
+                      "label": "\u00a7 1211.7 Inherent primary entrapment protection requirements.",
+                      "label_level": "\u00a7 1211.7",
+                      "label_description": "Inherent primary entrapment protection requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2023-04-12T10:30:13-0400",
+                      "size": 15488
+                    },
+                    {
+                      "identifier": "1211.8",
+                      "label": "\u00a7 1211.8 Secondary entrapment protection requirements.",
+                      "label_level": "\u00a7 1211.8",
+                      "label_description": "Secondary entrapment protection requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2023-04-12T10:30:13-0400",
+                      "size": 4224
+                    },
+                    {
+                      "identifier": "1211.9",
+                      "label": "\u00a7 1211.9 Additional entrapment protection requirements.",
+                      "label_level": "\u00a7 1211.9",
+                      "label_description": "Additional entrapment protection requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2116
+                    },
+                    {
+                      "identifier": "1211.10",
+                      "label": "\u00a7 1211.10 Requirements for all entrapment protection devices.",
+                      "label_level": "\u00a7 1211.10",
+                      "label_description": "Requirements for all entrapment protection devices.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2023-04-12T10:30:13-0400",
+                      "size": 9476
+                    },
+                    {
+                      "identifier": "1211.11",
+                      "label": "\u00a7 1211.11 Requirements for photoelectric sensors.",
+                      "label_level": "\u00a7 1211.11",
+                      "label_description": "Requirements for photoelectric sensors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2024-05-14T20:10:29-0400",
+                      "size": 6223
+                    },
+                    {
+                      "identifier": "1211.12",
+                      "label": "\u00a7 1211.12 Requirements for edge sensors.",
+                      "label_level": "\u00a7 1211.12",
+                      "label_description": "Requirements for edge sensors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2024-05-14T20:10:29-0400",
+                      "size": 7899
+                    },
+                    {
+                      "identifier": "1211.13",
+                      "label": "\u00a7 1211.13 Inherent force activated secondary door sensors.",
+                      "label_level": "\u00a7 1211.13",
+                      "label_description": "Inherent force activated secondary door sensors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2018-09-13T01:00:00-0400",
+                      "size": 7703
+                    },
+                    {
+                      "identifier": "1211.14",
+                      "label": "\u00a7 1211.14 Unattended operation requirements.",
+                      "label_level": "\u00a7 1211.14",
+                      "label_description": "Unattended operation requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2023-04-12T10:30:13-0400",
+                      "size": 11649
+                    },
+                    {
+                      "identifier": "1211.15",
+                      "label": "\u00a7 1211.15 Vertically moving combination rigid one-piece overhead residential garage door and operator system.",
+                      "label_level": "\u00a7 1211.15",
+                      "label_description": "Vertically moving combination rigid one-piece overhead residential garage door and operator system.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 3101
+                    },
+                    {
+                      "identifier": "1211.16",
+                      "label": "\u00a7 1211.16 Instruction manual.",
+                      "label_level": "\u00a7 1211.16",
+                      "label_description": "Instruction manual.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2023-04-12T10:30:13-0400",
+                      "size": 10592
+                    },
+                    {
+                      "identifier": "1211.17",
+                      "label": "\u00a7 1211.17 Field-installed labels.",
+                      "label_level": "\u00a7 1211.17",
+                      "label_description": "Field-installed labels.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2023-04-12T10:30:13-0400",
+                      "size": 7264
+                    },
+                    {
+                      "identifier": "1211.18",
+                      "label": "\u00a7 1211.18 UL marking requirements.",
+                      "label_level": "\u00a7 1211.18",
+                      "label_description": "UL marking requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2023-04-12T10:30:13-0400",
+                      "size": 5530
+                    },
+                    {
+                      "identifier": "1211.19",
+                      "label": "\u00a7 1211.19 Statutory labeling requirement.",
+                      "label_level": "\u00a7 1211.19",
+                      "label_description": "Statutory labeling requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 987
+                    },
+                    {
+                      "identifier": "Figures 1-10 to Subpart A of Part 1211",
+                      "label": "Figures 1-10 to Subpart A of Part 1211\n",
+                      "label_level": "Figures 1-10 to Subpart A of Part 1211\n",
+                      "label_description": "Figures 1-10 to Subpart A of Part 1211\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2020-05-14T20:00:04-0400",
+                      "size": 2087
+                    },
+                    {
+                      "identifier": "Table 1 to Subpart A of Part 1211",
+                      "label": "Table 1 to Subpart A of Part 1211\u2014Physical Properties of Gasket-Accelerated Aging Test\n",
+                      "label_level": "Table 1 to Subpart A of Part 1211",
+                      "label_description": "Physical Properties of Gasket-Accelerated Aging Test\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2023-04-12T10:30:13-0400",
+                      "size": 481
+                    }
+                  ],
+                  "descendant_range": "1211.1 \u2013 1211.19"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Certification",
+                  "label_level": "Subpart B",
+                  "label_description": "Certification",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 9504,
+                  "children": [
+                    {
+                      "identifier": "1211.20",
+                      "label": "\u00a7 1211.20 Purpose, scope, and application.",
+                      "label_level": "\u00a7 1211.20",
+                      "label_description": "Purpose, scope, and application.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1244
+                    },
+                    {
+                      "identifier": "1211.21",
+                      "label": "\u00a7 1211.21 Effective date.",
+                      "label_level": "\u00a7 1211.21",
+                      "label_description": "Effective date.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 641
+                    },
+                    {
+                      "identifier": "1211.22",
+                      "label": "\u00a7 1211.22 Definitions.",
+                      "label_level": "\u00a7 1211.22",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1433
+                    },
+                    {
+                      "identifier": "1211.23",
+                      "label": "\u00a7 1211.23 Certification testing.",
+                      "label_level": "\u00a7 1211.23",
+                      "label_description": "Certification testing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2561
+                    },
+                    {
+                      "identifier": "1211.24",
+                      "label": "\u00a7 1211.24 Product certification and labeling by manufacturers.",
+                      "label_level": "\u00a7 1211.24",
+                      "label_description": "Product certification and labeling by manufacturers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2285
+                    },
+                    {
+                      "identifier": "1211.25",
+                      "label": "\u00a7 1211.25 Product certification and labeling by importers.",
+                      "label_level": "\u00a7 1211.25",
+                      "label_description": "Product certification and labeling by importers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1340
+                    }
+                  ],
+                  "descendant_range": "1211.20 \u2013 1211.25"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Recordkeeping",
+                  "label_level": "Subpart C",
+                  "label_description": "Recordkeeping",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 1860,
+                  "children": [
+                    {
+                      "identifier": "1211.30",
+                      "label": "\u00a7 1211.30 Effective date.",
+                      "label_level": "\u00a7 1211.30",
+                      "label_description": "Effective date.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 426
+                    },
+                    {
+                      "identifier": "1211.31",
+                      "label": "\u00a7 1211.31 Recordkeeping requirements.",
+                      "label_level": "\u00a7 1211.31",
+                      "label_description": "Recordkeeping requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1434
+                    }
+                  ],
+                  "descendant_range": "1211.30 \u2013 1211.31"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014Incorporation by Reference",
+                  "label_level": "Subpart D",
+                  "label_description": "Incorporation by Reference",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 2623,
+                  "children": [
+                    {
+                      "identifier": "1211.40",
+                      "label": "\u00a7 1211.40 Incorporation by reference.",
+                      "label_level": "\u00a7 1211.40",
+                      "label_description": "Incorporation by reference.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2023-04-12T10:30:13-0400",
+                      "size": 2623
+                    }
+                  ],
+                  "descendant_range": "1211.40"
+                }
+              ],
+              "descendant_range": "1211.1 \u2013 1211.40"
+            }
+          ],
+          "descendant_range": "1101 \u2013 1461"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}

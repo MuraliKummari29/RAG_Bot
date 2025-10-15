@@ -1,0 +1,149 @@
+
+<div class="part" id="part-1211"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-05-13/title-16/part-1211&quot;,&quot;citation&quot;:&quot;16 CFR Part 1211&quot;}">PART 1211—SAFETY STANDARD FOR AUTOMATIC RESIDENTIAL GARAGE DOOR OPERATORS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/15/2056Note" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 2056 Note</a>; <a href="https://www.govinfo.gov/link/uscode/15/2063" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 2063</a> and <a href="https://www.govinfo.gov/link/uscode/15/2065" class="usc external" target="_blank" rel="noopener noreferrer">2065</a>.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-05-13/title-16/part-1211/subpart-A&quot;,&quot;citation&quot;:&quot;16 CFR Part 1211 Subpart A&quot;}">Subpart A—The Standard</h2>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/57-FR-60455" class="fr-reference" data-reference="57 FR 60455">57 FR 60455</a>, Dec. 21, 1992, unless otherwise noted.
+</p></div>
+<div class="section" id="1211.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-05-13/title-16/section-1211.1","citation":"16 CFR 1211.1"}'>§ 1211.1 Effective date.</h4>
+<p>This standard applies to all residential garage door operators manufactured on or after January 1, 1993 for sale in the United States.</p>
+</div>
+
+<div class="section" id="1211.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-05-13/title-16/section-1211.2","citation":"16 CFR 1211.2"}'>§ 1211.2 Definition.</h4>
+<p>As used in this part 1211: <em>Residential garage door operator</em> means a vehicular door operator which:</p>
+<div id="p-1211.2(a)">
+<p class="indent-1" data-title="1211.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> Serves a residential building of one to four single family units;</p>
+</div>
+<div id="p-1211.2(b)">
+<p class="indent-1" data-title="1211.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> Is rated 600 volts or less; and</p>
+</div>
+<div id="p-1211.2(c)"><p class="indent-1" data-title="1211.2(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> Is intended to be employed in ordinary locations in accordance with NFPA 70 (incorporated by reference, see <a href="/on/2024-05-13/title-16/section-1211.32" class="cfr external">§ 1211.32</a>).</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/57-FR-60455" class="fr-reference" data-reference="57 FR 60455">57 FR 60455</a>, Dec. 21, 1992, as amended at <a href="https://www.federalregister.gov/citation/62-FR-46667" class="fr-reference" data-reference="62 FR 46667">62 FR 46667</a>, Sept. 4, 1997; <a href="https://www.federalregister.gov/citation/65-FR-70657" class="fr-reference" data-reference="65 FR 70657">65 FR 70657</a>, Nov. 27, 2000; <a href="https://www.federalregister.gov/citation/81-FR-20228" class="fr-reference" data-reference="81 FR 20228">81 FR 20228</a>, Apr. 7, 2016]
+</p>
+</div>
+
+<div class="section" id="1211.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-05-13/title-16/section-1211.3","citation":"16 CFR 1211.3"}'>§ 1211.3 Units of measurement.</h4>
+<p>If a value for measurement is followed by a value in other units, in parentheses, the second value may be only approximate. The first stated value is the requirement.</p>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/57-FR-60455" class="fr-reference" data-reference="57 FR 60455">57 FR 60455</a>, Dec. 21, 1992, as amended at <a href="https://www.federalregister.gov/citation/65-FR-70657" class="fr-reference" data-reference="65 FR 70657">65 FR 70657</a>, Nov. 27, 2000]
+</p>
+</div>
+
+<div class="section" id="1211.4">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-05-13/title-16/section-1211.4","citation":"16 CFR 1211.4"}'>§ 1211.4 General requirements for protection against risk of injury.</h4>
+<div id="p-1211.4(a)">
+<p class="indent-1" data-title="1211.4(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> If an automatically reset protective device is employed, automatic restarting of a motor shall not result in a risk of injury to persons.</p>
+</div>
+<div id="p-1211.4(b)">
+<p class="indent-1" data-title="1211.4(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> A residential garage door operator is considered to comply with the requirement in <a href="/on/2024-05-13/title-16/section-1211.4#p-1211.4(a)" class="cfr external">paragraph (a)</a> of this section if some means is provided to prevent the motor from restarting when the protector closes.</p>
+</div>
+<div id="p-1211.4(c)"><p class="indent-1" data-title="1211.4(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> An electronic or solid-state circuit that performs a back-up, limiting, or other function intended to reduce the risk of fire, electric shock, or injury to persons, including entrapment protection circuits, shall comply with the requirements in UL 991 (incorporated by reference, see <a href="/on/2024-05-13/title-16/section-1211.40" class="cfr external">§ 1211.40</a>), including environmental and stress tests appropriate to the intended usage of the end-product. Exception: A control or electronic circuit that complies with Supplement SA of UL 325-2017 (incorporated by reference, see <a href="/on/2024-05-13/title-16/section-1211.40" class="cfr external">§ 1211.40</a>) is considered to fulfill this requirement.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/57-FR-60455" class="fr-reference" data-reference="57 FR 60455">57 FR 60455</a>, Dec. 21, 1992, as amended at <a href="https://www.federalregister.gov/citation/62-FR-46667" class="fr-reference" data-reference="62 FR 46667">62 FR 46667</a>, Sept. 4, 1997; <a href="https://www.federalregister.gov/citation/65-FR-70657" class="fr-reference" data-reference="65 FR 70657">65 FR 70657</a>, Nov. 27, 2000; <a href="https://www.federalregister.gov/citation/81-FR-20228" class="fr-reference" data-reference="81 FR 20228">81 FR 20228</a>, Apr. 7, 2016; <a href="https://www.federalregister.gov/citation/83-FR-32568" class="fr-reference" data-reference="83 FR 32568">83 FR 32568</a>, July 13, 2018]
+</p>
+</div>
+
+<div class="section" id="1211.5">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-05-13/title-16/section-1211.5","citation":"16 CFR 1211.5"}'>§ 1211.5 General testing parameters.</h4>
+<div id="p-1211.5(a)">
+<p class="indent-1" data-title="1211.5(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> The following test parameters are to be used in the investigation of the circuit covered by <a href="/on/2024-05-13/title-16/section-1211.4#p-1211.4(c)" class="cfr external">§ 1211.4(c)</a> for compliance with either, UL 991, or Supplement SA of UL 325-2017 (incorporated by reference, see <a href="/on/2024-05-13/title-16/section-1211.40" class="cfr external">§ 1211.40</a>):</p>
+<div id="p-1211.5(a)(1)">
+<p class="indent-2" data-title="1211.5(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> With regard to electrical supervision of critical components, an operator being inoperative with respect to closing movement of the door meets the criteria for trouble indication.</p>
+</div>
+<div id="p-1211.5(a)(2)">
+<p class="indent-2" data-title="1211.5(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> A field strength of 3 volts per meter is to be used for the Radiated EMI Test.</p>
+</div>
+<div id="p-1211.5(a)(3)">
+<p class="indent-2" data-title="1211.5(a)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> The Composite Operational and Cycling Test is to be used for 14 days at temperature extremes of minus 35 °Celsius (minus 31 °F) and 70 °C (158 °F).</p>
+</div>
+<div id="p-1211.5(a)(4)">
+<p class="indent-2" data-title="1211.5(a)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Exposure Class H5 is to be used for the Humidity Test.</p>
+</div>
+<div id="p-1211.5(a)(5)">
+<p class="indent-2" data-title="1211.5(a)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> A vibration level of 5g is to be used for the Vibration Test.</p>
+</div>
+<div id="p-1211.5(a)(6)">
+<p class="indent-2" data-title="1211.5(a)(6)"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> When a Computational Investigation is conducted, λ<sub>p</sub> shall not be greater than 6 failures/10<sup>6</sup> hours for the entire system. For external secondary entrapment protection devices or systems that are sold separately, λ<sub>p</sub> shall not be greater than 0 failures/10<sup>6</sup> hours. For internal secondary entrapment protection devices or systems whether or not they are sold separately, λ<sub>p</sub> shall not be greater than 0 failures/10<sup>6</sup> hours. The operational test is conducted for 14 days. An external secondary entrapment protection device or system that is sold separately, and that has a λ<sub>p</sub> greater than 0 failures/10<sup>6</sup> hours meets the intent of the requirement when for the combination of the operator and the specified external secondary entrapment protection device or system λ<sub>p</sub> does not exceed 6 failures/10<sup>6</sup> hours. See <a href="/on/2024-05-13/title-16/section-1211.18#p-1211.18(j)" class="cfr external">§ 1211.18(j)</a> through <a href="/on/2024-05-13/title-16/section-1211.18#p-1211.18(l)" class="cfr external">(l)</a>.</p>
+</div>
+<div id="p-1211.5(a)(7)">
+<p class="indent-2" data-title="1211.5(a)(7)"><span class="paragraph-hierarchy"><span class="paren">(</span>7<span class="paren">)</span></span> When the Demonstrated Method Test is conducted, the multiplier is to be based on the continuous usage level, and a minimum of 24 units for a minimum of 24 hours per unit are to be tested.</p>
+</div>
+<div id="p-1211.5(a)(8)">
+<p class="indent-2" data-title="1211.5(a)(8)"><span class="paragraph-hierarchy"><span class="paren">(</span>8<span class="paren">)</span></span> The Endurance test is to be conducted concurrently with the Operational test. The control shall perform its intended function while being conditioned for fourteen days in an ambient air temperature of 60 °C (140 °F), or 10 °C (18 °F) greater than the operating temperature of the control, whichever is higher. During the test, the control is to be operated in a manner representing the opening and closing of the door at a rate of one open-close operation per minute.</p>
+</div>
+<div id="p-1211.5(a)(9)">
+<p class="indent-2" data-title="1211.5(a)(9)"><span class="paragraph-hierarchy"><span class="paren">(</span>9<span class="paren">)</span></span> For the Electrical Fast Transient Burst Test, test level 3 is to be used for residential garage door operators.</p>
+</div>
+</div>
+<div id="p-1211.5(b)">
+<p class="indent-1" data-title="1211.5(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> In the evaluation of entrapment protection circuits used in residential garage door operators, the critical condition flow chart shown in figure 1 to subpart A shall be used:</p>
+<div id="p-1211.5(b)(1)">
+<p class="indent-2" data-title="1211.5(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> To conduct a failure-mode and effect analysis (FMEA);</p>
+</div>
+<div id="p-1211.5(b)(2)">
+<p class="indent-2" data-title="1211.5(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> In investigating the performance during the Environmental Stress Tests;</p>
+</div>
+<div id="p-1211.5(b)(3)">
+<p class="indent-2" data-title="1211.5(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> During the Power Cycling Safety for Tests in accordance with UL 991 (incorporated by reference, see <a href="/on/2024-05-13/title-16/section-1211.40" class="cfr external">§ 1211.40</a>); and</p>
+</div>
+<div id="p-1211.5(b)(4)"><p class="indent-2" data-title="1211.5(b)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> During evaluation of the circuit to the requirements of Supplement SA of UL 325-2017 (incorporated by reference, see <a href="/on/2024-05-13/title-16/section-1211.40" class="cfr external">§ 1211.40</a>).</p></div>
+</div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/57-FR-60455" class="fr-reference" data-reference="57 FR 60455">57 FR 60455</a>, Dec. 21, 1992, as amended at <a href="https://www.federalregister.gov/citation/62-FR-46667" class="fr-reference" data-reference="62 FR 46667">62 FR 46667</a>, Sept. 4, 1997; <a href="https://www.federalregister.gov/citation/65-FR-70657" class="fr-reference" data-reference="65 FR 70657">65 FR 70657</a>, Nov. 27, 2000; <a href="https://www.federalregister.gov/citation/81-FR-20228" class="fr-reference" data-reference="81 FR 20228">81 FR 20228</a>, Apr. 7, 2016; <a href="https://www.federalregister.gov/citation/83-FR-32568" class="fr-reference" data-reference="83 FR 32568">83 FR 32568</a>, July 13, 2018]
+</p>
+</div>
+
+<div class="section" id="1211.6">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-05-13/title-16/section-1211.6","citation":"16 CFR 1211.6"}'>§ 1211.6 General entrapment protection requirements.</h4>
+<div id="p-1211.6(a)">
+<p class="indent-1" data-title="1211.6(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> A residential garage door operator system shall be provided with inherent primary entrapment protection that complies with the requirements as specified in <a href="/on/2024-05-13/title-16/section-1211.7" class="cfr external">§ 1211.7</a>.</p>
+</div>
+<div id="p-1211.6(b)">
+<p class="indent-1" data-title="1211.6(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> In addition to the inherent primary entrapment protection as required by <a href="/on/2024-05-13/title-16/section-1211.6#p-1211.6(a)" class="cfr external">paragraph (a)</a> of this section, a vertically moving residential garage door operator shall comply with one of the following:</p>
+<div id="p-1211.6(b)(1)">
+<p class="indent-2" data-title="1211.6(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Shall be constructed to:</p>
+<div id="p-1211.6(b)(1)(i)">
+<p class="indent-3" data-title="1211.6(b)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Require constant pressure on a control intended to be installed and activated within line of sight of the door to lower the door;</p>
+</div>
+<div id="p-1211.6(b)(1)(ii)">
+<p class="indent-3" data-title="1211.6(b)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Reverse direction and open the door to the upmost position when constant pressure on a control is removed prior to operator reaching its lower limit, and</p>
+</div>
+<div id="p-1211.6(b)(1)(iii)">
+<p class="indent-3" data-title="1211.6(b)(1)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Limit a portable transmitter, when supplied, to function only to cause the operator to open the door;</p>
+</div>
+</div>
+<div id="p-1211.6(b)(2)">
+<p class="indent-2" data-title="1211.6(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Shall be provided with a means for connection of an external secondary entrapment protection device as described in <a href="/on/2024-05-13/title-16/section-1211.8#p-1211.8(a)" class="cfr external">§ 1211.8 (a)</a> and <a href="/on/2024-05-13/title-16/section-1211.8#p-1211.8(c)" class="cfr external">(c)</a> through <a href="/on/2024-05-13/title-16/section-1211.8#p-1211.8(e)" class="cfr external">(e)</a>, as applicable to vertically moving doors; or</p>
+</div>
+<div id="p-1211.6(b)(3)">
+<p class="indent-2" data-title="1211.6(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> </p>
+<div id="p-1211.6(b)(3)(i)">
+<p class="indent-3" data-title="1211.6(b)(3)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Shall be provided with an inherent secondary entrapment protection device as described in <a href="/on/2024-05-13/title-16/section-1211.8#p-1211.8(a)" class="cfr external">§§ 1211.8(a)</a> and <a href="/on/2024-05-13/title-16/section-1211.8#p-1211.8(f)" class="cfr external">(f)</a>, <a href="/on/2024-05-13/title-16/section-1211.10" class="cfr external">1211.10</a>, and <a href="/on/2024-05-13/title-16/section-1211.12" class="cfr external">1211.12</a> and is:</p>
+<div id="p-1211.6(b)(3)(i)(A)">
+<p class="indent-4" data-title="1211.6(b)(3)(i)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> A combination sectional overhead garage door operator system as described in <a href="/on/2024-05-13/title-16/section-1211.6#p-1211.6(c)" class="cfr external">§ 1211.6(c)</a>; and</p>
+</div>
+<div id="p-1211.6(b)(3)(i)(B)">
+<p class="indent-4" data-title="1211.6(b)(3)(i)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> For use only with vertically moving garage doors.</p>
+</div>
+</div>
+<div id="p-1211.6(b)(3)(ii)">
+<p class="indent-3" data-title="1211.6(b)(3)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> With respect to <a href="/on/2024-05-13/title-16/section-1211.6#p-1211.6(b)(3)(i)(A)" class="cfr external">§ 1211.6(b)(3)(i)(A)</a>, trolley-driven operators do not meet the definition of a combination sectional overhead garage door operator system.</p>
+</div>
+</div>
+</div>
+<div id="p-1211.6(c)">
+<p class="indent-1" data-title="1211.6(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> In the case of a vertically moving combination sectional overhead garage door operator system, the door shall comply with the requirements in ANSI/DASMA 102 (incorporated by reference, see <a href="/on/2024-05-13/title-16/section-1211.40" class="cfr external">§ 1211.40</a>).</p>
+</div>
+<div id="p-1211.6(d)">
+<p class="indent-1" data-title="1211.6(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> In addition to the inherent primary entrapment protection as required by <a href="/on/2024-05-13/title-16/section-1211.6#p-1211.6(a)" class="cfr external">§ 1211.6(a)</a>, a horizontally sliding residential garage door operator shall comply with one of the following:</p>
+<div id="p-1211.6(d)(1)">
+<p class="indent-2" data-title="1211.6(d)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Shall be constructed to:</p>
+<div id="p-1211.6(d)(1)(i)">
+<p class="indent-3" data-title="1211.6(d)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Require constant pressure on a control to close the door;</p>
+</div>
+<div id="p-1211.6(d)(1)(ii)">
+<p class="indent-3" data-title="1211.6(d)(1)(ii)

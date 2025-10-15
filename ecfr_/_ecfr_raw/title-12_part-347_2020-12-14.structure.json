@@ -1,0 +1,639 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37278617,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5309495,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4506807,
+          "children": [
+            {
+              "identifier": "347",
+              "label": "Part 347 - International Banking",
+              "label_level": "Part 347",
+              "label_description": "International Banking",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 112256,
+              "children": [
+                {
+                  "identifier": "347.101",
+                  "label": "\u00a7 347.101 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 347.101",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 946
+                },
+                {
+                  "identifier": "347.102",
+                  "label": "\u00a7 347.102 Definitions.",
+                  "label_level": "\u00a7 347.102",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-04-26T01:00:00-0400",
+                  "size": 5600
+                },
+                {
+                  "identifier": "347.103",
+                  "label": "\u00a7 347.103 Effect of state law on actions taken under this subpart.",
+                  "label_level": "\u00a7 347.103",
+                  "label_description": "Effect of state law on actions taken under this subpart.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 511
+                },
+                {
+                  "identifier": "347.104",
+                  "label": "\u00a7 347.104 Insured state nonmember bank investments in foreign organizations.",
+                  "label_level": "\u00a7 347.104",
+                  "label_description": "Insured state nonmember bank investments in foreign organizations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 915
+                },
+                {
+                  "identifier": "347.105",
+                  "label": "\u00a7 347.105 Permissible financial activities outside the United States.",
+                  "label_level": "\u00a7 347.105",
+                  "label_description": "Permissible financial activities outside the United States.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4651
+                },
+                {
+                  "identifier": "347.106",
+                  "label": "\u00a7 347.106 Going concerns.",
+                  "label_level": "\u00a7 347.106",
+                  "label_description": "Going concerns.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 525
+                },
+                {
+                  "identifier": "347.107",
+                  "label": "\u00a7 347.107 Joint ventures.",
+                  "label_level": "\u00a7 347.107",
+                  "label_description": "Joint ventures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 930
+                },
+                {
+                  "identifier": "347.108",
+                  "label": "\u00a7 347.108 Portfolio investments.",
+                  "label_level": "\u00a7 347.108",
+                  "label_description": "Portfolio investments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1315
+                },
+                {
+                  "identifier": "347.109",
+                  "label": "\u00a7 347.109 Limitations on indirect investments in nonfinancial foreign organizations.",
+                  "label_level": "\u00a7 347.109",
+                  "label_description": "Limitations on indirect investments in nonfinancial foreign organizations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1471
+                },
+                {
+                  "identifier": "347.110",
+                  "label": "\u00a7 347.110 Affiliate holdings.",
+                  "label_level": "\u00a7 347.110",
+                  "label_description": "Affiliate holdings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 611
+                },
+                {
+                  "identifier": "347.111",
+                  "label": "\u00a7 347.111 Underwriting and dealing limits applicable to foreign organizations held by insured state nonmember banks.",
+                  "label_level": "\u00a7 347.111",
+                  "label_description": "Underwriting and dealing limits applicable to foreign organizations held by insured state nonmember banks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4723
+                },
+                {
+                  "identifier": "347.112",
+                  "label": "\u00a7 347.112 Restrictions applicable to foreign organizations that act as futures commission merchants.",
+                  "label_level": "\u00a7 347.112",
+                  "label_description": "Restrictions applicable to foreign organizations that act as futures commission merchants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 867
+                },
+                {
+                  "identifier": "347.113",
+                  "label": "\u00a7 347.113 Restrictions applicable to activities by a foreign organization in the United States.",
+                  "label_level": "\u00a7 347.113",
+                  "label_description": "Restrictions applicable to activities by a foreign organization in the United States.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1341
+                },
+                {
+                  "identifier": "347.114",
+                  "label": "\u00a7 347.114 Extensions of credit to foreign organizations held by insured state nonmember banks; shares of foreign organizations held in connection with debts previously contracted.",
+                  "label_level": "\u00a7 347.114",
+                  "label_description": "Extensions of credit to foreign organizations held by insured state nonmember banks; shares of foreign organizations held in connection with debts previously contracted.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1094
+                },
+                {
+                  "identifier": "347.115",
+                  "label": "\u00a7 347.115 Permissible activities for a foreign branch of an insured state nonmember bank.",
+                  "label_level": "\u00a7 347.115",
+                  "label_description": "Permissible activities for a foreign branch of an insured state nonmember bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5100
+                },
+                {
+                  "identifier": "347.116",
+                  "label": "\u00a7 347.116 Recordkeeping and supervision of foreign activities of insured state nonmember banks.",
+                  "label_level": "\u00a7 347.116",
+                  "label_description": "Recordkeeping and supervision of foreign activities of insured state nonmember banks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3664
+                },
+                {
+                  "identifier": "347.117",
+                  "label": "\u00a7 347.117 General consent.",
+                  "label_level": "\u00a7 347.117",
+                  "label_description": "General consent.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3146
+                },
+                {
+                  "identifier": "347.118",
+                  "label": "\u00a7 347.118 Expedited processing.",
+                  "label_level": "\u00a7 347.118",
+                  "label_description": "Expedited processing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1374
+                },
+                {
+                  "identifier": "347.119",
+                  "label": "\u00a7 347.119 Specific consent.",
+                  "label_level": "\u00a7 347.119",
+                  "label_description": "Specific consent.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2020-12-16T21:20:05-0500",
+                  "size": 1538
+                },
+                {
+                  "identifier": "347.120",
+                  "label": "\u00a7 347.120 Computation of investment amounts.",
+                  "label_level": "\u00a7 347.120",
+                  "label_description": "Computation of investment amounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 429
+                },
+                {
+                  "identifier": "347.121",
+                  "label": "\u00a7 347.121 Requirements for insured state nonmember bank to close a foreign branch.",
+                  "label_level": "\u00a7 347.121",
+                  "label_description": "Requirements for insured state nonmember bank to close a foreign branch.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 414
+                },
+                {
+                  "identifier": "347.122",
+                  "label": "\u00a7 347.122 Limitations applicable to the authority provided in this subpart.",
+                  "label_level": "\u00a7 347.122",
+                  "label_description": "Limitations applicable to the authority provided in this subpart.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 741
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Foreign Banks",
+                  "label_level": "Subpart B",
+                  "label_description": "Foreign Banks",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 58885,
+                  "children": [
+                    {
+                      "identifier": "347.201",
+                      "label": "\u00a7 347.201 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 347.201",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1113
+                    },
+                    {
+                      "identifier": "347.202",
+                      "label": "\u00a7 347.202 Definitions.",
+                      "label_level": "\u00a7 347.202",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2018-04-05T01:00:00-0400",
+                      "size": 7775
+                    },
+                    {
+                      "identifier": "347.203",
+                      "label": "\u00a7 347.203 Deposit insurance required for all branches of foreign banks engaged in domestic retail deposit activity in the same State.",
+                      "label_level": "\u00a7 347.203",
+                      "label_description": "Deposit insurance required for all branches of foreign banks engaged in domestic retail deposit activity in the same State.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 597
+                    },
+                    {
+                      "identifier": "347.204",
+                      "label": "\u00a7 347.204 Commitment to be examined and provide information.",
+                      "label_level": "\u00a7 347.204",
+                      "label_description": "Commitment to be examined and provide information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3266
+                    },
+                    {
+                      "identifier": "347.205",
+                      "label": "\u00a7 347.205 Record maintenance.",
+                      "label_level": "\u00a7 347.205",
+                      "label_description": "Record maintenance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 918
+                    },
+                    {
+                      "identifier": "347.206",
+                      "label": "\u00a7 347.206 Domestic retail deposit activity requiring deposit insurance by U.S. branch of a foreign bank.",
+                      "label_level": "\u00a7 347.206",
+                      "label_description": "Domestic retail deposit activity requiring deposit insurance by U.S. branch of a foreign bank.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1647
+                    },
+                    {
+                      "identifier": "347.207",
+                      "label": "\u00a7 347.207 Disclosure of supervisory information to foreign supervisors.",
+                      "label_level": "\u00a7 347.207",
+                      "label_description": "Disclosure of supervisory information to foreign supervisors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1185
+                    },
+                    {
+                      "identifier": "347.208",
+                      "label": "\u00a7 347.208 Assessment base deductions by insured branch.",
+                      "label_level": "\u00a7 347.208",
+                      "label_description": "Assessment base deductions by insured branch.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 466
+                    },
+                    {
+                      "identifier": "347.209",
+                      "label": "\u00a7 347.209 Pledge of assets.",
+                      "label_level": "\u00a7 347.209",
+                      "label_description": "Pledge of assets.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2018-04-05T01:00:00-0400",
+                      "size": 21482
+                    },
+                    {
+                      "identifier": "347.210",
+                      "label": "\u00a7 347.210 Asset maintenance.",
+                      "label_level": "\u00a7 347.210",
+                      "label_description": "Asset maintenance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5348
+                    },
+                    {
+                      "identifier": "347.211",
+                      "label": "\u00a7 347.211 Examination of branches of foreign banks.",
+                      "label_level": "\u00a7 347.211",
+                      "label_description": "Examination of branches of foreign banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2020-12-03T21:20:07-0500",
+                      "size": 3927
+                    },
+                    {
+                      "identifier": "347.212",
+                      "label": "\u00a7 347.212 FDIC approval to conduct activities that are not permissible for federal branches.",
+                      "label_level": "\u00a7 347.212",
+                      "label_description": "FDIC approval to conduct activities that are not permissible for federal branches.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3694
+                    },
+                    {
+                      "identifier": "347.213",
+                      "label": "\u00a7 347.213 Establishment or operation of noninsured foreign branch.",
+                      "label_level": "\u00a7 347.213",
+                      "label_description": "Establishment or operation of noninsured foreign branch.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 702
+                    },
+                    {
+                      "identifier": "347.214",
+                      "label": "\u00a7 347.214 Branch established under section 5 of the International Banking Act.",
+                      "label_level": "\u00a7 347.214",
+                      "label_description": "Branch established under section 5 of the International Banking Act.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 677
+                    },
+                    {
+                      "identifier": "347.215",
+                      "label": "\u00a7 347.215 Exemptions from deposit insurance requirement.",
+                      "label_level": "\u00a7 347.215",
+                      "label_description": "Exemptions from deposit insurance requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4939
+                    },
+                    {
+                      "identifier": "347.216",
+                      "label": "\u00a7 347.216 Depositor notification.",
+                      "label_level": "\u00a7 347.216",
+                      "label_description": "Depositor notification.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1149
+                    }
+                  ],
+                  "descendant_range": "347.201 \u2013 347.216"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - International Lending",
+                  "label_level": "Subpart C",
+                  "label_description": "International Lending",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 11465,
+                  "children": [
+                    {
+                      "identifier": "347.301",
+                      "label": "\u00a7 347.301 Purpose, authority, and scope.",
+                      "label_level": "\u00a7 347.301",
+                      "label_description": "Purpose, authority, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 529
+                    },
+                    {
+                      "identifier": "347.302",
+                      "label": "\u00a7 347.302 Definitions.",
+                      "label_level": "\u00a7 347.302",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2570
+                    },
+                    {
+                      "identifier": "347.303",
+                      "label": "\u00a7 347.303 Allocated transfer risk reserve.",
+                      "label_level": "\u00a7 347.303",
+                      "label_description": "Allocated transfer risk reserve.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "6"
+                      ],
+                      "received_on": "2019-07-03T06:30:05-0400",
+                      "size": 5754
+                    },
+                    {
+                      "identifier": "347.304",
+                      "label": "\u00a7 347.304 Accounting for fees on international loans.",
+                      "label_level": "\u00a7 347.304",
+                      "label_description": "Accounting for fees on international loans.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 820
+                    },
+                    {
+                      "identifier": "347.305",
+                      "label": "\u00a7 347.305 Reporting and disclosure of international assets.",
+                      "label_level": "\u00a7 347.305",
+                      "label_description": "Reporting and disclosure of international assets.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1792
+                    }
+                  ],
+                  "descendant_range": "347.301 \u2013 347.305"
+                }
+              ],
+              "descendant_range": "347.101 \u2013 347.305"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

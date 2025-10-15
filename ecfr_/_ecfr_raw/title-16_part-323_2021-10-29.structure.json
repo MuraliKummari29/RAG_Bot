@@ -1,0 +1,128 @@
+{
+  "identifier": "16",
+  "label": "Title 16 - Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6490656,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Federal Trade Commission",
+      "label_level": " Chapter I",
+      "label_description": "Federal Trade Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2910938,
+      "children": [
+        {
+          "identifier": "C",
+          "label": "Subchapter C - Regulations Under Specific Acts of Congress",
+          "label_level": "Subchapter C",
+          "label_description": "Regulations Under Specific Acts of Congress",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 905670,
+          "children": [
+            {
+              "identifier": "323",
+              "label": "Part 323 - Made in USA Labeling",
+              "label_level": "Part 323",
+              "label_description": "Made in USA Labeling",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "1"
+              ],
+              "size": 5216,
+              "children": [
+                {
+                  "identifier": "323.1",
+                  "label": "\u00a7 323.1 Definitions.",
+                  "label_level": "\u00a7 323.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-08-16T21:50:04-0400",
+                  "size": 1098
+                },
+                {
+                  "identifier": "323.2",
+                  "label": "\u00a7 323.2 Prohibited acts.",
+                  "label_level": "\u00a7 323.2",
+                  "label_description": "Prohibited acts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-08-16T21:50:04-0400",
+                  "size": 884
+                },
+                {
+                  "identifier": "323.3",
+                  "label": "\u00a7 323.3 Applicability to mail order advertising.",
+                  "label_level": "\u00a7 323.3",
+                  "label_description": "Applicability to mail order advertising.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-08-16T21:50:04-0400",
+                  "size": 451
+                },
+                {
+                  "identifier": "323.4",
+                  "label": "\u00a7 323.4 Enforcement.",
+                  "label_level": "\u00a7 323.4",
+                  "label_description": "Enforcement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-08-16T21:50:04-0400",
+                  "size": 412
+                },
+                {
+                  "identifier": "323.5",
+                  "label": "\u00a7 323.5 Relation to Federal and State laws.",
+                  "label_level": "\u00a7 323.5",
+                  "label_description": "Relation to Federal and State laws.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-08-16T21:50:04-0400",
+                  "size": 1488
+                },
+                {
+                  "identifier": "323.6",
+                  "label": "\u00a7 323.6 Exemptions.",
+                  "label_level": "\u00a7 323.6",
+                  "label_description": "Exemptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-11-01T21:50:03-0400",
+                  "size": 883
+                }
+              ],
+              "descendant_range": "323.1 \u2013 323.6"
+            }
+          ],
+          "descendant_range": "300 \u2013 323"
+        }
+      ],
+      "descendant_range": "0 \u2013 999"
+    }
+  ]
+}

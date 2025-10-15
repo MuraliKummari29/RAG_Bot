@@ -1,0 +1,103 @@
+{
+  "identifier": "17",
+  "label": "Title 17 - Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 15167929,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 9421247,
+      "children": [
+        {
+          "identifier": "245",
+          "label": "Part 245 - Regulation Blackout Trading Restriction",
+          "label_level": "Part 245",
+          "label_description": "Regulation Blackout Trading Restriction",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "4"
+          ],
+          "size": 26166,
+          "children": [
+            {
+              "identifier": "245.100",
+              "label": "\u00a7 245.100 Definitions.",
+              "label_level": "\u00a7 245.100",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 8405
+            },
+            {
+              "identifier": "245.101",
+              "label": "\u00a7 245.101 Prohibition of insider trading during pension fund blackout periods.",
+              "label_level": "\u00a7 245.101",
+              "label_description": "Prohibition of insider trading during pension fund blackout periods.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 7132
+            },
+            {
+              "identifier": "245.102",
+              "label": "\u00a7 245.102 Exceptions to definition of blackout period.",
+              "label_level": "\u00a7 245.102",
+              "label_description": "Exceptions to definition of blackout period.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1857
+            },
+            {
+              "identifier": "245.103",
+              "label": "\u00a7 245.103 Issuer right of recovery; right of action by equity security owner.",
+              "label_level": "\u00a7 245.103",
+              "label_description": "Issuer right of recovery; right of action by equity security owner.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3196
+            },
+            {
+              "identifier": "245.104",
+              "label": "\u00a7 245.104 Notice.",
+              "label_level": "\u00a7 245.104",
+              "label_description": "Notice.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 5576
+            }
+          ],
+          "descendant_range": "245.100 \u2013 245.104"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

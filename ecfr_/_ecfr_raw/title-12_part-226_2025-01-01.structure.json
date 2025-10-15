@@ -1,0 +1,1104 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39777631,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 11905540,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 11841994,
+          "children": [
+            {
+              "identifier": "226",
+              "label": "Part 226\u2014Truth in Lending (Regulation Z)",
+              "label_level": "Part 226",
+              "label_description": "Truth in Lending (Regulation Z)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "3"
+              ],
+              "size": 2251901,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014General",
+                  "label_level": "Subpart A",
+                  "label_description": "General",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 33957,
+                  "children": [
+                    {
+                      "identifier": "226.1",
+                      "label": "\u00a7 226.1 Authority, purpose, coverage, organization, enforcement, and liability.",
+                      "label_level": "\u00a7 226.1",
+                      "label_description": "Authority, purpose, coverage, organization, enforcement, and liability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 7932
+                    },
+                    {
+                      "identifier": "226.2",
+                      "label": "\u00a7 226.2 Definitions and rules of construction.",
+                      "label_level": "\u00a7 226.2",
+                      "label_description": "Definitions and rules of construction.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 10850
+                    },
+                    {
+                      "identifier": "226.3",
+                      "label": "\u00a7 226.3 Exempt transactions.",
+                      "label_level": "\u00a7 226.3",
+                      "label_description": "Exempt transactions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3902
+                    },
+                    {
+                      "identifier": "226.4",
+                      "label": "\u00a7 226.4 Finance charge.",
+                      "label_level": "\u00a7 226.4",
+                      "label_description": "Finance charge.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 11273
+                    }
+                  ],
+                  "descendant_range": "226.1 \u2013 226.4"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Open-End Credit",
+                  "label_level": "Subpart B",
+                  "label_description": "Open-End Credit",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 195792,
+                  "children": [
+                    {
+                      "identifier": "226.5",
+                      "label": "\u00a7 226.5 General disclosure requirements.",
+                      "label_level": "\u00a7 226.5",
+                      "label_description": "General disclosure requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 13245
+                    },
+                    {
+                      "identifier": "226.5a",
+                      "label": "\u00a7 226.5a Credit and charge card applications and solicitations.",
+                      "label_level": "\u00a7 226.5a",
+                      "label_description": "Credit and charge card applications and solicitations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 23654
+                    },
+                    {
+                      "identifier": "226.5b",
+                      "label": "\u00a7 226.5b Requirements for home equity plans.",
+                      "label_level": "\u00a7 226.5b",
+                      "label_description": "Requirements for home equity plans.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 14860
+                    },
+                    {
+                      "identifier": "226.6",
+                      "label": "\u00a7 226.6 Account-opening disclosures.",
+                      "label_level": "\u00a7 226.6",
+                      "label_description": "Account-opening disclosures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 26890
+                    },
+                    {
+                      "identifier": "226.7",
+                      "label": "\u00a7 226.7 Periodic statement.",
+                      "label_level": "\u00a7 226.7",
+                      "label_description": "Periodic statement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 18184
+                    },
+                    {
+                      "identifier": "226.8",
+                      "label": "\u00a7 226.8 Identifying transactions on periodic statements.",
+                      "label_level": "\u00a7 226.8",
+                      "label_description": "Identifying transactions on periodic statements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3662
+                    },
+                    {
+                      "identifier": "226.9",
+                      "label": "\u00a7 226.9 Subsequent disclosure requirements.",
+                      "label_level": "\u00a7 226.9",
+                      "label_description": "Subsequent disclosure requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 33214
+                    },
+                    {
+                      "identifier": "226.10",
+                      "label": "\u00a7 226.10 Payments.",
+                      "label_level": "\u00a7 226.10",
+                      "label_description": "Payments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5680
+                    },
+                    {
+                      "identifier": "226.11",
+                      "label": "\u00a7 226.11 Treatment of credit balances; account termination.",
+                      "label_level": "\u00a7 226.11",
+                      "label_description": "Treatment of credit balances; account termination.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3659
+                    },
+                    {
+                      "identifier": "226.12",
+                      "label": "\u00a7 226.12 Special credit card provisions.",
+                      "label_level": "\u00a7 226.12",
+                      "label_description": "Special credit card provisions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 9674
+                    },
+                    {
+                      "identifier": "226.13",
+                      "label": "\u00a7 226.13 Billing error resolution.\n\n",
+                      "label_level": "\u00a7 226.13",
+                      "label_description": "Billing error resolution.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 9494
+                    },
+                    {
+                      "identifier": "226.14",
+                      "label": "\u00a7 226.14 Determination of annual percentage rate.",
+                      "label_level": "\u00a7 226.14",
+                      "label_description": "Determination of annual percentage rate.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 6060
+                    },
+                    {
+                      "identifier": "226.15",
+                      "label": "\u00a7 226.15 Right of rescission.",
+                      "label_level": "\u00a7 226.15",
+                      "label_description": "Right of rescission.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 9442
+                    },
+                    {
+                      "identifier": "226.16",
+                      "label": "\u00a7 226.16 Advertising.",
+                      "label_level": "\u00a7 226.16",
+                      "label_description": "Advertising.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 18074
+                    }
+                  ],
+                  "descendant_range": "226.5 \u2013 226.16"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Closed-End Credit",
+                  "label_level": "Subpart C",
+                  "label_description": "Closed-End Credit",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 77749,
+                  "children": [
+                    {
+                      "identifier": "226.17",
+                      "label": "\u00a7 226.17 General disclosure requirements.",
+                      "label_level": "\u00a7 226.17",
+                      "label_description": "General disclosure requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 10837
+                    },
+                    {
+                      "identifier": "226.18",
+                      "label": "\u00a7 226.18 Content of disclosures.",
+                      "label_level": "\u00a7 226.18",
+                      "label_description": "Content of disclosures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 20200
+                    },
+                    {
+                      "identifier": "226.19",
+                      "label": "\u00a7 226.19 Certain mortgage and variable-rate transactions.",
+                      "label_level": "\u00a7 226.19",
+                      "label_description": "Certain mortgage and variable-rate transactions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 9309
+                    },
+                    {
+                      "identifier": "226.20",
+                      "label": "\u00a7 226.20 Subsequent disclosure requirements.",
+                      "label_level": "\u00a7 226.20",
+                      "label_description": "Subsequent disclosure requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3896
+                    },
+                    {
+                      "identifier": "226.21",
+                      "label": "\u00a7 226.21 Treatment of credit balances.",
+                      "label_level": "\u00a7 226.21",
+                      "label_description": "Treatment of credit balances.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1182
+                    },
+                    {
+                      "identifier": "226.22",
+                      "label": "\u00a7 226.22 Determination of annual percentage rate.",
+                      "label_level": "\u00a7 226.22",
+                      "label_description": "Determination of annual percentage rate.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 6143
+                    },
+                    {
+                      "identifier": "226.23",
+                      "label": "\u00a7 226.23 Right of rescission.",
+                      "label_level": "\u00a7 226.23",
+                      "label_description": "Right of rescission.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 12236
+                    },
+                    {
+                      "identifier": "226.24",
+                      "label": "\u00a7 226.24 Advertising.",
+                      "label_level": "\u00a7 226.24",
+                      "label_description": "Advertising.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 13946
+                    }
+                  ],
+                  "descendant_range": "226.17 \u2013 226.24"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014Miscellaneous",
+                  "label_level": "Subpart D",
+                  "label_description": "Miscellaneous",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 9665,
+                  "children": [
+                    {
+                      "identifier": "226.25",
+                      "label": "\u00a7 226.25 Record retention.",
+                      "label_level": "\u00a7 226.25",
+                      "label_description": "Record retention.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 934
+                    },
+                    {
+                      "identifier": "226.26",
+                      "label": "\u00a7 226.26 Use of annual percentage rate in oral disclosures.",
+                      "label_level": "\u00a7 226.26",
+                      "label_description": "Use of annual percentage rate in oral disclosures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1202
+                    },
+                    {
+                      "identifier": "226.27",
+                      "label": "\u00a7 226.27 Language of disclosures.",
+                      "label_level": "\u00a7 226.27",
+                      "label_description": "Language of disclosures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 598
+                    },
+                    {
+                      "identifier": "226.28",
+                      "label": "\u00a7 226.28 Effect on State laws.",
+                      "label_level": "\u00a7 226.28",
+                      "label_description": "Effect on State laws.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4782
+                    },
+                    {
+                      "identifier": "226.29",
+                      "label": "\u00a7 226.29 State exemptions.",
+                      "label_level": "\u00a7 226.29",
+                      "label_description": "State exemptions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1373
+                    },
+                    {
+                      "identifier": "226.30",
+                      "label": "\u00a7 226.30 Limitation on rates.",
+                      "label_level": "\u00a7 226.30",
+                      "label_description": "Limitation on rates.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 776
+                    }
+                  ],
+                  "descendant_range": "226.25 \u2013 226.30"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E\u2014Special Rules for Certain Home Mortgage Transactions",
+                  "label_level": "Subpart E",
+                  "label_description": "Special Rules for Certain Home Mortgage Transactions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 76375,
+                  "children": [
+                    {
+                      "identifier": "226.31",
+                      "label": "\u00a7 226.31 General rules.",
+                      "label_level": "\u00a7 226.31",
+                      "label_description": "General rules.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5236
+                    },
+                    {
+                      "identifier": "226.32",
+                      "label": "\u00a7 226.32 Requirements for certain closed-end home mortgages.",
+                      "label_level": "\u00a7 226.32",
+                      "label_description": "Requirements for certain closed-end home mortgages.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 7936
+                    },
+                    {
+                      "identifier": "226.33",
+                      "label": "\u00a7 226.33 Requirements for reverse mortgages.",
+                      "label_level": "\u00a7 226.33",
+                      "label_description": "Requirements for reverse mortgages.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3913
+                    },
+                    {
+                      "identifier": "226.34",
+                      "label": "\u00a7 226.34 Prohibited acts or practices in connection with credit subject to \u00a7 226.32.",
+                      "label_level": "\u00a7 226.34",
+                      "label_description": "Prohibited acts or practices in connection with credit subject to \u00a7 226.32.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5826
+                    },
+                    {
+                      "identifier": "226.35",
+                      "label": "\u00a7 226.35 Prohibited acts or practices in connection with higher-priced mortgage loans.",
+                      "label_level": "\u00a7 226.35",
+                      "label_description": "Prohibited acts or practices in connection with higher-priced mortgage loans.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5344
+                    },
+                    {
+                      "identifier": "226.36",
+                      "label": "\u00a7 226.36 Prohibited acts or practices in connection with credit secured by a dwelling.",
+                      "label_level": "\u00a7 226.36",
+                      "label_description": "Prohibited acts or practices in connection with credit secured by a dwelling.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 7650
+                    },
+                    {
+                      "identifier": "226.37-226.38",
+                      "label": "\u00a7\u00a7 226.37-226.38 [Reserved]",
+                      "label_level": "\u00a7\u00a7 226.37-226.38",
+                      "label_description": "\u00a7\u00a7 226.37-226.38 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 250
+                    },
+                    {
+                      "identifier": "226.39",
+                      "label": "\u00a7 226.39 Mortgage transfer disclosures.",
+                      "label_level": "\u00a7 226.39",
+                      "label_description": "Mortgage transfer disclosures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5988
+                    },
+                    {
+                      "identifier": "226.40-226.41",
+                      "label": "\u00a7\u00a7 226.40-226.41 [Reserved]",
+                      "label_level": "\u00a7\u00a7 226.40-226.41",
+                      "label_description": "\u00a7\u00a7 226.40-226.41 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 250
+                    },
+                    {
+                      "identifier": "226.42",
+                      "label": "\u00a7 226.42 Valuation independence.",
+                      "label_level": "\u00a7 226.42",
+                      "label_description": "Valuation independence.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 17410
+                    },
+                    {
+                      "identifier": "226.43",
+                      "label": "\u00a7 226.43 Appraisals for higher-priced mortgage loans.",
+                      "label_level": "\u00a7 226.43",
+                      "label_description": "Appraisals for higher-priced mortgage loans.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 16322
+                    },
+                    {
+                      "identifier": "226.44-226.45",
+                      "label": "\u00a7\u00a7 226.44-226.45 [Reserved]",
+                      "label_level": "\u00a7\u00a7 226.44-226.45",
+                      "label_description": "\u00a7\u00a7 226.44-226.45 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 250
+                    }
+                  ],
+                  "descendant_range": "226.31 \u2013 226.45"
+                },
+                {
+                  "identifier": "F",
+                  "label": "Subpart F\u2014Special Rules for Private Education Loans",
+                  "label_level": "Subpart F",
+                  "label_description": "Special Rules for Private Education Loans",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 26657,
+                  "children": [
+                    {
+                      "identifier": "226.46",
+                      "label": "\u00a7 226.46 Special disclosure requirements for private education loans.",
+                      "label_level": "\u00a7 226.46",
+                      "label_description": "Special disclosure requirements for private education loans.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 9708
+                    },
+                    {
+                      "identifier": "226.47",
+                      "label": "\u00a7 226.47 Content of disclosures.",
+                      "label_level": "\u00a7 226.47",
+                      "label_description": "Content of disclosures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 10188
+                    },
+                    {
+                      "identifier": "226.48",
+                      "label": "\u00a7 226.48 Limitations on private education loans.",
+                      "label_level": "\u00a7 226.48",
+                      "label_description": "Limitations on private education loans.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2020-03-05T17:00:05-0500",
+                      "size": 6761
+                    }
+                  ],
+                  "descendant_range": "226.46 \u2013 226.48"
+                },
+                {
+                  "identifier": "G",
+                  "label": "Subpart G\u2014Special Rules Applicable to Credit Card Accounts and Open-End Credit Offered to College Students",
+                  "label_level": "Subpart G",
+                  "label_description": "Special Rules Applicable to Credit Card Accounts and Open-End Credit Offered to College Students",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "3"
+                  ],
+                  "size": 60819,
+                  "children": [
+                    {
+                      "identifier": "226.51",
+                      "label": "\u00a7 226.51 Ability to Pay.",
+                      "label_level": "\u00a7 226.51",
+                      "label_description": "Ability to Pay.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4440
+                    },
+                    {
+                      "identifier": "226.52",
+                      "label": "\u00a7 226.52 Limitations on fees.",
+                      "label_level": "\u00a7 226.52",
+                      "label_description": "Limitations on fees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5412
+                    },
+                    {
+                      "identifier": "226.53",
+                      "label": "\u00a7 226.53 Allocation of payments.",
+                      "label_level": "\u00a7 226.53",
+                      "label_description": "Allocation of payments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2345
+                    },
+                    {
+                      "identifier": "226.54",
+                      "label": "\u00a7 226.54 Limitations on the imposition of finance charges.",
+                      "label_level": "\u00a7 226.54",
+                      "label_description": "Limitations on the imposition of finance charges.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 1321
+                    },
+                    {
+                      "identifier": "226.55",
+                      "label": "\u00a7 226.55 Limitations on increasing annual percentage rates, fees, and charges.",
+                      "label_level": "\u00a7 226.55",
+                      "label_description": "Limitations on increasing annual percentage rates, fees, and charges.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 9524
+                    },
+                    {
+                      "identifier": "226.56",
+                      "label": "\u00a7 226.56 Requirements for over-the-limit transactions.",
+                      "label_level": "\u00a7 226.56",
+                      "label_description": "Requirements for over-the-limit transactions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 8254
+                    },
+                    {
+                      "identifier": "226.57",
+                      "label": "\u00a7 226.57 Reporting and marketing rules for college student open-end credit.",
+                      "label_level": "\u00a7 226.57",
+                      "label_description": "Reporting and marketing rules for college student open-end credit.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4466
+                    },
+                    {
+                      "identifier": "226.58",
+                      "label": "\u00a7 226.58 Internet posting of credit card agreements.",
+                      "label_level": "\u00a7 226.58",
+                      "label_description": "Internet posting of credit card agreements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 18220
+                    },
+                    {
+                      "identifier": "226.59",
+                      "label": "\u00a7 226.59 Reevaluation of rate increases.",
+                      "label_level": "\u00a7 226.59",
+                      "label_description": "Reevaluation of rate increases.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 6837
+                    }
+                  ],
+                  "descendant_range": "226.51 \u2013 226.59"
+                },
+                {
+                  "identifier": "Appendix A to Part 226",
+                  "label": "Appendix A to Part 226\u2014Effect on State Laws\n",
+                  "label_level": "Appendix A to Part 226",
+                  "label_description": "Effect on State Laws\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2786
+                },
+                {
+                  "identifier": "Appendix B to Part 226",
+                  "label": "Appendix B to Part 226\u2014State Exemptions\n",
+                  "label_level": "Appendix B to Part 226",
+                  "label_description": "State Exemptions\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5095
+                },
+                {
+                  "identifier": "Appendix C to Part 226",
+                  "label": "Appendix C to Part 226\u2014Issuance of Staff Interpretations\n",
+                  "label_level": "Appendix C to Part 226",
+                  "label_description": "Issuance of Staff Interpretations\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1504
+                },
+                {
+                  "identifier": "Appendix D to Part 226",
+                  "label": "Appendix D to Part 226\u2014Multiple Advance Construction Loans\n",
+                  "label_level": "Appendix D to Part 226",
+                  "label_description": "Multiple Advance Construction Loans\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2999
+                },
+                {
+                  "identifier": "Appendix E to Part 226",
+                  "label": "Appendix E to Part 226\u2014Rules for Card Issuers That Bill on a Transaction-by-Transaction Basis\n",
+                  "label_level": "Appendix E to Part 226",
+                  "label_description": "Rules for Card Issuers That Bill on a Transaction-by-Transaction Basis\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 3859
+                },
+                {
+                  "identifier": "Appendix F to Part 226",
+                  "label": "Appendix F to Part 226\u2014Optional Annual Percentage Rate Computations for Creditors Offering Open-End Plans Subject to the Requirements of \u00a7 226.5b\n",
+                  "label_level": "Appendix F to Part 226",
+                  "label_description": "Optional Annual Percentage Rate Computations for Creditors Offering Open-End Plans Subject to the Requirements of \u00a7 226.5b\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5409
+                },
+                {
+                  "identifier": "Appendix G to Part 226",
+                  "label": "Appendix G to Part 226\u2014Open-End Model Forms and Clauses\n",
+                  "label_level": "Appendix G to Part 226",
+                  "label_description": "Open-End Model Forms and Clauses\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 34427
+                },
+                {
+                  "identifier": "Appendix H to Part 226",
+                  "label": "Appendix H to Part 226\u2014 Closed-End Model Forms and Clauses\n",
+                  "label_level": "Appendix H to Part 226",
+                  "label_description": " Closed-End Model Forms and Clauses\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-12T18:40:16-0400",
+                  "size": 27501
+                },
+                {
+                  "identifier": "Appendix I to Part 226",
+                  "label": "Appendix I to Part 226\u2014Federal Enforcement Agencies\n",
+                  "label_level": "Appendix I to Part 226",
+                  "label_description": "Federal Enforcement Agencies\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 3151
+                },
+                {
+                  "identifier": "Appendix J to Part 226",
+                  "label": "Appendix J to Part 226\u2014Annual Percentage Rate Computations for Closed-End Credit Transactions\n",
+                  "label_level": "Appendix J to Part 226",
+                  "label_description": "Annual Percentage Rate Computations for Closed-End Credit Transactions\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 8514
+                },
+                {
+                  "identifier": "Appendix K to Part 226",
+                  "label": "Appendix K to Part 226\u2014Total Annual Loan Cost Rate Computations for Reverse Mortgage Transactions\n",
+                  "label_level": "Appendix K to Part 226",
+                  "label_description": "Total Annual Loan Cost Rate Computations for Reverse Mortgage Transactions\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-12T18:40:16-0400",
+                  "size": 19310
+                },
+                {
+                  "identifier": "Appendix L to Part 226",
+                  "label": "Appendix L to Part 226\u2014Assumed Loan Periods for Computations of Total Annual Loan Cost Rates\n",
+                  "label_level": "Appendix L to Part 226",
+                  "label_description": "Assumed Loan Periods for Computations of Total Annual Loan Cost Rates\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-12T18:40:16-0400",
+                  "size": 9681
+                },
+                {
+                  "identifier": "Appendix M1 to Part 226",
+                  "label": "Appendix M1 to Part 226\u2014Repayment Disclosures\n",
+                  "label_level": "Appendix M1 to Part 226",
+                  "label_description": "Repayment Disclosures\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 18006
+                },
+                {
+                  "identifier": "Appendix M2 to Part 226",
+                  "label": "Appendix M2 to Part 226\u2014Sample Calculations of Repayment Disclosures\n",
+                  "label_level": "Appendix M2 to Part 226",
+                  "label_description": "Sample Calculations of Repayment Disclosures\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 6031
+                },
+                {
+                  "identifier": "Appendix N to Part 226",
+                  "label": "Appendix N to Part 226\u2014Higher-Priced Mortgage Loan Appraisal Safe Harbor Review\n",
+                  "label_level": "Appendix N to Part 226",
+                  "label_description": "Higher-Priced Mortgage Loan Appraisal Safe Harbor Review\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1708
+                },
+                {
+                  "identifier": "Appendix O to Part 226",
+                  "label": "Appendix O to Part 226\u2014Illustrative Written Source Documents for Higher-Priced Mortgage Loan Appraisal Rules\n",
+                  "label_level": "Appendix O to Part 226",
+                  "label_description": "Illustrative Written Source Documents for Higher-Priced Mortgage Loan Appraisal Rules\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1469
+                },
+                {
+                  "identifier": "Supplement I to Part 226",
+                  "label": "Supplement I to Part 226\u2014Official Staff Interpretations\n",
+                  "label_level": "Supplement I to Part 226",
+                  "label_description": "Official Staff Interpretations\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2025-01-02T20:50:15-0500",
+                  "size": 1619437
+                }
+              ],
+              "descendant_range": "226.1 \u2013 226.59"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

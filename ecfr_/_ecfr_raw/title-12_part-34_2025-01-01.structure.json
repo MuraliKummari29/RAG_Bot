@@ -1,0 +1,698 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39777631,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5281437,
+      "children": [
+        {
+          "identifier": "34",
+          "label": "Part 34\u2014Real Estate Lending and Appraisals",
+          "label_level": "Part 34",
+          "label_description": "Real Estate Lending and Appraisals",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 151745,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General",
+              "label_level": "Subpart A",
+              "label_description": "General",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 9182,
+              "children": [
+                {
+                  "identifier": "34.1",
+                  "label": "\u00a7 34.1 Purpose and scope.",
+                  "label_level": "\u00a7 34.1",
+                  "label_description": "Purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1208
+                },
+                {
+                  "identifier": "34.2",
+                  "label": "\u00a7 34.2 Definitions.",
+                  "label_level": "\u00a7 34.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 913
+                },
+                {
+                  "identifier": "34.3",
+                  "label": "\u00a7 34.3 General rule.",
+                  "label_level": "\u00a7 34.3",
+                  "label_description": "General rule.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1501
+                },
+                {
+                  "identifier": "34.4",
+                  "label": "\u00a7 34.4 Applicability of state law.",
+                  "label_level": "\u00a7 34.4",
+                  "label_description": "Applicability of state law.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4051
+                },
+                {
+                  "identifier": "34.5",
+                  "label": "\u00a7 34.5 Due-on-sale clauses.",
+                  "label_level": "\u00a7 34.5",
+                  "label_description": "Due-on-sale clauses.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 818
+                },
+                {
+                  "identifier": "34.6",
+                  "label": "\u00a7 34.6 Applicability of state law to Federal savings associations and subsidiaries.",
+                  "label_level": "\u00a7 34.6",
+                  "label_description": "Applicability of state law to Federal savings associations and subsidiaries.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 691
+                }
+              ],
+              "descendant_range": "34.1 \u2013 34.6"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Adjustable-Rate Mortgages",
+              "label_level": "Subpart B",
+              "label_description": "Adjustable-Rate Mortgages",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 6261,
+              "children": [
+                {
+                  "identifier": "34.20",
+                  "label": "\u00a7 34.20 Definitions.",
+                  "label_level": "\u00a7 34.20",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 838
+                },
+                {
+                  "identifier": "34.21",
+                  "label": "\u00a7 34.21 General rule.",
+                  "label_level": "\u00a7 34.21",
+                  "label_description": "General rule.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1498
+                },
+                {
+                  "identifier": "34.22",
+                  "label": "\u00a7 34.22 Index.",
+                  "label_level": "\u00a7 34.22",
+                  "label_description": "Index.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1788
+                },
+                {
+                  "identifier": "34.23",
+                  "label": "\u00a7 34.23 Prepayment fees.",
+                  "label_level": "\u00a7 34.23",
+                  "label_description": "Prepayment fees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 807
+                },
+                {
+                  "identifier": "34.24",
+                  "label": "\u00a7 34.24 Nonfederally chartered commercial banks.",
+                  "label_level": "\u00a7 34.24",
+                  "label_description": "Nonfederally chartered commercial banks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 495
+                },
+                {
+                  "identifier": "34.25",
+                  "label": "\u00a7 34.25 Transition rule.",
+                  "label_level": "\u00a7 34.25",
+                  "label_description": "Transition rule.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 835
+                }
+              ],
+              "descendant_range": "34.20 \u2013 34.25"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Appraisals",
+              "label_level": "Subpart C",
+              "label_description": "Appraisals",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 19040,
+              "children": [
+                {
+                  "identifier": "34.41",
+                  "label": "\u00a7 34.41 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 34.41",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1801
+                },
+                {
+                  "identifier": "34.42",
+                  "label": "\u00a7 34.42 Definitions.",
+                  "label_level": "\u00a7 34.42",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2019-12-16T19:30:07-0500",
+                  "size": 6188
+                },
+                {
+                  "identifier": "34.43",
+                  "label": "\u00a7 34.43 Appraisals required; transactions requiring a State certified or licensed appraiser.",
+                  "label_level": "\u00a7 34.43",
+                  "label_description": "Appraisals required; transactions requiring a State certified or licensed appraiser.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 6006
+                },
+                {
+                  "identifier": "34.44",
+                  "label": "\u00a7 34.44 Minimum appraisal standards.",
+                  "label_level": "\u00a7 34.44",
+                  "label_description": "Minimum appraisal standards.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-01-07T03:30:06-0500",
+                  "size": 1451
+                },
+                {
+                  "identifier": "34.45",
+                  "label": "\u00a7 34.45 Appraiser independence.",
+                  "label_level": "\u00a7 34.45",
+                  "label_description": "Appraiser independence.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1963
+                },
+                {
+                  "identifier": "34.46",
+                  "label": "\u00a7 34.46 Professional association membership; competency.",
+                  "label_level": "\u00a7 34.46",
+                  "label_description": "Professional association membership; competency.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1073
+                },
+                {
+                  "identifier": "34.47",
+                  "label": "\u00a7 34.47 Enforcement.",
+                  "label_level": "\u00a7 34.47",
+                  "label_description": "Enforcement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 558
+                }
+              ],
+              "descendant_range": "34.41 \u2013 34.47"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Real Estate Lending Standards",
+              "label_level": "Subpart D",
+              "label_description": "Real Estate Lending Standards",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 26335,
+              "children": [
+                {
+                  "identifier": "34.61",
+                  "label": "\u00a7 34.61 Purpose and scope.",
+                  "label_level": "\u00a7 34.61",
+                  "label_description": "Purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 490
+                },
+                {
+                  "identifier": "34.62",
+                  "label": "\u00a7 34.62 Real estate lending standards.",
+                  "label_level": "\u00a7 34.62",
+                  "label_description": "Real estate lending standards.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1732
+                },
+                {
+                  "identifier": "Appendix A to Subpart D of Part 34",
+                  "label": "Appendix A to Subpart D of Part 34\u2014Interagency Guidelines for Real Estate Lending\n",
+                  "label_level": "Appendix A to Subpart D of Part 34",
+                  "label_description": "Interagency Guidelines for Real Estate Lending\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-06-12T18:40:16-0400",
+                  "size": 24113
+                }
+              ],
+              "descendant_range": "34.61 \u2013 34.62"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E\u2014Other Real Estate Owned",
+              "label_level": "Subpart E",
+              "label_description": "Other Real Estate Owned",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 11784,
+              "children": [
+                {
+                  "identifier": "34.81",
+                  "label": "\u00a7 34.81 Definitions.",
+                  "label_level": "\u00a7 34.81",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-01-07T03:30:06-0500",
+                  "size": 1219
+                },
+                {
+                  "identifier": "34.82",
+                  "label": "\u00a7 34.82 Holding period.",
+                  "label_level": "\u00a7 34.82",
+                  "label_description": "Holding period.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2695
+                },
+                {
+                  "identifier": "34.83",
+                  "label": "\u00a7 34.83 Disposition of OREO.",
+                  "label_level": "\u00a7 34.83",
+                  "label_description": "Disposition of OREO.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-07-20T20:00:09-0400",
+                  "size": 3618
+                },
+                {
+                  "identifier": "34.84",
+                  "label": "\u00a7 34.84 [Reserved]",
+                  "label_level": "\u00a7 34.84",
+                  "label_description": "\u00a7 34.84 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 216
+                },
+                {
+                  "identifier": "34.85",
+                  "label": "\u00a7 34.85 Appraisal requirements.",
+                  "label_level": "\u00a7 34.85",
+                  "label_description": "Appraisal requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-01-07T03:30:06-0500",
+                  "size": 1553
+                },
+                {
+                  "identifier": "34.86",
+                  "label": "\u00a7 34.86 OREO expenditures and notification.",
+                  "label_level": "\u00a7 34.86",
+                  "label_description": "OREO expenditures and notification.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-01-07T03:30:06-0500",
+                  "size": 2483
+                }
+              ],
+              "descendant_range": "34.81 \u2013 34.86"
+            },
+            {
+              "identifier": "F",
+              "label": "Subpart F [Reserved]",
+              "label_level": "Subpart F",
+              "label_description": "Subpart F [Reserved]",
+              "reserved": true,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "G",
+              "label": "Subpart G\u2014Appraisals for Higher-Priced Mortgage Loans",
+              "label_level": "Subpart G",
+              "label_description": "Appraisals for Higher-Priced Mortgage Loans",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 61683,
+              "children": [
+                {
+                  "identifier": "34.201",
+                  "label": "\u00a7 34.201 Authority, purpose and scope.",
+                  "label_level": "\u00a7 34.201",
+                  "label_description": "Authority, purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2465
+                },
+                {
+                  "identifier": "34.202",
+                  "label": "\u00a7 34.202 Definitions applicable to higher-priced mortgage loans.",
+                  "label_level": "\u00a7 34.202",
+                  "label_description": "Definitions applicable to higher-priced mortgage loans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 663
+                },
+                {
+                  "identifier": "34.203",
+                  "label": "\u00a7 34.203 Appraisals for higher-priced mortgage loans.",
+                  "label_level": "\u00a7 34.203",
+                  "label_description": "Appraisals for higher-priced mortgage loans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 15690
+                },
+                {
+                  "identifier": "Appendix A to Subpart G of Part 34",
+                  "label": "Appendix A to Subpart G of Part 34\u2014Higher-Priced Mortgage Loan Appraisal Safe Harbor Review\n",
+                  "label_level": "Appendix A to Subpart G of Part 34",
+                  "label_description": "Higher-Priced Mortgage Loan Appraisal Safe Harbor Review\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1756
+                },
+                {
+                  "identifier": "Appendix B to Subpart G of Part 34",
+                  "label": "Appendix B to Subpart G of Part 34\u2014Illustrative Written Source Documents for Higher-Priced Mortgage Loan Appraisal Rules\n",
+                  "label_level": "Appendix B to Subpart G of Part 34",
+                  "label_description": "Illustrative Written Source Documents for Higher-Priced Mortgage Loan Appraisal Rules\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1464
+                },
+                {
+                  "identifier": "Appendix C to Subpart G of Part 34",
+                  "label": "Appendix C to Subpart G of Part 34\u2014OCC Interpretations\n",
+                  "label_level": "Appendix C to Subpart G of Part 34",
+                  "label_description": "OCC Interpretations\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2025-01-02T20:50:15-0500",
+                  "size": 39645
+                }
+              ],
+              "descendant_range": "34.201 \u2013 34.203"
+            },
+            {
+              "identifier": "H",
+              "label": "Subpart H\u2014Appraisal Management Company Minimum Requirements",
+              "label_level": "Subpart H",
+              "label_description": "Appraisal Management Company Minimum Requirements",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 17460,
+              "children": [
+                {
+                  "identifier": "34.210",
+                  "label": "\u00a7 34.210 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 34.210",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-12-03T21:20:07-0500",
+                  "size": 1979
+                },
+                {
+                  "identifier": "34.211",
+                  "label": "\u00a7 34.211 Definitions.",
+                  "label_level": "\u00a7 34.211",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6514
+                },
+                {
+                  "identifier": "34.212",
+                  "label": "\u00a7 34.212 Appraiser panel\u2014annual size calculation.",
+                  "label_level": "\u00a7 34.212",
+                  "label_description": "Appraiser panel\u2014annual size calculation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2188
+                },
+                {
+                  "identifier": "34.213",
+                  "label": "\u00a7 34.213 Appraisal management company registration.",
+                  "label_level": "\u00a7 34.213",
+                  "label_description": "Appraisal management company registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2751
+                },
+                {
+                  "identifier": "34.214",
+                  "label": "\u00a7 34.214 Ownership limitations for State-registered appraisal management companies.",
+                  "label_level": "\u00a7 34.214",
+                  "label_description": "Ownership limitations for State-registered appraisal management companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1610
+                },
+                {
+                  "identifier": "34.215",
+                  "label": "\u00a7 34.215 Requirements for Federally regulated appraisal management companies.",
+                  "label_level": "\u00a7 34.215",
+                  "label_description": "Requirements for Federally regulated appraisal management companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1787
+                },
+                {
+                  "identifier": "34.216",
+                  "label": "\u00a7 34.216 Information to be presented to the Appraisal Subcommittee by participating States.",
+                  "label_level": "\u00a7 34.216",
+                  "label_description": "Information to be presented to the Appraisal Subcommittee by participating States.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 631
+                }
+              ],
+              "descendant_range": "34.210 \u2013 34.216"
+            },
+            {
+              "identifier": "I",
+              "label": "Subpart I\u2014XXX",
+              "label_level": "Subpart I",
+              "label_description": "XXX",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            }
+          ],
+          "descendant_range": "34.1 \u2013 34.216"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

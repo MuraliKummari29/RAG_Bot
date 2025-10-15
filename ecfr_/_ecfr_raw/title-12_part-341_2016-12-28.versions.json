@@ -1,0 +1,89 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "341.1",
+      "name": "\u00a7 341.1   Scope.",
+      "part": "341",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "341.2",
+      "name": "\u00a7 341.2   Definitions.",
+      "part": "341",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "341.3",
+      "name": "\u00a7 341.3   Registration as securities transfer agent.",
+      "part": "341",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "341.4",
+      "name": "\u00a7 341.4   Amendments to registration.",
+      "part": "341",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "341.5",
+      "name": "\u00a7 341.5   Withdrawal from registration.",
+      "part": "341",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "341.6",
+      "name": "\u00a7 341.6   Reports.",
+      "part": "341",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "341",
+    "result_count": "6",
+    "latest_amendment_date": "2016-12-28",
+    "latest_issue_date": "2017-01-01"
+  }
+}

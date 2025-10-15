@@ -1,0 +1,131 @@
+
+<div class="part" id="part-1208"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/current/title-12/part-1208&quot;,&quot;citation&quot;:&quot;12 CFR Part 1208&quot;}">PART 1208—DEBT COLLECTION
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/5/5514" class="usc external" target="_blank" rel="noopener noreferrer">5 U.S.C. 5514</a>; <a href="https://www.govinfo.gov/link/uscode/12/4526" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 4526</a>; <a href="https://www.govinfo.gov/link/uscode/26/6402" class="usc external" target="_blank" rel="noopener noreferrer">26 U.S.C. 6402(d)</a>; <a href="https://www.govinfo.gov/link/uscode/31/3701" class="usc external" target="_blank" rel="noopener noreferrer">31 U.S.C. 3701-3720D</a>; <a href="/current/title-31/section-285.2" class="cfr external">31 CFR 285.2</a>; <a href="/current/title-31/chapter-IX" class="cfr external">31 CFR Chapter IX</a>.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/current/title-12/part-1208/subpart-A&quot;,&quot;citation&quot;:&quot;12 CFR Part 1208 Subpart A&quot;}">Subpart A—General</h2>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/75-FR-68958" class="fr-reference" data-reference="75 FR 68958">75 FR 68958</a>, Nov. 10, 2010, unless otherwise noted.
+</p></div>
+<div class="section" id="1208.1">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-1208.1","citation":"12 CFR 1208.1"}'>§ 1208.1 Authority and scope.</h4>
+<div id="p-1208.1(a)">
+<p class="indent-1" data-title="1208.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Authority.</em>  FHFA issues this part 1208 under the authority of <a href="https://www.govinfo.gov/link/uscode/5/5514" class="usc external" target="_blank" rel="noopener noreferrer">5 U.S.C. 5514</a> and <a href="https://www.govinfo.gov/link/uscode/31/3701" class="usc external" target="_blank" rel="noopener noreferrer">31 U.S.C. 3701-3720D</a>, and in conformity with the Federal Claims Collection Standards (FCCS) at <a href="/current/title-31/chapter-IX" class="cfr external">31 CFR chapter IX</a>; the regulations on salary offset issued by the Office of Personnel Management (OPM) at <a href="/current/title-5/part-550/subpart-K" class="cfr external">5 CFR part 550, subpart K</a>; the regulations on tax refund offset issued by the United States Department of the Treasury (Treasury) at <a href="/current/title-31/section-285.2" class="cfr external">31 CFR 285.2</a>; and the regulations on administrative wage garnishment issued by Treasury at <a href="/current/title-31/section-285.11" class="cfr external">31 CFR 285.11</a>.</p>
+</div>
+<div id="p-1208.1(b)">
+<p class="indent-1" data-title="1208.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Scope</em> —</p>
+<div id="p-1208.1(b)(1)">
+<p class="indent-2" data-title="1208.1(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> This part applies to debts that are owed to the Federal Government by Federal employees; other persons, organizations, or entities that are indebted to FHFA; and by Federal employees of FHFA who are indebted to other agencies, except for those debts listed in <a href="/current/title-12/section-1208.1#p-1208.1(b)(2)" class="cfr external">paragraph (b)(2)</a> of this section.</p>
+</div>
+<div id="p-1208.1(b)(2)">
+<p class="indent-2" data-title="1208.1(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <a href="/current/title-12/part-1208/subpart-B" class="cfr external">Subparts B</a> and <a href="/current/title-12/part-1208/subpart-C" class="cfr external">C of this part</a> 1208 do not apply to—</p>
+<div id="p-1208.1(b)(2)(i)">
+<p class="indent-3" data-title="1208.1(b)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Debts or claims arising under the Internal Revenue Code (<a href="https://www.govinfo.gov/link/uscode/26/1" class="usc external" target="_blank" rel="noopener noreferrer">26 U.S.C. 1</a> <em>et seq.</em>), the Social Security Act (<a href="https://www.govinfo.gov/link/uscode/42/301" class="usc external" target="_blank" rel="noopener noreferrer">42 U.S.C. 301</a> <em>et seq.</em>) or the tariff laws of the United States;</p>
+</div>
+<div id="p-1208.1(b)(2)(ii)">
+<p class="indent-3" data-title="1208.1(b)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Any case to which the Contract Disputes Act (<a href="https://www.govinfo.gov/link/uscode/41/601" class="usc external" target="_blank" rel="noopener noreferrer">41 U.S.C. 601</a> <em>et seq.</em>) applies;</p>
+</div>
+<div id="p-1208.1(b)(2)(iii)">
+<p class="indent-3" data-title="1208.1(b)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Any case where collection of a debt is explicitly provided for or provided by another statute, <em>e.g.</em> travel advances under <a href="https://www.govinfo.gov/link/uscode/5/5705" class="usc external" target="_blank" rel="noopener noreferrer">5 U.S.C. 5705</a> and employee training expenses under <a href="https://www.govinfo.gov/link/uscode/5/4108" class="usc external" target="_blank" rel="noopener noreferrer">5 U.S.C. 4108</a>, or, as provided for by title 11 of the United States Code, when the claims involve bankruptcy;</p>
+</div>
+<div id="p-1208.1(b)(2)(iv)">
+<p class="indent-3" data-title="1208.1(b)(2)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> Any debt based in whole or in part on conduct in violation of the antitrust laws or involving fraud, the presentation of a false claim, or misrepresentation on the part of the debtor or any party having an interest in the claim, unless the Department of Justice authorizes FHFA to handle the collection; or</p>
+</div>
+<div id="p-1208.1(b)(2)(v)">
+<p class="indent-3" data-title="1208.1(b)(2)(v)"><span class="paragraph-hierarchy"><span class="paren">(</span>v<span class="paren">)</span></span> Claims between agencies.</p>
+</div>
+</div>
+<div id="p-1208.1(b)(3)">
+<p class="indent-2" data-title="1208.1(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Nothing in this part precludes the compromise, suspension, or termination of collection actions, where appropriate, under standards implementing the Debt Collection Improvement Act (DCIA) (<a href="https://www.govinfo.gov/link/uscode/31/3701" class="usc external" target="_blank" rel="noopener noreferrer">31 U.S.C. 3701</a> <em>et seq.</em>), the FCCS (<a href="/current/title-31/chapter-IX" class="cfr external">31 CFR chapter IX</a>) or the use of alternative dispute resolution methods if they are not inconsistent with applicable law and regulations.</p>
+</div>
+<div id="p-1208.1(b)(4)"><p class="indent-2" data-title="1208.1(b)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Nothing in this part precludes an employee from requesting waiver of an erroneous payment under <a href="https://www.govinfo.gov/link/uscode/5/5584" class="usc external" target="_blank" rel="noopener noreferrer">5 U.S.C. 5584</a>, <a href="https://www.govinfo.gov/link/uscode/10/2774" class="usc external" target="_blank" rel="noopener noreferrer">10 U.S.C. 2774</a>, or <a href="https://www.govinfo.gov/link/uscode/32/716" class="usc external" target="_blank" rel="noopener noreferrer">32 U.S.C. 716</a>, or from questioning the amount or validity of a debt, in the manner set forth in this part.</p></div>
+</div>
+</div>
+
+<div class="section" id="1208.2">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-1208.2","citation":"12 CFR 1208.2"}'>§ 1208.2 Definitions.</h4>
+<p>The following terms apply to this part, unless defined otherwise elsewhere-</p>
+<div id="p-1208.2(Administrative%20offset)">
+<p class="indent-1" data-title="1208.2 “Administrative offset”" data-term="true"><em class="paragraph-hierarchy">Administrative offset</em>   means an action, pursuant to <a href="https://www.govinfo.gov/link/uscode/31/3716" class="usc external" target="_blank" rel="noopener noreferrer">31 U.S.C. 3716</a>, in which the Federal Government withholds funds payable to, or held by the Federal Government for a person, organization, or other entity in order to collect a debt from that person, organization, or other entity. Such funds include funds payable by the Federal Government on behalf of a State Government.</p>
+</div>
+<div id="p-1208.2(Agency)">
+<p class="indent-1" data-title="1208.2 “Agency”" data-term="true"><em class="paragraph-hierarchy">Agency</em>   means an executive department or agency; a military department; the United States Postal Service; the Postal Regulatory Commission; any nonappropriated fund instrumentality described in <a href="https://www.govinfo.gov/link/uscode/5/2105" class="usc external" target="_blank" rel="noopener noreferrer">5 U.S.C. 2105(c)</a>; the United States Senate; the United States House of Representatives; any court, court administrative office, or instrumentality in the judicial or legislative branches of the Government; or a Government corporation. If an agency under this definition is a component of an agency, the broader definition of agency may be used in applying the provisions of <a href="https://www.govinfo.gov/link/uscode/5/5514" class="usc external" target="_blank" rel="noopener noreferrer">5 U.S.C. 5514(b)</a> (concerning the authority to prescribe regulations).</p>
+</div>
+<div id="p-1208.2(Centralized%20administrative%20offset)">
+<p class="indent-1" data-title="1208.2 “Centralized administrative offset”" data-term="true"><em class="paragraph-hierarchy">Centralized administrative offset</em>   means the mandatory referral to the Secretary of the Treasury by a creditor agency of a past due debt which is more than 180 days delinquent, for the purpose of collection under the Treasury's centralized offset program.</p>
+</div>
+<div id="p-1208.2(Certification)">
+<p class="indent-1" data-title="1208.2 “Certification”" data-term="true"><em class="paragraph-hierarchy">Certification</em>   means a written statement received by a paying agency from a creditor agency that requests the paying agency to institute salary offset of an employee, to the Financial Management Service (FMS) for offset or to the Secretary of the Treasury for centralized administrative offset, and specifies that required procedural protections have been afforded the debtor. Where the debtor requests a hearing on a claimed debt, the decision by a hearing official or administrative law judge constitutes a certification.</p>
+</div>
+<div id="p-1208.2(Claim%20or%20debt)">
+<p class="indent-1" data-title="1208.2 “Claim or debt”" data-term="true"><em class="paragraph-hierarchy">Claim or debt</em>   (used interchangeably in this part) means any amount of funds or property that has been determined by an agency official to be due the Federal Government by a person, organization, or entity, except another agency. It also means any amount of money, funds, or property owed by a person to a State, the District of Columbia, American Samoa, Guam, the United States Virgin Islands, the Commonwealth of the Northern Mariana Islands, or the Commonwealth of Puerto Rico. For purposes of this part, a debt owed to FHFA constitutes a debt owed to the Federal Government. A claim or debt includes:</p>
+<div id="p-1208.2(Claim%20or%20debt)(1)">
+<p class="indent-2" data-title="1208.2 “Claim or debt” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Funds owed on account of loans made, insured, or guaranteed by the Federal Government, including any deficiency or any difference between the price obtained by the Federal Government in the sale of a property and the amount owed to the Federal Government on a mortgage on the property;</p>
+</div>
+<div id="p-1208.2(Claim%20or%20debt)(2)">
+<p class="indent-2" data-title="1208.2 “Claim or debt” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Unauthorized expenditures of agency funds;</p>
+</div>
+<div id="p-1208.2(Claim%20or%20debt)(3)">
+<p class="indent-2" data-title="1208.2 “Claim or debt” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Overpayments, including payments disallowed by audits performed by the Inspector General of the agency administering the program;</p>
+</div>
+<div id="p-1208.2(Claim%20or%20debt)(4)">
+<p class="indent-2" data-title="1208.2 “Claim or debt” (4)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Any amount the Federal Government is authorized by statute to collect for the benefit of any person;</p>
+</div>
+<div id="p-1208.2(Claim%20or%20debt)(5)">
+<p class="indent-2" data-title="1208.2 “Claim or debt” (5)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> The unpaid share of any non-Federal partner in a program involving a Federal payment, and a matching or cost-sharing payment by the non-Federal partner;</p>
+</div>
+<div id="p-1208.2(Claim%20or%20debt)(6)">
+<p class="indent-2" data-title="1208.2 “Claim or debt” (6)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> Any fine or penalty assessed by an agency; and</p>
+</div>
+<div id="p-1208.2(Claim%20or%20debt)(7)">
+<p class="indent-2" data-title="1208.2 “Claim or debt” (7)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>7<span class="paren">)</span></span> Other amounts of money or property owed to the Federal Government.</p>
+</div>
+</div>
+<div id="p-1208.2(Compromise)">
+<p class="indent-1" data-title="1208.2 “Compromise”" data-term="true"><em class="paragraph-hierarchy">Compromise</em>   means the settlement or forgiveness of a debt under <a href="https://www.govinfo.gov/link/uscode/31/3711" class="usc external" target="_blank" rel="noopener noreferrer">31 U.S.C. 3711</a>, in accordance with standards set forth in the FCCS and applicable Federal law.</p>
+</div>
+<div id="p-1208.2(Creditor%20agency)">
+<p class="indent-1" data-title="1208.2 “Creditor agency”" data-term="true"><em class="paragraph-hierarchy">Creditor agency</em>   means the agency to which the debt is owed, including a debt collection center when acting on behalf of a creditor agency in matters pertaining to the collection of a debt.</p>
+</div>
+<div id="p-1208.2(Debt)">
+<p class="indent-1" data-title="1208.2 “Debt”" data-term="true"><em class="paragraph-hierarchy">Debt</em>   See the definition of the terms “Claim or debt” of this section.</p>
+</div>
+<div id="p-1208.2(Debt%20collection%20center)">
+<p class="indent-1" data-title="1208.2 “Debt collection center”" data-term="true"><em class="paragraph-hierarchy">Debt collection center</em>   means the Department of the Treasury or any other agency or division designated by the Secretary of the Treasury with authority to collect debts on behalf of creditor agencies in accordance with <a href="https://www.govinfo.gov/link/uscode/31/3711" class="usc external" target="_blank" rel="noopener noreferrer">31 U.S.C. 3711(g)</a>.</p>
+</div>
+<div id="p-1208.2(Debtor)">
+<p class="indent-1" data-title="1208.2 “Debtor”" data-term="true"><em class="paragraph-hierarchy">Debtor</em>   means the person, organization, or entity owing money to the Federal Government.</p>
+</div>
+<div id="p-1208.2(Delinquent%20debt)">
+<p class="indent-1" data-title="1208.2 “Delinquent debt”" data-term="true"><em class="paragraph-hierarchy">Delinquent debt</em>   means a debt that has not been paid by the date specified in the agency's initial written demand for payment or applicable agreement or instrument (including a post-delinquency payment agreement) unless other satisfactory payment arrangements have been made.</p>
+</div>
+<div id="p-1208.2(Director)">
+<p class="indent-1" data-title="1208.2 “Director”" data-term="true"><em class="paragraph-hierarchy">Director</em>   means the Director of FHFA or Director's designee.</p>
+</div>
+<div id="p-1208.2(Disposable%20pay)">
+<p class="indent-1" data-title="1208.2 “Disposable pay”" data-term="true"><em class="paragraph-hierarchy">Disposable pay</em>   means that part of current basic pay, special pay, incentive pay, retired pay, or retainer pay (or in the case of an employee not entitled to basic pay, other authorized pay) remaining after the deduction of any amount required by law to be withheld (other than deductions to execute garnishment orders in accordance with <a href="/current/title-5/part-581" class="cfr external">5 CFR parts 581</a> and <a href="/current/title-5/part-582" class="cfr external">582</a>). FHFA will apply the order of precedence contained in OPM guidance (PPM-2008-01; Order Of Precedence When Gross Pay Is Not Sufficient To Permit All Deductions), as follows—</p>
+<div id="p-1208.2(Disposable%20pay)(1)">
+<p class="indent-2" data-title="1208.2 “Disposable pay” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Retirement deductions for defined benefit plan (including Civil Service Retirement System, Federal Employees Retirement System, or other similar defined benefit plan);</p>
+</div>
+<div id="p-1208.2(Disposable%20pay)(2)">
+<p class="indent-2" data-title="1208.2 “Disposable pay” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Social security (OASDI) tax;</p>
+</div>
+<div id="p-1208.2(Disposable%20pay)(3)">
+<p class="indent-2" data-title="1208.2 “Disposable pay” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Medicare tax;</p>
+</div>
+<div id="p-1208.2(Disposable%20pay)(4)">
+<p class="indent-2" data-title="1208.2 “Disposable pay” (4)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Federal income tax;</p>
+</div>
+<div id="p-1208.2(Disposable%20pay)(5)">
+<p class="indent-2" data-title="1208.2 “Disposable pay” (5)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> Basic health insurance premium (including Federal Employees Health Benefits premium, pre-tax or post-tax, or premium for similar benefit under another authority but not including amounts deducted for supplementary coverage);</p>
+</div>
+<div id="p-1208.2(Disposable%20pay)(6)">
+<p class="indent-2" data-title="1208.2 “Disposable pay” (6)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> Basic life insurance premium (including Federal Employees' Group Life Insurance—FEGLI—Basic premium or premium for similar benefit under another authority);</p>
+</div>
+<div id="p-1208.2(Disposable%20pay)(7)">
+<p class="indent-2" data-title="1208.2 “Disposable pay” (7)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>7<span class="paren">)</span></span> State income tax;</p>
+</div>
+<div id="p-1208.2(Disposable%20pay)(8)">
+<p class="indent-2" data-title="1208.2 “Disposable pay” (8)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(

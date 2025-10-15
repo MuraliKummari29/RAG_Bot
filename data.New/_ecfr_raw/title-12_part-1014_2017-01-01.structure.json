@@ -1,0 +1,129 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X - Bureau of Consumer Financial Protection",
+      "label_level": " Chapter X",
+      "label_description": "Bureau of Consumer Financial Protection",
+      "reserved": false,
+      "type": "chapter",
+      "size": 6371290,
+      "children": [
+        {
+          "identifier": "1014",
+          "label": "Part 1014 - Mortgage Acts and Practices - Advertising (Regulation N)",
+          "label_level": "Part 1014",
+          "label_description": "Mortgage Acts and Practices - Advertising (Regulation N)",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "8"
+          ],
+          "size": 12415,
+          "children": [
+            {
+              "identifier": "1014.1",
+              "label": "\u00a7 1014.1 Scope of regulations in this part.",
+              "label_level": "\u00a7 1014.1",
+              "label_description": "Scope of regulations in this part.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 895
+            },
+            {
+              "identifier": "1014.2",
+              "label": "\u00a7 1014.2 Definitions.",
+              "label_level": "\u00a7 1014.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2234
+            },
+            {
+              "identifier": "1014.3",
+              "label": "\u00a7 1014.3 Prohibited representations.",
+              "label_level": "\u00a7 1014.3",
+              "label_description": "Prohibited representations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 5694
+            },
+            {
+              "identifier": "1014.4",
+              "label": "\u00a7 1014.4 Waiver not permitted.",
+              "label_level": "\u00a7 1014.4",
+              "label_description": "Waiver not permitted.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 420
+            },
+            {
+              "identifier": "1014.5",
+              "label": "\u00a7 1014.5 Recordkeeping requirements.",
+              "label_level": "\u00a7 1014.5",
+              "label_description": "Recordkeeping requirements.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1978
+            },
+            {
+              "identifier": "1014.6",
+              "label": "\u00a7 1014.6 Actions by states.",
+              "label_level": "\u00a7 1014.6",
+              "label_description": "Actions by states.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 717
+            },
+            {
+              "identifier": "1014.7",
+              "label": "\u00a7 1014.7 Severability.",
+              "label_level": "\u00a7 1014.7",
+              "label_description": "Severability.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 477
+            }
+          ],
+          "descendant_range": "1014.1 \u2013 1014.7"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

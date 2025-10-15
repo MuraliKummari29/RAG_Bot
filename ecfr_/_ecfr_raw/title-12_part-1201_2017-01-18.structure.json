@@ -1,0 +1,63 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38232630,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII - Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1763276,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Organization and Operations",
+          "label_level": "Subchapter A",
+          "label_description": "Organization and Operations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 528122,
+          "children": [
+            {
+              "identifier": "1201",
+              "label": "Part 1201 - General Definitions Applying to All Federal Housing Finance Agency Regulations",
+              "label_level": "Part 1201",
+              "label_description": "General Definitions Applying to All Federal Housing Finance Agency Regulations",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 8228,
+              "children": [
+                {
+                  "identifier": "1201.1",
+                  "label": "\u00a7 1201.1 Definitions.",
+                  "label_level": "\u00a7 1201.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-24T00:00:00-0500",
+                  "size": 8228
+                }
+              ],
+              "descendant_range": "1201.1"
+            }
+          ],
+          "descendant_range": "1200 \u2013 1217"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

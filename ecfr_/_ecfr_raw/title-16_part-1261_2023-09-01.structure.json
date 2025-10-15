@@ -1,0 +1,76 @@
+{
+  "identifier": "16",
+  "label": "Title 16\u2014Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6712425,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3707187,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Consumer Product Safety Act Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Consumer Product Safety Act Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1494549,
+          "children": [
+            {
+              "identifier": "1261",
+              "label": "Part 1261\u2014Safety Standard for Clothing Storage Units",
+              "label_level": "Part 1261",
+              "label_description": "Safety Standard for Clothing Storage Units",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 2360,
+              "children": [
+                {
+                  "identifier": "1261.1",
+                  "label": "\u00a7 1261.1 Scope and purpose.",
+                  "label_level": "\u00a7 1261.1",
+                  "label_description": "Scope and purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-09-05T20:10:04-0400",
+                  "size": 904
+                },
+                {
+                  "identifier": "1261.2",
+                  "label": "\u00a7 1261.2 Requirements for clothing storage units.",
+                  "label_level": "\u00a7 1261.2",
+                  "label_description": "Requirements for clothing storage units.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-09-05T20:10:04-0400",
+                  "size": 1456
+                }
+              ],
+              "descendant_range": "1261.1 \u2013 1261.2"
+            }
+          ],
+          "descendant_range": "1101 \u2013 1460"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}

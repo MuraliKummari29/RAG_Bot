@@ -1,0 +1,181 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39604334,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5270439,
+      "children": [
+        {
+          "identifier": "35",
+          "label": "Part 35\u2014Disclosure and Reporting of CRA-Related Agreements",
+          "label_level": "Part 35",
+          "label_description": "Disclosure and Reporting of CRA-Related Agreements",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 55173,
+          "children": [
+            {
+              "identifier": "35.1",
+              "label": "\u00a7 35.1 Purpose and scope of this part.",
+              "label_level": "\u00a7 35.1",
+              "label_description": "Purpose and scope of this part.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-04-02T20:00:14-0400",
+              "size": 1893
+            },
+            {
+              "identifier": "35.2",
+              "label": "\u00a7 35.2 Definition of covered agreement.",
+              "label_level": "\u00a7 35.2",
+              "label_description": "Definition of covered agreement.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 7754
+            },
+            {
+              "identifier": "35.3",
+              "label": "\u00a7 35.3 CRA communications.",
+              "label_level": "\u00a7 35.3",
+              "label_description": "CRA communications.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 11183
+            },
+            {
+              "identifier": "35.4",
+              "label": "\u00a7 35.4 Fulfillment of the CRA.",
+              "label_level": "\u00a7 35.4",
+              "label_description": "Fulfillment of the CRA.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-04-02T20:00:14-0400",
+              "size": 3127
+            },
+            {
+              "identifier": "35.5",
+              "label": "\u00a7 35.5 Related agreements considered a single agreement.",
+              "label_level": "\u00a7 35.5",
+              "label_description": "Related agreements considered a single agreement.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 1244
+            },
+            {
+              "identifier": "35.6",
+              "label": "\u00a7 35.6 Disclosure of covered agreements.",
+              "label_level": "\u00a7 35.6",
+              "label_description": "Disclosure of covered agreements.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-04-02T20:00:14-0400",
+              "size": 6909
+            },
+            {
+              "identifier": "35.7",
+              "label": "\u00a7 35.7 Annual reports.",
+              "label_level": "\u00a7 35.7",
+              "label_description": "Annual reports.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 12440
+            },
+            {
+              "identifier": "35.8",
+              "label": "\u00a7 35.8 Release of information under FOIA.",
+              "label_level": "\u00a7 35.8",
+              "label_description": "Release of information under FOIA.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 707
+            },
+            {
+              "identifier": "35.9",
+              "label": "\u00a7 35.9 Compliance provisions.",
+              "label_level": "\u00a7 35.9",
+              "label_description": "Compliance provisions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 2467
+            },
+            {
+              "identifier": "35.10",
+              "label": "\u00a7 35.10 Transition provisions.",
+              "label_level": "\u00a7 35.10",
+              "label_description": "Transition provisions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 1927
+            },
+            {
+              "identifier": "35.11",
+              "label": "\u00a7 35.11 Other definitions and rules of construction used in this part.",
+              "label_level": "\u00a7 35.11",
+              "label_description": "Other definitions and rules of construction used in this part.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-04-02T20:00:14-0400",
+              "size": 5522
+            }
+          ],
+          "descendant_range": "35.1 \u2013 35.11"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37094844,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4708893,
+      "children": [
+        {
+          "identifier": "26",
+          "label": "Part 26 - Management Official Interlocks",
+          "label_level": "Part 26",
+          "label_description": "Management Official Interlocks",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 19096,
+          "children": [
+            {
+              "identifier": "26.1",
+              "label": "\u00a7 26.1 Authority, purpose, and scope.",
+              "label_level": "\u00a7 26.1",
+              "label_description": "Authority, purpose, and scope.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1094
+            },
+            {
+              "identifier": "26.2",
+              "label": "\u00a7 26.2 Definitions.",
+              "label_level": "\u00a7 26.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 7235
+            },
+            {
+              "identifier": "26.3",
+              "label": "\u00a7 26.3 Prohibitions.",
+              "label_level": "\u00a7 26.3",
+              "label_description": "Prohibitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2019-10-11T20:00:07-0400",
+              "size": 1837
+            },
+            {
+              "identifier": "26.4",
+              "label": "\u00a7 26.4 Interlocking relationships permitted by statute.",
+              "label_level": "\u00a7 26.4",
+              "label_description": "Interlocking relationships permitted by statute.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 3796
+            },
+            {
+              "identifier": "26.5",
+              "label": "\u00a7 26.5 Small market share exemption.",
+              "label_level": "\u00a7 26.5",
+              "label_description": "Small market share exemption.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1136
+            },
+            {
+              "identifier": "26.6",
+              "label": "\u00a7 26.6 General exemption.",
+              "label_level": "\u00a7 26.6",
+              "label_description": "General exemption.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-08-14T20:00:11-0400",
+              "size": 1813
+            },
+            {
+              "identifier": "26.7",
+              "label": "\u00a7 26.7 Change in circumstances.",
+              "label_level": "\u00a7 26.7",
+              "label_description": "Change in circumstances.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1241
+            },
+            {
+              "identifier": "26.8",
+              "label": "\u00a7 26.8 Enforcement.",
+              "label_level": "\u00a7 26.8",
+              "label_description": "Enforcement.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 944
+            }
+          ],
+          "descendant_range": "26.1 \u2013 26.8"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+
+<div class="part" id="part-1212"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2017-03-07/title-16/part-1212&quot;,&quot;citation&quot;:&quot;16 CFR Part 1212&quot;}">PART 1212 - SAFETY STANDARD FOR MULTI-PURPOSE LIGHTERS
+</h1>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/64-FR-71872" class="fr-reference" data-reference="64 FR 71872">64 FR 71872</a>, Dec. 22, 1999, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2017-03-07/title-16/part-1212/subpart-A&quot;,&quot;citation&quot;:&quot;16 CFR Part 1212 Subpart A&quot;}">Subpart A - Requirements for Child-Resistance</h2>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/15/2056" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 2056</a>, <a href="https://www.govinfo.gov/link/uscode/15/2058" class="usc external" target="_blank" rel="noopener noreferrer">2058</a>, <a href="https://www.govinfo.gov/link/uscode/15/2079" class="usc external" target="_blank" rel="noopener noreferrer">2079(d)</a>.
+</p></div>
+<div class="section" id="1212.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-03-07/title-16/section-1212.1","citation":"16 CFR 1212.1"}'>§ 1212.1 Scope, application, and effective date.</h4>
+<p>This part 1212, a consumer product safety standard, prescribes requirements for multi-purpose lighters. These requirements are intended to make the multi-purpose lighters subject to the standard's provisions resistant to successful operation by children younger than 5 years of age. This standard applies to all multi-purpose lighters, as defined in <a href="/on/2017-03-07/title-16/section-1212.2" class="cfr external">§ 1212.2</a>, that are manufactured in the United States, or imported, on or after December 22, 2000.</p>
+</div>
+
+<div class="section" id="1212.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-03-07/title-16/section-1212.2","citation":"16 CFR 1212.2"}'>§ 1212.2 Definitions.</h4>
+<p>As used in this part 1212:</p>
+<div id="p-1212.2(a)">
+<p class="indent-1" data-title="1212.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> </p>
+<div id="p-1212.2(a)(1)">
+<p class="indent-2" data-title="1212.2(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Multi-purpose lighter, (also known as grill lighter, fireplace lighter, utility lighter, micro-torch, or gas match, etc.) means: A hand-held, flame-producing product that operates on fuel, incorporates an ignition mechanism, and is used by consumers to ignite items such as candles, fuel for fireplaces, charcoal or gas-fired grills, camp fires, camp stoves, lanterns, fuel-fired appliances or devices, or pilot lights, or for uses such as soldering or brazing. Some multi-purpose lighters have a feature that allows for hands-free operation.</p>
+</div>
+<div id="p-1212.2(a)(2)">
+<p class="indent-2" data-title="1212.2(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The following products are not multi-purpose lighters:</p>
+<div id="p-1212.2(a)(2)(i)">
+<p class="indent-3" data-title="1212.2(a)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Devices intended primarily for igniting cigarettes, cigars, and pipes, whether or not such devices are subject to the requirements of the Safety Standard for Cigarette Lighters (<a href="/on/2017-03-07/title-16/part-1210" class="cfr external">16 CFR part 1210</a>).</p>
+</div>
+<div id="p-1212.2(a)(2)(ii)">
+<p class="indent-3" data-title="1212.2(a)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Devices containing more than 10 oz. of fuel.</p>
+</div>
+<div id="p-1212.2(a)(2)(iii)">
+<p class="indent-3" data-title="1212.2(a)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Matches.</p>
+</div>
+</div>
+</div>
+<div id="p-1212.2(b)">
+<p class="indent-1" data-title="1212.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Successful operation</em>  means one signal of any duration from a surrogate multi-purpose lighter within either of the two 5-minute test periods specified in <a href="/on/2017-03-07/title-16/section-1212.4#p-1212.4(f)" class="cfr external">§ 1212.4(f)</a>.</p>
+</div>
+<div id="p-1212.2(c)">
+<p class="indent-1" data-title="1212.2(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> </p>
+<div id="p-1212.2(c)(1)">
+<p class="indent-2" data-title="1212.2(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Surrogate multi-purpose lighter</em>  means a device that</p>
+<div id="p-1212.2(c)(1)(i)">
+<p class="indent-3" data-title="1212.2(c)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Approximates the appearance, size, shape, and weight of, and is identical in all other factors that affect child resistance (including operation and the force(s) required for operation), within reasonable manufacturing tolerances, to, a multi-purpose lighter intended for use by consumers,</p>
+</div>
+<div id="p-1212.2(c)(1)(ii)">
+<p class="indent-3" data-title="1212.2(c)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Has no fuel,</p>
+</div>
+<div id="p-1212.2(c)(1)(iii)">
+<p class="indent-3" data-title="1212.2(c)(1)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Does not produce a flame, and</p>
+</div>
+<div id="p-1212.2(c)(1)(iv)">
+<p class="indent-3" data-title="1212.2(c)(1)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> produces an audible, or audible and visual, signal that will be clearly discernible when the surrogate multi-purpose lighter is activated in each manner that would produce a flame in a fueled production multi-purpose lighter.</p>
+</div>
+</div>
+<div id="p-1212.2(c)(2)">
+<p class="indent-2" data-title="1212.2(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> This definition does not require a multi-purpose lighter to be modified with electronics or the like to produce a signal. Manufacturers may use a multi-purpose lighter without fuel as a surrogate multi-purpose lighter if a distinct audible signal, such as a “click,” can be heard clearly when the mechanism is operated in each manner that would produce a flame in a production lighter and if a flame cannot be produced in a production multi-purpose lighter without the signal. But see <a href="/on/2017-03-07/title-16/section-1212.4#p-1212.4(f)(1)" class="cfr external">§ 1212.4(f)(1)</a>.</p>
+</div>
+</div>
+<div id="p-1212.2(d)">
+<p class="indent-1" data-title="1212.2(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Child-resistant mechanism</em>  means the mechanism of a multi-purpose lighter that makes the lighter resist successful operation by young children, as specified in <a href="/on/2017-03-07/title-16/section-1212.3" class="cfr external">§ 1212.3</a>.</p>
+</div>
+<div id="p-1212.2(e)"><p class="indent-1" data-title="1212.2(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <em class="paragraph-heading">Model</em>  means one or more multi-purpose lighters from the same manufacturer or importer that do not differ in design or other characteristics in any manner that may affect child resistance. Lighter characteristics that may affect child resistance include, but are not limited to, size, shape, case material, and ignition mechanism (including child-resistant features).</p></div>
+</div>
+
+<div class="section" id="1212.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-03-07/title-16/section-1212.3","citation":"16 CFR 1212.3"}'>§ 1212.3 Requirements for multi-purpose lighters.</h4>
+<div id="p-1212.3(a)">
+<p class="indent-1" data-title="1212.3(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> A multi-purpose lighter subject to this part 1212 shall be resistant to successful operation by at least 85% of the child-test panel when tested in the manner prescribed by <a href="/on/2017-03-07/title-16/section-1212.4" class="cfr external">§ 1212.4</a>.</p>
+</div>
+<div id="p-1212.3(b)">
+<p class="indent-1" data-title="1212.3(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> The child-resistant mechanism of a multi-purpose lighter subject to this part 1212 must:</p>
+<div id="p-1212.3(b)(1)">
+<p class="indent-2" data-title="1212.3(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Operate safely when used in a normal and convenient manner,</p>
+</div>
+<div id="p-1212.3(b)(2)">
+<p class="indent-2" data-title="1212.3(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Comply with this <a href="/on/2017-03-07/title-16/section-1212.3" class="cfr external">§ 1212.3</a> for the reasonably expected life of the lighter,</p>
+</div>
+<div id="p-1212.3(b)(3)">
+<p class="indent-2" data-title="1212.3(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Not be easy to deactivate or prevent from complying with this <a href="/on/2017-03-07/title-16/section-1212.3" class="cfr external">§ 1212.3</a>.</p>
+</div>
+<div id="p-1212.3(b)(4)">
+<p class="indent-2" data-title="1212.3(b)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Except as provided in <a href="/on/2017-03-07/title-16/section-1212.3#p-1212.3(b)(5)" class="cfr external">paragraph (b)(5)</a> of this section, automatically reset when or before the user lets go of the lighter.</p>
+</div>
+<div id="p-1212.3(b)(5)">
+<p class="indent-2" data-title="1212.3(b)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> The child-resistant mechanism of a multi-purpose lighter subject to this part 1212 that allows hands-free operation must:</p>
+<div id="p-1212.3(b)(5)(i)">
+<p class="indent-3" data-title="1212.3(b)(5)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Require operation of an additional feature (e.g., lock, switch, etc.) after a flame is achieved before hands-free operation can occur;</p>
+</div>
+<div id="p-1212.3(b)(5)(ii)">
+<p class="indent-3" data-title="1212.3(b)(5)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Have a manual mechanism for turning off the flame when the hands-free function is used; and either</p>
+</div>
+<div id="p-1212.3(b)(5)(iii)">
+<p class="indent-3" data-title="1212.3(b)(5)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Automatically reset when or before the user lets go of the lighter when the hands-free function is not used; or</p>
+</div>
+<div id="p-1212.3(b)(5)(iv)"><p class="indent-3" data-title="1212.3(b)(5)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> Automatically reset when or before the user lets go of the lighter after turning off the flame when the hands-free feature is used.</p></div>
+</div>
+</div>
+</div>
+
+<div class="section" id="1212.4">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-03-07/title-16/section-1212.4","citation":"16 CFR 1212.4"}'>§ 1212.4 Test protocol.</h4>
+<div id="p-1212.4(a)">
+<p class="indent-1" data-title="1212.4(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Child test panel.</em> </p>
+<div id="p-1212.4(a)(1)">
+<p class="indent-2" data-title="1212.4(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The test to determine if a multi-purpose lighter is resistant to successful operation by children uses a panel of children to test a surrogate multi-purpose lighter representing the production multi-purpose lighter. Written informed consent shall be obtained from a parent or legal guardian of a child before the child participates in the test.</p>
+</div>
+<div id="p-1212.4(a)(2)">
+<p class="indent-2" data-title="1212.4(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The test shall be conducted using at least one, but no more than two, 100-child test panels in accordance with the provisions of <a href="/on/2017-03-07/title-16/section-1212.4#p-1212.4(f)" class="cfr external">§ 1212.4(f)</a>.</p>
+</div>
+<div id="p-1212.4(a)(3)">
+<p class="indent-2" data-title="1212.4(a)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> The children for the test panel shall live within the United States.</p>
+</div>
+<div id="p-1212.4(a)(4)">
+<p class="indent-2" data-title="1212.4(a)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> The age and sex distribution of each 100-child panel shall be:</p>
+<div id="p-1212.4(a)(4)(i)">
+<p class="indent-3" data-title="1212.4(a)(4)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> 30±2 children (20 ±1 males; 10±1 females) 42 through 44 months old;</p>
+</div>
+<div id="p-1212.4(a)(4)(ii)">
+<p class="indent-3" data-title="1212.4(a)(4)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> 40±2 children (26±1 males; 14±1 females) 45 through 48 months old;</p>
+</div>
+<div id="p-1212.4(a)(4)(iii)">
+<p class="indent-3" data-title="1212.4(a)(4)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> 30±2 children (20±1 males; 10±1 females) 49 through 51 months old.</p>
+<div class="note">
+<div class="header">Note to paragraph (<span class="standard">a</span>)(4):</div>
+<p>To calculate a child's age in months: Subtract the child's birth date from the test date. The following calculation shows how to determine the age of the child at the time of the test. Both dates are expressed numerically as Month-Day-Year.</p>
+</div>
+</div>
+<div id="p-1212.4(a)(4)(Example)">
+<p class="indent-3" data-title="1212.4(a)(4) “Example”" data-term="true"><em class="paragraph-hierarchy">Example:</em>   Test Date (<em>e.g.,</em> 8/3/94) minus Birth Date—(<em>e.g.,</em> 6/23/90). Subtract the number for the year of birth from the number for the year of the test (<em>i.e.,</em> 94 minus 90 = 4). Multiply the difference in years by 12 months (<em>i.e.,</em> 4 years × 12 months = 48 months). Subtract the number for the month of the birth date from the number of the month of the test date (<em>i.e.,</em> 8 minus 6 = 2 months). Add the difference in months obtained above to the number of months represented by the difference in years described above (48 months + 2 months = 50 months). If the difference in days is greater than 15 (<em>e.g.,</em> 16, 17 . . .), add 1 month. If the difference in days is less than −15 (<em>e.g.,</em> −16, −17), subtract 1 month (<em>e.g.,</em> 50 months−1 month = 49 months). If the difference in days is between −15 and 15 (<em>e.g.,</em> −15, −14, . . . 14, 15), do not add or subtract a month.</p>
+</div>
+</div>
+<div id="p-1212.4(a)(5)">
+<p class="indent-2" data-title="1212.4(a)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> No child with a permanent or temporary illness, injury, or handicap that would interfere with the child's ability to operate the surrogate multi-purpose lighter shall participate.</p>
+</div>
+<div id="p-1212.4(a)(6)">
+<p class="indent-2" data-title="1212.4(a)(6)"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> Two children at a time shall participate in testing of surrogate multi-purpose lighters. Extra children whose results will not be counted in the test may be used if necessary to provide the required partner for test subjects, if the extra children are within the required age range and a parent or guardian of each such child has signed a consent form.</p>
+</div>
+<div id="p-1212.4(a)(7)">
+<p class="indent-2" data-title="1212.4(a)(7)"><span class="paragraph-hierarchy"><span class="paren">(</span>7<span class="paren">)</span></span> No child shall participate in more than one test panel or test more than one surrogate multi-purpose lighter. No child shall participate in both surrogate multi-purpose lighter testing and either surrogate cigarette lighter testing or child-resistant package testing on the same day.</p>
+</div>
+</div>
+<div id="p-1212.4(b)">
+<p class="indent-1" data-title="1212.4(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Test sites, environment, and adult testers.</em> </p>
+<div id="p-1212.4(b)(1)">
+<p class="indent-2" data-title="1212.4(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Surrogate multi-purpose lighters shall be tested within the United States at 5 or more test sites throughout the geographical area for each 100-child panel if the sites are the customary nursery schools or day care centers of the participating children. No more than 20 children shall be tested at each site. In the alternative, surrogate multi-purpose lighters may be tested within the United States at one or more central locations, provided the participating children are drawn from a variety of geographical locations.</p>
+</div>
+<div id="p-1212.4(b)(2)">
+<p class="indent-2" data-title="1212.4(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Testing of surrogate multi-purpose lighters shall be conducted in a room that is familiar to the children on the test panel (for example, a room the children frequent at their customary nursery school or day care center). If the testing is conducted in a room that initially is unfamiliar to the children (for example, a room at a central location), the tester shall allow at least 5 minutes for the children to become accustomed to the new environment before starting the test. The area in which the testing is conducted shall be well-lighted and isolated from distractions. The children shall be allowed freedom of movement to work with their surrogate multi-purpose lighters, as long as the tester can watch both children at the same time. Two children at a time shall participate in testing of surrogate multi-purpose lighters. The children shall be seated side by side in chairs approximately 6 inches apart, across a table from the tester. The table shall be normal table height for the children, so that they can sit up at the table with their legs underneath and so that their arms will be at a comfortable height when on top of the table. The children's chairs shall be “child size.”</p>
+</div>
+<div id="p-1212.4(b)(3)">
+<p class="indent-2" data-title="1212.4(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Each tester shall be at least 18 years old. Five or 6 adult tes

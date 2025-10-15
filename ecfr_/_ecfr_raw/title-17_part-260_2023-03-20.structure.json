@@ -1,0 +1,1284 @@
+{
+  "identifier": "17",
+  "label": "Title 17 - Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 16548701,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10501006,
+      "children": [
+        {
+          "identifier": "260",
+          "label": "Part 260 - General Rules and Regulations, Trust Indenture Act of 1939",
+          "label_level": "Part 260",
+          "label_description": "General Rules and Regulations, Trust Indenture Act of 1939",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "4"
+          ],
+          "size": 78234,
+          "children": [
+            {
+              "generated_id": true,
+              "identifier": "ECFR62842ba070010e3",
+              "label": "Terms Used in the Rules and Regulations",
+              "label_level": "Terms Used in the Rules and Regulations",
+              "label_description": "Terms Used in the Rules and Regulations",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 5178,
+              "children": [
+                {
+                  "identifier": "260.0-1",
+                  "label": "\u00a7 260.0-1 Application of definitions contained in the act.",
+                  "label_level": "\u00a7 260.0-1",
+                  "label_description": "Application of definitions contained in the act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 431
+                },
+                {
+                  "identifier": "260.0-2",
+                  "label": "\u00a7 260.0-2 Definitions of terms used in the rules and regulations.",
+                  "label_level": "\u00a7 260.0-2",
+                  "label_description": "Definitions of terms used in the rules and regulations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2022-07-01T17:50:21-0400",
+                  "size": 2921
+                },
+                {
+                  "identifier": "260.0-3",
+                  "label": "\u00a7 260.0-3 Definition of \u201crules and regulations\u201d as used in certain sections of the Act.",
+                  "label_level": "\u00a7 260.0-3",
+                  "label_description": "Definition of \u201crules and regulations\u201d as used in certain sections of the Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 832
+                },
+                {
+                  "identifier": "260.0-4",
+                  "label": "\u00a7 260.0-4 Sequential numbering of documents filed with the Commission.",
+                  "label_level": "\u00a7 260.0-4",
+                  "label_description": "Sequential numbering of documents filed with the Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 994
+                }
+              ],
+              "descendant_range": "260.0-1 \u2013 260.0-4"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRa203b32e8fc714f",
+              "label": "Office of the Commission",
+              "label_level": "Office of the Commission",
+              "label_description": "Office of the Commission",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 9696,
+              "children": [
+                {
+                  "identifier": "260.0-5",
+                  "label": "\u00a7 260.0-5 Business hours of the Commission.",
+                  "label_level": "\u00a7 260.0-5",
+                  "label_description": "Business hours of the Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-21T21:50:27-0400",
+                  "size": 1456
+                },
+                {
+                  "identifier": "260.0-6",
+                  "label": "\u00a7 260.0-6 Nondisclosure of information obtained in the course of examinations and investigations.",
+                  "label_level": "\u00a7 260.0-6",
+                  "label_description": "Nondisclosure of information obtained in the course of examinations and investigations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2192
+                },
+                {
+                  "identifier": "260.0-7",
+                  "label": "\u00a7 260.0-7 Small entities for purposes of the Regulatory Flexibility Act.",
+                  "label_level": "\u00a7 260.0-7",
+                  "label_description": "Small entities for purposes of the Regulatory Flexibility Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1149
+                },
+                {
+                  "identifier": "260.0-11",
+                  "label": "\u00a7 260.0-11 Liability for certain statements by issuers.",
+                  "label_level": "\u00a7 260.0-11",
+                  "label_description": "Liability for certain statements by issuers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4899
+                }
+              ],
+              "descendant_range": "260.0-5 \u2013 260.0-11"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR2ab364448235f74",
+              "label": "Rules Under Section 303",
+              "label_level": "Rules Under Section 303",
+              "label_description": "Rules Under Section 303",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 4216,
+              "children": [
+                {
+                  "identifier": "260.3(4)-1",
+                  "label": "\u00a7 260.3(4)-1 Definition of \u201ccommission from an underwriter or dealer not in excess of the usual and customary distributors' or sellers' commissions\u201d in section 303(4), for certain transactions.",
+                  "label_level": "\u00a7 260.3(4)-1",
+                  "label_description": "Definition of \u201ccommission from an underwriter or dealer not in excess of the usual and customary distributors' or sellers' commissions\u201d in section 303(4), for certain transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1815
+                },
+                {
+                  "identifier": "260.3(4)-2",
+                  "label": "\u00a7 260.3(4)-2 Definition of \u201cdistribution\u201d in section 303(4) for certain transactions.",
+                  "label_level": "\u00a7 260.3(4)-2",
+                  "label_description": "Definition of \u201cdistribution\u201d in section 303(4) for certain transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 710
+                },
+                {
+                  "identifier": "260.3(4)-3",
+                  "label": "\u00a7 260.3(4)-3 Definitions of \u201cparticipates\u201d and \u201cparticipation\u201d as used in section 303(4), in relation to certain transactions.",
+                  "label_level": "\u00a7 260.3(4)-3",
+                  "label_description": "Definitions of \u201cparticipates\u201d and \u201cparticipation\u201d as used in section 303(4), in relation to certain transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1691
+                }
+              ],
+              "descendant_range": "260.3(4)-1 \u2013 260.3(4)-3"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRd5bf9bbafa1d71f",
+              "label": "Rules Under Section 304",
+              "label_level": "Rules Under Section 304",
+              "label_description": "Rules Under Section 304",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 11135,
+              "children": [
+                {
+                  "identifier": "260.4a-1",
+                  "label": "\u00a7 260.4a-1 Exempted securities under section 304(a)(8).",
+                  "label_level": "\u00a7 260.4a-1",
+                  "label_description": "Exempted securities under section 304(a)(8).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 632
+                },
+                {
+                  "identifier": "260.4a-2",
+                  "label": "\u00a7 260.4a-2 Exempted securities under section 304(d).",
+                  "label_level": "\u00a7 260.4a-2",
+                  "label_description": "Exempted securities under section 304(d).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 555
+                },
+                {
+                  "identifier": "260.4a-3",
+                  "label": "\u00a7 260.4a-3 Exempted securities under section 304(a)(9).",
+                  "label_level": "\u00a7 260.4a-3",
+                  "label_description": "Exempted securities under section 304(a)(9).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1007
+                },
+                {
+                  "identifier": "260.4c-1",
+                  "label": "\u00a7 260.4c-1 Form for applications under section 304(c).",
+                  "label_level": "\u00a7 260.4c-1",
+                  "label_description": "Form for applications under section 304(c).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 416
+                },
+                {
+                  "identifier": "260.4c-2",
+                  "label": "\u00a7 260.4c-2 General requirements as to form and content of applications.",
+                  "label_level": "\u00a7 260.4c-2",
+                  "label_description": "General requirements as to form and content of applications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 415
+                },
+                {
+                  "identifier": "260.4c-3",
+                  "label": "\u00a7 260.4c-3 Number of copies; filing; signatures; binding.",
+                  "label_level": "\u00a7 260.4c-3",
+                  "label_description": "Number of copies; filing; signatures; binding.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 763
+                },
+                {
+                  "identifier": "260.4c-4",
+                  "label": "\u00a7 260.4c-4 Applications under section 304(c)(1).",
+                  "label_level": "\u00a7 260.4c-4",
+                  "label_description": "Applications under section 304(c)(1).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1580
+                },
+                {
+                  "identifier": "260.4c-5",
+                  "label": "\u00a7 260.4c-5 Applications under section 304(c)(2).",
+                  "label_level": "\u00a7 260.4c-5",
+                  "label_description": "Applications under section 304(c)(2).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 395
+                },
+                {
+                  "identifier": "260.4d-7",
+                  "label": "\u00a7 260.4d-7 Application for exemption from one or more provisions of the Act.",
+                  "label_level": "\u00a7 260.4d-7",
+                  "label_description": "Application for exemption from one or more provisions of the Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1780
+                },
+                {
+                  "identifier": "260.4d-8",
+                  "label": "\u00a7 260.4d-8 Content.",
+                  "label_level": "\u00a7 260.4d-8",
+                  "label_description": "Content.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 852
+                },
+                {
+                  "identifier": "260.4d-9",
+                  "label": "\u00a7 260.4d-9 Exemption for Canadian Trust Indentures from Specified Provisions of the Act.",
+                  "label_level": "\u00a7 260.4d-9",
+                  "label_description": "Exemption for Canadian Trust Indentures from Specified Provisions of the Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1071
+                },
+                {
+                  "identifier": "260.4d-10",
+                  "label": "\u00a7 260.4d-10 Exemption for securities issued pursuant to \u00a7 230.802 of this chapter.",
+                  "label_level": "\u00a7 260.4d-10",
+                  "label_description": "Exemption for securities issued pursuant to \u00a7 230.802 of this chapter.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 491
+                },
+                {
+                  "identifier": "260.4d-11",
+                  "label": "\u00a7 260.4d-11 Exemption for security-based swaps offered and sold in reliance on Rule 239 under the Securities Act of 1933 (17 CFR 230.239).",
+                  "label_level": "\u00a7 260.4d-11",
+                  "label_description": "Exemption for security-based swaps offered and sold in reliance on Rule 239 under the Securities Act of 1933 (17 CFR 230.239).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 588
+                },
+                {
+                  "identifier": "260.4d-12",
+                  "label": "\u00a7 260.4d-12 Exemption for security-based swaps offered and sold in reliance on Securities Act of 1933 Rule 240 (\u00a7 230.240).",
+                  "label_level": "\u00a7 260.4d-12",
+                  "label_description": "Exemption for security-based swaps offered and sold in reliance on Securities Act of 1933 Rule 240 (\u00a7 230.240).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-03-15T01:00:00-0400",
+                  "size": 590
+                }
+              ],
+              "descendant_range": "260.4a-1 \u2013 260.4d-12"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRcfaf4067e1f0dbc",
+              "label": "Rules Under Section 305",
+              "label_level": "Rules Under Section 305",
+              "label_description": "Rules Under Section 305",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 4846,
+              "children": [
+                {
+                  "identifier": "260.5a-1",
+                  "label": "\u00a7 260.5a-1 Forms for statements of eligibility and qualification.",
+                  "label_level": "\u00a7 260.5a-1",
+                  "label_description": "Forms for statements of eligibility and qualification.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 691
+                },
+                {
+                  "identifier": "260.5a-2",
+                  "label": "\u00a7 260.5a-2 General requirements as to form and content of statements of eligibility and qualification.",
+                  "label_level": "\u00a7 260.5a-2",
+                  "label_description": "General requirements as to form and content of statements of eligibility and qualification.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 560
+                },
+                {
+                  "identifier": "260.5a-3",
+                  "label": "\u00a7 260.5a-3 Number of copies; filing; signatures; binding.",
+                  "label_level": "\u00a7 260.5a-3",
+                  "label_description": "Number of copies; filing; signatures; binding.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1133
+                },
+                {
+                  "identifier": "260.5b-1",
+                  "label": "\u00a7 260.5b-1 Application pursuant to section 305(b)(2) of the Trust Indenture Act for determining eligibility of a person designated as trustee for offerings on a delayed basis.",
+                  "label_level": "\u00a7 260.5b-1",
+                  "label_description": "Application pursuant to section 305(b)(2) of the Trust Indenture Act for determining eligibility of a person designated as trustee for offerings on a delayed basis.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 801
+                },
+                {
+                  "identifier": "260.5b-2",
+                  "label": "\u00a7 260.5b-2 General requirements as to form and content of applications.",
+                  "label_level": "\u00a7 260.5b-2",
+                  "label_description": "General requirements as to form and content of applications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 547
+                },
+                {
+                  "identifier": "260.5b-3",
+                  "label": "\u00a7 260.5b-3 Number of copies - Filing - Signatures.",
+                  "label_level": "\u00a7 260.5b-3",
+                  "label_description": "Number of copies - Filing - Signatures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1114
+                }
+              ],
+              "descendant_range": "260.5a-1 \u2013 260.5b-3"
+            },
+            {
+              "label": "Rules Under Section 307",
+              "label_level": "Rules Under Section 307",
+              "label_description": "Rules Under Section 307",
+              "reserved": false,
+              "type": "hed1",
+              "size": 0
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRc7746b1728748c3",
+              "label": "Applications for Qualification of Indentures",
+              "label_level": "Applications for Qualification of Indentures",
+              "label_description": "Applications for Qualification of Indentures",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 7371,
+              "children": [
+                {
+                  "identifier": "260.7a-1",
+                  "label": "\u00a7 260.7a-1 Form for application.",
+                  "label_level": "\u00a7 260.7a-1",
+                  "label_description": "Form for application.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 346
+                },
+                {
+                  "identifier": "260.7a-2",
+                  "label": "\u00a7 260.7a-2 Powers of agent for service named in application.",
+                  "label_level": "\u00a7 260.7a-2",
+                  "label_description": "Powers of agent for service named in application.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1200
+                },
+                {
+                  "identifier": "260.7a-3",
+                  "label": "\u00a7 260.7a-3 Number of copies; filing; signatures; binding.",
+                  "label_level": "\u00a7 260.7a-3",
+                  "label_description": "Number of copies; filing; signatures; binding.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 807
+                },
+                {
+                  "identifier": "260.7a-4",
+                  "label": "\u00a7 260.7a-4 Calculation of time.",
+                  "label_level": "\u00a7 260.7a-4",
+                  "label_description": "Calculation of time.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 714
+                },
+                {
+                  "identifier": "260.7a-5",
+                  "label": "\u00a7 260.7a-5 Filing of amendments; number of copies.",
+                  "label_level": "\u00a7 260.7a-5",
+                  "label_description": "Filing of amendments; number of copies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 436
+                },
+                {
+                  "identifier": "260.7a-6",
+                  "label": "\u00a7 260.7a-6 Telegraphic delaying amendments.",
+                  "label_level": "\u00a7 260.7a-6",
+                  "label_description": "Telegraphic delaying amendments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 593
+                },
+                {
+                  "identifier": "260.7a-7",
+                  "label": "\u00a7 260.7a-7 Effective date of amendment filed under section 8(a) of the Securities Act with the consent of the Commission.",
+                  "label_level": "\u00a7 260.7a-7",
+                  "label_description": "Effective date of amendment filed under section 8(a) of the Securities Act with the consent of the Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 883
+                },
+                {
+                  "identifier": "260.7a-8",
+                  "label": "\u00a7 260.7a-8 Effective date of amendment filed under section 8(a) of the Securities Act pursuant to order of Commission.",
+                  "label_level": "\u00a7 260.7a-8",
+                  "label_description": "Effective date of amendment filed under section 8(a) of the Securities Act pursuant to order of Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 729
+                },
+                {
+                  "identifier": "260.7a-9",
+                  "label": "\u00a7 260.7a-9 Delaying amendments.",
+                  "label_level": "\u00a7 260.7a-9",
+                  "label_description": "Delaying amendments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1663
+                }
+              ],
+              "descendant_range": "260.7a-1 \u2013 260.7a-9"
+            },
+            {
+              "label": "General Requirements as to Form and Content of Applications, Statements and Reports",
+              "label_level": "General Requirements as to Form and Content of Applications, Statements and Reports",
+              "label_description": "General Requirements as to Form and Content of Applications, Statements and Reports",
+              "reserved": false,
+              "type": "hed1",
+              "size": 0
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR3d90e1cf6794e72",
+              "label": "General",
+              "label_level": "General",
+              "label_description": "General",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 814,
+              "children": [
+                {
+                  "identifier": "260.7a-15",
+                  "label": "\u00a7 260.7a-15 Scope of \u00a7\u00a7 260.7a-15 to 260.7a-37.",
+                  "label_level": "\u00a7 260.7a-15",
+                  "label_description": "Scope of \u00a7\u00a7 260.7a-15 to 260.7a-37.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 814
+                }
+              ],
+              "descendant_range": "260.7a"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR6c8e9b9a6277531",
+              "label": "Formal Requirements",
+              "label_level": "Formal Requirements",
+              "label_description": "Formal Requirements",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 3581,
+              "children": [
+                {
+                  "identifier": "260.7a-16",
+                  "label": "\u00a7 260.7a-16 Inclusion of items, differentiation between items and answers, omission of instructions.",
+                  "label_level": "\u00a7 260.7a-16",
+                  "label_description": "Inclusion of items, differentiation between items and answers, omission of instructions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 681
+                },
+                {
+                  "identifier": "260.7a-17",
+                  "label": "\u00a7 260.7a-17 Quality, color and size of paper.",
+                  "label_level": "\u00a7 260.7a-17",
+                  "label_description": "Quality, color and size of paper.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 720
+                },
+                {
+                  "identifier": "260.7a-18",
+                  "label": "\u00a7 260.7a-18 Legibility.",
+                  "label_level": "\u00a7 260.7a-18",
+                  "label_description": "Legibility.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1148
+                },
+                {
+                  "identifier": "260.7a-19",
+                  "label": "\u00a7 260.7a-19 Margin for binding.",
+                  "label_level": "\u00a7 260.7a-19",
+                  "label_description": "Margin for binding.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 470
+                },
+                {
+                  "identifier": "260.7a-20",
+                  "label": "\u00a7 260.7a-20 Riders; inserts.",
+                  "label_level": "\u00a7 260.7a-20",
+                  "label_description": "Riders; inserts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 562
+                }
+              ],
+              "descendant_range": "260.7a-16 \u2013 260.7a-20"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR45cd86633f055f1",
+              "label": "General Requirements as to Contents",
+              "label_level": "General Requirements as to Contents",
+              "label_description": "General Requirements as to Contents",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 4303,
+              "children": [
+                {
+                  "identifier": "260.7a-21",
+                  "label": "\u00a7 260.7a-21 Clarity.",
+                  "label_level": "\u00a7 260.7a-21",
+                  "label_description": "Clarity.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 397
+                },
+                {
+                  "identifier": "260.7a-22",
+                  "label": "\u00a7 260.7a-22 Information unknown or not reasonably available.",
+                  "label_level": "\u00a7 260.7a-22",
+                  "label_description": "Information unknown or not reasonably available.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 671
+                },
+                {
+                  "identifier": "260.7a-23",
+                  "label": "\u00a7 260.7a-23 Statements required where item is inapplicable or where answer is \u201cnone\u201d.",
+                  "label_level": "\u00a7 260.7a-23",
+                  "label_description": "Statements required where item is inapplicable or where answer is \u201cnone\u201d.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 405
+                },
+                {
+                  "identifier": "260.7a-24",
+                  "label": "\u00a7 260.7a-24 Words relating to periods of time in the past.",
+                  "label_level": "\u00a7 260.7a-24",
+                  "label_description": "Words relating to periods of time in the past.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 454
+                },
+                {
+                  "identifier": "260.7a-25",
+                  "label": "\u00a7 260.7a-25 Words relating to the future.",
+                  "label_level": "\u00a7 260.7a-25",
+                  "label_description": "Words relating to the future.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 388
+                },
+                {
+                  "identifier": "260.7a-26",
+                  "label": "\u00a7 260.7a-26 Disclaimer of control.",
+                  "label_level": "\u00a7 260.7a-26",
+                  "label_description": "Disclaimer of control.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 558
+                },
+                {
+                  "identifier": "260.7a-27",
+                  "label": "\u00a7 260.7a-27 Title of securities.",
+                  "label_level": "\u00a7 260.7a-27",
+                  "label_description": "Title of securities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1430
+                }
+              ],
+              "descendant_range": "260.7a-21 \u2013 260.7a-27"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR0197da2e2848221",
+              "label": "Incorporation by Reference",
+              "label_level": "Incorporation by Reference",
+              "label_description": "Incorporation by Reference",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 4115,
+              "children": [
+                {
+                  "identifier": "260.7a-28",
+                  "label": "\u00a7 260.7a-28 Incorporation of matter in application, statement or report, other than exhibits, as answer to item.",
+                  "label_level": "\u00a7 260.7a-28",
+                  "label_description": "Incorporation of matter in application, statement or report, other than exhibits, as answer to item.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 541
+                },
+                {
+                  "identifier": "260.7a-29",
+                  "label": "\u00a7 260.7a-29 Incorporation of exhibits as such.",
+                  "label_level": "\u00a7 260.7a-29",
+                  "label_description": "Incorporation of exhibits as such.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1659
+                },
+                {
+                  "identifier": "260.7a-30",
+                  "label": "\u00a7 260.7a-30 Identification of material incorporated; form of incorporation.",
+                  "label_level": "\u00a7 260.7a-30",
+                  "label_description": "Identification of material incorporated; form of incorporation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 596
+                },
+                {
+                  "identifier": "260.7a-31",
+                  "label": "\u00a7 260.7a-31 Incorporation by reference of contested material.",
+                  "label_level": "\u00a7 260.7a-31",
+                  "label_description": "Incorporation by reference of contested material.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 735
+                },
+                {
+                  "identifier": "260.7a-32",
+                  "label": "\u00a7 260.7a-32 Incorporation by reference rendering document incomplete, unclear, or confusing.",
+                  "label_level": "\u00a7 260.7a-32",
+                  "label_description": "Incorporation by reference rendering document incomplete, unclear, or confusing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 584
+                }
+              ],
+              "descendant_range": "260.7a-28 \u2013 260.7a-32"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRbd8c69045f35fea",
+              "label": "Exhibits",
+              "label_level": "Exhibits",
+              "label_description": "Exhibits",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 1286,
+              "children": [
+                {
+                  "identifier": "260.7a-33",
+                  "label": "\u00a7 260.7a-33 Additional exhibits.",
+                  "label_level": "\u00a7 260.7a-33",
+                  "label_description": "Additional exhibits.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 459
+                },
+                {
+                  "identifier": "260.7a-34",
+                  "label": "\u00a7 260.7a-34 Omission of substantially identical documents.",
+                  "label_level": "\u00a7 260.7a-34",
+                  "label_description": "Omission of substantially identical documents.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 827
+                }
+              ],
+              "descendant_range": "260.7a-33 \u2013 260.7a-34"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR9b2364a4dc58bad",
+              "label": "Amendments",
+              "label_level": "Amendments",
+              "label_description": "Amendments",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 1735,
+              "children": [
+                {
+                  "identifier": "260.7a-35",
+                  "label": "\u00a7 260.7a-35 Formal requirements as to amendments.",
+                  "label_level": "\u00a7 260.7a-35",
+                  "label_description": "Formal requirements as to amendments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1205
+                },
+                {
+                  "identifier": "260.7a-36",
+                  "label": "\u00a7 260.7a-36 Signatures to amendments.",
+                  "label_level": "\u00a7 260.7a-36",
+                  "label_description": "Signatures to amendments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 530
+                }
+              ],
+              "descendant_range": "260.7a-35 \u2013 260.7a-36"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRdab41dfaa2c53ff",
+              "label": "Inspection and Publication of Applications, Statements and Reports",
+              "label_level": "Inspection and Publication of Applications, Statements and Reports",
+              "label_description": "Inspection and Publication of Applications, Statements and Reports",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 473,
+              "children": [
+                {
+                  "identifier": "260.7a-37",
+                  "label": "\u00a7 260.7a-37 Inspection of applications, statements and reports.",
+                  "label_level": "\u00a7 260.7a-37",
+                  "label_description": "Inspection of applications, statements and reports.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 473
+                }
+              ],
+              "descendant_range": "260.7a-37"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRd3b0a53fb0fe607",
+              "label": "Rule Under Section 310",
+              "label_level": "Rule Under Section 310",
+              "label_description": "Rule Under Section 310",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 15809,
+              "children": [
+                {
+                  "identifier": "260.10a-1",
+                  "label": "\u00a7 260.10a-1 Application for determining eligibility of a foreign person to act as sole trustee pursuant to section 310(a)(1) of the Act.",
+                  "label_level": "\u00a7 260.10a-1",
+                  "label_description": "Application for determining eligibility of a foreign person to act as sole trustee pursuant to section 310(a)(1) of the Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 695
+                },
+                {
+                  "identifier": "260.10a-2",
+                  "label": "\u00a7 260.10a-2 General requirements as to form and content of applications.",
+                  "label_level": "\u00a7 260.10a-2",
+                  "label_description": "General requirements as to form and content of applications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 626
+                },
+                {
+                  "identifier": "260.10a-3",
+                  "label": "\u00a7 260.10a-3 Number of copies - Filing - Signatures.",
+                  "label_level": "\u00a7 260.10a-3",
+                  "label_description": "Number of copies - Filing - Signatures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 721
+                },
+                {
+                  "identifier": "260.10a-4",
+                  "label": "\u00a7 260.10a-4 Consent of trustee to service of process.",
+                  "label_level": "\u00a7 260.10a-4",
+                  "label_description": "Consent of trustee to service of process.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1760
+                },
+                {
+                  "identifier": "260.10a-5",
+                  "label": "\u00a7 260.10a-5 Eligibility of Canadian Trustees.",
+                  "label_level": "\u00a7 260.10a-5",
+                  "label_description": "Eligibility of Canadian Trustees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1428
+                },
+                {
+                  "identifier": "260.10b-1",
+                  "label": "\u00a7 260.10b-1 Calculation of percentages.",
+                  "label_level": "\u00a7 260.10b-1",
+                  "label_description": "Calculation of percentages.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2966
+                },
+                {
+                  "identifier": "260.10b-2",
+                  "label": "\u00a7 260.10b-2 Applications under section 310(b)(1)(ii).",
+                  "label_level": "\u00a7 260.10b-2",
+                  "label_description": "Applications under section 310(b)(1)(ii).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1381
+                },
+                {
+                  "identifier": "260.10b-3",
+                  "label": "\u00a7 260.10b-3 Applications relative to affiliations between trustees and underwriters.",
+                  "label_level": "\u00a7 260.10b-3",
+                  "label_description": "Applications relative to affiliations between trustees and underwriters.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1681
+                },
+                {
+                  "identifier": "260.10b-4",
+                  "label": "\u00a7 260.10b-4 Application for stay of trustee's duty to resign pursuant to section 310(b) of the Act.",
+                  "label_level": "\u00a7 260.10b-4",
+                  "label_description": "Application for stay of trustee's duty to resign pursuant to section 310(b) of the Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1809
+                },
+                {
+                  "identifier": "260.10b-5",
+                  "label": "\u00a7 260.10b-5 Content.",
+                  "label_level": "\u00a7 260.10b-5",
+                  "label_description": "Content.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1115
+                },
+                {
+                  "identifier": "260.10b-6",
+                  "label": "\u00a7 260.10b-6 Notices - Exemptive Application Procedure.",
+                  "label_level": "\u00a7 260.10b-6",
+                  "label_description": "Notices - Exemptive Application Procedure.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1627
+                }
+              ],
+              "descendant_range": "260.10a-1 \u2013 260.10b-6"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR0404a68019427c1",
+              "label": "Rules Under Section 311",
+              "label_level": "Rules Under Section 311",
+              "label_description": "Rules Under Section 311",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 1695,
+              "children": [
+                {
+                  "identifier": "260.11b-4",
+                  "label": "\u00a7 260.11b-4 Definition of \u201ccash transaction\u201d in section 311(b)(4).",
+                  "label_level": "\u00a7 260.11b-4",
+                  "label_description": "Definition of \u201ccash transaction\u201d in section 311(b)(4).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 581
+                },
+                {
+                  "identifier": "260.11b-6",
+                  "label": "\u00a7 260.11b-6 Definition of \u201cself-liquidating paper\u201d in section 311(b)(6).",
+                  "label_level": "\u00a7 260.11b-6",
+                  "label_description": "Definition of \u201cself-liquidating paper\u201d in section 311(b)(6).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1114
+                }
+              ],
+              "descendant_range": "260.11b-4 \u2013 260.11b-6"
+            },
+            {
+              "label": "Rules Under Section 314",
+              "label_level": "Rules Under Section 314",
+              "label_description": "Rules Under Section 314",
+              "reserved": false,
+              "type": "hed1",
+              "size": 0
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR25a3f1abea28ff8",
+              "label": "Periodic Reports",
+              "label_level": "Periodic Reports",
+              "label_description": "Periodic Reports",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 1981,
+              "children": [
+                {
+                  "identifier": "260.14a-1",
+                  "label": "\u00a7 260.14a-1 Application of \u00a7\u00a7 260.7a-15 to 260.7a-38.",
+                  "label_level": "\u00a7 260.14a-1",
+                  "label_description": "Application of \u00a7\u00a7 260.7a-15 to 260.7a-38.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 364
+                },
+                {
+                  "identifier": "260.19a-1",
+                  "label": "\u00a7 260.19a-1 Compliance with Section 314(a)(1) of the Trust Indenture Act for certain eligible indenture obligors.",
+                  "label_level": "\u00a7 260.19a-1",
+                  "label_description": "Compliance with Section 314(a)(1) of the Trust Indenture Act for certain eligible indenture obligors.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1617
+                }
+              ],
+              "descendant_range": "260.14a \u2013 260.19a-1"
+            }
+          ],
+          "descendant_range": "260.0-1 \u2013 260.19a-1"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

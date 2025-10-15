@@ -1,0 +1,142 @@
+{
+  "identifier": "17",
+  "label": "Title 17 - Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 16472930,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10417933,
+      "children": [
+        {
+          "identifier": "279",
+          "label": "Part 279 - Forms Prescribed Under the Investment Advisers Act of 1940",
+          "label_level": "Part 279",
+          "label_description": "Forms Prescribed Under the Investment Advisers Act of 1940",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "4"
+          ],
+          "size": 6032,
+          "children": [
+            {
+              "identifier": "279.0-1",
+              "label": "\u00a7 279.0-1 Availability of forms.",
+              "label_level": "\u00a7 279.0-1",
+              "label_description": "Availability of forms.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 854
+            },
+            {
+              "identifier": "279.1",
+              "label": "\u00a7 279.1 Form ADV, for application for registration of investment adviser and for amendments to such registration statement.",
+              "label_level": "\u00a7 279.1",
+              "label_description": "Form ADV, for application for registration of investment adviser and for amendments to such registration statement.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2019-02-14T11:00:18-0500",
+              "size": 952
+            },
+            {
+              "identifier": "279.2",
+              "label": "\u00a7 279.2 Form ADV-W, notice of withdrawal from registration as investment adviser.",
+              "label_level": "\u00a7 279.2",
+              "label_description": "Form ADV-W, notice of withdrawal from registration as investment adviser.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2019-02-14T11:00:18-0500",
+              "size": 757
+            },
+            {
+              "identifier": "279.3",
+              "label": "\u00a7 279.3 Form ADV-H, application for a temporary or continuing hardship exemption.",
+              "label_level": "\u00a7 279.3",
+              "label_description": "Form ADV-H, application for a temporary or continuing hardship exemption.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2019-02-14T11:00:18-0500",
+              "size": 766
+            },
+            {
+              "identifier": "279.4",
+              "label": "\u00a7 279.4 Form ADV-NR, appointment of agent for service of process by non-resident general partner and non-resident managing agent of an investment adviser.",
+              "label_level": "\u00a7 279.4",
+              "label_description": "Form ADV-NR, appointment of agent for service of process by non-resident general partner and non-resident managing agent of an investment adviser.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "5"
+              ],
+              "received_on": "2022-08-30T21:50:21-0400",
+              "size": 970
+            },
+            {
+              "identifier": "279.5-279.7",
+              "label": "\u00a7\u00a7 279.5-279.7 [Reserved]",
+              "label_level": "\u00a7\u00a7 279.5-279.7",
+              "label_description": "\u00a7\u00a7 279.5-279.7 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 242
+            },
+            {
+              "identifier": "279.8",
+              "label": "\u00a7 279.8 Form ADV-E, cover page for certificate of accounting of securities and funds in possession or custody of an investment adviser.",
+              "label_level": "\u00a7 279.8",
+              "label_description": "Form ADV-E, cover page for certificate of accounting of securities and funds in possession or custody of an investment adviser.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2019-02-14T11:00:18-0500",
+              "size": 646
+            },
+            {
+              "identifier": "279.9",
+              "label": "\u00a7 279.9 Form PF, reporting by investment advisers to private funds.",
+              "label_level": "\u00a7 279.9",
+              "label_description": "Form PF, reporting by investment advisers to private funds.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2019-02-14T11:00:18-0500",
+              "size": 845
+            }
+          ],
+          "descendant_range": "279.0-1 \u2013 279.9"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

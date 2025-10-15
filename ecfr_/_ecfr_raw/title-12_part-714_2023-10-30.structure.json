@@ -1,0 +1,180 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37737125,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII\u2014National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2872011,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2613123,
+          "children": [
+            {
+              "identifier": "714",
+              "label": "Part 714\u2014Leasing",
+              "label_level": "Part 714",
+              "label_description": "Leasing",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 8862,
+              "children": [
+                {
+                  "identifier": "714.1",
+                  "label": "\u00a7 714.1 What does this part cover?",
+                  "label_level": "\u00a7 714.1",
+                  "label_description": "What does this part cover?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 383
+                },
+                {
+                  "identifier": "714.2",
+                  "label": "\u00a7 714.2 What are the permissible leasing arrangements?",
+                  "label_level": "\u00a7 714.2",
+                  "label_description": "What are the permissible leasing arrangements?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-10-31T20:00:22-0400",
+                  "size": 1500
+                },
+                {
+                  "identifier": "714.3",
+                  "label": "\u00a7 714.3 Must you own the leased property in an indirect leasing arrangement?",
+                  "label_level": "\u00a7 714.3",
+                  "label_description": "Must you own the leased property in an indirect leasing arrangement?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1236
+                },
+                {
+                  "identifier": "714.4",
+                  "label": "\u00a7 714.4 What are the lease requirements?",
+                  "label_level": "\u00a7 714.4",
+                  "label_description": "What are the lease requirements?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1204
+                },
+                {
+                  "identifier": "714.5",
+                  "label": "\u00a7 714.5 What is required if you rely on an estimated residual value greater than 25% of the original cost of the leased property?",
+                  "label_level": "\u00a7 714.5",
+                  "label_description": "What is required if you rely on an estimated residual value greater than 25% of the original cost of the leased property?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 921
+                },
+                {
+                  "identifier": "714.6",
+                  "label": "\u00a7 714.6 Are you required to retain salvage powers over the leased property?",
+                  "label_level": "\u00a7 714.6",
+                  "label_description": "Are you required to retain salvage powers over the leased property?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1027
+                },
+                {
+                  "identifier": "714.7",
+                  "label": "\u00a7 714.7 What are the insurance requirements applicable to leasing?",
+                  "label_level": "\u00a7 714.7",
+                  "label_description": "What are the insurance requirements applicable to leasing?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 868
+                },
+                {
+                  "identifier": "714.8",
+                  "label": "\u00a7 714.8 Are the early payment provisions, or interest rate provisions, applicable in leasing arrangements?",
+                  "label_level": "\u00a7 714.8",
+                  "label_description": "Are the early payment provisions, or interest rate provisions, applicable in leasing arrangements?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 486
+                },
+                {
+                  "identifier": "714.9",
+                  "label": "\u00a7 714.9 [Reserved]",
+                  "label_level": "\u00a7 714.9",
+                  "label_description": "\u00a7 714.9 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-10-31T20:00:22-0400",
+                  "size": 216
+                },
+                {
+                  "identifier": "714.10",
+                  "label": "\u00a7 714.10 What other laws must you comply with when engaged in leasing?",
+                  "label_level": "\u00a7 714.10",
+                  "label_description": "What other laws must you comply with when engaged in leasing?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-07-05T01:00:00-0400",
+                  "size": 1021
+                }
+              ],
+              "descendant_range": "714.1 \u2013 714.10"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

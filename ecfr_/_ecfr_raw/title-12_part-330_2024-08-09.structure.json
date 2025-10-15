@@ -1,0 +1,271 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39623544,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III\u2014Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5646050,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4710937,
+          "children": [
+            {
+              "identifier": "330",
+              "label": "Part 330\u2014Deposit Insurance Coverage",
+              "label_level": "Part 330",
+              "label_description": "Deposit Insurance Coverage",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 63384,
+              "children": [
+                {
+                  "identifier": "330.1",
+                  "label": "\u00a7 330.1 Definitions.",
+                  "label_level": "\u00a7 330.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 3542
+                },
+                {
+                  "identifier": "330.2",
+                  "label": "\u00a7 330.2 Purpose.",
+                  "label_level": "\u00a7 330.2",
+                  "label_description": "Purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 437
+                },
+                {
+                  "identifier": "330.3",
+                  "label": "\u00a7 330.3 General principles.",
+                  "label_level": "\u00a7 330.3",
+                  "label_description": "General principles.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-08-12T18:50:11-0400",
+                  "size": 9337
+                },
+                {
+                  "identifier": "330.4",
+                  "label": "\u00a7 330.4 Continuation of separate deposit insurance after merger of insured depository institutions.",
+                  "label_level": "\u00a7 330.4",
+                  "label_description": "Continuation of separate deposit insurance after merger of insured depository institutions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1536
+                },
+                {
+                  "identifier": "330.5",
+                  "label": "\u00a7 330.5 Recognition of deposit ownership and fiduciary relationships.",
+                  "label_level": "\u00a7 330.5",
+                  "label_description": "Recognition of deposit ownership and fiduciary relationships.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 7636
+                },
+                {
+                  "identifier": "330.6",
+                  "label": "\u00a7 330.6 Single ownership accounts.",
+                  "label_level": "\u00a7 330.6",
+                  "label_description": "Single ownership accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2698
+                },
+                {
+                  "identifier": "330.7",
+                  "label": "\u00a7 330.7 Accounts held by an agent, nominee, guardian, custodian or conservator.",
+                  "label_level": "\u00a7 330.7",
+                  "label_description": "Accounts held by an agent, nominee, guardian, custodian or conservator.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 3157
+                },
+                {
+                  "identifier": "330.8",
+                  "label": "\u00a7 330.8 Annuity contract accounts.",
+                  "label_level": "\u00a7 330.8",
+                  "label_description": "Annuity contract accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1200
+                },
+                {
+                  "identifier": "330.9",
+                  "label": "\u00a7 330.9 Joint ownership accounts.",
+                  "label_level": "\u00a7 330.9",
+                  "label_description": "Joint ownership accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5978
+                },
+                {
+                  "identifier": "330.10",
+                  "label": "\u00a7 330.10 Trust accounts.",
+                  "label_level": "\u00a7 330.10",
+                  "label_description": "Trust accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 5833
+                },
+                {
+                  "identifier": "330.11",
+                  "label": "\u00a7 330.11 Accounts of a corporation, partnership or unincorporated association.",
+                  "label_level": "\u00a7 330.11",
+                  "label_description": "Accounts of a corporation, partnership or unincorporated association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4055
+                },
+                {
+                  "identifier": "330.12",
+                  "label": "\u00a7 330.12 Accounts held by a depository institution as the trustee of an irrevocable trust.",
+                  "label_level": "\u00a7 330.12",
+                  "label_description": "Accounts held by a depository institution as the trustee of an irrevocable trust.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2452
+                },
+                {
+                  "identifier": "330.13",
+                  "label": "\u00a7 330.13 [Reserved]",
+                  "label_level": "\u00a7 330.13",
+                  "label_description": "\u00a7 330.13 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 220
+                },
+                {
+                  "identifier": "330.14",
+                  "label": "\u00a7 330.14 Retirement and other employee benefit plan accounts.",
+                  "label_level": "\u00a7 330.14",
+                  "label_description": "Retirement and other employee benefit plan accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 6152
+                },
+                {
+                  "identifier": "330.15",
+                  "label": "\u00a7 330.15 Accounts held by government depositors.",
+                  "label_level": "\u00a7 330.15",
+                  "label_description": "Accounts held by government depositors.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 7042
+                },
+                {
+                  "identifier": "330.16",
+                  "label": "\u00a7 330.16 [Reserved]",
+                  "label_level": "\u00a7 330.16",
+                  "label_description": "\u00a7 330.16 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 220
+                },
+                {
+                  "identifier": "330.101",
+                  "label": "\u00a7 330.101 Premiums.",
+                  "label_level": "\u00a7 330.101",
+                  "label_description": "Premiums.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1889
+                }
+              ],
+              "descendant_range": "330.1 \u2013 330.101"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

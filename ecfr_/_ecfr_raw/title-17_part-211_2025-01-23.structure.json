@@ -1,0 +1,69 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17262077,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10997571,
+      "children": [
+        {
+          "identifier": "211",
+          "label": "Part 211\u2014Interpretations Relating to Financial Reporting Matters",
+          "label_level": "Part 211",
+          "label_description": "Interpretations Relating to Financial Reporting Matters",
+          "reserved": false,
+          "type": "part",
+          "volumes": [],
+          "size": 0,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014Financial Reporting Releases",
+              "label_level": "Subpart A",
+              "label_description": "Financial Reporting Releases",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Staff Accounting Bulletins",
+              "label_level": "Subpart B",
+              "label_description": "Staff Accounting Bulletins",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Accounting and Auditing Enforcement Releases",
+              "label_level": "Subpart C",
+              "label_description": "Accounting and Auditing Enforcement Releases",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            }
+          ],
+          "descendant_range": ""
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

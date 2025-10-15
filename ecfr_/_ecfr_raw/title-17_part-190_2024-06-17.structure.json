@@ -1,0 +1,369 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17138510,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5946420,
+      "children": [
+        {
+          "identifier": "190",
+          "label": "Part 190\u2014Bankruptcy Rules",
+          "label_level": "Part 190",
+          "label_description": "Bankruptcy Rules",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "2"
+          ],
+          "size": 186713,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General Provisions",
+              "label_level": "Subpart A",
+              "label_description": "General Provisions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "2"
+              ],
+              "size": 59422,
+              "children": [
+                {
+                  "identifier": "190.00",
+                  "label": "\u00a7 190.00 Statutory authority, organization, core concepts, scope, and construction.",
+                  "label_level": "\u00a7 190.00",
+                  "label_description": "Statutory authority, organization, core concepts, scope, and construction.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 22160
+                },
+                {
+                  "identifier": "190.01",
+                  "label": "\u00a7 190.01 Definitions.",
+                  "label_level": "\u00a7 190.01",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-05-14T21:50:05-0400",
+                  "size": 31973
+                },
+                {
+                  "identifier": "190.02",
+                  "label": "\u00a7 190.02 General.",
+                  "label_level": "\u00a7 190.02",
+                  "label_description": "General.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 5289
+                }
+              ],
+              "descendant_range": "190.00 \u2013 190.02"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Futures Commission Merchant as Debtor",
+              "label_level": "Subpart B",
+              "label_description": "Futures Commission Merchant as Debtor",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "2"
+              ],
+              "size": 90397,
+              "children": [
+                {
+                  "identifier": "190.03",
+                  "label": "\u00a7 190.03 Notices and proofs of claims.",
+                  "label_level": "\u00a7 190.03",
+                  "label_description": "Notices and proofs of claims.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2024-06-18T18:50:50-0400",
+                  "size": 12116
+                },
+                {
+                  "identifier": "190.04",
+                  "label": "\u00a7 190.04 Operation of the debtor's estate\u2014customer property.",
+                  "label_level": "\u00a7 190.04",
+                  "label_description": "Operation of the debtor's estate\u2014customer property.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 18019
+                },
+                {
+                  "identifier": "190.05",
+                  "label": "\u00a7 190.05 Operation of the debtor's estate\u2014general.",
+                  "label_level": "\u00a7 190.05",
+                  "label_description": "Operation of the debtor's estate\u2014general.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 3519
+                },
+                {
+                  "identifier": "190.06",
+                  "label": "\u00a7 190.06 Making and taking delivery under commodity contracts.",
+                  "label_level": "\u00a7 190.06",
+                  "label_description": "Making and taking delivery under commodity contracts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 9679
+                },
+                {
+                  "identifier": "190.07",
+                  "label": "\u00a7 190.07 Transfers.",
+                  "label_level": "\u00a7 190.07",
+                  "label_description": "Transfers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 11926
+                },
+                {
+                  "identifier": "190.08",
+                  "label": "\u00a7 190.08 Calculation of funded net equity.",
+                  "label_level": "\u00a7 190.08",
+                  "label_description": "Calculation of funded net equity.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 19353
+                },
+                {
+                  "identifier": "190.09",
+                  "label": "\u00a7 190.09 Allocation of property and allowance of claims.",
+                  "label_level": "\u00a7 190.09",
+                  "label_description": "Allocation of property and allowance of claims.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 14912
+                },
+                {
+                  "identifier": "190.10",
+                  "label": "\u00a7 190.10 Current records during business as usual.",
+                  "label_level": "\u00a7 190.10",
+                  "label_description": "Current records during business as usual.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-05-14T21:50:05-0400",
+                  "size": 873
+                }
+              ],
+              "descendant_range": "190.03 \u2013 190.10"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Clearing Organization as Debtor",
+              "label_level": "Subpart C",
+              "label_description": "Clearing Organization as Debtor",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "2"
+              ],
+              "size": 27253,
+              "children": [
+                {
+                  "identifier": "190.11",
+                  "label": "\u00a7 190.11 Scope and purpose of this subpart.",
+                  "label_level": "\u00a7 190.11",
+                  "label_description": "Scope and purpose of this subpart.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-05-14T21:50:05-0400",
+                  "size": 1282
+                },
+                {
+                  "identifier": "190.12",
+                  "label": "\u00a7 190.12 Required reports and records.",
+                  "label_level": "\u00a7 190.12",
+                  "label_description": "Required reports and records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 3800
+                },
+                {
+                  "identifier": "190.13",
+                  "label": "\u00a7 190.13 Prohibition on avoidance of transfers.",
+                  "label_level": "\u00a7 190.13",
+                  "label_description": "Prohibition on avoidance of transfers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-05-14T21:50:05-0400",
+                  "size": 1037
+                },
+                {
+                  "identifier": "190.14",
+                  "label": "\u00a7 190.14 Operation of the estate of the debtor subsequent to the filing date.",
+                  "label_level": "\u00a7 190.14",
+                  "label_description": "Operation of the estate of the debtor subsequent to the filing date.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-05-14T21:50:05-0400",
+                  "size": 1954
+                },
+                {
+                  "identifier": "190.15",
+                  "label": "\u00a7 190.15 Recovery and wind-down plans; default rules and procedures.",
+                  "label_level": "\u00a7 190.15",
+                  "label_description": "Recovery and wind-down plans; default rules and procedures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-05-14T21:50:05-0400",
+                  "size": 1714
+                },
+                {
+                  "identifier": "190.16",
+                  "label": "\u00a7 190.16 Delivery.",
+                  "label_level": "\u00a7 190.16",
+                  "label_description": "Delivery.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 2470
+                },
+                {
+                  "identifier": "190.17",
+                  "label": "\u00a7 190.17 Calculation of net equity.",
+                  "label_level": "\u00a7 190.17",
+                  "label_description": "Calculation of net equity.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 3429
+                },
+                {
+                  "identifier": "190.18",
+                  "label": "\u00a7 190.18 Treatment of property.",
+                  "label_level": "\u00a7 190.18",
+                  "label_description": "Treatment of property.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 7864
+                },
+                {
+                  "identifier": "190.19",
+                  "label": "\u00a7 190.19 Support of daily settlement.",
+                  "label_level": "\u00a7 190.19",
+                  "label_description": "Support of daily settlement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-05-14T21:50:05-0400",
+                  "size": 3703
+                }
+              ],
+              "descendant_range": "190.11 \u2013 190.19"
+            },
+            {
+              "identifier": "Appendix A to Part 190",
+              "label": "Appendix A to Part 190\u2014Customer Proof of Claim Form\n",
+              "label_level": "Appendix A to Part 190",
+              "label_description": "Customer Proof of Claim Form\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 766
+            },
+            {
+              "identifier": "Appendix B to Part 190",
+              "label": "Appendix B to Part 190\u2014Special Bankruptcy Distributions\n",
+              "label_level": "Appendix B to Part 190",
+              "label_description": "Special Bankruptcy Distributions\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 8875
+            }
+          ],
+          "descendant_range": "190.00 \u2013 190.19"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

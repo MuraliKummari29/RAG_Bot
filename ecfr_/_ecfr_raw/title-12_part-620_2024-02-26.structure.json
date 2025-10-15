@@ -1,0 +1,322 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37784782,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI\u2014Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1938493,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1744277,
+          "children": [
+            {
+              "identifier": "620",
+              "label": "Part 620\u2014Disclosure to Shareholders",
+              "label_level": "Part 620",
+              "label_description": "Disclosure to Shareholders",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 88964,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014General",
+                  "label_level": "Subpart A",
+                  "label_description": "General",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 14281,
+                  "children": [
+                    {
+                      "identifier": "620.1",
+                      "label": "\u00a7 620.1 Definitions.",
+                      "label_level": "\u00a7 620.1",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4568
+                    },
+                    {
+                      "identifier": "620.2",
+                      "label": "\u00a7 620.2 Preparing and filing reports.",
+                      "label_level": "\u00a7 620.2",
+                      "label_description": "Preparing and filing reports.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-01-08T01:20:07-0500",
+                      "size": 6004
+                    },
+                    {
+                      "identifier": "620.3",
+                      "label": "\u00a7 620.3 Accuracy of reports and assessment of internal control over financial reporting.",
+                      "label_level": "\u00a7 620.3",
+                      "label_description": "Accuracy of reports and assessment of internal control over financial reporting.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 3709
+                    }
+                  ],
+                  "descendant_range": "620.1 \u2013 620.3"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Annual Report to Shareholders",
+                  "label_level": "Subpart B",
+                  "label_description": "Annual Report to Shareholders",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 46387,
+                  "children": [
+                    {
+                      "identifier": "620.4",
+                      "label": "\u00a7 620.4 Preparing and providing the annual report.",
+                      "label_level": "\u00a7 620.4",
+                      "label_description": "Preparing and providing the annual report.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2002
+                    },
+                    {
+                      "identifier": "620.5",
+                      "label": "\u00a7 620.5 Contents of the annual report to shareholders.",
+                      "label_level": "\u00a7 620.5",
+                      "label_description": "Contents of the annual report to shareholders.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-02-27T19:50:15-0500",
+                      "size": 23193
+                    },
+                    {
+                      "identifier": "620.6",
+                      "label": "\u00a7 620.6 Disclosures in the annual report to shareholders relating to directors and senior officers.",
+                      "label_level": "\u00a7 620.6",
+                      "label_description": "Disclosures in the annual report to shareholders relating to directors and senior officers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 21192
+                    }
+                  ],
+                  "descendant_range": "620.4 \u2013 620.6"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Quarterly Report",
+                  "label_level": "Subpart C",
+                  "label_description": "Quarterly Report",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 10038,
+                  "children": [
+                    {
+                      "identifier": "620.10",
+                      "label": "\u00a7 620.10 Preparing the quarterly report.",
+                      "label_level": "\u00a7 620.10",
+                      "label_description": "Preparing the quarterly report.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1529
+                    },
+                    {
+                      "identifier": "620.11",
+                      "label": "\u00a7 620.11 Content of quarterly report to shareholders.",
+                      "label_level": "\u00a7 620.11",
+                      "label_description": "Content of quarterly report to shareholders.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 8509
+                    }
+                  ],
+                  "descendant_range": "620.10 \u2013 620.11"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014Notice to Shareholders",
+                  "label_level": "Subpart D",
+                  "label_description": "Notice to Shareholders",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 5429,
+                  "children": [
+                    {
+                      "identifier": "620.15",
+                      "label": "\u00a7 620.15 Notice of significant or material events.",
+                      "label_level": "\u00a7 620.15",
+                      "label_description": "Notice of significant or material events.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2194
+                    },
+                    {
+                      "identifier": "620.17",
+                      "label": "\u00a7 620.17 Special notice provisions for events related to noncompliance with minimum regulatory capital ratios.",
+                      "label_level": "\u00a7 620.17",
+                      "label_description": "Special notice provisions for events related to noncompliance with minimum regulatory capital ratios.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3235
+                    }
+                  ],
+                  "descendant_range": "620.15 \u2013 620.17"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E\u2014Annual Meeting Information Statements and Other Information To Be Furnished in Connection with Annual Meetings and Director Elections",
+                  "label_level": "Subpart E",
+                  "label_description": "Annual Meeting Information Statements and Other Information To Be Furnished in Connection with Annual Meetings and Director Elections",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 6853,
+                  "children": [
+                    {
+                      "identifier": "620.20",
+                      "label": "\u00a7 620.20 Preparing and distributing the information statement.",
+                      "label_level": "\u00a7 620.20",
+                      "label_description": "Preparing and distributing the information statement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1234
+                    },
+                    {
+                      "identifier": "620.21",
+                      "label": "\u00a7 620.21 Contents of the information statement.",
+                      "label_level": "\u00a7 620.21",
+                      "label_description": "Contents of the information statement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5619
+                    }
+                  ],
+                  "descendant_range": "620.20 \u2013 620.21"
+                },
+                {
+                  "identifier": "F",
+                  "label": "Subpart F\u2014Bank and Association Audit and Compensation Committees",
+                  "label_level": "Subpart F",
+                  "label_description": "Bank and Association Audit and Compensation Committees",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 5976,
+                  "children": [
+                    {
+                      "identifier": "620.30",
+                      "label": "\u00a7 620.30 Audit committees.",
+                      "label_level": "\u00a7 620.30",
+                      "label_description": "Audit committees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3684
+                    },
+                    {
+                      "identifier": "620.31",
+                      "label": "\u00a7 620.31 Compensation committees.",
+                      "label_level": "\u00a7 620.31",
+                      "label_description": "Compensation committees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2292
+                    }
+                  ],
+                  "descendant_range": "620.30 \u2013 620.31"
+                }
+              ],
+              "descendant_range": "620.1 \u2013 620.31"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

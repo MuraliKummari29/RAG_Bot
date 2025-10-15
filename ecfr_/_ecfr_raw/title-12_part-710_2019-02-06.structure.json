@@ -1,0 +1,180 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 35847913,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2780475,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2528380,
+          "children": [
+            {
+              "identifier": "710",
+              "label": "Part 710 - Voluntary Liquidation",
+              "label_level": "Part 710",
+              "label_description": "Voluntary Liquidation",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 12544,
+              "children": [
+                {
+                  "identifier": "710.0",
+                  "label": "\u00a7 710.0 Scope.",
+                  "label_level": "\u00a7 710.0",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 588
+                },
+                {
+                  "identifier": "710.1",
+                  "label": "\u00a7 710.1 Definitions.",
+                  "label_level": "\u00a7 710.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 825
+                },
+                {
+                  "identifier": "710.2",
+                  "label": "\u00a7 710.2 Responsibility for conducting voluntary liquidation.",
+                  "label_level": "\u00a7 710.2",
+                  "label_description": "Responsibility for conducting voluntary liquidation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2177
+                },
+                {
+                  "identifier": "710.3",
+                  "label": "\u00a7 710.3 Approval of the liquidation proposal by members.",
+                  "label_level": "\u00a7 710.3",
+                  "label_description": "Approval of the liquidation proposal by members.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1791
+                },
+                {
+                  "identifier": "710.4",
+                  "label": "\u00a7 710.4 Transaction of business during liquidation.",
+                  "label_level": "\u00a7 710.4",
+                  "label_description": "Transaction of business during liquidation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1525
+                },
+                {
+                  "identifier": "710.5",
+                  "label": "\u00a7 710.5 Notice of liquidation to creditors.",
+                  "label_level": "\u00a7 710.5",
+                  "label_description": "Notice of liquidation to creditors.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1884
+                },
+                {
+                  "identifier": "710.6",
+                  "label": "\u00a7 710.6 Distribution of assets.",
+                  "label_level": "\u00a7 710.6",
+                  "label_description": "Distribution of assets.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2054
+                },
+                {
+                  "identifier": "710.7",
+                  "label": "\u00a7 710.7 Retention of records.",
+                  "label_level": "\u00a7 710.7",
+                  "label_description": "Retention of records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 686
+                },
+                {
+                  "identifier": "710.8",
+                  "label": "\u00a7 710.8 Certificate of dissolution and liquidation.",
+                  "label_level": "\u00a7 710.8",
+                  "label_description": "Certificate of dissolution and liquidation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 436
+                },
+                {
+                  "identifier": "710.9",
+                  "label": "\u00a7 710.9 Federally insured state credit unions.",
+                  "label_level": "\u00a7 710.9",
+                  "label_description": "Federally insured state credit unions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 578
+                }
+              ],
+              "descendant_range": "710.0 \u2013 710.9"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

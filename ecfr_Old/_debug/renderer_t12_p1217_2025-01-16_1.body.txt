@@ -1,0 +1,158 @@
+
+<div class="part" id="part-1217"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2025-01-16/title-12/part-1217&quot;,&quot;citation&quot;:&quot;12 CFR Part 1217&quot;}">PART 1217—PROGRAM FRAUD CIVIL REMEDIES ACT
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/4501" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 4501</a>; <a href="https://www.govinfo.gov/link/uscode/12/4526" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 4526</a>, <a href="https://www.govinfo.gov/link/uscode/28/2461" class="usc external" target="_blank" rel="noopener noreferrer">28 U.S.C. 2461 note</a>; <a href="https://www.govinfo.gov/link/uscode/31/3801" class="usc external" target="_blank" rel="noopener noreferrer">31 U.S.C. 3801-3812</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/81-FR-43034" class="fr-reference" data-reference="81 FR 43034">81 FR 43034</a>, July 1, 2016, unless otherwise noted.
+</p></div>
+<div class="section" id="1217.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2025-01-16/title-12/section-1217.1","citation":"12 CFR 1217.1"}'>§ 1217.1 Purpose and scope.</h4>
+<div id="p-1217.1(a)">
+<p class="indent-1" data-title="1217.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Purpose.</em>  This part:</p>
+<div id="p-1217.1(a)(1)">
+<p class="indent-2" data-title="1217.1(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Establishes administrative procedures for imposing civil penalties and assessments against persons who make, submit, or present, or cause to be made, submitted, or presented, false, fictitious, or fraudulent claims or written statements to FHFA or to its agents; and</p>
+</div>
+<div id="p-1217.1(a)(2)">
+<p class="indent-2" data-title="1217.1(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Specifies the hearing and appeal rights of persons subject to allegations of liability for such penalties and assessments. Hearings under this part shall be conducted in accordance with the Administrative Procedure Act pursuant to part 1209, subpart C, of this chapter.</p>
+</div>
+</div>
+<div id="p-1217.1(b)"><p class="indent-1" data-title="1217.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Scope.</em>  This part applies only to persons who make, submit, or present or cause to be made, submitted, or presented false, fictitious, or fraudulent claims or written statements to FHFA or to those acting on its behalf in connection with FHFA employment matters and FHFA contracting activities. It does not apply to false claims or statements made in connection with matters or activities related to FHFA's supervisory, regulatory, enforcement, conservatorship, or receivership responsibilities, as other civil and administrative actions available to FHFA to redress fraud in such areas provide for remedies that are equal to or exceed those available through this part.</p></div>
+</div>
+
+<div class="section" id="1217.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2025-01-16/title-12/section-1217.2","citation":"12 CFR 1217.2"}'>§ 1217.2 Definitions.</h4>
+<p>As used in this part:</p>
+<div id="p-1217.2(Ability%20to%20pay)">
+<p class="indent-1" data-title="1217.2 “Ability to pay”" data-term="true"><em class="paragraph-hierarchy">Ability to pay</em>   is determined based on a review of the respondent's resources available both currently and prospectively, from which FHFA could ultimately recover the total penalty, and as appropriate, assessment, which may be predicted based on historical evidence.</p>
+</div>
+<div id="p-1217.2(Assessment)">
+<p class="indent-1" data-title="1217.2 “Assessment”" data-term="true"><em class="paragraph-hierarchy">Assessment</em>   means a monetary penalty that is in addition to a civil penalty and may be imposed if FHFA has made any payment, transferred property, or provided services for a claim that is determined to be in violation of <a href="/on/2025-01-16/title-12/section-1217.3#p-1217.3(a)(1)" class="cfr external">paragraph (a)(1) of § 1217.3</a>. An assessment may not exceed an amount that is twice the amount of the claim or portion of the claim determined to be in violation of <a href="/on/2025-01-16/title-12/section-1217.3#p-1217.3(a)(1)" class="cfr external">paragraph (a)(1) of § 1217.3</a>. A civil penalty other than an assessment may be imposed whether or not FHFA has made a payment, transferred property, or provided services in response to the false claim or statement.</p>
+</div>
+<div id="p-1217.2(Benefit)">
+<p class="indent-1" data-title="1217.2 “Benefit”" data-term="true"><em class="paragraph-hierarchy">Benefit</em>   means anything of value, including, but not limited to, any advantage, preference, privilege, license, permit, favorable decision, ruling, or status.</p>
+</div>
+<div id="p-1217.2(Claim)">
+<p class="indent-1" data-title="1217.2 “Claim”" data-term="true"><em class="paragraph-hierarchy">Claim</em>   means any request, demand, or submission:</p>
+<div id="p-1217.2(Claim)(1)">
+<p class="indent-2" data-title="1217.2 “Claim” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Made to FHFA for property, services, or money (including money representing benefits);</p>
+</div>
+<div id="p-1217.2(Claim)(2)">
+<p class="indent-2" data-title="1217.2 “Claim” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Made to a recipient of property, services, or money from FHFA or to a party to a contract with FHFA:</p>
+<div id="p-1217.2(Claim)(2)(i)">
+<p class="indent-3" data-title="1217.2 “Claim” (2)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> For property or services, if FHFA:</p>
+<div id="p-1217.2(Claim)(2)(i)(A)">
+<p class="indent-4" data-title="1217.2 “Claim” (2)(i)(A)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> Provided such property or services;</p>
+</div>
+<div id="p-1217.2(Claim)(2)(i)(B)">
+<p class="indent-4" data-title="1217.2 “Claim” (2)(i)(B)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> Provided any portion of the funds for the purchase of such property or services; or</p>
+</div>
+<div id="p-1217.2(Claim)(2)(i)(C)">
+<p class="indent-4" data-title="1217.2 “Claim” (2)(i)(C)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>C<span class="paren">)</span></span> Will reimburse such recipient or party for the purchase of such property or services; or</p>
+</div>
+</div>
+<div id="p-1217.2(Claim)(2)(ii)">
+<p class="indent-3" data-title="1217.2 “Claim” (2)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> For the payment of money (including money representing benefits) if the United States:</p>
+<div id="p-1217.2(Claim)(2)(ii)(A)">
+<p class="indent-4" data-title="1217.2 “Claim” (2)(ii)(A)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> Provided any portion of the money requested or demanded; or</p>
+</div>
+<div id="p-1217.2(Claim)(2)(ii)(B)">
+<p class="indent-4" data-title="1217.2 “Claim” (2)(ii)(B)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> Will reimburse such recipient or party for any portion of the money paid on such request or demand; or</p>
+</div>
+</div>
+</div>
+<div id="p-1217.2(Claim)(3)">
+<p class="indent-2" data-title="1217.2 “Claim” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Made to FHFA, which has the effect of decreasing an obligation to pay or account for property, services, or money.</p>
+</div>
+</div>
+<div id="p-1217.2(Investigating%20official)">
+<p class="indent-1" data-title="1217.2 “Investigating official”" data-term="true"><em class="paragraph-hierarchy">Investigating official</em>   means the FHFA Inspector General, or an officer or employee of the FHFA Office of Inspector General designated by the FHFA Inspector General.</p>
+</div>
+<div id="p-1217.2(Knows%20or%20has%20reason%20to%20know)">
+<p class="indent-1" data-title="1217.2 “Knows or has reason to know”" data-term="true"><em class="paragraph-hierarchy">Knows or has reason to know.</em>  </p>
+<div id="p-1217.2(Knows%20or%20has%20reason%20to%20know)(1)">
+<p class="indent-2" data-title="1217.2 “Knows or has reason to know” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> For purposes of establishing liability under <a href="https://www.govinfo.gov/link/uscode/31/3802" class="usc external" target="_blank" rel="noopener noreferrer">31 U.S.C. 3802</a> and this part, means that a person, with respect to a claim or statement:</p>
+<div id="p-1217.2(Knows%20or%20has%20reason%20to%20know)(1)(i)">
+<p class="indent-3" data-title="1217.2 “Knows or has reason to know” (1)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Has actual knowledge that the claim or statement is false, fictitious, or fraudulent;</p>
+</div>
+<div id="p-1217.2(Knows%20or%20has%20reason%20to%20know)(1)(ii)">
+<p class="indent-3" data-title="1217.2 “Knows or has reason to know” (1)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Acts in deliberate ignorance of the truth or falsity of the claim or statement; or</p>
+</div>
+<div id="p-1217.2(Knows%20or%20has%20reason%20to%20know)(1)(iii)">
+<p class="indent-3" data-title="1217.2 “Knows or has reason to know” (1)(iii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Acts in reckless disregard of the truth or falsity of the claim or statement.</p>
+</div>
+</div>
+<div id="p-1217.2(Knows%20or%20has%20reason%20to%20know)(2)">
+<p class="indent-2" data-title="1217.2 “Knows or has reason to know” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> No proof of specific intent to defraud is required for purposes of establishing liability under <a href="https://www.govinfo.gov/link/uscode/31/3802" class="usc external" target="_blank" rel="noopener noreferrer">31 U.S.C. 3802</a> or this part.</p>
+</div>
+</div>
+<div id="p-1217.2(Makes)">
+<p class="indent-1" data-title="1217.2 “Makes”" data-term="true"><em class="paragraph-hierarchy">Makes</em>   a claim or statement includes making, presenting, or submitting the claim or statement and causing the claim or statement to be made, presented, or submitted.</p>
+</div>
+<div id="p-1217.2(Notice)">
+<p class="indent-1" data-title="1217.2 “Notice”" data-term="true"><em class="paragraph-hierarchy">Notice</em>   means the charging document served by FHFA to commence an administrative proceeding to impose a civil penalty and, if appropriate, an assessment under chapter 38 of subtitle III of title 31, U.S.C., and this part.</p>
+</div>
+<div id="p-1217.2(Person)">
+<p class="indent-1" data-title="1217.2 “Person”" data-term="true"><em class="paragraph-hierarchy">Person</em>   means any individual, partnership, corporation, association, or private organization.</p>
+</div>
+<div id="p-1217.2(Presiding%20officer)">
+<p class="indent-1" data-title="1217.2 “Presiding officer”" data-term="true"><em class="paragraph-hierarchy">Presiding officer</em>   means an administrative law judge appointed under <a href="https://www.govinfo.gov/link/uscode/5/3105" class="usc external" target="_blank" rel="noopener noreferrer">5 U.S.C. 3105</a> or detailed to FHFA under <a href="https://www.govinfo.gov/link/uscode/5/3344" class="usc external" target="_blank" rel="noopener noreferrer">5 U.S.C. 3344</a>.</p>
+</div>
+<div id="p-1217.2(Reasonable%20prospect%20of%20collecting%20an%20appropriate%20amount%20of%20penalties%20and%20assessments)">
+<p class="indent-1" data-title="1217.2 “Reasonable prospect of collecting an appropriate amount of penalties and assessments”" data-term="true"><em class="paragraph-hierarchy">Reasonable prospect of collecting an appropriate amount of penalties and assessments</em>   is determined based on a generalized analysis made by the reviewing official, based on the limited information available in the report of investigation for purposes of determining whether the allocation of FHFA's resources to any particular action is appropriate.</p>
+</div>
+<div id="p-1217.2(Report%20of%20investigation)">
+<p class="indent-1" data-title="1217.2 “Report of investigation”" data-term="true"><em class="paragraph-hierarchy">Report of investigation</em>   means a report containing the findings and conclusions of an investigation under chapter 38 of subtitle III of title 31, U.S.C., by the investigating official, as described in <a href="/on/2025-01-16/title-12/section-1217.4" class="cfr external">§ 1217.4</a>.</p>
+</div>
+<div id="p-1217.2(Respondent)">
+<p class="indent-1" data-title="1217.2 “Respondent”" data-term="true"><em class="paragraph-hierarchy">Respondent</em>   means any person alleged to be liable for a civil penalty or assessment under <a href="/on/2025-01-16/title-12/section-1217.3" class="cfr external">§ 1217.3</a>.</p>
+</div>
+<div id="p-1217.2(Reviewing%20official)">
+<p class="indent-1" data-title="1217.2 “Reviewing official”" data-term="true"><em class="paragraph-hierarchy">Reviewing official</em>   means the General Counsel of FHFA, as so designated by the Director pursuant to <a href="https://www.govinfo.gov/link/uscode/31/3801" class="usc external" target="_blank" rel="noopener noreferrer">31 U.S.C. 3801(a)(8)(A)</a>.</p>
+</div>
+<div id="p-1217.2(Statement)">
+<p class="indent-1" data-title="1217.2 “Statement”" data-term="true"><em class="paragraph-hierarchy">Statement</em>   means, unless the context indicates otherwise, any representation, certification, affirmation, document, record, or accounting or bookkeeping entry made:</p>
+<div id="p-1217.2(Statement)(1)">
+<p class="indent-2" data-title="1217.2 “Statement” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> With respect to a claim or to obtain the approval or payment of a claim (including relating to eligibility to make a claim); or</p>
+</div>
+<div id="p-1217.2(Statement)(2)"><p class="indent-2" data-title="1217.2 “Statement” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> With respect to (including relating to eligibility for) a contract with, or a bid or proposal for a contract with, or benefit from, FHFA or any State, political subdivision of a State, or other party, if FHFA provides any portion of the money or property under such contract or benefit, or if FHFA will reimburse such State, political subdivision, or party for any portion of the money or property under such contract or for such benefit.</p></div>
+</div>
+</div>
+
+<div class="section" id="1217.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2025-01-16/title-12/section-1217.3","citation":"12 CFR 1217.3"}'>§ 1217.3 Basis for civil penalties and assessments.</h4>
+<div id="p-1217.3(a)">
+<p class="indent-1" data-title="1217.3(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">False, fictitious or fraudulent claims.</em> </p>
+<div id="p-1217.3(a)(1)">
+<p class="indent-2" data-title="1217.3(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A civil penalty of not more than $14,308 may be imposed upon a person who makes a claim to FHFA for property, services, or money where the person knows or has reason to know that the claim:</p>
+<div id="p-1217.3(a)(1)(i)">
+<p class="indent-3" data-title="1217.3(a)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Is false, fictitious, or fraudulent;</p>
+</div>
+<div id="p-1217.3(a)(1)(ii)">
+<p class="indent-3" data-title="1217.3(a)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Includes or is supported by a written statement that:</p>
+<div id="p-1217.3(a)(1)(ii)(A)">
+<p class="indent-4" data-title="1217.3(a)(1)(ii)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> Asserts a material fact which is false, fictitious, or fraudulent; or</p>
+</div>
+<div id="p-1217.3(a)(1)(ii)(B)">
+<p class="indent-4" data-title="1217.3(a)(1)(ii)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> Omits a material fact and, as a result of the omission, is false, fictitious, or fraudulent, where the person making, presenting, or submitting such statement has a duty to include such material fact; or</p>
+</div>
+</div>
+<div id="p-1217.3(a)(1)(iii)">
+<p class="indent-3" data-title="1217.3(a)(1)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Is for payment for the provision of property or services to FHFA which the person has not provided as claimed.</p>
+</div>
+</div>
+<div id="p-1217.3(a)(2)">
+<p class="indent-2" data-title="1217.3(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Each voucher, invoice, claim form, or other individual request or demand for property, services, or money constitutes a separate claim for purposes of this part.</p>
+</div>
+<div id="p-1217.3(a)(3)">
+<p class="indent-2" data-title="1217.3(a)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> A claim shall be considered made to FHFA, a recipient, or party when the claim is actually made to an agent, fiscal intermediary, or other entity, acting for or on behalf of FHFA, the recipient, or the party.</p>
+</div>
+<div id="p-1217.3(a)(4)">
+<p class="indent-2" data-title="1217.3(a)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Each claim for property, services, or money is subject to a civil penalty, without regard to whether the property, services, or money actually is delivered or paid.</p>
+</div>
+<div id="p-1217.3(a)(5)">
+<p class="indent-2" data-title="1217.3(a)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> There is no liability under this part if the amount of money or value of property or services claimed exceeds $150,000 as to each claim that a person submits. For purposes of this <a href="/on/2025-01-16/title-12/section-1217.3#p-1217.3(a)" class="cfr external">paragraph (a)</a>, a group of claims submitted simultaneously as part of a single transaction shall be considered a single claim.</p>
+</div>
+<div id="p-1217.3(a)(6)">
+<p class="indent-2" data-title="1217.3(a)(6)"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> If the FHFA has made any payment, transferred property, or provided services for a claim, then FHFA may make an assessment against a person found liable in an amount of up to twice the amount of the claim o

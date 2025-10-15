@@ -1,0 +1,1663 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39604334,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5270439,
+      "children": [
+        {
+          "identifier": "19",
+          "label": "Part 19\u2014Rules of Practice and Procedure",
+          "label_level": "Part 19",
+          "label_description": "Rules of Practice and Procedure",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 504089,
+          "children": [
+            {
+              "identifier": "19.0",
+              "label": "\u00a7 19.0 Applicability date.",
+              "label_level": "\u00a7 19.0",
+              "label_description": "Applicability date.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-04-02T20:00:14-0400",
+              "size": 744
+            },
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014Uniform Rules of Practice and Procedure",
+              "label_level": "Subpart A",
+              "label_description": "Uniform Rules of Practice and Procedure",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 85954,
+              "children": [
+                {
+                  "identifier": "19.1",
+                  "label": "\u00a7 19.1 Scope.",
+                  "label_level": "\u00a7 19.1",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 4586
+                },
+                {
+                  "identifier": "19.2",
+                  "label": "\u00a7 19.2 Rules of construction.",
+                  "label_level": "\u00a7 19.2",
+                  "label_description": "Rules of construction.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 634
+                },
+                {
+                  "identifier": "19.3",
+                  "label": "\u00a7 19.3 Definitions.",
+                  "label_level": "\u00a7 19.3",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 3226
+                },
+                {
+                  "identifier": "19.4",
+                  "label": "\u00a7 19.4 Authority of the Comptroller.",
+                  "label_level": "\u00a7 19.4",
+                  "label_description": "Authority of the Comptroller.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 420
+                },
+                {
+                  "identifier": "19.5",
+                  "label": "\u00a7 19.5 Authority of the administrative law judge (ALJ).",
+                  "label_level": "\u00a7 19.5",
+                  "label_description": "Authority of the administrative law judge (ALJ).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2008
+                },
+                {
+                  "identifier": "19.6",
+                  "label": "\u00a7 19.6 Appearance and practice in adjudicatory proceedings.",
+                  "label_level": "\u00a7 19.6",
+                  "label_description": "Appearance and practice in adjudicatory proceedings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2129
+                },
+                {
+                  "identifier": "19.7",
+                  "label": "\u00a7 19.7 Good faith certification.",
+                  "label_level": "\u00a7 19.7",
+                  "label_description": "Good faith certification.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2278
+                },
+                {
+                  "identifier": "19.8",
+                  "label": "\u00a7 19.8 Conflicts of interest.",
+                  "label_level": "\u00a7 19.8",
+                  "label_description": "Conflicts of interest.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1518
+                },
+                {
+                  "identifier": "19.9",
+                  "label": "\u00a7 19.9 Ex parte communications.",
+                  "label_level": "\u00a7 19.9",
+                  "label_description": "Ex parte communications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 3504
+                },
+                {
+                  "identifier": "19.10",
+                  "label": "\u00a7 19.10 Filing of papers.",
+                  "label_level": "\u00a7 19.10",
+                  "label_description": "Filing of papers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1648
+                },
+                {
+                  "identifier": "19.11",
+                  "label": "\u00a7 19.11 Service of papers.",
+                  "label_level": "\u00a7 19.11",
+                  "label_description": "Service of papers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 3675
+                },
+                {
+                  "identifier": "19.12",
+                  "label": "\u00a7 19.12 Construction of time limits.",
+                  "label_level": "\u00a7 19.12",
+                  "label_description": "Construction of time limits.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2355
+                },
+                {
+                  "identifier": "19.13",
+                  "label": "\u00a7 19.13 Change of time limits.",
+                  "label_level": "\u00a7 19.13",
+                  "label_description": "Change of time limits.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 740
+                },
+                {
+                  "identifier": "19.14",
+                  "label": "\u00a7 19.14 Witness fees and expenses.",
+                  "label_level": "\u00a7 19.14",
+                  "label_description": "Witness fees and expenses.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1087
+                },
+                {
+                  "identifier": "19.15",
+                  "label": "\u00a7 19.15 Opportunity for informal settlement.",
+                  "label_level": "\u00a7 19.15",
+                  "label_description": "Opportunity for informal settlement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 804
+                },
+                {
+                  "identifier": "19.16",
+                  "label": "\u00a7 19.16 OCC's right to conduct examination.",
+                  "label_level": "\u00a7 19.16",
+                  "label_description": "OCC's right to conduct examination.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 522
+                },
+                {
+                  "identifier": "19.17",
+                  "label": "\u00a7 19.17 Collateral attacks on adjudicatory proceeding.",
+                  "label_level": "\u00a7 19.17",
+                  "label_description": "Collateral attacks on adjudicatory proceeding.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 726
+                },
+                {
+                  "identifier": "19.18",
+                  "label": "\u00a7 19.18 Commencement of proceeding and contents of notice.",
+                  "label_level": "\u00a7 19.18",
+                  "label_description": "Commencement of proceeding and contents of notice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1847
+                },
+                {
+                  "identifier": "19.19",
+                  "label": "\u00a7 19.19 Answer.",
+                  "label_level": "\u00a7 19.19",
+                  "label_description": "Answer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2350
+                },
+                {
+                  "identifier": "19.20",
+                  "label": "\u00a7 19.20 Amended pleadings.",
+                  "label_level": "\u00a7 19.20",
+                  "label_description": "Amended pleadings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1382
+                },
+                {
+                  "identifier": "19.21",
+                  "label": "\u00a7 19.21 Failure to appear.",
+                  "label_level": "\u00a7 19.21",
+                  "label_description": "Failure to appear.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 657
+                },
+                {
+                  "identifier": "19.22",
+                  "label": "\u00a7 19.22 Consolidation and severance of actions.",
+                  "label_level": "\u00a7 19.22",
+                  "label_description": "Consolidation and severance of actions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1355
+                },
+                {
+                  "identifier": "19.23",
+                  "label": "\u00a7 19.23 Motions.",
+                  "label_level": "\u00a7 19.23",
+                  "label_description": "Motions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1913
+                },
+                {
+                  "identifier": "19.24",
+                  "label": "\u00a7 19.24 Scope of document discovery.",
+                  "label_level": "\u00a7 19.24",
+                  "label_description": "Scope of document discovery.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2596
+                },
+                {
+                  "identifier": "19.25",
+                  "label": "\u00a7 19.25 Request for document discovery from parties.",
+                  "label_level": "\u00a7 19.25",
+                  "label_description": "Request for document discovery from parties.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 5686
+                },
+                {
+                  "identifier": "19.26",
+                  "label": "\u00a7 19.26 Document subpoenas to nonparties.",
+                  "label_level": "\u00a7 19.26",
+                  "label_description": "Document subpoenas to nonparties.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 3025
+                },
+                {
+                  "identifier": "19.27",
+                  "label": "\u00a7 19.27 Deposition of witness unavailable for hearing.",
+                  "label_level": "\u00a7 19.27",
+                  "label_description": "Deposition of witness unavailable for hearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 4890
+                },
+                {
+                  "identifier": "19.28",
+                  "label": "\u00a7 19.28 Interlocutory review.",
+                  "label_level": "\u00a7 19.28",
+                  "label_description": "Interlocutory review.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1689
+                },
+                {
+                  "identifier": "19.29",
+                  "label": "\u00a7 19.29 Summary disposition.",
+                  "label_level": "\u00a7 19.29",
+                  "label_description": "Summary disposition.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2858
+                },
+                {
+                  "identifier": "19.30",
+                  "label": "\u00a7 19.30 Partial summary disposition.",
+                  "label_level": "\u00a7 19.30",
+                  "label_description": "Partial summary disposition.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 632
+                },
+                {
+                  "identifier": "19.31",
+                  "label": "\u00a7 19.31 Scheduling and prehearing conferences.",
+                  "label_level": "\u00a7 19.31",
+                  "label_description": "Scheduling and prehearing conferences.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2290
+                },
+                {
+                  "identifier": "19.32",
+                  "label": "\u00a7 19.32 Prehearing submissions.",
+                  "label_level": "\u00a7 19.32",
+                  "label_description": "Prehearing submissions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1433
+                },
+                {
+                  "identifier": "19.33",
+                  "label": "\u00a7 19.33 Public hearings.",
+                  "label_level": "\u00a7 19.33",
+                  "label_description": "Public hearings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1469
+                },
+                {
+                  "identifier": "19.34",
+                  "label": "\u00a7 19.34 Hearing subpoenas.",
+                  "label_level": "\u00a7 19.34",
+                  "label_description": "Hearing subpoenas.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2754
+                },
+                {
+                  "identifier": "19.35",
+                  "label": "\u00a7 19.35 Conduct of hearings.",
+                  "label_level": "\u00a7 19.35",
+                  "label_description": "Conduct of hearings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2765
+                },
+                {
+                  "identifier": "19.36",
+                  "label": "\u00a7 19.36 Evidence.",
+                  "label_level": "\u00a7 19.36",
+                  "label_description": "Evidence.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 4151
+                },
+                {
+                  "identifier": "19.37",
+                  "label": "\u00a7 19.37 Post-hearing filings.",
+                  "label_level": "\u00a7 19.37",
+                  "label_description": "Post-hearing filings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1915
+                },
+                {
+                  "identifier": "19.38",
+                  "label": "\u00a7 19.38 Recommended decision and filing of record.",
+                  "label_level": "\u00a7 19.38",
+                  "label_description": "Recommended decision and filing of record.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1823
+                },
+                {
+                  "identifier": "19.39",
+                  "label": "\u00a7 19.39 Exceptions to recommended decision.",
+                  "label_level": "\u00a7 19.39",
+                  "label_description": "Exceptions to recommended decision.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1774
+                },
+                {
+                  "identifier": "19.40",
+                  "label": "\u00a7 19.40 Review by the Comptroller.",
+                  "label_level": "\u00a7 19.40",
+                  "label_description": "Review by the Comptroller.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2152
+                },
+                {
+                  "identifier": "19.41",
+                  "label": "\u00a7 19.41 Stays pending judicial review.",
+                  "label_level": "\u00a7 19.41",
+                  "label_description": "Stays pending judicial review.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 688
+                }
+              ],
+              "descendant_range": "19.1 \u2013 19.41"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Procedural Rules for OCC Adjudications",
+              "label_level": "Subpart B",
+              "label_description": "Procedural Rules for OCC Adjudications",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 2112,
+              "children": [
+                {
+                  "identifier": "19.100",
+                  "label": "\u00a7 19.100 Filing documents.",
+                  "label_level": "\u00a7 19.100",
+                  "label_description": "Filing documents.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 952
+                },
+                {
+                  "identifier": "19.101",
+                  "label": "\u00a7 19.101 Delegation to OFIA.",
+                  "label_level": "\u00a7 19.101",
+                  "label_description": "Delegation to OFIA.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 378
+                },
+                {
+                  "identifier": "19.102",
+                  "label": "\u00a7 19.102 Civil money penalties.",
+                  "label_level": "\u00a7 19.102",
+                  "label_description": "Civil money penalties.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 782
+                }
+              ],
+              "descendant_range": "19.100 \u2013 19.102"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Removals, Suspensions, and Prohibitions of an Institution-Affiliated Party When a Crime Is Charged or a Conviction Is Obtained",
+              "label_level": "Subpart C",
+              "label_description": "Removals, Suspensions, and Prohibitions of an Institution-Affiliated Party When a Crime Is Charged or a Conviction Is Obtained",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 14032,
+              "children": [
+                {
+                  "identifier": "19.110",
+                  "label": "\u00a7 19.110 Scope and definitions.",
+                  "label_level": "\u00a7 19.110",
+                  "label_description": "Scope and definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1259
+                },
+                {
+                  "identifier": "19.111",
+                  "label": "\u00a7 19.111 Suspension, removal, or prohibition of institution-affiliated party.",
+                  "label_level": "\u00a7 19.111",
+                  "label_description": "Suspension, removal, or prohibition of institution-affiliated party.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 3672
+                },
+                {
+                  "identifier": "19.112",
+                  "label": "\u00a7 19.112 Informal hearing.",
+                  "label_level": "\u00a7 19.112",
+                  "label_description": "Informal hearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 6362
+                },
+                {
+                  "identifier": "19.113",
+                  "label": "\u00a7 19.113 Recommended and final decisions.",
+                  "label_level": "\u00a7 19.113",
+                  "label_description": "Recommended and final decisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2739
+                }
+              ],
+              "descendant_range": "19.110 \u2013 19.113"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Actions Under the Federal Securities Laws",
+              "label_level": "Subpart D",
+              "label_description": "Actions Under the Federal Securities Laws",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 19119,
+              "children": [
+                {
+                  "identifier": "19.120",
+                  "label": "\u00a7 19.120 Exemption hearings under section 12(h) of the Securities Exchange Act of 1934.",
+                  "label_level": "\u00a7 19.120",
+                  "label_description": "Exemption hearings under section 12(h) of the Securities Exchange Act of 1934.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 6997
+                },
+                {
+                  "identifier": "19.121",
+                  "label": "\u00a7 19.121 Disciplinary proceedings.",
+                  "label_level": "\u00a7 19.121",
+                  "label_description": "Disciplinary proceedings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 7530
+                },
+                {
+                  "identifier": "19.122",
+                  "label": "\u00a7 19.122 Civil money penalty authority under Federal securities laws.",
+                  "label_level": "\u00a7 19.122",
+                  "label_description": "Civil money penalty authority under Federal securities laws.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 3257
+                },
+                {
+                  "identifier": "19.123",
+                  "label": "\u00a7 19.123 Cease-and-desist authority.",
+                  "label_level": "\u00a7 19.123",
+                  "label_description": "Cease-and-desist authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1335
+                }
+              ],
+              "descendant_range": "19.120 \u2013 19.123"
+            },
+            {
+              "identifier": "E through G",
+              "label": "Subparts E through G\u2014Reserved",
+              "label_level": "Subparts E through G",
+              "label_description": "Reserved",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "H",
+              "label": "Subpart H\u2014Change in Bank Control",
+              "label_level": "Subpart H",
+              "label_description": "Change in Bank Control",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 3154,
+              "children": [
+                {
+                  "identifier": "19.160",
+                  "label": "\u00a7 19.160 Scope.",
+                  "label_level": "\u00a7 19.160",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 818
+                },
+                {
+                  "identifier": "19.161",
+                  "label": "\u00a7 19.161 Hearing process.",
+                  "label_level": "\u00a7 19.161",
+                  "label_description": "Hearing process.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2336
+                }
+              ],
+              "descendant_range": "19.160 \u2013 19.161"
+            },
+            {
+              "identifier": "I",
+              "label": "Subpart I\u2014Discovery Depositions and Subpoenas",
+              "label_level": "Subpart I",
+              "label_description": "Discovery Depositions and Subpoenas",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 6990,
+              "children": [
+                {
+                  "identifier": "19.170",
+                  "label": "\u00a7 19.170 Discovery depositions.",
+                  "label_level": "\u00a7 19.170",
+                  "label_description": "Discovery depositions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 5323
+                },
+                {
+                  "identifier": "19.171",
+                  "label": "\u00a7 19.171 Deposition subpoenas.",
+                  "label_level": "\u00a7 19.171",
+                  "label_description": "Deposition subpoenas.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1667
+                }
+              ],
+              "descendant_range": "19.170 \u2013 19.171"
+            },
+            {
+              "identifier": "J",
+              "label": "Subpart J\u2014Formal Investigations",
+              "label_level": "Subpart J",
+              "label_description": "Formal Investigations",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 6709,
+              "children": [
+                {
+                  "identifier": "19.180",
+                  "label": "\u00a7 19.180 Scope.",
+                  "label_level": "\u00a7 19.180",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1019
+                },
+                {
+                  "identifier": "19.181",
+                  "label": "\u00a7 19.181 Confidentiality of formal investigations.",
+                  "label_level": "\u00a7 19.181",
+                  "label_description": "Confidentiality of formal investigations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 753
+                },
+                {
+                  "identifier": "19.182",
+                  "label": "\u00a7 19.182 Order to conduct a formal investigation.",
+                  "label_level": "\u00a7 19.182",
+                  "label_description": "Order to conduct a formal investigation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 864
+                },
+                {
+                  "identifier": "19.183",
+                  "label": "\u00a7 19.183 Rights of witnesses.",
+                  "label_level": "\u00a7 19.183",
+                  "label_description": "Rights of witnesses.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2211
+                },
+                {
+                  "identifier": "19.184",
+                  "label": "\u00a7 19.184 Service of subpoena and payment of witness expenses.",
+                  "label_level": "\u00a7 19.184",
+                  "label_description": "Service of subpoena and payment of witness expenses.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1130
+                },
+                {
+                  "identifier": "19.185",
+                  "label": "\u00a7 19.185 Dilatory, obstructionist, or insubordinate conduct.",
+                  "label_level": "\u00a7 19.185",
+                  "label_description": "Dilatory, obstructionist, or insubordinate conduct.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 732
+                }
+              ],
+              "descendant_range": "19.180 \u2013 19.185"
+            },
+            {
+              "identifier": "K",
+              "label": "Subpart K\u2014Parties and Representational Practice Before the OCC; Standards of Conduct",
+              "label_level": "Subpart K",
+              "label_description": "Parties and Representational Practice Before the OCC; Standards of Conduct",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 17476,
+              "children": [
+                {
+                  "identifier": "19.190",
+                  "label": "\u00a7 19.190 Scope.",
+                  "label_level": "\u00a7 19.190",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1092
+                },
+                {
+                  "identifier": "19.191",
+                  "label": "\u00a7 19.191 Definitions.",
+                  "label_level": "\u00a7 19.191",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1878
+                },
+                {
+                  "identifier": "19.192",
+                  "label": "\u00a7 19.192 Sanctions relating to conduct in an adjudicatory proceeding.",
+                  "label_level": "\u00a7 19.192",
+                  "label_description": "Sanctions relating to conduct in an adjudicatory proceeding.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 3075
+                },
+                {
+                  "identifier": "19.193",
+                  "label": "\u00a7 19.193 Censure, suspension, or debarment.",
+                  "label_level": "\u00a7 19.193",
+                  "label_description": "Censure, suspension, or debarment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 897
+                },
+                {
+                  "identifier": "19.194",
+                  "label": "\u00a7 19.194 Eligibility of attorneys and accountants to practice.",
+                  "label_level": "\u00a7 19.194",
+                  "label_description": "Eligibility of attorneys and accountants to practice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 533
+                },
+                {
+                  "identifier": "19.195",
+                  "label": "\u00a7 19.195 Incompetence.",
+                  "label_level": "\u00a7 19.195",
+                  "label_description": "Incompetence.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1004
+                },
+                {
+                  "identifier": "19.196",
+                  "label": "\u00a7 19.196 Disreputable conduct.",
+                  "label_level": "\u00a7 19.196",
+                  "label_description": "Disreputable conduct.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2632
+                },
+                {
+                  "identifier": "19.197",
+                  "label": "\u00a7 19.197 Initiation of disciplinary proceeding.",
+                  "label_level": "\u00a7 19.197",
+                  "label_description": "Initiation of disciplinary proceeding.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2054
+                },
+                {
+                  "identifier": "19.198",
+                  "label": "\u00a7 19.198 Conferences.",
+                  "label_level": "\u00a7 19.198",
+                  "label_description": "Conferences.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1061
+                },
+                {
+                  "identifier": "19.199",
+                  "label": "\u00a7 19.199 Proceedings under this subpart.",
+                  "label_level": "\u00a7 19.199",
+                  "label_description": "Proceedings under this subpart.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1002
+                },
+                {
+                  "identifier": "19.200",
+                  "label": "\u00a7 19.200 Effect of debarment, suspension, or censure.",
+                  "label_level": "\u00a7 19.200",
+                  "label_description": "Effect of debarment, suspension, or censure.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1435
+                },
+                {
+                  "identifier": "19.201",
+                  "label": "\u00a7 19.201 Petition for reinstatement.",
+                  "label_level": "\u00a7 19.201",
+                  "label_description": "Petition for reinstatement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 813
+                }
+              ],
+              "descendant_range": "19.190 \u2013 19.201"
+            },
+            {
+              "identifier": "L",
+              "label": "Subpart L\u2014Equal Access to Justice Act",
+              "label_level": "Subpart L",
+              "label_description": "Equal Access to Justice Act",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 21271,
+              "children": [
+                {
+                  "identifier": "19.205",
+                  "label": "\u00a7 19.205 Authority and scope; waiver.",
+                  "label_level": "\u00a7 19.205",
+                  "label_description": "Authority and scope; waiver.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1337
+                },
+                {
+                  "identifier": "19.206",
+                  "label": "\u00a7 19.206 Definitions.",
+                  "label_level": "\u00a7 19.206",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2347
+                },
+                {
+                  "identifier": "19.207",
+                  "label": "\u00a7 19.207 Application requirements.",
+                  "label_level": "\u00a7 19.207",
+                  "label_description": "Application requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1965
+                },
+                {
+                  "identifier": "19.208",
+                  "label": "\u00a7 19.208 Net worth exhibit.",
+                  "label_level": "\u00a7 19.208",
+                  "label_description": "Net worth exhibit.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2943
+                },
+                {
+                  "identifier": "19.209",
+                  "label": "\u00a7 19.209 Documentation of fees and expenses.",
+                  "label_level": "\u00a7 19.209",
+                  "label_description": "Documentation of fees and expenses.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1327
+                },
+                {
+                  "identifier": "19.210",
+                  "label": "\u00a7 19.210 Filing and service of documents.",
+                  "label_level": "\u00a7 19.210",
+                  "label_description": "Filing and service of documents.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 502
+                },
+                {
+                  "identifier": "19.211",
+                  "label": "\u00a7 19.211 Answer to application.",
+                  "label_level": "\u00a7 19.211",
+                  "label_description": "Answer to application.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1065
+                },
+                {
+                  "identifier": "19.212",
+                  "label": "\u00a7 19.212 Reply.",
+                  "label_level": "\u00a7 19.212",
+                  "label_description": "Reply.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 511
+                },
+                {
+                  "identifier": "19.213",
+                  "label": "\u00a7 19.213 Settlement.",
+                  "label_level": "\u00a7 19.213",
+                  "label_description": "Settlement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1301
+                },
+                {
+                  "identifier": "19.214",
+                  "label": "\u00a7 19.214 Further proceedings.",
+                  "label_level": "\u00a7 19.214",
+                  "label_description": "Further proceedings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1374
+                },
+                {
+                  "identifier": "19.215",
+                  "label": "\u00a7 19.215 Decision.",
+                  "label_level": "\u00a7 19.215",
+                  "label_description": "Decision.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 4444
+                },
+                {
+                  "identifier": "19.216",
+                  "label": "\u00a7 19.216 Agency review.",
+                  "label_level": "\u00a7 19.216",
+                  "label_description": "Agency review.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 380
+                },
+                {
+                  "identifier": "19.217",
+                  "label": "\u00a7 19.217 Judicial review.",
+                  "label_level": "\u00a7 19.217",
+                  "label_description": "Judicial review.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 366
+                },
+                {
+                  "identifier": "19.218",
+                  "label": "\u00a7 19.218 Stay of decision concerning award.",
+                  "label_level": "\u00a7 19.218",
+                  "label_description": "Stay of decision concerning award.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 608
+                },
+                {
+                  "identifier": "19.219",
+                  "label": "\u00a7 19.219 Payment of award.",
+                  "label_level": "\u00a7 19.219",
+                  "label_description": "Payment of award.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 801
+                }
+              ],
+              "descendant_range": "19.205 \u2013 19.219"
+            },
+            {
+              "identifier": "M",
+              "label": "Subpart M\u2014Procedures for Reclassifying an Insured Depository Institution Based on Criteria Other Than Capital Under Prompt Corrective Action",
+              "label_level": "Subpart M",
+              "label_description": "Procedures for Reclassifying an Insured Depository Institution Based on Criteria Other Than Capital Under Prompt Corrective Action",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 8450,
+              "children": [
+                {
+                  "identifier": "19.220",
+                  "label": "\u00a7 19.220 Scope.",
+                  "label_level": "\u00a7 19.220",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 723
+                },
+                {
+                  "identifier": "19.221",
+                  "label": "\u00a7 19.221 Reclassification of an insured depository institution based on unsafe or unsound condition or practice.",
+                  "label_level": "\u00a7 19.221",
+                  "label_description": "Reclassification of an insured depository institution based on unsafe or unsound condition or practice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 6862
+                },
+                {
+                  "identifier": "19.222",
+                  "label": "\u00a7 19.222 Request for rescission of reclassification.",
+                  "label_level": "\u00a7 19.222",
+                  "label_description": "Request for rescission of reclassification.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 865
+                }
+              ],
+              "descendant_range": "19.220 \u2013 19.222"
+            },
+            {
+              "identifier": "N",
+              "label": "Subpart N\u2014Order To Dismiss a Director or Senior Executive Officer Under Prompt Corrective Action",
+              "label_level": "Subpart N",
+              "label_description": "Order To Dismiss a Director or Senior Executive Officer Under Prompt Corrective Action",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 7202,
+              "children": [
+                {
+                  "identifier": "19.230",
+                  "label": "\u00a7 19.230 Scope.",
+                  "label_level": "\u00a7 19.230",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 670
+                },
+                {
+                  "identifier": "19.231",
+                  "label": "\u00a7 19.231 Order to dismiss a director or senior executive officer.",
+                  "label_level": "\u00a7 19.231",
+                  "label_description": "Order to dismiss a director or senior executive officer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 6532
+                }
+              ],
+              "descendant_range": "19.230 \u2013 19.231"
+            },
+            {
+              "identifier": "O",
+              "label": "Subpart O\u2014Civil Money Penalty Inflation Adjustments",
+              "label_level": "Subpart O",
+              "label_description": "Civil Money Penalty Inflation Adjustments",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 1186,
+              "children": [
+                {
+                  "identifier": "19.240",
+                  "label": "\u00a7 19.240 Inflation adjustments.",
+                  "label_level": "\u00a7 19.240",
+                  "label_description": "Inflation adjustments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1186
+                }
+              ],
+              "descendant_range": "19.240"
+            },
+            {
+              "identifier": "P",
+              "label": "Subpart P\u2014Removal, Suspension, and Debarment of Accountants From Performing Audit Services",
+              "label_level": "Subpart P",
+              "label_description": "Removal, Suspension, and Debarment of Accountants From Performing Audit Services",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 16257,
+              "children": [
+                {
+                  "identifier": "19.241",
+                  "label": "\u00a7 19.241 Scope.",
+                  "label_level": "\u00a7 19.241",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 666
+                },
+                {
+                  "identifier": "19.242",
+                  "label": "\u00a7 19.242 Definitions.",
+                  "label_level": "\u00a7 19.242",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 824
+                },
+                {
+                  "identifier": "19.243",
+                  "label": "\u00a7 19.243 Removal, suspension, or debarment.",
+                  "label_level": "\u00a7 19.243",
+                  "label_description": "Removal, suspension, or debarment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 9948
+                },
+                {
+                  "identifier": "19.244",
+                  "label": "\u00a7 19.244 Automatic removal, suspension, or debarment.",
+                  "label_level": "\u00a7 19.244",
+                  "label_description": "Automatic removal, suspension, or debarment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1754
+                },
+                {
+                  "identifier": "19.245",
+                  "label": "\u00a7 19.245 Notice of removal, suspension, or debarment.",
+                  "label_level": "\u00a7 19.245",
+                  "label_description": "Notice of removal, suspension, or debarment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1500
+                },
+                {
+                  "identifier": "19.246",
+                  "label": "\u00a7 19.246 Petition for reinstatement.",
+                  "label_level": "\u00a7 19.246",
+                  "label_description": "Petition for reinstatement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1565
+                }
+              ],
+              "descendant_range": "19.241 \u2013 19.246"
+            },
+            {
+              "identifier": "Q",
+              "label": "Subpart Q\u2014Forfeiture of Franchise for Money Laundering or Cash Transaction Reporting Offenses",
+              "label_level": "Subpart Q",
+              "label_description": "Forfeiture of Franchise for Money Laundering or Cash Transaction Reporting Offenses",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 5942,
+              "children": [
+                {
+                  "identifier": "19.250",
+                  "label": "\u00a7 19.250 Scope.",
+                  "label_level": "\u00a7 19.250",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 628
+                },
+                {
+                  "identifier": "19.251",
+                  "label": "\u00a7 19.251 Notice and hearing.",
+                  "label_level": "\u00a7 19.251",
+                  "label_description": "Notice and hearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 2013
+                },
+                {
+                  "identifier": "19.252",
+                  "label": "\u00a7 19.252 Presiding officer.",
+                  "label_level": "\u00a7 19.252",
+                  "label_description": "Presiding officer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 991
+                },
+                {
+                  "identifier": "19.253",
+                  "label": "\u00a7 19.253 Grounds for termination.",
+                  "label_level": "\u00a7 19.253",
+                  "label_description": "Grounds for termination.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 1800
+                },
+                {
+                  "identifier": "19.254",
+                  "label": "\u00a7 19.254 Judicial review.",
+                  "label_level": "\u00a7 19.254",
+                  "label_description": "Judicial review.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 510
+                }
+              ],
+              "descendant_range": "19.250 \u2013 19.254"
+            },
+            {
+              "identifier": "Appendix A to Part 19",
+              "label": "Appendix A to Part 19\u2014Rules of Practice and Procedure\n",
+              "label_level": "Appendix A to Part 19",
+              "label_description": "Rules of Practice and Procedure\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-04-02T20:00:14-0400",
+              "size": 287491
+            }
+          ],
+          "descendant_range": "19.0 \u2013 19.254"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

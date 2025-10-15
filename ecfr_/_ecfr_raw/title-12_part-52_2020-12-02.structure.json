@@ -1,0 +1,103 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37274309,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4872787,
+      "children": [
+        {
+          "identifier": "52",
+          "label": "Part 52 - Regulatory Reporting",
+          "label_level": "Part 52",
+          "label_description": "Regulatory Reporting",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 5125,
+          "children": [
+            {
+              "identifier": "52.1",
+              "label": "\u00a7 52.1 Authority and purpose.",
+              "label_level": "\u00a7 52.1",
+              "label_description": "Authority and purpose.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2019-07-23T21:00:09-0400",
+              "size": 543
+            },
+            {
+              "identifier": "52.2",
+              "label": "\u00a7 52.2 Definitions.",
+              "label_level": "\u00a7 52.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2019-07-23T21:00:09-0400",
+              "size": 2317
+            },
+            {
+              "identifier": "52.3",
+              "label": "\u00a7 52.3 Reduced reporting.",
+              "label_level": "\u00a7 52.3",
+              "label_description": "Reduced reporting.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2019-07-23T21:00:09-0400",
+              "size": 447
+            },
+            {
+              "identifier": "52.4",
+              "label": "\u00a7 52.4 Reservation of authority.",
+              "label_level": "\u00a7 52.4",
+              "label_description": "Reservation of authority.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2019-07-23T21:00:09-0400",
+              "size": 1008
+            },
+            {
+              "identifier": "52.5",
+              "label": "\u00a7 52.5 Temporary relief.",
+              "label_level": "\u00a7 52.5",
+              "label_description": "Temporary relief.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-12-03T21:20:07-0500",
+              "size": 810
+            }
+          ],
+          "descendant_range": "52.1 \u2013 52.5"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

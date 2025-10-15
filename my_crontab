@@ -1,0 +1,15 @@
+# Cron job for PDF and Metadata Generation Pipeline
+# PRODUCTION: Run every day at 2:00 AM
+0 2 * * * /Users/muralikummari/Desktop/Sample/run_pipeline_cron.sh
+
+# Alternative schedules (uncomment the one you want):
+# Run every 6 hours
+# 0 */6 * * * /Users/muralikummari/Desktop/Sample/run_pipeline_cron.sh
+
+# Run every Monday at 3:00 AM
+# 0 3 * * 1 /Users/muralikummari/Desktop/Sample/run_pipeline_cron.sh
+
+# Run every hour during business hours (9 AM to 5 PM, Monday to Friday)
+# 0 9-17 * * 1-5 /Users/muralikummari/Desktop/Sample/run_pipeline_cron.sh
+# TEMP TEST: Run once in ~10 minutes
+40 09 * * * /Users/muralikummari/Desktop/Sample/run_pipeline_cron.sh # temp_test_10m

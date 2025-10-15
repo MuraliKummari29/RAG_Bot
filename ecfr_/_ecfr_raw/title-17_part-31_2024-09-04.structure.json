@@ -1,0 +1,415 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17246626,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5974024,
+      "children": [
+        {
+          "identifier": "31",
+          "label": "Part 31\u2014Leverage Transactions",
+          "label_level": "Part 31",
+          "label_description": "Leverage Transactions",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 143491,
+          "children": [
+            {
+              "identifier": "31.1-31.2",
+              "label": "\u00a7\u00a7 31.1-31.2 [Reserved]",
+              "label_level": "\u00a7\u00a7 31.1-31.2",
+              "label_description": "\u00a7\u00a7 31.1-31.2 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 234
+            },
+            {
+              "identifier": "31.3",
+              "label": "\u00a7 31.3 Fraud in connection with certain transactions in silver or gold bullion or bulk coins, or other commodities.",
+              "label_level": "\u00a7 31.3",
+              "label_description": "Fraud in connection with certain transactions in silver or gold bullion or bulk coins, or other commodities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1907
+            },
+            {
+              "identifier": "31.4",
+              "label": "\u00a7 31.4 Definitions.",
+              "label_level": "\u00a7 31.4",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 11957
+            },
+            {
+              "identifier": "31.5",
+              "label": "\u00a7 31.5 Unlawful conduct.",
+              "label_level": "\u00a7 31.5",
+              "label_description": "Unlawful conduct.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4496
+            },
+            {
+              "identifier": "31.6",
+              "label": "\u00a7 31.6 Registration of leverage commodities.",
+              "label_level": "\u00a7 31.6",
+              "label_description": "Registration of leverage commodities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 7234
+            },
+            {
+              "identifier": "31.7",
+              "label": "\u00a7 31.7 Maintenance of minimum financial, cover and segregation requirements by leverage transaction merchants.",
+              "label_level": "\u00a7 31.7",
+              "label_description": "Maintenance of minimum financial, cover and segregation requirements by leverage transaction merchants.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3891
+            },
+            {
+              "identifier": "31.8",
+              "label": "\u00a7 31.8 Cover of leverage contracts.",
+              "label_level": "\u00a7 31.8",
+              "label_description": "Cover of leverage contracts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 10016
+            },
+            {
+              "identifier": "31.9",
+              "label": "\u00a7 31.9 Minimum financial requirements.",
+              "label_level": "\u00a7 31.9",
+              "label_description": "Minimum financial requirements.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 8055
+            },
+            {
+              "identifier": "31.10",
+              "label": "\u00a7 31.10 Repurchase and resale of leverage contracts by leverage transaction merchants.",
+              "label_level": "\u00a7 31.10",
+              "label_description": "Repurchase and resale of leverage contracts by leverage transaction merchants.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1399
+            },
+            {
+              "identifier": "31.11",
+              "label": "\u00a7 31.11 Disclosure.",
+              "label_level": "\u00a7 31.11",
+              "label_description": "Disclosure.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 28716
+            },
+            {
+              "identifier": "31.12",
+              "label": "\u00a7 31.12 Segregation.",
+              "label_level": "\u00a7 31.12",
+              "label_description": "Segregation.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 11429
+            },
+            {
+              "identifier": "31.13",
+              "label": "\u00a7 31.13 Financial reports of leverage transaction merchants.",
+              "label_level": "\u00a7 31.13",
+              "label_description": "Financial reports of leverage transaction merchants.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 15468
+            },
+            {
+              "identifier": "31.14",
+              "label": "\u00a7 31.14 Recordkeeping.",
+              "label_level": "\u00a7 31.14",
+              "label_description": "Recordkeeping.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 6653
+            },
+            {
+              "identifier": "31.15",
+              "label": "\u00a7 31.15 Reporting to leverage customers.",
+              "label_level": "\u00a7 31.15",
+              "label_description": "Reporting to leverage customers.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3494
+            },
+            {
+              "identifier": "31.16",
+              "label": "\u00a7 31.16 Monthly reporting requirements.",
+              "label_level": "\u00a7 31.16",
+              "label_description": "Monthly reporting requirements.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1938
+            },
+            {
+              "identifier": "31.17",
+              "label": "\u00a7 31.17 Records of leverage transactions.",
+              "label_level": "\u00a7 31.17",
+              "label_description": "Records of leverage transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1682
+            },
+            {
+              "identifier": "31.18",
+              "label": "\u00a7 31.18 Margin calls.",
+              "label_level": "\u00a7 31.18",
+              "label_description": "Margin calls.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2616
+            },
+            {
+              "identifier": "31.19",
+              "label": "\u00a7 31.19 Unlawful representations.",
+              "label_level": "\u00a7 31.19",
+              "label_description": "Unlawful representations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1887
+            },
+            {
+              "identifier": "31.20",
+              "label": "\u00a7 31.20 Prohibition of guarantees against loss.",
+              "label_level": "\u00a7 31.20",
+              "label_description": "Prohibition of guarantees against loss.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1322
+            },
+            {
+              "identifier": "31.21",
+              "label": "\u00a7 31.21 Leverage contracts entered into prior to April 13, 1984; subsequent transactions.",
+              "label_level": "\u00a7 31.21",
+              "label_description": "Leverage contracts entered into prior to April 13, 1984; subsequent transactions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 615
+            },
+            {
+              "identifier": "31.22",
+              "label": "\u00a7 31.22 Prohibited trading in leverage contracts.",
+              "label_level": "\u00a7 31.22",
+              "label_description": "Prohibited trading in leverage contracts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 478
+            },
+            {
+              "identifier": "31.23",
+              "label": "\u00a7 31.23 Limited right to rescind first leverage contract.",
+              "label_level": "\u00a7 31.23",
+              "label_description": "Limited right to rescind first leverage contract.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2896
+            },
+            {
+              "identifier": "31.24",
+              "label": "\u00a7 31.24 [Reserved]",
+              "label_level": "\u00a7 31.24",
+              "label_description": "\u00a7 31.24 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 216
+            },
+            {
+              "identifier": "31.25",
+              "label": "\u00a7 31.25 Bid and ask prices; carrying charges.",
+              "label_level": "\u00a7 31.25",
+              "label_description": "Bid and ask prices; carrying charges.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2420
+            },
+            {
+              "identifier": "31.26",
+              "label": "\u00a7 31.26 Quarterly reporting requirement.",
+              "label_level": "\u00a7 31.26",
+              "label_description": "Quarterly reporting requirement.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3141
+            },
+            {
+              "identifier": "31.27",
+              "label": "\u00a7 31.27 Registered futures association membership.",
+              "label_level": "\u00a7 31.27",
+              "label_description": "Registered futures association membership.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 642
+            },
+            {
+              "identifier": "31.28",
+              "label": "\u00a7 31.28 Self-regulatory organization adoption and surveillance of minimum financial, cover, segregation and sales practice requirements.",
+              "label_level": "\u00a7 31.28",
+              "label_description": "Self-regulatory organization adoption and surveillance of minimum financial, cover, segregation and sales practice requirements.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 5905
+            },
+            {
+              "identifier": "31.29",
+              "label": "\u00a7 31.29 Arbitration or other dispute settlement procedures.",
+              "label_level": "\u00a7 31.29",
+              "label_description": "Arbitration or other dispute settlement procedures.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 976
+            },
+            {
+              "identifier": "Appendix A to Part 31",
+              "label": "Appendix A to Part 31\u2014Schedule of Fees for Registration of Leverage Commodities\n",
+              "label_level": "Appendix A to Part 31",
+              "label_description": "Schedule of Fees for Registration of Leverage Commodities\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 1808
+            }
+          ],
+          "descendant_range": "31.1 \u2013 31.29"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

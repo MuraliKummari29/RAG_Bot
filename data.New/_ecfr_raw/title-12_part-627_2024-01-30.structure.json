@@ -1,0 +1,214 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37768632,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI\u2014Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1938559,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1744343,
+          "children": [
+            {
+              "identifier": "627",
+              "label": "Part 627\u2014Title IV Conservators, Receivers, Bridge System Banks, and Voluntary Liquidations",
+              "label_level": "Part 627",
+              "label_description": "Title IV Conservators, Receivers, Bridge System Banks, and Voluntary Liquidations",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 14617,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014General Provisions",
+                  "label_level": "Subpart A",
+                  "label_description": "General Provisions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 5183,
+                  "children": [
+                    {
+                      "identifier": "627.1",
+                      "label": "\u00a7 627.1 Applicability.",
+                      "label_level": "\u00a7 627.1",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-01-31T18:40:10-0500",
+                      "size": 406
+                    },
+                    {
+                      "identifier": "627.2",
+                      "label": "\u00a7 627.2 Definitions.",
+                      "label_level": "\u00a7 627.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-01-31T18:40:10-0500",
+                      "size": 1017
+                    },
+                    {
+                      "identifier": "627.3",
+                      "label": "\u00a7 627.3 Grounds for appointing FCSIC as conservator or receiver.",
+                      "label_level": "\u00a7 627.3",
+                      "label_description": "Grounds for appointing FCSIC as conservator or receiver.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-01-31T18:40:10-0500",
+                      "size": 2625
+                    },
+                    {
+                      "identifier": "627.4",
+                      "label": "\u00a7 627.4 Action for the removal of the conservator or receiver.",
+                      "label_level": "\u00a7 627.4",
+                      "label_description": "Action for the removal of the conservator or receiver.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-01-31T18:40:10-0500",
+                      "size": 1135
+                    }
+                  ],
+                  "descendant_range": "627.1 \u2013 627.4"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Conservator and Conservatorships",
+                  "label_level": "Subpart B",
+                  "label_description": "Conservator and Conservatorships",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 3035,
+                  "children": [
+                    {
+                      "identifier": "627.10",
+                      "label": "\u00a7 627.10 FCSIC as Conservator.",
+                      "label_level": "\u00a7 627.10",
+                      "label_description": "FCSIC as Conservator.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-01-31T18:40:10-0500",
+                      "size": 3035
+                    }
+                  ],
+                  "descendant_range": "627.10"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Receiver and Receiverships",
+                  "label_level": "Subpart C",
+                  "label_description": "Receiver and Receiverships",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 2921,
+                  "children": [
+                    {
+                      "identifier": "627.20",
+                      "label": "\u00a7 627.20 FCSIC as receiver.",
+                      "label_level": "\u00a7 627.20",
+                      "label_description": "FCSIC as receiver.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-01-31T18:40:10-0500",
+                      "size": 2921
+                    }
+                  ],
+                  "descendant_range": "627.20"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014Voluntary Liquidation",
+                  "label_level": "Subpart D",
+                  "label_description": "Voluntary Liquidation",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 3478,
+                  "children": [
+                    {
+                      "identifier": "627.40",
+                      "label": "\u00a7 627.40 Voluntary liquidation.",
+                      "label_level": "\u00a7 627.40",
+                      "label_description": "Voluntary liquidation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-01-31T18:40:10-0500",
+                      "size": 2123
+                    },
+                    {
+                      "identifier": "627.41",
+                      "label": "\u00a7 627.41 Preservation of equity.",
+                      "label_level": "\u00a7 627.41",
+                      "label_description": "Preservation of equity.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-01-31T18:40:10-0500",
+                      "size": 1355
+                    }
+                  ],
+                  "descendant_range": "627.40 \u2013 627.41"
+                }
+              ],
+              "descendant_range": "627.1 \u2013 627.41"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

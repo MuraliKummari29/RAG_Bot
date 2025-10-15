@@ -1,0 +1,141 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941318,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1747557,
+          "children": [
+            {
+              "identifier": "626",
+              "label": "Part 626 - Nondiscrimination in Lending",
+              "label_level": "Part 626",
+              "label_description": "Nondiscrimination in Lending",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 12253,
+              "children": [
+                {
+                  "identifier": "626.6000",
+                  "label": "\u00a7 626.6000 Definitions.",
+                  "label_level": "\u00a7 626.6000",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2416
+                },
+                {
+                  "identifier": "626.6005",
+                  "label": "\u00a7 626.6005 Nondiscrimination in lending and other services.",
+                  "label_level": "\u00a7 626.6005",
+                  "label_description": "Nondiscrimination in lending and other services.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1991
+                },
+                {
+                  "identifier": "626.6010",
+                  "label": "\u00a7 626.6010 Nondiscrimination in applications.",
+                  "label_level": "\u00a7 626.6010",
+                  "label_description": "Nondiscrimination in applications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1865
+                },
+                {
+                  "identifier": "626.6015",
+                  "label": "\u00a7 626.6015 Nondiscriminatory appraisal.",
+                  "label_level": "\u00a7 626.6015",
+                  "label_description": "Nondiscriminatory appraisal.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 650
+                },
+                {
+                  "identifier": "626.6020",
+                  "label": "\u00a7 626.6020 Nondiscriminatory advertising.",
+                  "label_level": "\u00a7 626.6020",
+                  "label_description": "Nondiscriminatory advertising.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1399
+                },
+                {
+                  "identifier": "626.6025",
+                  "label": "\u00a7 626.6025 Equal housing lender poster.",
+                  "label_level": "\u00a7 626.6025",
+                  "label_description": "Equal housing lender poster.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2964
+                },
+                {
+                  "identifier": "626.6030",
+                  "label": "\u00a7 626.6030 Complaints.",
+                  "label_level": "\u00a7 626.6030",
+                  "label_description": "Complaints.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 968
+                }
+              ],
+              "descendant_range": "626.6000 \u2013 626.6030"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

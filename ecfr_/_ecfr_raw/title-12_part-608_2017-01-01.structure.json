@@ -1,0 +1,511 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941318,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Administrative Provisions",
+          "label_level": "Subchapter A",
+          "label_description": "Administrative Provisions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 193761,
+          "children": [
+            {
+              "identifier": "608",
+              "label": "Part 608 - Collection of Claims Owed the United States",
+              "label_level": "Part 608",
+              "label_description": "Collection of Claims Owed the United States",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 55320,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Administrative Collection of Claims",
+                  "label_level": "Subpart A",
+                  "label_description": "Administrative Collection of Claims",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 23292,
+                  "children": [
+                    {
+                      "identifier": "608.801",
+                      "label": "\u00a7 608.801 Authority.",
+                      "label_level": "\u00a7 608.801",
+                      "label_description": "Authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 860
+                    },
+                    {
+                      "identifier": "608.802",
+                      "label": "\u00a7 608.802 Applicability.",
+                      "label_level": "\u00a7 608.802",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1059
+                    },
+                    {
+                      "identifier": "608.803",
+                      "label": "\u00a7 608.803 Definitions.",
+                      "label_level": "\u00a7 608.803",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2010
+                    },
+                    {
+                      "identifier": "608.804",
+                      "label": "\u00a7 608.804 Delegation of authority.",
+                      "label_level": "\u00a7 608.804",
+                      "label_description": "Delegation of authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 536
+                    },
+                    {
+                      "identifier": "608.805",
+                      "label": "\u00a7 608.805 Responsibility for collection.",
+                      "label_level": "\u00a7 608.805",
+                      "label_description": "Responsibility for collection.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2508
+                    },
+                    {
+                      "identifier": "608.806",
+                      "label": "\u00a7 608.806 Demand for payment.",
+                      "label_level": "\u00a7 608.806",
+                      "label_description": "Demand for payment.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3388
+                    },
+                    {
+                      "identifier": "608.807",
+                      "label": "\u00a7 608.807 Right to inspect and copy records.",
+                      "label_level": "\u00a7 608.807",
+                      "label_description": "Right to inspect and copy records.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 688
+                    },
+                    {
+                      "identifier": "608.808",
+                      "label": "\u00a7 608.808 Right to offer to repay claim.",
+                      "label_level": "\u00a7 608.808",
+                      "label_description": "Right to offer to repay claim.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1772
+                    },
+                    {
+                      "identifier": "608.809",
+                      "label": "\u00a7 608.809 Right to agency review.",
+                      "label_level": "\u00a7 608.809",
+                      "label_description": "Right to agency review.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1697
+                    },
+                    {
+                      "identifier": "608.810",
+                      "label": "\u00a7 608.810 Review procedures.",
+                      "label_level": "\u00a7 608.810",
+                      "label_description": "Review procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2153
+                    },
+                    {
+                      "identifier": "608.811",
+                      "label": "\u00a7 608.811 Special review.",
+                      "label_level": "\u00a7 608.811",
+                      "label_description": "Special review.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1788
+                    },
+                    {
+                      "identifier": "608.812",
+                      "label": "\u00a7 608.812 Charges for interest, administrative costs, and penalties.",
+                      "label_level": "\u00a7 608.812",
+                      "label_description": "Charges for interest, administrative costs, and penalties.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2796
+                    },
+                    {
+                      "identifier": "608.813",
+                      "label": "\u00a7 608.813 Contracting for collection services.",
+                      "label_level": "\u00a7 608.813",
+                      "label_description": "Contracting for collection services.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 405
+                    },
+                    {
+                      "identifier": "608.814",
+                      "label": "\u00a7 608.814 Reporting of credit information.",
+                      "label_level": "\u00a7 608.814",
+                      "label_description": "Reporting of credit information.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 874
+                    },
+                    {
+                      "identifier": "608.815",
+                      "label": "\u00a7 608.815 Credit report.",
+                      "label_level": "\u00a7 608.815",
+                      "label_description": "Credit report.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 758
+                    }
+                  ],
+                  "descendant_range": "608.801 \u2013 608.815"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Administrative Offset",
+                  "label_level": "Subpart B",
+                  "label_description": "Administrative Offset",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 19731,
+                  "children": [
+                    {
+                      "identifier": "608.820",
+                      "label": "\u00a7 608.820 Applicability.",
+                      "label_level": "\u00a7 608.820",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1527
+                    },
+                    {
+                      "identifier": "608.821",
+                      "label": "\u00a7 608.821 Collection by offset.",
+                      "label_level": "\u00a7 608.821",
+                      "label_description": "Collection by offset.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2572
+                    },
+                    {
+                      "identifier": "608.822",
+                      "label": "\u00a7 608.822 Notice requirements before offset.",
+                      "label_level": "\u00a7 608.822",
+                      "label_description": "Notice requirements before offset.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6107
+                    },
+                    {
+                      "identifier": "608.823",
+                      "label": "\u00a7 608.823 Right to review of claim.",
+                      "label_level": "\u00a7 608.823",
+                      "label_description": "Right to review of claim.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3446
+                    },
+                    {
+                      "identifier": "608.824",
+                      "label": "\u00a7 608.824 Waiver of procedural requirements.",
+                      "label_level": "\u00a7 608.824",
+                      "label_description": "Waiver of procedural requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 892
+                    },
+                    {
+                      "identifier": "608.825",
+                      "label": "\u00a7 608.825 Coordinating offset with other Federal agencies.",
+                      "label_level": "\u00a7 608.825",
+                      "label_description": "Coordinating offset with other Federal agencies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3083
+                    },
+                    {
+                      "identifier": "608.826",
+                      "label": "\u00a7 608.826 Stay of offset.",
+                      "label_level": "\u00a7 608.826",
+                      "label_description": "Stay of offset.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1272
+                    },
+                    {
+                      "identifier": "608.827",
+                      "label": "\u00a7 608.827 Offset against amounts payable from Civil Service Retirement and Disability Fund.",
+                      "label_level": "\u00a7 608.827",
+                      "label_description": "Offset against amounts payable from Civil Service Retirement and Disability Fund.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 832
+                    }
+                  ],
+                  "descendant_range": "608.820 \u2013 608.827"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Offset Against Salary",
+                  "label_level": "Subpart C",
+                  "label_description": "Offset Against Salary",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 12297,
+                  "children": [
+                    {
+                      "identifier": "608.835",
+                      "label": "\u00a7 608.835 Purpose.",
+                      "label_level": "\u00a7 608.835",
+                      "label_description": "Purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 906
+                    },
+                    {
+                      "identifier": "608.836",
+                      "label": "\u00a7 608.836 Applicability of regulations.",
+                      "label_level": "\u00a7 608.836",
+                      "label_description": "Applicability of regulations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1836
+                    },
+                    {
+                      "identifier": "608.837",
+                      "label": "\u00a7 608.837 Definitions.",
+                      "label_level": "\u00a7 608.837",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1806
+                    },
+                    {
+                      "identifier": "608.838",
+                      "label": "\u00a7 608.838 Waiver requests and claims to the General Accounting Office.",
+                      "label_level": "\u00a7 608.838",
+                      "label_description": "Waiver requests and claims to the General Accounting Office.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 843
+                    },
+                    {
+                      "identifier": "608.839",
+                      "label": "\u00a7 608.839 Procedures for salary offset.",
+                      "label_level": "\u00a7 608.839",
+                      "label_description": "Procedures for salary offset.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2275
+                    },
+                    {
+                      "identifier": "608.840",
+                      "label": "\u00a7 608.840 Refunds.",
+                      "label_level": "\u00a7 608.840",
+                      "label_description": "Refunds.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 711
+                    },
+                    {
+                      "identifier": "608.841",
+                      "label": "\u00a7 608.841 Requesting current paying agency to offset salary.",
+                      "label_level": "\u00a7 608.841",
+                      "label_description": "Requesting current paying agency to offset salary.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2011
+                    },
+                    {
+                      "identifier": "608.842",
+                      "label": "\u00a7 608.842 Responsibility of the FCA as the paying agency.",
+                      "label_level": "\u00a7 608.842",
+                      "label_description": "Responsibility of the FCA as the paying agency.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1341
+                    },
+                    {
+                      "identifier": "608.843",
+                      "label": "\u00a7 608.843 Nonwaiver of rights by payments.",
+                      "label_level": "\u00a7 608.843",
+                      "label_description": "Nonwaiver of rights by payments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 568
+                    }
+                  ],
+                  "descendant_range": "608.835 \u2013 608.843"
+                }
+              ],
+              "descendant_range": "608.801 \u2013 608.843"
+            }
+          ],
+          "descendant_range": "600 \u2013 608"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

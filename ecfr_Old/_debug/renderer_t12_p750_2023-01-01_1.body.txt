@@ -1,0 +1,121 @@
+
+<div class="part" id="part-750"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2023-01-01/title-12/part-750&quot;,&quot;citation&quot;:&quot;12 CFR Part 750&quot;}">PART 750 - GOLDEN PARACHUTE AND INDEMNIFICATION PAYMENTS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/1786" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1786(t)</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/76-FR-30517" class="fr-reference" data-reference="76 FR 30517">76 FR 30517</a>, May 26, 2011, unless otherwise noted.
+</p></div>
+<div class="editorial-note"><div class="box box-published no-footer"><div class="seal-block seal-block-header"><div class="seal-content"><h6>Editorial Note</h6></div></div><div class="content-block "><h4 class="inline-header">Editorial Note:</h4>
+<p class="inline-paragraph">Nomenclature changes to part 750 appear at <a href="https://www.federalregister.gov/citation/84-FR-1609" class="fr-reference" data-reference="84 FR 1609">84 FR 1609</a>, Feb. 5, 2019.</p></div></div></div>
+<div class="section" id="750.0">
+<h4 data-hierarchy-metadata='{"path":"/on/2023-01-01/title-12/section-750.0","citation":"12 CFR 750.0"}'>§ 750.0 Scope.</h4>
+<div id="p-750.0(a)">
+<p class="indent-1" data-title="750.0(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> This part limits and prohibits, in certain circumstances, the ability of federally insured credit unions, including Federally and state chartered natural person credit unions and Federally and state chartered corporate credit unions, to enter into contracts to pay and to make golden parachute and indemnification payments to institution-affiliated parties (IAPs).</p>
+</div>
+<div id="p-750.0(b)">
+<p class="indent-1" data-title="750.0(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> The limitations on golden parachute payments apply to troubled federally insured credit unions that seek to enter into contracts to pay or to make golden parachute payments to their IAPs. A “golden parachute payment” is generally considered to be any payment to an IAP which is contingent on the termination of that person's employment and is received when the federally insured credit union making the payment is troubled. The definition of golden parachute payment does not include payments pursuant to qualified retirement plans, nonqualified bona fide deferred compensation plans, nondiscriminatory severance pay plans, other types of common benefits plans, state statutes and death benefits. Certain limited exceptions to the golden parachute payment prohibition are provided for in cases involving unassisted mergers and the hiring of new management to help improve a troubled federally insured credit union's financial condition. A procedure is also set forth to permit a federally insured credit union to request permission to make what would otherwise be a prohibited golden parachute payment.</p>
+</div>
+<div id="p-750.0(c)"><p class="indent-1" data-title="750.0(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> The limitations on indemnification payments apply to all federally insured credit unions, including state chartered credit unions, regardless of their financial health. Generally, this part prohibits federally insured credit unions from indemnifying an IAP for that portion of the costs sustained with regard to an administrative proceeding or civil action commenced by NCUA or a state regulatory authority that results in a final order or settlement pursuant to which the IAP is assessed a civil money penalty, removed from office, prohibited from participating in the affairs of a federally insured credit union or required to cease and desist from an action or take an affirmative action described in section 206 of the Federal Credit Union Act, <a href="https://www.govinfo.gov/link/uscode/12/1786" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1786</a>. There are exceptions to this general prohibition. First, a federally insured credit union may purchase commercial insurance to cover these expenses, except judgments and penalties. Second, the credit union may advance legal and other professional expenses to an IAP directly (except for judgments and penalties) if its board of directors makes certain specific findings and the IAP provides a written affirmation and agrees in writing to reimburse the credit union if it is ultimately determined that the IAP violated a law or regulation or has engaged in certain unsafe or unsound practices or breaches of fiduciary duty. For Federal credit unions, fiduciary duty is defined in 701.4 of this chapter. State chartered credit unions should look to applicable state law.</p></div>
+</div>
+
+<div class="section" id="750.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2023-01-01/title-12/section-750.1","citation":"12 CFR 750.1"}'>§ 750.1 Definitions.</h4>
+<p>As used in this part:</p>
+<div id="p-750.1(a)">
+<p class="indent-1" data-title="750.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Benefit plan</em>  means any employee benefit plan, contract, agreement or other arrangement subject to the requirements in <a href="/on/2023-01-01/title-12/section-701.19" class="cfr external">§ 701.19 of this chapter</a>; provided, however, that to the extent the plan exhibits characteristics of a deferred compensation plan or arrangement, or severance plan, it meets the criteria set forth in paragraph (b) or (h), respectively, of this section.</p>
+</div>
+<div id="p-750.1(b)">
+<p class="indent-1" data-title="750.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Bona fide deferred compensation plan or arrangement</em>  means any plan, contract, agreement or other arrangement where:</p>
+<div id="p-750.1(b)(1)">
+<p class="indent-2" data-title="750.1(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> An IAP voluntarily elects to defer all or a portion of the reasonable compensation, wages or fees paid for services rendered that otherwise would have been paid to the IAP at the time the services were rendered, including a plan providing for crediting a reasonable investment return on the elective deferrals, and the federally insured credit union either:</p>
+<div id="p-750.1(b)(1)(i)">
+<p class="indent-3" data-title="750.1(b)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Recognizes compensation expense and accrues a liability for the benefit payments according to generally accepted accounting principles (GAAP); or</p>
+</div>
+<div id="p-750.1(b)(1)(ii)">
+<p class="indent-3" data-title="750.1(b)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Segregates or otherwise sets aside assets in a trust that may only be used to pay plan and other benefits, except that the assets of the trust may be available to satisfy claims of the federally insured credit union's creditors in the case of insolvency; or</p>
+</div>
+</div>
+<div id="p-750.1(b)(2)">
+<p class="indent-2" data-title="750.1(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> A federally insured credit union establishes a nonqualified deferred compensation or supplemental retirement plan, other than an elective deferral plan described in <a href="/on/2023-01-01/title-12/section-750.1#p-750.1(b)(1)" class="cfr external">paragraph (b)(1)</a> of this section:</p>
+<div id="p-750.1(b)(2)(i)">
+<p class="indent-3" data-title="750.1(b)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Primarily for the purpose of providing benefits for certain IAPs in excess of the limitations on contributions and benefits imposed by sections 415, 401(a)(17), 402(g) or any other applicable provision of the Internal Revenue Code of 1986 (<a href="https://www.govinfo.gov/link/uscode/26/415" class="usc external" target="_blank" rel="noopener noreferrer">26 U.S.C. 415</a>, <a href="https://www.govinfo.gov/link/uscode/26/401" class="usc external" target="_blank" rel="noopener noreferrer">401(a)(17)</a>, <a href="https://www.govinfo.gov/link/uscode/26/402" class="usc external" target="_blank" rel="noopener noreferrer">402(g)</a>); or</p>
+</div>
+<div id="p-750.1(b)(2)(ii)">
+<p class="indent-3" data-title="750.1(b)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Primarily for the purpose of providing supplemental retirement benefits or other deferred compensation for a select group of directors, management or highly compensated employees, excluding severance payments described in <a href="/on/2023-01-01/title-12/section-750.1#p-750.1(d)(2)(v)" class="cfr external">paragraph (d)(2)(v)</a> of this section and permissible golden parachute payments described in <a href="/on/2023-01-01/title-12/section-750.4" class="cfr external">§ 750.4</a>; and</p>
+</div>
+</div>
+<div id="p-750.1(b)(3)">
+<p class="indent-2" data-title="750.1(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> In the case of any nonqualified deferred compensation or supplemental retirement plans as described in <a href="/on/2023-01-01/title-12/section-750.1#p-750.1(b)(1)" class="cfr external">paragraphs (b)(1)</a> and <a href="/on/2023-01-01/title-12/section-750.1#p-750.1(b)(2)" class="cfr external">(2)</a> of this section, the following requirements apply:</p>
+<div id="p-750.1(b)(3)(i)">
+<p class="indent-3" data-title="750.1(b)(3)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> The plan was in effect at least one year before any of the events described in <a href="/on/2023-01-01/title-12/section-750.1#p-750.1(d)(1)(ii)" class="cfr external">paragraph (d)(1)(ii)</a> of this section;</p>
+</div>
+<div id="p-750.1(b)(3)(ii)">
+<p class="indent-3" data-title="750.1(b)(3)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Any payment made pursuant to the plan is made in accordance with the terms of the plan as in effect no later than one year before any of the events described in <a href="/on/2023-01-01/title-12/section-750.1#p-750.1(d)(1)(ii)" class="cfr external">paragraph (d)(1)(ii)</a> of this section and in accordance with any amendments to the plan during that one year period that do not increase the benefits payable under the plan;</p>
+</div>
+<div id="p-750.1(b)(3)(iii)">
+<p class="indent-3" data-title="750.1(b)(3)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> The IAP has a vested right, as defined under the applicable plan document, at the time of termination of employment to payments under the plan;</p>
+</div>
+<div id="p-750.1(b)(3)(iv)">
+<p class="indent-3" data-title="750.1(b)(3)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> Benefits under the plan are accrued each period only for current or prior service rendered to the employer, except that an allowance may be made for service with a predecessor employer;</p>
+</div>
+<div id="p-750.1(b)(3)(v)">
+<p class="indent-3" data-title="750.1(b)(3)(v)"><span class="paragraph-hierarchy"><span class="paren">(</span>v<span class="paren">)</span></span> Any payment made pursuant to the plan is not based on any discretionary acceleration of vesting or accrual of benefits that occurs at any time later than one year before any of the events described in <a href="/on/2023-01-01/title-12/section-750.1#p-750.1(d)(1)(ii)" class="cfr external">paragraph (d)(1)(ii)</a> of this section;</p>
+</div>
+<div id="p-750.1(b)(3)(vi)">
+<p class="indent-3" data-title="750.1(b)(3)(vi)"><span class="paragraph-hierarchy"><span class="paren">(</span>vi<span class="paren">)</span></span> The federally insured credit union has previously recognized compensation expense and accrued a liability for the benefit payments according to GAAP or segregated or otherwise set aside assets in a trust that may only be used to pay plan benefits, except that the assets of the trust may be available to satisfy claims of the credit union's creditors in the case of insolvency; and</p>
+</div>
+<div id="p-750.1(b)(3)(vii)">
+<p class="indent-3" data-title="750.1(b)(3)(vii)"><span class="paragraph-hierarchy"><span class="paren">(</span>vii<span class="paren">)</span></span> Payments pursuant to the plans must not exceed the accrued liability computed in accordance with GAAP.</p>
+</div>
+</div>
+</div>
+<div id="p-750.1(c)">
+<p class="indent-1" data-title="750.1(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">federally insured credit union</em>  means a Federal credit union, state chartered credit union, or corporate credit union the member accounts of which are insured under the Act.</p>
+</div>
+<div id="p-750.1(d)">
+<p class="indent-1" data-title="750.1(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Golden parachute payment.</em> </p>
+<div id="p-750.1(d)(1)">
+<p class="indent-2" data-title="750.1(d)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The term <em>golden parachute payment</em> means any payment or any agreement to make any payment in the nature of compensation by any federally insured credit union for the benefit of any current or former IAP pursuant to an obligation of the credit union that:</p>
+<div id="p-750.1(d)(1)(i)">
+<p class="indent-3" data-title="750.1(d)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Is contingent on, or by its terms is payable on or after, the termination of the party's primary employment or affiliation with the credit union; and</p>
+</div>
+<div id="p-750.1(d)(1)(ii)">
+<p class="indent-3" data-title="750.1(d)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Is received on or after, or is made in contemplation of, any of the following events:</p>
+<div id="p-750.1(d)(1)(ii)(A)">
+<p class="indent-4" data-title="750.1(d)(1)(ii)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> The insolvency of the federally insured credit union that is making the payment; or</p>
+</div>
+<div id="p-750.1(d)(1)(ii)(B)">
+<p class="indent-4" data-title="750.1(d)(1)(ii)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> The appointment of any conservator or liquidating agent for the federally insured credit union; or</p>
+</div>
+<div id="p-750.1(d)(1)(ii)(C)">
+<p class="indent-4" data-title="750.1(d)(1)(ii)(C)"><span class="paragraph-hierarchy"><span class="paren">(</span>C<span class="paren">)</span></span> The federally insured credit union is in troubled condition as defined in <a href="/on/2023-01-01/title-12/section-700.2" class="cfr external">§ 700.2 of this chapter</a>; or</p>
+</div>
+<div id="p-750.1(d)(1)(ii)(D)">
+<p class="indent-4" data-title="750.1(d)(1)(ii)(D)"><span class="paragraph-hierarchy"><span class="paren">(</span>D<span class="paren">)</span></span> In the case of a corporate credit union, the federally insured credit union is undercapitalized as defined in <a href="/on/2023-01-01/title-12/section-704.4" class="cfr external">§ 704.4 of this chapter</a>; or</p>
+</div>
+<div id="p-750.1(d)(1)(ii)(E)">
+<p class="indent-4" data-title="750.1(d)(1)(ii)(E)"><span class="paragraph-hierarchy"><span class="paren">(</span>E<span class="paren">)</span></span> The federally insured credit union is subject to a proceeding to terminate or suspend its share insurance; and</p>
+</div>
+</div>
+<div id="p-750.1(d)(1)(iii)">
+<p class="indent-3" data-title="750.1(d)(1)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Is payable to an IAP whose employment by or affiliation with a federally insured credit union is terminated at a time when the federally insured credit union by which the IAP is employed or with which the IAP is affiliated satisfies any of the conditions enumerated in <a href="/on/2023-01-01/title-12/section-750.1#p-750.1(d)(1)(ii)(A)" class="cfr external">paragraphs (d)(1)(ii)(A)</a> through <a href="/on/2023-01-01/title-12/section-750.1#p-750.1(d)(1)(ii)(E)" class="cfr external">(E)</a> of this section, or in contemplation of any of these conditions.</p>
+</div>
+</div>
+<div id="p-750.1(d)(2)">
+<p class="indent-2" data-title="750.1(d)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Exceptions.</em>  The term <em>golden parachute payment</em> does not include:</p>
+<div id="p-750.1(d)(2)(i)">
+<p class="indent-3" data-title="750.1(d)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Any payment made pursuant to a deferred compensation plan under section 457(b) of the Internal Revenue Code of 1986, <a href="https://www.govinfo.gov/link/uscode/26/457" class="usc external" target="_blank" rel="noopener noreferrer">26 U.S.C. 457(b)</a>, or a pension or retirement plan that is qualified or is intended within a reasonable period of time to be qualified under section 401 of the Internal Revenue Code of 1986, <a href="https://www.govinfo.gov/link/uscode/26/401" class="usc external" target="_blank" rel="noopener noreferrer">26 U.S.C. 401</a>; or</p>
+</div>
+<div id="p-750.1(d)(2)(ii)">
+<p class="indent-3" data-title="750.1(d)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Any payment made pursuant to a benefit plan as that term is defined in <a href="/on/2023-01-01/title-12/section-750.1#p-750.1(a)" class="cfr external">paragraph (a)</a> of this section; or</p>
+</div>
+<div id="p-750.1(d)(2)(iii)">
+<p class="indent-3" data-title="750.1(d)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Any payment made pursuant to a <em>bona fide deferred compensation plan or arrangement</em> as defined in <a href="/on/2023-01-01/title-12/section-750.1#p-750.1(b)" class="cfr external">paragraph (b)</a> of this section; or</p>
+</div>
+<div id="p-750.1(d)(2)(iv)">
+<p class="indent-3" data-title="750.1(d)(2)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> Any payment made by reason of death or by reason of termination caused by the disability of an IAP; or</p>
+</div>
+<div id="p-750.1(d)(2)(v)">
+<p class="indent-3" data-title="750.1(d)(2)(v)"><span class="paragraph-hierarchy"><span class="paren">(</span>v<span class="paren">)</span></span> Any payment made pursuant to a nondiscriminatory severance pay plan or arrangement that provides for payment of severance benefits to all eligible employees upon involuntary termination other than for cause, voluntary resignation, or early retirement; provided, however, that no employee will receive any payment that exceeds the base compensation paid to the employee during the twelve months, or a longer period or greater benefit as the NCUA will consent to, immediately preceding termination of employ

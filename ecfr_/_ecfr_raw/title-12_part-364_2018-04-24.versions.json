@@ -1,0 +1,102 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "364.100",
+      "name": "\u00a7 364.100   Purpose.",
+      "part": "364",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "364.101",
+      "name": "\u00a7 364.101   Standards for safety and soundness.",
+      "part": "364",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "Appendix A to Part 364",
+      "name": "Appendix A to Part 364 - Interagency Guidelines Establishing Standards for Safety and Soundness",
+      "part": "364",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "appendix"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "Appendix B to Part 364",
+      "name": "Appendix B to Part 364 - Interagency Guidelines Establishing Information Security Standards",
+      "part": "364",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "appendix"
+    },
+    {
+      "date": "2018-04-24",
+      "amendment_date": "2018-04-24",
+      "issue_date": "2018-04-24",
+      "identifier": "Appendix A to Part 364",
+      "name": "Appendix A to Part 364 - Interagency Guidelines Establishing Standards for Safety and Soundness",
+      "part": "364",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "appendix"
+    },
+    {
+      "date": "2018-04-24",
+      "amendment_date": "2018-04-24",
+      "issue_date": "2023-03-29",
+      "identifier": "Appendix A to Part 364",
+      "name": "Appendix A to Part 364\u2014Interagency Guidelines Establishing Standards for Safety and Soundness",
+      "part": "364",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "appendix"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2023-03-29",
+      "identifier": "Appendix B to Part 364",
+      "name": "Appendix B to Part 364\u2014Interagency Guidelines Establishing Information Security Standards",
+      "part": "364",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "appendix"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "364",
+    "result_count": "7",
+    "latest_amendment_date": "2018-04-24",
+    "latest_issue_date": "2023-03-29"
+  }
+}

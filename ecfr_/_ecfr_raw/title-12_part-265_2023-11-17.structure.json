@@ -1,0 +1,275 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37740882,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 11289583,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 11226011,
+          "children": [
+            {
+              "identifier": "265",
+              "label": "Part 265\u2014Rules Regarding Delegation of Authority",
+              "label_level": "Part 265",
+              "label_description": "Rules Regarding Delegation of Authority",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "4"
+              ],
+              "size": 180720,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014General Provisions",
+                  "label_level": "Subpart A",
+                  "label_description": "General Provisions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 3498,
+                  "children": [
+                    {
+                      "identifier": "265.1",
+                      "label": "\u00a7 265.1 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 265.1",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2022-09-02T22:10:11-0400",
+                      "size": 1423
+                    },
+                    {
+                      "identifier": "265.2",
+                      "label": "\u00a7 265.2 Delegation of functions generally.",
+                      "label_level": "\u00a7 265.2",
+                      "label_description": "Delegation of functions generally.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2022-09-02T22:10:11-0400",
+                      "size": 731
+                    },
+                    {
+                      "identifier": "265.3",
+                      "label": "\u00a7 265.3 Board review of delegated actions.",
+                      "label_level": "\u00a7 265.3",
+                      "label_description": "Board review of delegated actions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2022-09-02T22:10:11-0400",
+                      "size": 1344
+                    }
+                  ],
+                  "descendant_range": "265.1 \u2013 265.3"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Delegations of Authority",
+                  "label_level": "Subpart B",
+                  "label_description": "Delegations of Authority",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 177222,
+                  "children": [
+                    {
+                      "identifier": "265.4",
+                      "label": "\u00a7 265.4 Functions delegated to Board members or staff within the Division of Board Members.",
+                      "label_level": "\u00a7 265.4",
+                      "label_description": "Functions delegated to Board members or staff within the Division of Board Members.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-05-23T19:40:16-0400",
+                      "size": 6404
+                    },
+                    {
+                      "identifier": "265.5",
+                      "label": "\u00a7 265.5 Functions delegated to the Secretary of the Board.",
+                      "label_level": "\u00a7 265.5",
+                      "label_description": "Functions delegated to the Secretary of the Board.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 8602
+                    },
+                    {
+                      "identifier": "265.6",
+                      "label": "\u00a7 265.6 Functions delegated to the General Counsel.",
+                      "label_level": "\u00a7 265.6",
+                      "label_description": "Functions delegated to the General Counsel.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-11-20T18:50:21-0500",
+                      "size": 12101
+                    },
+                    {
+                      "identifier": "265.7",
+                      "label": "\u00a7 265.7 Functions delegated to the Director of the Division of Supervision and Regulation.",
+                      "label_level": "\u00a7 265.7",
+                      "label_description": "Functions delegated to the Director of the Division of Supervision and Regulation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-11-20T18:50:21-0500",
+                      "size": 78084
+                    },
+                    {
+                      "identifier": "265.8",
+                      "label": "\u00a7 265.8 Functions delegated to the Director of the Division of Consumer and Community Affairs.",
+                      "label_level": "\u00a7 265.8",
+                      "label_description": "Functions delegated to the Director of the Division of Consumer and Community Affairs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-11-20T18:50:21-0500",
+                      "size": 3996
+                    },
+                    {
+                      "identifier": "265.9",
+                      "label": "\u00a7 265.9 Functions delegated to the Director of the Division of International Finance.",
+                      "label_level": "\u00a7 265.9",
+                      "label_description": "Functions delegated to the Director of the Division of International Finance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2022-09-02T22:10:11-0400",
+                      "size": 667
+                    },
+                    {
+                      "identifier": "265.10",
+                      "label": "\u00a7 265.10 Functions delegated to the Director of the Division of Monetary Affairs.",
+                      "label_level": "\u00a7 265.10",
+                      "label_description": "Functions delegated to the Director of the Division of Monetary Affairs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-11-20T18:50:21-0500",
+                      "size": 2036
+                    },
+                    {
+                      "identifier": "265.11",
+                      "label": "\u00a7 265.11 Functions delegated to the Director of the Division of Reserve Bank Operations and Payment Systems.",
+                      "label_level": "\u00a7 265.11",
+                      "label_description": "Functions delegated to the Director of the Division of Reserve Bank Operations and Payment Systems.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-05-23T19:40:16-0400",
+                      "size": 1595
+                    },
+                    {
+                      "identifier": "265.12",
+                      "label": "\u00a7 265.12 Functions delegated to the Secretary of the Federal Open Market Committee.",
+                      "label_level": "\u00a7 265.12",
+                      "label_description": "Functions delegated to the Secretary of the Federal Open Market Committee.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2022-09-02T22:10:11-0400",
+                      "size": 608
+                    },
+                    {
+                      "identifier": "265.13",
+                      "label": "\u00a7 265.13 Functions delegated to the Director of the Division of Financial Stability.",
+                      "label_level": "\u00a7 265.13",
+                      "label_description": "Functions delegated to the Director of the Division of Financial Stability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-05-23T19:40:16-0400",
+                      "size": 2951
+                    },
+                    {
+                      "identifier": "265.14-265.19",
+                      "label": "\u00a7\u00a7 265.14-265.19 [Reserved]",
+                      "label_level": "\u00a7\u00a7 265.14-265.19",
+                      "label_description": "\u00a7\u00a7 265.14-265.19 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2022-09-02T22:10:11-0400",
+                      "size": 250
+                    },
+                    {
+                      "identifier": "265.20",
+                      "label": "\u00a7 265.20 Functions delegated to Federal Reserve Banks.",
+                      "label_level": "\u00a7 265.20",
+                      "label_description": "Functions delegated to Federal Reserve Banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-05-23T19:40:16-0400",
+                      "size": 59928
+                    }
+                  ],
+                  "descendant_range": "265.4 \u2013 265.20"
+                }
+              ],
+              "descendant_range": "265.1 \u2013 265.20"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

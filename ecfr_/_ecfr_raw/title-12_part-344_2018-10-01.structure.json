@@ -1,0 +1,180 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38308045,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5054270,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4258688,
+          "children": [
+            {
+              "identifier": "344",
+              "label": "Part 344 - Recordkeeping and Confirmation Requirements for Securities Transactions",
+              "label_level": "Part 344",
+              "label_description": "Recordkeeping and Confirmation Requirements for Securities Transactions",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 34121,
+              "children": [
+                {
+                  "identifier": "344.1",
+                  "label": "\u00a7 344.1 Purpose and scope.",
+                  "label_level": "\u00a7 344.1",
+                  "label_description": "Purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1210
+                },
+                {
+                  "identifier": "344.2",
+                  "label": "\u00a7 344.2 Exceptions.",
+                  "label_level": "\u00a7 344.2",
+                  "label_description": "Exceptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2736
+                },
+                {
+                  "identifier": "344.3",
+                  "label": "\u00a7 344.3 Definitions.",
+                  "label_level": "\u00a7 344.3",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 8580
+                },
+                {
+                  "identifier": "344.4",
+                  "label": "\u00a7 344.4 Recordkeeping.",
+                  "label_level": "\u00a7 344.4",
+                  "label_description": "Recordkeeping.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2953
+                },
+                {
+                  "identifier": "344.5",
+                  "label": "\u00a7 344.5 Content and time of notification.",
+                  "label_level": "\u00a7 344.5",
+                  "label_description": "Content and time of notification.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 7108
+                },
+                {
+                  "identifier": "344.6",
+                  "label": "\u00a7 344.6 Notification by agreement; alternative forms and times of notification.",
+                  "label_level": "\u00a7 344.6",
+                  "label_description": "Notification by agreement; alternative forms and times of notification.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4526
+                },
+                {
+                  "identifier": "344.7",
+                  "label": "\u00a7 344.7 Settlement of securities transactions.",
+                  "label_level": "\u00a7 344.7",
+                  "label_description": "Settlement of securities transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-10-03T01:00:00-0400",
+                  "size": 3183
+                },
+                {
+                  "identifier": "344.8",
+                  "label": "\u00a7 344.8 Securities trading policies and procedures.",
+                  "label_level": "\u00a7 344.8",
+                  "label_description": "Securities trading policies and procedures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1397
+                },
+                {
+                  "identifier": "344.9",
+                  "label": "\u00a7 344.9 Personal securities trading reporting by officers and employees of FDIC-supervised institutions.",
+                  "label_level": "\u00a7 344.9",
+                  "label_description": "Personal securities trading reporting by officers and employees of FDIC-supervised institutions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2089
+                },
+                {
+                  "identifier": "344.10",
+                  "label": "\u00a7 344.10 Waivers.",
+                  "label_level": "\u00a7 344.10",
+                  "label_description": "Waivers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 339
+                }
+              ],
+              "descendant_range": "344.1 \u2013 344.10"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

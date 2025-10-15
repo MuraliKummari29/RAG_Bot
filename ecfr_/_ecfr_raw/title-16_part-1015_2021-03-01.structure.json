@@ -1,0 +1,316 @@
+{
+  "identifier": "16",
+  "label": "Title 16 - Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6452327,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3562400,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - General",
+          "label_level": "Subchapter A",
+          "label_description": "General",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 634346,
+          "children": [
+            {
+              "identifier": "1015",
+              "label": "Part 1015 - Procedures for Disclosure or Production of Information Under the Freedom of Information Act",
+              "label_level": "Part 1015",
+              "label_description": "Procedures for Disclosure or Production of Information Under the Freedom of Information Act",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 55993,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Production or Disclosure Under 5 U.S.C. 552(a)",
+                  "label_level": "Subpart A",
+                  "label_description": "Production or Disclosure Under 5 U.S.C. 552(a)",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 46491,
+                  "children": [
+                    {
+                      "identifier": "1015.1",
+                      "label": "\u00a7 1015.1 Purpose and scope.",
+                      "label_level": "\u00a7 1015.1",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2021-03-02T21:00:06-0500",
+                      "size": 4114
+                    },
+                    {
+                      "identifier": "1015.2",
+                      "label": "\u00a7 1015.2 Public inspection.",
+                      "label_level": "\u00a7 1015.2",
+                      "label_description": "Public inspection.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2021-03-02T21:00:06-0500",
+                      "size": 1790
+                    },
+                    {
+                      "identifier": "1015.3",
+                      "label": "\u00a7 1015.3 Requests for records.",
+                      "label_level": "\u00a7 1015.3",
+                      "label_description": "Requests for records.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2021-03-02T21:00:06-0500",
+                      "size": 3868
+                    },
+                    {
+                      "identifier": "1015.4",
+                      "label": "\u00a7 1015.4 Responses to requests for records; responsibility.",
+                      "label_level": "\u00a7 1015.4",
+                      "label_description": "Responses to requests for records; responsibility.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2021-03-02T21:00:06-0500",
+                      "size": 955
+                    },
+                    {
+                      "identifier": "1015.5",
+                      "label": "\u00a7 1015.5 Time limitation on responses to requests for records and requests for expedited processing.",
+                      "label_level": "\u00a7 1015.5",
+                      "label_description": "Time limitation on responses to requests for records and requests for expedited processing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2021-03-02T21:00:06-0500",
+                      "size": 6347
+                    },
+                    {
+                      "identifier": "1015.6",
+                      "label": "\u00a7 1015.6 Responses: Form and content.",
+                      "label_level": "\u00a7 1015.6",
+                      "label_description": "Responses: Form and content.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2021-03-02T21:00:06-0500",
+                      "size": 3236
+                    },
+                    {
+                      "identifier": "1015.7",
+                      "label": "\u00a7 1015.7 Appeals from initial denials.",
+                      "label_level": "\u00a7 1015.7",
+                      "label_description": "Appeals from initial denials.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2021-03-02T21:00:06-0500",
+                      "size": 4084
+                    },
+                    {
+                      "identifier": "1015.8",
+                      "label": "\u00a7 1015.8 Requests received during the course of administrative hearings. [Reserved]",
+                      "label_level": "\u00a7 1015.8",
+                      "label_description": "\u00a7 1015.8 Requests received during the course of administrative hearings. [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 284
+                    },
+                    {
+                      "identifier": "1015.9",
+                      "label": "\u00a7 1015.9 Fees for production of records.",
+                      "label_level": "\u00a7 1015.9",
+                      "label_description": "Fees for production of records.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2021-03-02T21:00:06-0500",
+                      "size": 19496
+                    },
+                    {
+                      "identifier": "1015.10",
+                      "label": "\u00a7 1015.10 [Reserved]",
+                      "label_level": "\u00a7 1015.10",
+                      "label_description": "\u00a7 1015.10 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-09-09T01:00:00-0400",
+                      "size": 224
+                    },
+                    {
+                      "identifier": "1015.11",
+                      "label": "\u00a7 1015.11 Disclosure of trade secrets to consultants and contractors; nondisclosure to advisory committees and other government agencies.",
+                      "label_level": "\u00a7 1015.11",
+                      "label_description": "Disclosure of trade secrets to consultants and contractors; nondisclosure to advisory committees and other government agencies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-09-09T01:00:00-0400",
+                      "size": 1236
+                    },
+                    {
+                      "identifier": "1015.12",
+                      "label": "\u00a7 1015.12 Disclosure to Congress.",
+                      "label_level": "\u00a7 1015.12",
+                      "label_description": "Disclosure to Congress.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 857
+                    }
+                  ],
+                  "descendant_range": "1015.1 \u2013 1015.12"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Exemptions From Production and Disclosure Under 5 U.S.C. 552(b)",
+                  "label_level": "Subpart B",
+                  "label_description": "Exemptions From Production and Disclosure Under 5 U.S.C. 552(b)",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 7771,
+                  "children": [
+                    {
+                      "identifier": "1015.15",
+                      "label": "\u00a7 1015.15 Purpose and scope.",
+                      "label_level": "\u00a7 1015.15",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-09-09T01:00:00-0400",
+                      "size": 3013
+                    },
+                    {
+                      "identifier": "1015.16-1015.17",
+                      "label": "\u00a7\u00a7 1015.16-1015.17 [Reserved]",
+                      "label_level": "\u00a7\u00a7 1015.16-1015.17",
+                      "label_description": "\u00a7\u00a7 1015.16-1015.17 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-09-09T01:00:00-0400",
+                      "size": 258
+                    },
+                    {
+                      "identifier": "1015.18",
+                      "label": "\u00a7 1015.18 Information submitted to the Commission; request for treatment as exempt material.",
+                      "label_level": "\u00a7 1015.18",
+                      "label_description": "Information submitted to the Commission; request for treatment as exempt material.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 3153
+                    },
+                    {
+                      "identifier": "1015.19",
+                      "label": "\u00a7 1015.19 Decisions on requests for exemption from disclosure under 5 U.S.C. 552(b)(4).",
+                      "label_level": "\u00a7 1015.19",
+                      "label_description": "Decisions on requests for exemption from disclosure under 5 U.S.C. 552(b)(4).",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1347
+                    }
+                  ],
+                  "descendant_range": "1015.15 \u2013 1015.19"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Disclosure of Commission Accident or Investigation Reports Under 15 U.S.C. 2074(c)",
+                  "label_level": "Subpart C",
+                  "label_description": "Disclosure of Commission Accident or Investigation Reports Under 15 U.S.C. 2074(c)",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 1731,
+                  "children": [
+                    {
+                      "identifier": "1015.20",
+                      "label": "\u00a7 1015.20 Public availability of accident or investigation reports.",
+                      "label_level": "\u00a7 1015.20",
+                      "label_description": "Public availability of accident or investigation reports.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2021-03-02T21:00:06-0500",
+                      "size": 1731
+                    }
+                  ],
+                  "descendant_range": "1015.20"
+                }
+              ],
+              "descendant_range": "1015.1 \u2013 1015.20"
+            }
+          ],
+          "descendant_range": "1000 \u2013 1061"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}

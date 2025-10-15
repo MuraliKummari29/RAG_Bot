@@ -1,0 +1,154 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36443243,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII - Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2345012,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Organization and Operations",
+          "label_level": "Subchapter A",
+          "label_description": "Organization and Operations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 516829,
+          "children": [
+            {
+              "identifier": "1206",
+              "label": "Part 1206 - Assessments",
+              "label_level": "Part 1206",
+              "label_description": "Assessments",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 11834,
+              "children": [
+                {
+                  "identifier": "1206.1",
+                  "label": "\u00a7 1206.1 Purpose.",
+                  "label_level": "\u00a7 1206.1",
+                  "label_description": "Purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 400
+                },
+                {
+                  "identifier": "1206.2",
+                  "label": "\u00a7 1206.2 Definitions.",
+                  "label_level": "\u00a7 1206.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2021-02-17T21:00:06-0500",
+                  "size": 2032
+                },
+                {
+                  "identifier": "1206.3",
+                  "label": "\u00a7 1206.3 Annual assessments.",
+                  "label_level": "\u00a7 1206.3",
+                  "label_description": "Annual assessments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2018-09-12T01:00:00-0400",
+                  "size": 3547
+                },
+                {
+                  "identifier": "1206.4",
+                  "label": "\u00a7 1206.4 Increased costs of regulation.",
+                  "label_level": "\u00a7 1206.4",
+                  "label_description": "Increased costs of regulation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1677
+                },
+                {
+                  "identifier": "1206.5",
+                  "label": "\u00a7 1206.5 Working capital fund.",
+                  "label_level": "\u00a7 1206.5",
+                  "label_description": "Working capital fund.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1053
+                },
+                {
+                  "identifier": "1206.6",
+                  "label": "\u00a7 1206.6 Notice and review.",
+                  "label_level": "\u00a7 1206.6",
+                  "label_description": "Notice and review.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2205
+                },
+                {
+                  "identifier": "1206.7",
+                  "label": "\u00a7 1206.7 Delinquent payment.",
+                  "label_level": "\u00a7 1206.7",
+                  "label_description": "Delinquent payment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 476
+                },
+                {
+                  "identifier": "1206.8",
+                  "label": "\u00a7 1206.8 Enforcement of payment.",
+                  "label_level": "\u00a7 1206.8",
+                  "label_description": "Enforcement of payment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 444
+                }
+              ],
+              "descendant_range": "1206.1 \u2013 1206.8"
+            }
+          ],
+          "descendant_range": "1200 \u2013 1217"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

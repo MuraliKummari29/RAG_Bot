@@ -1,0 +1,63 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-10-02",
+      "amendment_date": "2016-10-02",
+      "issue_date": "2016-12-22",
+      "identifier": "1233.1",
+      "name": "\u00a7 1233.1   Scope.",
+      "part": "1233",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2016-10-02",
+      "amendment_date": "2016-10-02",
+      "issue_date": "2016-12-22",
+      "identifier": "1233.2",
+      "name": "\u00a7 1233.2   Requirements for portable hook-on chairs.",
+      "part": "1233",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2016-10-02",
+      "amendment_date": "2016-10-02",
+      "issue_date": "2018-09-24",
+      "identifier": "1233.2",
+      "name": "\u00a7 1233.2   Requirements for portable hook-on chairs.",
+      "part": "1233",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2019-01-15",
+      "amendment_date": "2019-01-15",
+      "issue_date": "2019-01-15",
+      "identifier": "1233.2",
+      "name": "\u00a7 1233.2   Requirements for portable hook-on chairs.",
+      "part": "1233",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "16",
+    "part": "1233",
+    "result_count": "4",
+    "latest_amendment_date": "2019-01-15",
+    "latest_issue_date": "2019-01-15"
+  }
+}

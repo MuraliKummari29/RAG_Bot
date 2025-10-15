@@ -1,0 +1,1123 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17248210,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5978477,
+      "children": [
+        {
+          "identifier": "37",
+          "label": "Part 37\u2014Swap Execution Facilities",
+          "label_level": "Part 37",
+          "label_description": "Swap Execution Facilities",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 199433,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General Provisions",
+              "label_level": "Subpart A",
+              "label_description": "General Provisions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 40766,
+              "children": [
+                {
+                  "identifier": "37.1",
+                  "label": "\u00a7 37.1 Scope.",
+                  "label_level": "\u00a7 37.1",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 601
+                },
+                {
+                  "identifier": "37.2",
+                  "label": "\u00a7 37.2 Applicable provisions.",
+                  "label_level": "\u00a7 37.2",
+                  "label_description": "Applicable provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 469
+                },
+                {
+                  "identifier": "37.3",
+                  "label": "\u00a7 37.3 Requirements and procedures for registration.",
+                  "label_level": "\u00a7 37.3",
+                  "label_description": "Requirements and procedures for registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 14893
+                },
+                {
+                  "identifier": "37.4",
+                  "label": "\u00a7 37.4 Procedures for listing products and implementing rules.",
+                  "label_level": "\u00a7 37.4",
+                  "label_description": "Procedures for listing products and implementing rules.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1332
+                },
+                {
+                  "identifier": "37.5",
+                  "label": "\u00a7 37.5 Information relating to swap execution facility compliance.",
+                  "label_level": "\u00a7 37.5",
+                  "label_description": "Information relating to swap execution facility compliance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 3663
+                },
+                {
+                  "identifier": "37.6",
+                  "label": "\u00a7 37.6 Enforceability.",
+                  "label_level": "\u00a7 37.6",
+                  "label_description": "Enforceability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-06-03T18:40:40-0400",
+                  "size": 2309
+                },
+                {
+                  "identifier": "37.7",
+                  "label": "\u00a7 37.7 Prohibited use of data collected for regulatory purposes.",
+                  "label_level": "\u00a7 37.7",
+                  "label_description": "Prohibited use of data collected for regulatory purposes.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1235
+                },
+                {
+                  "identifier": "37.8",
+                  "label": "\u00a7 37.8 Boards of trade operating both a designated contract market and a swap execution facility.",
+                  "label_level": "\u00a7 37.8",
+                  "label_description": "Boards of trade operating both a designated contract market and a swap execution facility.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1425
+                },
+                {
+                  "identifier": "37.9",
+                  "label": "\u00a7 37.9 Methods of execution for required and permitted transactions.",
+                  "label_level": "\u00a7 37.9",
+                  "label_description": "Methods of execution for required and permitted transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 11050
+                },
+                {
+                  "identifier": "37.10",
+                  "label": "\u00a7 37.10 Process for a swap execution facility to make a swap available to trade.",
+                  "label_level": "\u00a7 37.10",
+                  "label_description": "Process for a swap execution facility to make a swap available to trade.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 2613
+                },
+                {
+                  "identifier": "37.11",
+                  "label": "\u00a7 37.11 [Reserved]",
+                  "label_level": "\u00a7 37.11",
+                  "label_description": "\u00a7 37.11 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 216
+                },
+                {
+                  "identifier": "37.12",
+                  "label": "\u00a7 37.12 Trade execution compliance schedule.",
+                  "label_level": "\u00a7 37.12",
+                  "label_description": "Trade execution compliance schedule.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 960
+                }
+              ],
+              "descendant_range": "37.1 \u2013 37.12"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Compliance With Core Principles",
+              "label_level": "Subpart B",
+              "label_description": "Compliance With Core Principles",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 979,
+              "children": [
+                {
+                  "identifier": "37.100",
+                  "label": "\u00a7 37.100 Core Principle 1\u2014Compliance with core principles.",
+                  "label_level": "\u00a7 37.100",
+                  "label_description": "Core Principle 1\u2014Compliance with core principles.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 979
+                }
+              ],
+              "descendant_range": "37.100"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Compliance With Rules",
+              "label_level": "Subpart C",
+              "label_description": "Compliance With Rules",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 23438,
+              "children": [
+                {
+                  "identifier": "37.200",
+                  "label": "\u00a7 37.200 Core Principle 2\u2014Compliance with rules.",
+                  "label_level": "\u00a7 37.200",
+                  "label_description": "Core Principle 2\u2014Compliance with rules.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 1481
+                },
+                {
+                  "identifier": "37.201",
+                  "label": "\u00a7 37.201 Operation of swap execution facility and compliance with rules.",
+                  "label_level": "\u00a7 37.201",
+                  "label_description": "Operation of swap execution facility and compliance with rules.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 1142
+                },
+                {
+                  "identifier": "37.202",
+                  "label": "\u00a7 37.202 Access requirements.",
+                  "label_level": "\u00a7 37.202",
+                  "label_description": "Access requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1748
+                },
+                {
+                  "identifier": "37.203",
+                  "label": "\u00a7 37.203 Rule enforcement program.",
+                  "label_level": "\u00a7 37.203",
+                  "label_description": "Rule enforcement program.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 6571
+                },
+                {
+                  "identifier": "37.204",
+                  "label": "\u00a7 37.204 Regulatory services provided by a third party.",
+                  "label_level": "\u00a7 37.204",
+                  "label_description": "Regulatory services provided by a third party.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2850
+                },
+                {
+                  "identifier": "37.205",
+                  "label": "\u00a7 37.205 Audit trail.",
+                  "label_level": "\u00a7 37.205",
+                  "label_description": "Audit trail.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 5310
+                },
+                {
+                  "identifier": "37.206",
+                  "label": "\u00a7 37.206 Disciplinary procedures and sanctions.",
+                  "label_level": "\u00a7 37.206",
+                  "label_description": "Disciplinary procedures and sanctions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4336
+                }
+              ],
+              "descendant_range": "37.200 \u2013 37.206"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Swaps Not Readily Susceptible to Manipulation",
+              "label_level": "Subpart D",
+              "label_description": "Swaps Not Readily Susceptible to Manipulation",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 1147,
+              "children": [
+                {
+                  "identifier": "37.300",
+                  "label": "\u00a7 37.300 Core Principle 3\u2014Swaps not readily susceptible to manipulation.",
+                  "label_level": "\u00a7 37.300",
+                  "label_description": "Core Principle 3\u2014Swaps not readily susceptible to manipulation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 395
+                },
+                {
+                  "identifier": "37.301",
+                  "label": "\u00a7 37.301 General requirements.",
+                  "label_level": "\u00a7 37.301",
+                  "label_description": "General requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 752
+                }
+              ],
+              "descendant_range": "37.300 \u2013 37.301"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E\u2014Monitoring of Trading and Trade Processing",
+              "label_level": "Subpart E",
+              "label_description": "Monitoring of Trading and Trade Processing",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 6634,
+              "children": [
+                {
+                  "identifier": "37.400",
+                  "label": "\u00a7 37.400 Core Principle 4\u2014Monitoring of trading and trade processing.",
+                  "label_level": "\u00a7 37.400",
+                  "label_description": "Core Principle 4\u2014Monitoring of trading and trade processing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 1013
+                },
+                {
+                  "identifier": "37.401",
+                  "label": "\u00a7 37.401 General requirements.",
+                  "label_level": "\u00a7 37.401",
+                  "label_description": "General requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1090
+                },
+                {
+                  "identifier": "37.402",
+                  "label": "\u00a7 37.402 Additional requirements for physical-delivery swaps.",
+                  "label_level": "\u00a7 37.402",
+                  "label_description": "Additional requirements for physical-delivery swaps.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 578
+                },
+                {
+                  "identifier": "37.403",
+                  "label": "\u00a7 37.403 Additional requirements for cash-settled swaps.",
+                  "label_level": "\u00a7 37.403",
+                  "label_description": "Additional requirements for cash-settled swaps.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1054
+                },
+                {
+                  "identifier": "37.404",
+                  "label": "\u00a7 37.404 Ability to obtain information.",
+                  "label_level": "\u00a7 37.404",
+                  "label_description": "Ability to obtain information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 976
+                },
+                {
+                  "identifier": "37.405",
+                  "label": "\u00a7 37.405 Risk controls for trading.",
+                  "label_level": "\u00a7 37.405",
+                  "label_description": "Risk controls for trading.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 533
+                },
+                {
+                  "identifier": "37.406",
+                  "label": "\u00a7 37.406 Trade reconstruction.",
+                  "label_level": "\u00a7 37.406",
+                  "label_description": "Trade reconstruction.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 513
+                },
+                {
+                  "identifier": "37.407",
+                  "label": "\u00a7 37.407 Regulatory service provider.",
+                  "label_level": "\u00a7 37.407",
+                  "label_description": "Regulatory service provider.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 439
+                },
+                {
+                  "identifier": "37.408",
+                  "label": "\u00a7 37.408 Additional sources for compliance.",
+                  "label_level": "\u00a7 37.408",
+                  "label_description": "Additional sources for compliance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 438
+                }
+              ],
+              "descendant_range": "37.400 \u2013 37.408"
+            },
+            {
+              "identifier": "F",
+              "label": "Subpart F\u2014Ability to Obtain Information",
+              "label_level": "Subpart F",
+              "label_description": "Ability to Obtain Information",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 2980,
+              "children": [
+                {
+                  "identifier": "37.500",
+                  "label": "\u00a7 37.500 Core Principle 5\u2014Ability to obtain information.",
+                  "label_level": "\u00a7 37.500",
+                  "label_description": "Core Principle 5\u2014Ability to obtain information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 665
+                },
+                {
+                  "identifier": "37.501",
+                  "label": "\u00a7 37.501 Establish and enforce rules.",
+                  "label_level": "\u00a7 37.501",
+                  "label_description": "Establish and enforce rules.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 666
+                },
+                {
+                  "identifier": "37.502",
+                  "label": "\u00a7 37.502 Collection of information.",
+                  "label_level": "\u00a7 37.502",
+                  "label_description": "Collection of information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 518
+                },
+                {
+                  "identifier": "37.503",
+                  "label": "\u00a7 37.503 Provide information to the Commission.",
+                  "label_level": "\u00a7 37.503",
+                  "label_description": "Provide information to the Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 408
+                },
+                {
+                  "identifier": "37.504",
+                  "label": "\u00a7 37.504 Information-sharing agreements.",
+                  "label_level": "\u00a7 37.504",
+                  "label_description": "Information-sharing agreements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 723
+                }
+              ],
+              "descendant_range": "37.500 \u2013 37.504"
+            },
+            {
+              "identifier": "G",
+              "label": "Subpart G\u2014Position Limits or Accountability",
+              "label_level": "Subpart G",
+              "label_description": "Position Limits or Accountability",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 1617,
+              "children": [
+                {
+                  "identifier": "37.600",
+                  "label": "\u00a7 37.600 Core Principle 6\u2014Position limits or accountability.",
+                  "label_level": "\u00a7 37.600",
+                  "label_description": "Core Principle 6\u2014Position limits or accountability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 1103
+                },
+                {
+                  "identifier": "37.601",
+                  "label": "\u00a7 37.601 Additional sources for compliance.",
+                  "label_level": "\u00a7 37.601",
+                  "label_description": "Additional sources for compliance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 514
+                }
+              ],
+              "descendant_range": "37.600 \u2013 37.601"
+            },
+            {
+              "identifier": "H",
+              "label": "Subpart H\u2014Financial Integrity of Transactions",
+              "label_level": "Subpart H",
+              "label_description": "Financial Integrity of Transactions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 2713,
+              "children": [
+                {
+                  "identifier": "37.700",
+                  "label": "\u00a7 37.700 Core Principle 7\u2014Financial integrity of transactions.",
+                  "label_level": "\u00a7 37.700",
+                  "label_description": "Core Principle 7\u2014Financial integrity of transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 556
+                },
+                {
+                  "identifier": "37.701",
+                  "label": "\u00a7 37.701 Required clearing.",
+                  "label_level": "\u00a7 37.701",
+                  "label_description": "Required clearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 603
+                },
+                {
+                  "identifier": "37.702",
+                  "label": "\u00a7 37.702 General financial integrity.",
+                  "label_level": "\u00a7 37.702",
+                  "label_description": "General financial integrity.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1135
+                },
+                {
+                  "identifier": "37.703",
+                  "label": "\u00a7 37.703 Monitoring for financial soundness.",
+                  "label_level": "\u00a7 37.703",
+                  "label_description": "Monitoring for financial soundness.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 419
+                }
+              ],
+              "descendant_range": "37.700 \u2013 37.703"
+            },
+            {
+              "identifier": "I",
+              "label": "Subpart I\u2014Emergency Authority",
+              "label_level": "Subpart I",
+              "label_description": "Emergency Authority",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 997,
+              "children": [
+                {
+                  "identifier": "37.800",
+                  "label": "\u00a7 37.800 Core Principle 8\u2014Emergency authority.",
+                  "label_level": "\u00a7 37.800",
+                  "label_description": "Core Principle 8\u2014Emergency authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 559
+                },
+                {
+                  "identifier": "37.801",
+                  "label": "\u00a7 37.801 Additional sources for compliance.",
+                  "label_level": "\u00a7 37.801",
+                  "label_description": "Additional sources for compliance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 438
+                }
+              ],
+              "descendant_range": "37.800 \u2013 37.801"
+            },
+            {
+              "identifier": "J",
+              "label": "Subpart J\u2014Timely Publication of Trading Information",
+              "label_level": "Subpart J",
+              "label_description": "Timely Publication of Trading Information",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 1204,
+              "children": [
+                {
+                  "identifier": "37.900",
+                  "label": "\u00a7 37.900 Core Principle 9\u2014Timely publication of trading information.",
+                  "label_level": "\u00a7 37.900",
+                  "label_description": "Core Principle 9\u2014Timely publication of trading information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 702
+                },
+                {
+                  "identifier": "37.901",
+                  "label": "\u00a7 37.901 General requirements.",
+                  "label_level": "\u00a7 37.901",
+                  "label_description": "General requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 502
+                }
+              ],
+              "descendant_range": "37.900 \u2013 37.901"
+            },
+            {
+              "identifier": "K",
+              "label": "Subpart K\u2014Recordkeeping and Reporting",
+              "label_level": "Subpart K",
+              "label_description": "Recordkeeping and Reporting",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 1912,
+              "children": [
+                {
+                  "identifier": "37.1000",
+                  "label": "\u00a7 37.1000 Core Principle 10\u2014Recordkeeping and reporting.",
+                  "label_level": "\u00a7 37.1000",
+                  "label_description": "Core Principle 10\u2014Recordkeeping and reporting.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 1189
+                },
+                {
+                  "identifier": "37.1001",
+                  "label": "\u00a7 37.1001 Recordkeeping.",
+                  "label_level": "\u00a7 37.1001",
+                  "label_description": "Recordkeeping.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 723
+                }
+              ],
+              "descendant_range": "37.1000 \u2013 37.1001"
+            },
+            {
+              "identifier": "L",
+              "label": "Subpart L\u2014Antitrust Considerations",
+              "label_level": "Subpart L",
+              "label_description": "Antitrust Considerations",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 996,
+              "children": [
+                {
+                  "identifier": "37.1100",
+                  "label": "\u00a7 37.1100 Core Principle 11\u2014Antitrust considerations.",
+                  "label_level": "\u00a7 37.1100",
+                  "label_description": "Core Principle 11\u2014Antitrust considerations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 553
+                },
+                {
+                  "identifier": "37.1101",
+                  "label": "\u00a7 37.1101 Additional sources for compliance.",
+                  "label_level": "\u00a7 37.1101",
+                  "label_description": "Additional sources for compliance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 443
+                }
+              ],
+              "descendant_range": "37.1100 \u2013 37.1101"
+            },
+            {
+              "identifier": "M",
+              "label": "Subpart M\u2014Conflicts of Interest",
+              "label_level": "Subpart M",
+              "label_description": "Conflicts of Interest",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 479,
+              "children": [
+                {
+                  "identifier": "37.1200",
+                  "label": "\u00a7 37.1200 Core Principle 12\u2014Conflicts of interest.",
+                  "label_level": "\u00a7 37.1200",
+                  "label_description": "Core Principle 12\u2014Conflicts of interest.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 479
+                }
+              ],
+              "descendant_range": "37.1200"
+            },
+            {
+              "identifier": "N",
+              "label": "Subpart N\u2014Financial Resources",
+              "label_level": "Subpart N",
+              "label_description": "Financial Resources",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 9825,
+              "children": [
+                {
+                  "identifier": "37.1300",
+                  "label": "\u00a7 37.1300 Core Principle 13\u2014Financial resources.",
+                  "label_level": "\u00a7 37.1300",
+                  "label_description": "Core Principle 13\u2014Financial resources.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 816
+                },
+                {
+                  "identifier": "37.1301",
+                  "label": "\u00a7 37.1301 General requirements.",
+                  "label_level": "\u00a7 37.1301",
+                  "label_description": "General requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-05-13T21:50:04-0400",
+                  "size": 1039
+                },
+                {
+                  "identifier": "37.1302",
+                  "label": "\u00a7 37.1302 Types of financial resources.",
+                  "label_level": "\u00a7 37.1302",
+                  "label_description": "Types of financial resources.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-05-13T21:50:04-0400",
+                  "size": 604
+                },
+                {
+                  "identifier": "37.1303",
+                  "label": "\u00a7 37.1303 Liquidity of financial resources.",
+                  "label_level": "\u00a7 37.1303",
+                  "label_description": "Liquidity of financial resources.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-05-13T21:50:04-0400",
+                  "size": 1006
+                },
+                {
+                  "identifier": "37.1304",
+                  "label": "\u00a7 37.1304 Computation of costs to meet financial resources requirement.",
+                  "label_level": "\u00a7 37.1304",
+                  "label_description": "Computation of costs to meet financial resources requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-05-13T21:50:04-0400",
+                  "size": 703
+                },
+                {
+                  "identifier": "37.1305",
+                  "label": "\u00a7 37.1305 Valuation of financial resources.",
+                  "label_level": "\u00a7 37.1305",
+                  "label_description": "Valuation of financial resources.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-05-13T21:50:04-0400",
+                  "size": 545
+                },
+                {
+                  "identifier": "37.1306",
+                  "label": "\u00a7 37.1306 Reporting to the Commission.",
+                  "label_level": "\u00a7 37.1306",
+                  "label_description": "Reporting to the Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-05-13T21:50:04-0400",
+                  "size": 3831
+                },
+                {
+                  "identifier": "37.1307",
+                  "label": "\u00a7 37.1307 Delegation of authority.",
+                  "label_level": "\u00a7 37.1307",
+                  "label_description": "Delegation of authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-05-13T21:50:04-0400",
+                  "size": 1281
+                }
+              ],
+              "descendant_range": "37.1300 \u2013 37.1307"
+            },
+            {
+              "identifier": "O",
+              "label": "Subpart O\u2014System Safeguards",
+              "label_level": "Subpart O",
+              "label_description": "System Safeguards",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 22700,
+              "children": [
+                {
+                  "identifier": "37.1400",
+                  "label": "\u00a7 37.1400 Core Principle 14\u2014System safeguards.",
+                  "label_level": "\u00a7 37.1400",
+                  "label_description": "Core Principle 14\u2014System safeguards.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 1213
+                },
+                {
+                  "identifier": "37.1401",
+                  "label": "\u00a7 37.1401 Requirements.",
+                  "label_level": "\u00a7 37.1401",
+                  "label_description": "Requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 21487
+                }
+              ],
+              "descendant_range": "37.1400 \u2013 37.1401"
+            },
+            {
+              "identifier": "P",
+              "label": "Subpart P\u2014Designation of Chief Compliance Officer",
+              "label_level": "Subpart P",
+              "label_description": "Designation of Chief Compliance Officer",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 11820,
+              "children": [
+                {
+                  "identifier": "37.1500",
+                  "label": "\u00a7 37.1500 Core Principle 15\u2014Designation of chief compliance officer.",
+                  "label_level": "\u00a7 37.1500",
+                  "label_description": "Core Principle 15\u2014Designation of chief compliance officer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 2491
+                },
+                {
+                  "identifier": "37.1501",
+                  "label": "\u00a7 37.1501 Chief compliance officer.",
+                  "label_level": "\u00a7 37.1501",
+                  "label_description": "Chief compliance officer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 9329
+                }
+              ],
+              "descendant_range": "37.1500 \u2013 37.1501"
+            },
+            {
+              "identifier": "Appendix A to Part 37",
+              "label": "Appendix A to Part 37\u2014Form SEF\n",
+              "label_level": "Appendix A to Part 37",
+              "label_description": "Form SEF\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 23745
+            },
+            {
+              "identifier": "Appendix B to Part 37",
+              "label": "Appendix B to Part 37\u2014Guidance on, and Acceptable Practices in, Compliance with Core Principles\n",
+              "label_level": "Appendix B to Part 37",
+              "label_description": "Guidance on, and Acceptable Practices in, Compliance with Core Principles\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-12-10T18:40:56-0500",
+              "size": 45481
+            }
+          ],
+          "descendant_range": "37.1 \u2013 37.1501"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

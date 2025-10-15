@@ -1,0 +1,76 @@
+{
+  "identifier": "16",
+  "label": "Title 16 - Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6543894,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3611508,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Consumer Product Safety Act Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Consumer Product Safety Act Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1398902,
+          "children": [
+            {
+              "identifier": "1234",
+              "label": "Part 1234 - Safety Standard for Infant Bath Tubs",
+              "label_level": "Part 1234",
+              "label_description": "Safety Standard for Infant Bath Tubs",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 1654,
+              "children": [
+                {
+                  "identifier": "1234.1",
+                  "label": "\u00a7 1234.1 Scope.",
+                  "label_level": "\u00a7 1234.1",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-10-05T01:00:00-0400",
+                  "size": 302
+                },
+                {
+                  "identifier": "1234.2",
+                  "label": "\u00a7 1234.2 Requirements for infant bath tubs.",
+                  "label_level": "\u00a7 1234.2",
+                  "label_description": "Requirements for infant bath tubs.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2022-09-27T21:50:22-0400",
+                  "size": 1352
+                }
+              ],
+              "descendant_range": "1234.1 \u2013 1234.2"
+            }
+          ],
+          "descendant_range": "1101 \u2013 1460"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}

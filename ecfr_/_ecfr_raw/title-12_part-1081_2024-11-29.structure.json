@@ -1,0 +1,867 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39748432,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8198278,
+      "children": [
+        {
+          "identifier": "1081",
+          "label": "Part 1081\u2014Rules of Practice for Adjudication Proceedings",
+          "label_level": "Part 1081",
+          "label_description": "Rules of Practice for Adjudication Proceedings",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "9"
+          ],
+          "size": 169231,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General Rules",
+              "label_level": "Subpart A",
+              "label_description": "General Rules",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 52238,
+              "children": [
+                {
+                  "identifier": "1081.100",
+                  "label": "\u00a7 1081.100 Scope of the rules of practice.",
+                  "label_level": "\u00a7 1081.100",
+                  "label_description": "Scope of the rules of practice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 637
+                },
+                {
+                  "identifier": "1081.101",
+                  "label": "\u00a7 1081.101 Expedition and fairness of proceedings.",
+                  "label_level": "\u00a7 1081.101",
+                  "label_description": "Expedition and fairness of proceedings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 800
+                },
+                {
+                  "identifier": "1081.102",
+                  "label": "\u00a7 1081.102 Rules of construction.",
+                  "label_level": "\u00a7 1081.102",
+                  "label_description": "Rules of construction.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 930
+                },
+                {
+                  "identifier": "1081.103",
+                  "label": "\u00a7 1081.103 Definitions.",
+                  "label_level": "\u00a7 1081.103",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-12-02T18:40:36-0500",
+                  "size": 3896
+                },
+                {
+                  "identifier": "1081.104",
+                  "label": "\u00a7 1081.104 Authority of the hearing officer.",
+                  "label_level": "\u00a7 1081.104",
+                  "label_description": "Authority of the hearing officer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 2827
+                },
+                {
+                  "identifier": "1081.105",
+                  "label": "\u00a7 1081.105 Assignment, substitution, performance, disqualification of hearing officer.",
+                  "label_level": "\u00a7 1081.105",
+                  "label_description": "Assignment, substitution, performance, disqualification of hearing officer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 2608
+                },
+                {
+                  "identifier": "1081.106",
+                  "label": "\u00a7 1081.106 Deadlines.",
+                  "label_level": "\u00a7 1081.106",
+                  "label_description": "Deadlines.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 429
+                },
+                {
+                  "identifier": "1081.107",
+                  "label": "\u00a7 1081.107 Appearance and practice in adjudication proceedings.",
+                  "label_level": "\u00a7 1081.107",
+                  "label_description": "Appearance and practice in adjudication proceedings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 3813
+                },
+                {
+                  "identifier": "1081.108",
+                  "label": "\u00a7 1081.108 Good faith certification.",
+                  "label_level": "\u00a7 1081.108",
+                  "label_description": "Good faith certification.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 2461
+                },
+                {
+                  "identifier": "1081.109",
+                  "label": "\u00a7 1081.109 Conflict of interest.",
+                  "label_level": "\u00a7 1081.109",
+                  "label_description": "Conflict of interest.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 1542
+                },
+                {
+                  "identifier": "1081.110",
+                  "label": "\u00a7 1081.110 Ex parte communication.",
+                  "label_level": "\u00a7 1081.110",
+                  "label_description": "Ex parte communication.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 4915
+                },
+                {
+                  "identifier": "1081.111",
+                  "label": "\u00a7 1081.111 Filing of papers.",
+                  "label_level": "\u00a7 1081.111",
+                  "label_description": "Filing of papers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 2174
+                },
+                {
+                  "identifier": "1081.112",
+                  "label": "\u00a7 1081.112 Formal requirements as to papers filed.",
+                  "label_level": "\u00a7 1081.112",
+                  "label_description": "Formal requirements as to papers filed.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 4374
+                },
+                {
+                  "identifier": "1081.113",
+                  "label": "\u00a7 1081.113 Service of papers.",
+                  "label_level": "\u00a7 1081.113",
+                  "label_description": "Service of papers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-12-02T18:40:36-0500",
+                  "size": 6104
+                },
+                {
+                  "identifier": "1081.114",
+                  "label": "\u00a7 1081.114 Construction of time limits.",
+                  "label_level": "\u00a7 1081.114",
+                  "label_description": "Construction of time limits.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 1949
+                },
+                {
+                  "identifier": "1081.115",
+                  "label": "\u00a7 1081.115 Change of time limits.",
+                  "label_level": "\u00a7 1081.115",
+                  "label_description": "Change of time limits.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 2098
+                },
+                {
+                  "identifier": "1081.116",
+                  "label": "\u00a7 1081.116 Witness fees and expenses.",
+                  "label_level": "\u00a7 1081.116",
+                  "label_description": "Witness fees and expenses.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-12-02T18:40:36-0500",
+                  "size": 1142
+                },
+                {
+                  "identifier": "1081.117",
+                  "label": "\u00a7 1081.117 Bureau's right to conduct examination, collect information.",
+                  "label_level": "\u00a7 1081.117",
+                  "label_description": "Bureau's right to conduct examination, collect information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 706
+                },
+                {
+                  "identifier": "1081.118",
+                  "label": "\u00a7 1081.118 Collateral attacks on adjudication proceedings.",
+                  "label_level": "\u00a7 1081.118",
+                  "label_description": "Collateral attacks on adjudication proceedings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 822
+                },
+                {
+                  "identifier": "1081.119",
+                  "label": "\u00a7 1081.119 Confidential information; protective orders.",
+                  "label_level": "\u00a7 1081.119",
+                  "label_description": "Confidential information; protective orders.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 4133
+                },
+                {
+                  "identifier": "1081.120",
+                  "label": "\u00a7 1081.120 Settlement.",
+                  "label_level": "\u00a7 1081.120",
+                  "label_description": "Settlement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 3475
+                },
+                {
+                  "identifier": "1081.121",
+                  "label": "\u00a7 1081.121 Cooperation with other agencies.",
+                  "label_level": "\u00a7 1081.121",
+                  "label_description": "Cooperation with other agencies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 403
+                }
+              ],
+              "descendant_range": "1081.100 \u2013 1081.121"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Initiation of Proceedings and Prehearing Rules",
+              "label_level": "Subpart B",
+              "label_description": "Initiation of Proceedings and Prehearing Rules",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 77958,
+              "children": [
+                {
+                  "identifier": "1081.200",
+                  "label": "\u00a7 1081.200 Commencement of proceeding and contents of notice of charges.",
+                  "label_level": "\u00a7 1081.200",
+                  "label_description": "Commencement of proceeding and contents of notice of charges.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-12-02T18:40:36-0500",
+                  "size": 2981
+                },
+                {
+                  "identifier": "1081.201",
+                  "label": "\u00a7 1081.201 Answer and disclosure statement and notification of financial interest.",
+                  "label_level": "\u00a7 1081.201",
+                  "label_description": "Answer and disclosure statement and notification of financial interest.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 4294
+                },
+                {
+                  "identifier": "1081.202",
+                  "label": "\u00a7 1081.202 Amended pleadings",
+                  "label_level": "\u00a7 1081.202",
+                  "label_description": "Amended pleadings",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 1582
+                },
+                {
+                  "identifier": "1081.203",
+                  "label": "\u00a7 1081.203 Scheduling conference.",
+                  "label_level": "\u00a7 1081.203",
+                  "label_description": "Scheduling conference.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5336
+                },
+                {
+                  "identifier": "1081.204",
+                  "label": "\u00a7 1081.204 Consolidation, severance, or bifurcation of proceedings.",
+                  "label_level": "\u00a7 1081.204",
+                  "label_description": "Consolidation, severance, or bifurcation of proceedings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 2689
+                },
+                {
+                  "identifier": "1081.205",
+                  "label": "\u00a7 1081.205 Non-dispositive motions.",
+                  "label_level": "\u00a7 1081.205",
+                  "label_description": "Non-dispositive motions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 4052
+                },
+                {
+                  "identifier": "1081.206",
+                  "label": "\u00a7 1081.206 Availability of documents for inspection and copying.",
+                  "label_level": "\u00a7 1081.206",
+                  "label_description": "Availability of documents for inspection and copying.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-12-02T18:40:36-0500",
+                  "size": 9307
+                },
+                {
+                  "identifier": "1081.207",
+                  "label": "\u00a7 1081.207 Production of witness statements.",
+                  "label_level": "\u00a7 1081.207",
+                  "label_description": "Production of witness statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-12-02T18:40:36-0500",
+                  "size": 1433
+                },
+                {
+                  "identifier": "1081.208",
+                  "label": "\u00a7 1081.208 Subpoenas.",
+                  "label_level": "\u00a7 1081.208",
+                  "label_description": "Subpoenas.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-12-02T18:40:36-0500",
+                  "size": 10082
+                },
+                {
+                  "identifier": "1081.209",
+                  "label": "\u00a7 1081.209 Depositions.",
+                  "label_level": "\u00a7 1081.209",
+                  "label_description": "Depositions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-12-02T18:40:36-0500",
+                  "size": 15518
+                },
+                {
+                  "identifier": "1081.210",
+                  "label": "\u00a7 1081.210 Expert discovery.",
+                  "label_level": "\u00a7 1081.210",
+                  "label_description": "Expert discovery.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 4439
+                },
+                {
+                  "identifier": "1081.211",
+                  "label": "\u00a7 1081.211 Interlocutory review.",
+                  "label_level": "\u00a7 1081.211",
+                  "label_description": "Interlocutory review.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 4057
+                },
+                {
+                  "identifier": "1081.212",
+                  "label": "\u00a7 1081.212 Dispositive motions.",
+                  "label_level": "\u00a7 1081.212",
+                  "label_description": "Dispositive motions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 4235
+                },
+                {
+                  "identifier": "1081.213",
+                  "label": "\u00a7 1081.213 Rulings on dispositive motions.",
+                  "label_level": "\u00a7 1081.213",
+                  "label_description": "Rulings on dispositive motions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2388
+                },
+                {
+                  "identifier": "1081.214",
+                  "label": "\u00a7 1081.214 Prehearing conferences.",
+                  "label_level": "\u00a7 1081.214",
+                  "label_description": "Prehearing conferences.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 1868
+                },
+                {
+                  "identifier": "1081.215",
+                  "label": "\u00a7 1081.215 Prehearing submissions.",
+                  "label_level": "\u00a7 1081.215",
+                  "label_description": "Prehearing submissions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 1884
+                },
+                {
+                  "identifier": "1081.216",
+                  "label": "\u00a7 1081.216 Amicus participation.",
+                  "label_level": "\u00a7 1081.216",
+                  "label_description": "Amicus participation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 1813
+                }
+              ],
+              "descendant_range": "1081.200 \u2013 1081.216"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Hearings",
+              "label_level": "Subpart C",
+              "label_description": "Hearings",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 15687,
+              "children": [
+                {
+                  "identifier": "1081.300",
+                  "label": "\u00a7 1081.300 Public hearings.",
+                  "label_level": "\u00a7 1081.300",
+                  "label_description": "Public hearings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 516
+                },
+                {
+                  "identifier": "1081.301",
+                  "label": "\u00a7 1081.301 Failure to appear.",
+                  "label_level": "\u00a7 1081.301",
+                  "label_description": "Failure to appear.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 715
+                },
+                {
+                  "identifier": "1081.302",
+                  "label": "\u00a7 1081.302 Conduct of hearings.",
+                  "label_level": "\u00a7 1081.302",
+                  "label_description": "Conduct of hearings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 867
+                },
+                {
+                  "identifier": "1081.303",
+                  "label": "\u00a7 1081.303 Evidence.",
+                  "label_level": "\u00a7 1081.303",
+                  "label_description": "Evidence.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 7691
+                },
+                {
+                  "identifier": "1081.304",
+                  "label": "\u00a7 1081.304 Record of the hearing.",
+                  "label_level": "\u00a7 1081.304",
+                  "label_description": "Record of the hearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 2034
+                },
+                {
+                  "identifier": "1081.305",
+                  "label": "\u00a7 1081.305 Post-hearing filings.",
+                  "label_level": "\u00a7 1081.305",
+                  "label_description": "Post-hearing filings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 1900
+                },
+                {
+                  "identifier": "1081.306",
+                  "label": "\u00a7 1081.306 Record in proceedings before hearing officer; retention of documents; copies.",
+                  "label_level": "\u00a7 1081.306",
+                  "label_description": "Record in proceedings before hearing officer; retention of documents; copies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 1964
+                }
+              ],
+              "descendant_range": "1081.300 \u2013 1081.306"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Decision and Appeals",
+              "label_level": "Subpart D",
+              "label_description": "Decision and Appeals",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 18411,
+              "children": [
+                {
+                  "identifier": "1081.400",
+                  "label": "\u00a7 1081.400 Preliminary findings and conclusions of the hearing officer.",
+                  "label_level": "\u00a7 1081.400",
+                  "label_description": "Preliminary findings and conclusions of the hearing officer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 4399
+                },
+                {
+                  "identifier": "1081.401",
+                  "label": "\u00a7 1081.401 Transmission of documents to Director; record index; certification.",
+                  "label_level": "\u00a7 1081.401",
+                  "label_description": "Transmission of documents to Director; record index; certification.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 1396
+                },
+                {
+                  "identifier": "1081.402",
+                  "label": "\u00a7 1081.402 Notice of appeal; review by the Director.",
+                  "label_level": "\u00a7 1081.402",
+                  "label_description": "Notice of appeal; review by the Director.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2720
+                },
+                {
+                  "identifier": "1081.403",
+                  "label": "\u00a7 1081.403 Briefs filed with the Director.",
+                  "label_level": "\u00a7 1081.403",
+                  "label_description": "Briefs filed with the Director.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 1411
+                },
+                {
+                  "identifier": "1081.404",
+                  "label": "\u00a7 1081.404 Oral argument before the Director.",
+                  "label_level": "\u00a7 1081.404",
+                  "label_description": "Oral argument before the Director.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 1191
+                },
+                {
+                  "identifier": "1081.405",
+                  "label": "\u00a7 1081.405 Decision of the Director.",
+                  "label_level": "\u00a7 1081.405",
+                  "label_description": "Decision of the Director.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 2877
+                },
+                {
+                  "identifier": "1081.406",
+                  "label": "\u00a7 1081.406 Reconsideration.",
+                  "label_level": "\u00a7 1081.406",
+                  "label_description": "Reconsideration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 1093
+                },
+                {
+                  "identifier": "1081.407",
+                  "label": "\u00a7 1081.407 Effective date; stays pending judicial review.",
+                  "label_level": "\u00a7 1081.407",
+                  "label_description": "Effective date; stays pending judicial review.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 2117
+                },
+                {
+                  "identifier": "1081.408",
+                  "label": "\u00a7 1081.408 Issue exhaustion.",
+                  "label_level": "\u00a7 1081.408",
+                  "label_description": "Issue exhaustion.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 1207
+                }
+              ],
+              "descendant_range": "1081.400 \u2013 1081.408"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E\u2014Temporary Cease-and-Desist Proceedings",
+              "label_level": "Subpart E",
+              "label_description": "Temporary Cease-and-Desist Proceedings",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 4937,
+              "children": [
+                {
+                  "identifier": "1081.500",
+                  "label": "\u00a7 1081.500 Scope.",
+                  "label_level": "\u00a7 1081.500",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 680
+                },
+                {
+                  "identifier": "1081.501",
+                  "label": "\u00a7 1081.501 Basis for issuance, form, and service.",
+                  "label_level": "\u00a7 1081.501",
+                  "label_description": "Basis for issuance, form, and service.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 2430
+                },
+                {
+                  "identifier": "1081.502",
+                  "label": "\u00a7 1081.502 Judicial review, duration.",
+                  "label_level": "\u00a7 1081.502",
+                  "label_description": "Judicial review, duration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2022-02-23T20:50:05-0500",
+                  "size": 1827
+                }
+              ],
+              "descendant_range": "1081.500 \u2013 1081.502"
+            }
+          ],
+          "descendant_range": "1081.100 \u2013 1081.502"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

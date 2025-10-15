@@ -1,0 +1,763 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39748432,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8198278,
+      "children": [
+        {
+          "identifier": "1070",
+          "label": "Part 1070\u2014Disclosure of Records and Information",
+          "label_level": "Part 1070",
+          "label_description": "Disclosure of Records and Information",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "9"
+          ],
+          "size": 140242,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General Provisions and Definitions",
+              "label_level": "Subpart A",
+              "label_description": "General Provisions and Definitions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 12506,
+              "children": [
+                {
+                  "identifier": "1070.1",
+                  "label": "\u00a7 1070.1 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 1070.1",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 2400
+                },
+                {
+                  "identifier": "1070.2",
+                  "label": "\u00a7 1070.2 General definitions.",
+                  "label_level": "\u00a7 1070.2",
+                  "label_description": "General definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-12-02T18:40:36-0500",
+                  "size": 6130
+                },
+                {
+                  "identifier": "1070.3",
+                  "label": "\u00a7 1070.3 Custodian of records; certification; alternative authority.",
+                  "label_level": "\u00a7 1070.3",
+                  "label_description": "Custodian of records; certification; alternative authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 1045
+                },
+                {
+                  "identifier": "1070.4",
+                  "label": "\u00a7 1070.4 Records of the CFPB not to be otherwise disclosed.",
+                  "label_level": "\u00a7 1070.4",
+                  "label_description": "Records of the CFPB not to be otherwise disclosed.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 605
+                },
+                {
+                  "identifier": "1070.5",
+                  "label": "\u00a7 1070.5 Service of summonses and complaints.",
+                  "label_level": "\u00a7 1070.5",
+                  "label_description": "Service of summonses and complaints.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 2326
+                }
+              ],
+              "descendant_range": "1070.1 \u2013 1070.5"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Freedom of Information Act",
+              "label_level": "Subpart B",
+              "label_description": "Freedom of Information Act",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 65695,
+              "children": [
+                {
+                  "identifier": "1070.10",
+                  "label": "\u00a7 1070.10 General.",
+                  "label_level": "\u00a7 1070.10",
+                  "label_description": "General.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 792
+                },
+                {
+                  "identifier": "1070.11",
+                  "label": "\u00a7 1070.11 Information made available; discretionary disclosures.",
+                  "label_level": "\u00a7 1070.11",
+                  "label_description": "Information made available; discretionary disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 2112
+                },
+                {
+                  "identifier": "1070.12",
+                  "label": "\u00a7 1070.12 Publication in the <em>Federal Register</em>.",
+                  "label_level": "\u00a7 1070.12",
+                  "label_description": "Publication in the <em>Federal Register</em>.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 1648
+                },
+                {
+                  "identifier": "1070.13",
+                  "label": "\u00a7 1070.13 Public inspection in an electronic format.",
+                  "label_level": "\u00a7 1070.13",
+                  "label_description": "Public inspection in an electronic format.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 2978
+                },
+                {
+                  "identifier": "1070.14",
+                  "label": "\u00a7 1070.14 Requests for CFPB records.",
+                  "label_level": "\u00a7 1070.14",
+                  "label_description": "Requests for CFPB records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 5600
+                },
+                {
+                  "identifier": "1070.15",
+                  "label": "\u00a7 1070.15 Responsibility for responding to requests for CFPB records.",
+                  "label_level": "\u00a7 1070.15",
+                  "label_description": "Responsibility for responding to requests for CFPB records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 2659
+                },
+                {
+                  "identifier": "1070.16",
+                  "label": "\u00a7 1070.16 Timing of responses to requests for CFPB records.",
+                  "label_level": "\u00a7 1070.16",
+                  "label_description": "Timing of responses to requests for CFPB records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 3553
+                },
+                {
+                  "identifier": "1070.17",
+                  "label": "\u00a7 1070.17 Requests for expedited processing.",
+                  "label_level": "\u00a7 1070.17",
+                  "label_description": "Requests for expedited processing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 4437
+                },
+                {
+                  "identifier": "1070.18",
+                  "label": "\u00a7 1070.18 Responses to requests for CFPB records.",
+                  "label_level": "\u00a7 1070.18",
+                  "label_description": "Responses to requests for CFPB records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 5817
+                },
+                {
+                  "identifier": "1070.19",
+                  "label": "\u00a7 1070.19 Classified information.",
+                  "label_level": "\u00a7 1070.19",
+                  "label_description": "Classified information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 639
+                },
+                {
+                  "identifier": "1070.20",
+                  "label": "\u00a7 1070.20 Requests for business information provided to the CFPB.",
+                  "label_level": "\u00a7 1070.20",
+                  "label_description": "Requests for business information provided to the CFPB.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 6210
+                },
+                {
+                  "identifier": "1070.21",
+                  "label": "\u00a7 1070.21 Administrative appeals.",
+                  "label_level": "\u00a7 1070.21",
+                  "label_description": "Administrative appeals.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 5658
+                },
+                {
+                  "identifier": "1070.22",
+                  "label": "\u00a7 1070.22 Fees for processing requests for CFPB records.",
+                  "label_level": "\u00a7 1070.22",
+                  "label_description": "Fees for processing requests for CFPB records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2019-02-05T00:00:00-0500",
+                  "size": 20982
+                },
+                {
+                  "identifier": "1070.23",
+                  "label": "\u00a7 1070.23 Authority and responsibilities of the Chief FOIA Officer.",
+                  "label_level": "\u00a7 1070.23",
+                  "label_description": "Authority and responsibilities of the Chief FOIA Officer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 2610
+                }
+              ],
+              "descendant_range": "1070.10 \u2013 1070.23"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Disclosure of CFPB Information in Connection with Legal Proceedings",
+              "label_level": "Subpart C",
+              "label_description": "Disclosure of CFPB Information in Connection with Legal Proceedings",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 17367,
+              "children": [
+                {
+                  "identifier": "1070.30",
+                  "label": "\u00a7 1070.30 Purpose and scope; definitions.",
+                  "label_level": "\u00a7 1070.30",
+                  "label_description": "Purpose and scope; definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 3818
+                },
+                {
+                  "identifier": "1070.31",
+                  "label": "\u00a7 1070.31 Service of subpoenas, court orders, and other demands for CFPB information or action.",
+                  "label_level": "\u00a7 1070.31",
+                  "label_description": "Service of subpoenas, court orders, and other demands for CFPB information or action.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 3052
+                },
+                {
+                  "identifier": "1070.32",
+                  "label": "\u00a7 1070.32 Testimony and production of documents prohibited unless approved by the General Counsel.",
+                  "label_level": "\u00a7 1070.32",
+                  "label_description": "Testimony and production of documents prohibited unless approved by the General Counsel.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 840
+                },
+                {
+                  "identifier": "1070.33",
+                  "label": "\u00a7 1070.33 Procedure when testimony or production of documents is sought; general.",
+                  "label_level": "\u00a7 1070.33",
+                  "label_description": "Procedure when testimony or production of documents is sought; general.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 2229
+                },
+                {
+                  "identifier": "1070.34",
+                  "label": "\u00a7 1070.34 Procedure when response to demand is required prior to receiving instructions.",
+                  "label_level": "\u00a7 1070.34",
+                  "label_description": "Procedure when response to demand is required prior to receiving instructions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 1536
+                },
+                {
+                  "identifier": "1070.35",
+                  "label": "\u00a7 1070.35 Procedure in the event of an adverse ruling.",
+                  "label_level": "\u00a7 1070.35",
+                  "label_description": "Procedure in the event of an adverse ruling.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 921
+                },
+                {
+                  "identifier": "1070.36",
+                  "label": "\u00a7 1070.36 Considerations in determining whether the CFPB will comply with a demand or request.",
+                  "label_level": "\u00a7 1070.36",
+                  "label_description": "Considerations in determining whether the CFPB will comply with a demand or request.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 3076
+                },
+                {
+                  "identifier": "1070.37",
+                  "label": "\u00a7 1070.37 Prohibition on providing expert or opinion testimony.",
+                  "label_level": "\u00a7 1070.37",
+                  "label_description": "Prohibition on providing expert or opinion testimony.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 1895
+                }
+              ],
+              "descendant_range": "1070.30 \u2013 1070.37"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Confidential Information",
+              "label_level": "Subpart D",
+              "label_description": "Confidential Information",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 20384,
+              "children": [
+                {
+                  "identifier": "1070.40",
+                  "label": "\u00a7 1070.40 Purpose and scope.",
+                  "label_level": "\u00a7 1070.40",
+                  "label_description": "Purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2020-12-29T21:00:08-0500",
+                  "size": 354
+                },
+                {
+                  "identifier": "1070.41",
+                  "label": "\u00a7 1070.41 Non-disclosure of confidential information.",
+                  "label_level": "\u00a7 1070.41",
+                  "label_description": "Non-disclosure of confidential information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2020-12-29T21:00:08-0500",
+                  "size": 2875
+                },
+                {
+                  "identifier": "1070.42",
+                  "label": "\u00a7 1070.42 Disclosure of confidential supervisory information and confidential investigative information.",
+                  "label_level": "\u00a7 1070.42",
+                  "label_description": "Disclosure of confidential supervisory information and confidential investigative information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2024-12-02T18:40:36-0500",
+                  "size": 3642
+                },
+                {
+                  "identifier": "1070.43",
+                  "label": "\u00a7 1070.43 Disclosure of confidential information to agencies.",
+                  "label_level": "\u00a7 1070.43",
+                  "label_description": "Disclosure of confidential information to agencies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2020-12-29T21:00:08-0500",
+                  "size": 3669
+                },
+                {
+                  "identifier": "1070.44",
+                  "label": "\u00a7 1070.44 Disclosure of confidential consumer complaint information.",
+                  "label_level": "\u00a7 1070.44",
+                  "label_description": "Disclosure of confidential consumer complaint information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2020-12-29T21:00:08-0500",
+                  "size": 584
+                },
+                {
+                  "identifier": "1070.45",
+                  "label": "\u00a7 1070.45 Affirmative disclosure of confidential information.",
+                  "label_level": "\u00a7 1070.45",
+                  "label_description": "Affirmative disclosure of confidential information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2020-12-29T21:00:08-0500",
+                  "size": 2115
+                },
+                {
+                  "identifier": "1070.46",
+                  "label": "\u00a7 1070.46 Other disclosures of confidential information.",
+                  "label_level": "\u00a7 1070.46",
+                  "label_description": "Other disclosures of confidential information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2020-12-29T21:00:08-0500",
+                  "size": 1087
+                },
+                {
+                  "identifier": "1070.47",
+                  "label": "\u00a7 1070.47 Other rules regarding the disclosure of confidential information.",
+                  "label_level": "\u00a7 1070.47",
+                  "label_description": "Other rules regarding the disclosure of confidential information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5464
+                },
+                {
+                  "identifier": "1070.48",
+                  "label": "\u00a7 1070.48 Disclosure of confidential information by the Inspector General.",
+                  "label_level": "\u00a7 1070.48",
+                  "label_description": "Disclosure of confidential information by the Inspector General.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2020-12-29T21:00:08-0500",
+                  "size": 594
+                }
+              ],
+              "descendant_range": "1070.40 \u2013 1070.48"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E\u2014Privacy Act",
+              "label_level": "Subpart E",
+              "label_description": "Privacy Act",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 24290,
+              "children": [
+                {
+                  "identifier": "1070.50",
+                  "label": "\u00a7 1070.50 Purpose and scope; definitions.",
+                  "label_level": "\u00a7 1070.50",
+                  "label_description": "Purpose and scope; definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2021-09-02T22:10:05-0400",
+                  "size": 2696
+                },
+                {
+                  "identifier": "1070.51",
+                  "label": "\u00a7 1070.51 Authority and responsibilities of the Chief Privacy Officer.",
+                  "label_level": "\u00a7 1070.51",
+                  "label_description": "Authority and responsibilities of the Chief Privacy Officer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 718
+                },
+                {
+                  "identifier": "1070.52",
+                  "label": "\u00a7 1070.52 Fees.",
+                  "label_level": "\u00a7 1070.52",
+                  "label_description": "Fees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 736
+                },
+                {
+                  "identifier": "1070.53",
+                  "label": "\u00a7 1070.53 Request for access to records.",
+                  "label_level": "\u00a7 1070.53",
+                  "label_description": "Request for access to records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2021-09-02T22:10:05-0400",
+                  "size": 4134
+                },
+                {
+                  "identifier": "1070.54",
+                  "label": "\u00a7 1070.54 CFPB procedures for responding to a request for access.",
+                  "label_level": "\u00a7 1070.54",
+                  "label_description": "CFPB procedures for responding to a request for access.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 1389
+                },
+                {
+                  "identifier": "1070.55",
+                  "label": "\u00a7 1070.55 Special procedures for medical records.",
+                  "label_level": "\u00a7 1070.55",
+                  "label_description": "Special procedures for medical records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 751
+                },
+                {
+                  "identifier": "1070.56",
+                  "label": "\u00a7 1070.56 Request for amendment of records.",
+                  "label_level": "\u00a7 1070.56",
+                  "label_description": "Request for amendment of records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 1575
+                },
+                {
+                  "identifier": "1070.57",
+                  "label": "\u00a7 1070.57 CFPB review of a request for amendment of records.",
+                  "label_level": "\u00a7 1070.57",
+                  "label_description": "CFPB review of a request for amendment of records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1273
+                },
+                {
+                  "identifier": "1070.58",
+                  "label": "\u00a7 1070.58 Appeal of adverse determination of request for access or amendment.",
+                  "label_level": "\u00a7 1070.58",
+                  "label_description": "Appeal of adverse determination of request for access or amendment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 2135
+                },
+                {
+                  "identifier": "1070.59",
+                  "label": "\u00a7 1070.59 Restrictions on disclosure.",
+                  "label_level": "\u00a7 1070.59",
+                  "label_description": "Restrictions on disclosure.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 736
+                },
+                {
+                  "identifier": "1070.60",
+                  "label": "\u00a7 1070.60 Exempt records.",
+                  "label_level": "\u00a7 1070.60",
+                  "label_description": "Exempt records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 1579
+                },
+                {
+                  "identifier": "1070.61",
+                  "label": "\u00a7 1070.61 Training; rules of conduct; penalties for non-compliance.",
+                  "label_level": "\u00a7 1070.61",
+                  "label_description": "Training; rules of conduct; penalties for non-compliance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 4942
+                },
+                {
+                  "identifier": "1070.62",
+                  "label": "\u00a7 1070.62 Preservation of records.",
+                  "label_level": "\u00a7 1070.62",
+                  "label_description": "Preservation of records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 686
+                },
+                {
+                  "identifier": "1070.63",
+                  "label": "\u00a7 1070.63 Use and collection of Social Security numbers.",
+                  "label_level": "\u00a7 1070.63",
+                  "label_description": "Use and collection of Social Security numbers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2018-10-16T01:00:00-0400",
+                  "size": 940
+                }
+              ],
+              "descendant_range": "1070.50 \u2013 1070.63"
+            }
+          ],
+          "descendant_range": "1070.1 \u2013 1070.63"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

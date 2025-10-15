@@ -1,0 +1,76 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37740998,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII\u2014National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2872127,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2613239,
+          "children": [
+            {
+              "identifier": "700",
+              "label": "Part 700\u2014Definitions",
+              "label_level": "Part 700",
+              "label_description": "Definitions",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 6491,
+              "children": [
+                {
+                  "identifier": "700.1",
+                  "label": "\u00a7 700.1 Scope.",
+                  "label_level": "\u00a7 700.1",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 448
+                },
+                {
+                  "identifier": "700.2",
+                  "label": "\u00a7 700.2 Definitions.",
+                  "label_level": "\u00a7 700.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-11-22T18:30:10-0500",
+                  "size": 6043
+                }
+              ],
+              "descendant_range": "700.1 \u2013 700.2"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

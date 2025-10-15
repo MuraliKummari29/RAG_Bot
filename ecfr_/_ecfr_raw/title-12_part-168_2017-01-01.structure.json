@@ -1,0 +1,103 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4823368,
+      "children": [
+        {
+          "identifier": "168",
+          "label": "Part 168 - Security Procedures",
+          "label_level": "Part 168",
+          "label_description": "Security Procedures",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 5872,
+          "children": [
+            {
+              "identifier": "168.1",
+              "label": "\u00a7 168.1 Authority, purpose, and scope.",
+              "label_level": "\u00a7 168.1",
+              "label_description": "Authority, purpose, and scope.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1459
+            },
+            {
+              "identifier": "168.2",
+              "label": "\u00a7 168.2 Designation of security officer.",
+              "label_level": "\u00a7 168.2",
+              "label_description": "Designation of security officer.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 635
+            },
+            {
+              "identifier": "168.3",
+              "label": "\u00a7 168.3 Security program.",
+              "label_level": "\u00a7 168.3",
+              "label_description": "Security program.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2625
+            },
+            {
+              "identifier": "168.4",
+              "label": "\u00a7 168.4 Report.",
+              "label_level": "\u00a7 168.4",
+              "label_description": "Report.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 431
+            },
+            {
+              "identifier": "168.5",
+              "label": "\u00a7 168.5 Protection of customer information.",
+              "label_level": "\u00a7 168.5",
+              "label_description": "Protection of customer information.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 722
+            }
+          ],
+          "descendant_range": "168.1 \u2013 168.5"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

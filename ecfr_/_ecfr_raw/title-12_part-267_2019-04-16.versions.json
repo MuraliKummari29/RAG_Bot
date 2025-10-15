@@ -1,0 +1,102 @@
+{
+  "content_versions": [
+    {
+      "date": "2019-04-16",
+      "amendment_date": "2019-04-16",
+      "issue_date": "2019-04-17",
+      "identifier": "267.1",
+      "name": "\u00a7 267.1   Purpose and scope.",
+      "part": "267",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-04-16",
+      "amendment_date": "2019-04-16",
+      "issue_date": "2019-04-17",
+      "identifier": "267.2",
+      "name": "\u00a7 267.2   Definitions.",
+      "part": "267",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-04-16",
+      "amendment_date": "2019-04-16",
+      "issue_date": "2019-04-17",
+      "identifier": "267.3",
+      "name": "\u00a7 267.3   Referral of debts for collection action, including offset.",
+      "part": "267",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-04-16",
+      "amendment_date": "2019-04-16",
+      "issue_date": "2019-04-17",
+      "identifier": "267.4",
+      "name": "\u00a7 267.4   Administrative wage garnishment.",
+      "part": "267",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-04-16",
+      "amendment_date": "2019-04-16",
+      "issue_date": "2019-04-17",
+      "identifier": "267.5",
+      "name": "\u00a7 267.5   Salary offset.",
+      "part": "267",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-04-16",
+      "amendment_date": "2019-04-16",
+      "issue_date": "2019-04-17",
+      "identifier": "267.6",
+      "name": "\u00a7 267.6   Interest, penalties, and administrative costs.",
+      "part": "267",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-04-16",
+      "amendment_date": "2019-04-16",
+      "issue_date": "2023-03-29",
+      "identifier": "267.5",
+      "name": "\u00a7 267.5   Salary offset.",
+      "part": "267",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "267",
+    "result_count": "7",
+    "latest_amendment_date": "2019-04-16",
+    "latest_issue_date": "2023-03-29"
+  }
+}

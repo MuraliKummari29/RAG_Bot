@@ -1,0 +1,123 @@
+
+<div class="part" id="part-37"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-12-09/title-17/part-37&quot;,&quot;citation&quot;:&quot;17 CFR Part 37&quot;}">PART 37—SWAP EXECUTION FACILITIES
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/7/1a" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 1a</a>, <a href="https://www.govinfo.gov/link/uscode/7/2" class="usc external" target="_blank" rel="noopener noreferrer">2</a>, <a href="https://www.govinfo.gov/link/uscode/7/5" class="usc external" target="_blank" rel="noopener noreferrer">5</a>, <a href="https://www.govinfo.gov/link/uscode/7/6" class="usc external" target="_blank" rel="noopener noreferrer">6</a>, <a href="https://www.govinfo.gov/link/uscode/7/6c" class="usc external" target="_blank" rel="noopener noreferrer">6c</a>, <a href="https://www.govinfo.gov/link/uscode/7/7" class="usc external" target="_blank" rel="noopener noreferrer">7</a>, <a href="https://www.govinfo.gov/link/uscode/7/7a-2" class="usc external" target="_blank" rel="noopener noreferrer">7a-2</a>, <a href="https://www.govinfo.gov/link/uscode/7/7b-3" class="usc external" target="_blank" rel="noopener noreferrer">7b-3</a>, and <a href="https://www.govinfo.gov/link/uscode/7/12a" class="usc external" target="_blank" rel="noopener noreferrer">12a</a>, as amended by Titles VII and VIII of the Dodd-Frank Wall Street Reform and Consumer Protection Act, <a href="https://www.govinfo.gov/link/plaw/111/public/203" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 111-203</a>, 124 Stat. 1376.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/78-FR-33582" class="fr-reference" data-reference="78 FR 33582">78 FR 33582</a>, June 4, 2013, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-12-09/title-17/part-37/subpart-A&quot;,&quot;citation&quot;:&quot;17 CFR Part 37 Subpart A&quot;}">Subpart A—General Provisions</h2>
+<div class="section" id="37.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-12-09/title-17/section-37.1","citation":"17 CFR 37.1"}'>§ 37.1 Scope.</h4>
+<p>The provisions of this part shall apply to every swap execution facility that is registered or is applying to become registered as a swap execution facility under section 5h of the Commodity Exchange Act (“the Act”); provided, however, nothing in this provision affects the eligibility of swap execution facilities to operate under the provisions of <a href="/on/2024-12-09/title-17/part-38" class="cfr external">parts 38</a> or <a href="/on/2024-12-09/title-17/part-49" class="cfr external">49 of this chapter</a>.</p>
+</div>
+
+<div class="section" id="37.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-12-09/title-17/section-37.2","citation":"17 CFR 37.2"}'>§ 37.2 Applicable provisions.</h4>
+<p>A swap execution facility shall comply with the requirements of this part and all other applicable Commission regulations, including <a href="/on/2024-12-09/title-17/section-1.60" class="cfr external">§ 1.60</a> and <a href="/on/2024-12-09/title-17/part-9" class="cfr external">part 9 of this chapter</a>, and including any related definitions and cross-referenced sections.</p>
+</div>
+
+<div class="section" id="37.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-12-09/title-17/section-37.3","citation":"17 CFR 37.3"}'>§ 37.3 Requirements and procedures for registration.</h4>
+<div id="p-37.3(a)">
+<p class="indent-1" data-title="37.3(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Requirements for registration.</em> </p>
+<div id="p-37.3(a)(1)">
+<p class="indent-2" data-title="37.3(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Any person operating a facility that offers a trading system or platform in which more than one market participant has the ability to execute or trade swaps with more than one other market participant on the system or platform shall register the facility as a swap execution facility under this part or as a designated contract market under <a href="/on/2024-12-09/title-17/part-38" class="cfr external">part 38 of this chapter</a>.</p>
+</div>
+<div id="p-37.3(a)(2)">
+<p class="indent-2" data-title="37.3(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Minimum trading functionality.</em>  A swap execution facility shall, at a minimum, offer an Order Book as defined in <a href="/on/2024-12-09/title-17/section-37.3#p-37.3(a)(3)" class="cfr external">paragraph (a)(3)</a> of this section.</p>
+</div>
+<div id="p-37.3(a)(3)">
+<p class="indent-2" data-title="37.3(a)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> <em class="paragraph-heading">Order book</em>  means:</p>
+<div id="p-37.3(a)(3)(i)">
+<p class="indent-3" data-title="37.3(a)(3)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> An electronic trading facility, as that term is defined in section 1a(16) of the Act;</p>
+</div>
+<div id="p-37.3(a)(3)(ii)">
+<p class="indent-3" data-title="37.3(a)(3)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> A trading facility, as that term is defined in section 1a(51) of the Act; or</p>
+</div>
+<div id="p-37.3(a)(3)(iii)">
+<p class="indent-3" data-title="37.3(a)(3)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> A trading system or platform in which all market participants in the trading system or platform have the ability to enter multiple bids and offers, observe or receive bids and offers entered by other market participants, and transact on such bids and offers.</p>
+</div>
+</div>
+<div id="p-37.3(a)(4)">
+<p class="indent-2" data-title="37.3(a)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> A swap execution facility is not required to provide an order book under this section for transactions defined in <a href="/on/2024-12-09/title-17/section-37.9#p-37.9(d)(2)" class="cfr external">§ 37.9(d)(2)</a>, <a href="/on/2024-12-09/title-17/section-37.9#p-37.9(d)(3)" class="cfr external">(3)</a>, and <a href="/on/2024-12-09/title-17/section-37.9#p-37.9(d)(4)" class="cfr external">(4)</a>, except that a swap execution facility must provide an order book under this section for Required Transactions that are components of transactions defined in <a href="/on/2024-12-09/title-17/part-37/section-37.9#p-37.9(d)(2)" class="cfr external">§ 37.9(d)(2)</a>, <a href="/on/2024-12-09/title-17/part-37/section-37.9#p-37.9(d)(3)" class="cfr external">(3)</a>, and <a href="/on/2024-12-09/title-17/part-37/section-37.9#p-37.9(d)(4)" class="cfr external">(4) of this part</a> when such Required Transactions are not executed as components of transactions defined in <a href="/on/2024-12-09/title-17/section-37.9#p-37.9(d)(2)" class="cfr external">§ 37.9(d)(2)</a>, <a href="/on/2024-12-09/title-17/section-37.9#p-37.9(d)(3)" class="cfr external">(3)</a>, and <a href="/on/2024-12-09/title-17/section-37.9#p-37.9(d)(4)" class="cfr external">(4)</a>.</p>
+</div>
+</div>
+<div id="p-37.3(b)">
+<p class="indent-1" data-title="37.3(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Procedures for full registration.</em> </p>
+<div id="p-37.3(b)(1)">
+<p class="indent-2" data-title="37.3(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> An applicant requesting registration as a swap execution facility shall:</p>
+<div id="p-37.3(b)(1)(i)">
+<p class="indent-3" data-title="37.3(b)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> File electronically a complete Form SEF as set forth in appendix A to this part, or any successor forms, and all information and documentation described in such forms with the Secretary of the Commission in the form and manner specified by the Commission;</p>
+</div>
+<div id="p-37.3(b)(1)(ii)">
+<p class="indent-3" data-title="37.3(b)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Provide to the Commission, upon the Commission's request, any additional information and documentation necessary to review an application; and</p>
+</div>
+<div id="p-37.3(b)(1)(iii)">
+<p class="indent-3" data-title="37.3(b)(1)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Request from the Commission a unique, extensible, alphanumeric code for the purpose of identifying the swap execution facility pursuant to <a href="/on/2024-12-09/title-17/part-45" class="cfr external">part 45 of this chapter</a>.</p>
+</div>
+</div>
+<div id="p-37.3(b)(2)">
+<p class="indent-2" data-title="37.3(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Request for confidential treatment.</em> </p>
+<div id="p-37.3(b)(2)(i)">
+<p class="indent-3" data-title="37.3(b)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> An applicant requesting registration as a swap execution facility shall identify with particularity any information in the application that will be subject to a request for confidential treatment pursuant to <a href="/on/2024-12-09/title-17/section-145.9" class="cfr external">§ 145.9 of this chapter</a>.</p>
+</div>
+<div id="p-37.3(b)(2)(ii)">
+<p class="indent-3" data-title="37.3(b)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Section 40.8 of this chapter sets forth those sections of the application that will be made publicly available, notwithstanding a request for confidential treatment pursuant to <a href="/on/2024-12-09/title-17/section-145.9" class="cfr external">§ 145.9 of this chapter</a>.</p>
+</div>
+</div>
+<div id="p-37.3(b)(3)">
+<p class="indent-2" data-title="37.3(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> <em class="paragraph-heading">Amendment of application prior or subsequent to full registration.</em>  An applicant amending a pending application for registration as a swap execution facility or requesting an amendment to an order of registration shall file an amended application electronically with the Secretary of the Commission in the manner specified by the Commission. A swap execution facility shall file any amendment to an application subsequent to registration as a submission under <a href="/on/2024-12-09/title-17/part-40" class="cfr external">part 40 of this chapter</a> or as specified by the Commission.</p>
+</div>
+<div id="p-37.3(b)(4)">
+<p class="indent-2" data-title="37.3(b)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> <em class="paragraph-heading">Effect of incomplete application.</em>  If an application is incomplete pursuant to <a href="/on/2024-12-09/title-17/section-37.3#p-37.3(b)(1)" class="cfr external">paragraph (b)(1)</a> of this section, the Commission shall notify the applicant that its application will not be deemed to have been submitted for purposes of the Commission's review.</p>
+</div>
+<div id="p-37.3(b)(5)">
+<p class="indent-2" data-title="37.3(b)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> <em class="paragraph-heading">Commission review period.</em>  For an applicant who submits its application for registration as a swap execution facility on or after August 5, 2015 the Commission shall review such application pursuant to the 180-day timeframe and procedures specified in section 6(a) of the Act.</p>
+</div>
+<div id="p-37.3(b)(6)">
+<p class="indent-2" data-title="37.3(b)(6)"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> <em class="paragraph-heading">Commission determination.</em> </p>
+<div id="p-37.3(b)(6)(i)">
+<p class="indent-3" data-title="37.3(b)(6)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> The Commission shall issue an order granting registration upon a Commission determination, in its own discretion, that the applicant has demonstrated compliance with the Act and the Commission's regulations applicable to swap execution facilities. If deemed appropriate, the Commission may issue an order granting registration subject to conditions.</p>
+</div>
+<div id="p-37.3(b)(6)(ii)">
+<p class="indent-3" data-title="37.3(b)(6)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> The Commission may issue an order denying registration upon a Commission determination, in its own discretion, that the applicant has not demonstrated compliance with the Act and the Commission's regulations applicable to swap execution facilities.</p>
+</div>
+</div>
+</div>
+<div id="p-37.3(c)">
+<p class="indent-1" data-title="37.3(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Temporary registration.</em>  An applicant seeking registration as a swap execution facility may request that the Commission grant the applicant temporary registration by complying with the requirements in <a href="/on/2024-12-09/title-17/section-37.3#p-37.3(c)(1)" class="cfr external">paragraph (c)(1)</a> of this section.</p>
+<div id="p-37.3(c)(1)">
+<p class="indent-2" data-title="37.3(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Requirements for temporary registration.</em>  The Commission shall grant a request for temporary registration upon a Commission determination that the applicant has:</p>
+<div id="p-37.3(c)(1)(i)">
+<p class="indent-3" data-title="37.3(c)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Completed all of the requirements under <a href="/on/2024-12-09/title-17/section-37.3#p-37.3(b)(1)(i)" class="cfr external">paragraph (b)(1)(i)</a> of this section; and</p>
+</div>
+<div id="p-37.3(c)(1)(ii)">
+<p class="indent-3" data-title="37.3(c)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Submitted a notice to the Commission, concurrent with the filing of the application under <a href="/on/2024-12-09/title-17/section-37.3#p-37.3(b)(1)(i)" class="cfr external">paragraph (b)(1)(i)</a> of this section, requesting that the Commission grant the applicant temporary registration. An applicant that is currently operating a swaps-trading platform in reliance upon either an exemption granted by the Commission or some form of no-action relief granted by the Commission staff shall include in such notice a certification that the applicant is operating pursuant to such exemption or no-action relief.</p>
+</div>
+<div id="p-37.3(c)(1)(iii)">
+<p class="indent-3" data-title="37.3(c)(1)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> The Commission may deny a request for temporary registration upon a Commission determination that the applicant has not met the requirements under <a href="/on/2024-12-09/title-17/section-37.3#p-37.3(c)(1)(i)" class="cfr external">paragraphs (c)(1)(i)</a> and <a href="/on/2024-12-09/title-17/section-37.3#p-37.3(c)(1)(ii)" class="cfr external">(c)(1)(ii)</a> of this section.</p>
+</div>
+</div>
+<div id="p-37.3(c)(2)">
+<p class="indent-2" data-title="37.3(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Operation pursuant to a grant of temporary registration.</em>  An applicant may operate as a swap execution facility under temporary registration upon receipt of a notice from the Commission granting such temporary registration, but in no case may begin operating as a temporarily registered swap execution facility before August 5, 2013.</p>
+</div>
+<div id="p-37.3(c)(3)">
+<p class="indent-2" data-title="37.3(c)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> <em class="paragraph-heading">Expiration of temporary registration.</em>  The temporary registration for a swap execution facility shall expire on the earlier of the date that:</p>
+<div id="p-37.3(c)(3)(i)">
+<p class="indent-3" data-title="37.3(c)(3)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> The Commission grants or denies registration of the swap execution facility as provided under <a href="/on/2024-12-09/title-17/section-37.3#p-37.3(b)" class="cfr external">paragraph (b)</a> of this section;</p>
+</div>
+<div id="p-37.3(c)(3)(ii)">
+<p class="indent-3" data-title="37.3(c)(3)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> The swap execution facility withdraws its application for registration pursuant to <a href="/on/2024-12-09/title-17/section-37.3#p-37.3(f)" class="cfr external">paragraph (f)</a> of this section; or</p>
+</div>
+<div id="p-37.3(c)(3)(iii)">
+<p class="indent-3" data-title="37.3(c)(3)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Temporary registration terminates pursuant to <a href="/on/2024-12-09/title-17/section-37.3#p-37.3(c)(5)" class="cfr external">paragraph (c)(5)</a> of this section.</p>
+</div>
+</div>
+<div id="p-37.3(c)(4)">
+<p class="indent-2" data-title="37.3(c)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> <em class="paragraph-heading">Effect of temporary registration.</em>  A grant of temporary registration by the Commission does not affect the right of the Commission to grant or deny registration as provided under <a href="/on/2024-12-09/title-17/section-37.3#p-37.3(b)" class="cfr external">paragraph (b)</a> of this section.</p>
+</div>
+<div id="p-37.3(c)(5)">
+<p class="indent-2" data-title="37.3(c)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> <em class="paragraph-heading">Termination of temporary registration.</em>  <a href="/on/2024-12-09/title-17/section-37.3#p-37.3(c)" class="cfr external">Paragraph (c)</a> of this section shall terminate two years from the effective date of this regulation except as provided for under <a href="/on/2024-12-09/title-17/section-37.3#p-37.3(c)(6)" class="cfr external">paragraph (c)(6)</a> of this section and except for an applicant who requested that the Commission grant the applicant temporary registration by complying with the requirements in <a href="/on/2024-12-09/title-17/section-37.3#p-37.3(c)(1)" class="cfr external">paragraph (c)(1)</a> of this section before the termination of <a href="/on/2024-12-09/title-17/section-37.3#p-37.3(c)" class="cfr external">paragraph (c)</a> of this section and has not been granted or denied registration under <a href="/on/2024-12-09/title-17/section-37.3#p-37.3(b)(6)" class="cfr external">paragraph (b)(6)</a> of this section by the time of the termination of <a href="/on/2024-12-09/title-17/section-37.3#p-37.3(c)" class="cfr external">paragraph (c)</a> of this section. Such an applicant may operate as a swap execution facility u

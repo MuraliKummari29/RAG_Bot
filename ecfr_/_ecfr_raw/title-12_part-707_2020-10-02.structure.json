@@ -1,0 +1,232 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37403384,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2750476,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2497994,
+          "children": [
+            {
+              "identifier": "707",
+              "label": "Part 707 - Truth in Savings",
+              "label_level": "Part 707",
+              "label_description": "Truth in Savings",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 289016,
+              "children": [
+                {
+                  "identifier": "707.1",
+                  "label": "\u00a7 707.1 Authority, purpose, coverage and effect on State laws.",
+                  "label_level": "\u00a7 707.1",
+                  "label_description": "Authority, purpose, coverage and effect on State laws.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2127
+                },
+                {
+                  "identifier": "707.2",
+                  "label": "\u00a7 707.2 Definitions.",
+                  "label_level": "\u00a7 707.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-03-05T17:00:05-0500",
+                  "size": 7847
+                },
+                {
+                  "identifier": "707.3",
+                  "label": "\u00a7 707.3 General disclosure requirements.",
+                  "label_level": "\u00a7 707.3",
+                  "label_description": "General disclosure requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4410
+                },
+                {
+                  "identifier": "707.4",
+                  "label": "\u00a7 707.4 Account disclosures.",
+                  "label_level": "\u00a7 707.4",
+                  "label_description": "Account disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 9071
+                },
+                {
+                  "identifier": "707.5",
+                  "label": "\u00a7 707.5 Subsequent disclosures.",
+                  "label_level": "\u00a7 707.5",
+                  "label_description": "Subsequent disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3936
+                },
+                {
+                  "identifier": "707.6",
+                  "label": "\u00a7 707.6 Periodic statement disclosures.",
+                  "label_level": "\u00a7 707.6",
+                  "label_description": "Periodic statement disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2417
+                },
+                {
+                  "identifier": "707.7",
+                  "label": "\u00a7 707.7 Payment of dividends.",
+                  "label_level": "\u00a7 707.7",
+                  "label_description": "Payment of dividends.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1686
+                },
+                {
+                  "identifier": "707.8",
+                  "label": "\u00a7 707.8 Advertising.",
+                  "label_level": "\u00a7 707.8",
+                  "label_description": "Advertising.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6667
+                },
+                {
+                  "identifier": "707.9",
+                  "label": "\u00a7 707.9 Enforcement and record retention.",
+                  "label_level": "\u00a7 707.9",
+                  "label_description": "Enforcement and record retention.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1170
+                },
+                {
+                  "identifier": "707.10",
+                  "label": "\u00a7 707.10 [Reserved]",
+                  "label_level": "\u00a7 707.10",
+                  "label_description": "\u00a7 707.10 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 220
+                },
+                {
+                  "identifier": "707.11",
+                  "label": "\u00a7 707.11 Additional disclosure requirements for overdraft services.",
+                  "label_level": "\u00a7 707.11",
+                  "label_description": "Additional disclosure requirements for overdraft services.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5416
+                },
+                {
+                  "identifier": "Appendix A to Part 707",
+                  "label": "Appendix A to Part 707 - Annual Percentage Yield Calculation\n",
+                  "label_level": "Appendix A to Part 707",
+                  "label_description": "Annual Percentage Yield Calculation\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 23756
+                },
+                {
+                  "identifier": "Appendix B to Part 707",
+                  "label": "Appendix B to Part 707 - Model Clauses and Sample Forms\n",
+                  "label_level": "Appendix B to Part 707",
+                  "label_description": "Model Clauses and Sample Forms\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-10-05T22:00:08-0400",
+                  "size": 82342
+                },
+                {
+                  "identifier": "Appendix C to Part 707",
+                  "label": "Appendix C to Part 707 - Official Staff Interpretations\n",
+                  "label_level": "Appendix C to Part 707",
+                  "label_description": "Official Staff Interpretations\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-10-05T22:00:08-0400",
+                  "size": 137951
+                }
+              ],
+              "descendant_range": "707.1 \u2013 707.11"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

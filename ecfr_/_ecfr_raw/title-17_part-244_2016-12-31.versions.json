@@ -1,0 +1,50 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "244.100",
+      "name": "\u00a7 244.100   General rules regarding disclosure of non-GAAP financial measures.",
+      "part": "244",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "244.101",
+      "name": "\u00a7 244.101   Definitions.",
+      "part": "244",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "244.102",
+      "name": "\u00a7 244.102   No effect on antifraud liability.",
+      "part": "244",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "17",
+    "part": "244",
+    "result_count": "3",
+    "latest_amendment_date": "2016-12-31",
+    "latest_issue_date": "2016-12-31"
+  }
+}

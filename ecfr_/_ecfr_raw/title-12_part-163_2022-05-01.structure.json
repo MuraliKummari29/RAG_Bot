@@ -1,0 +1,345 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36888299,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4583915,
+      "children": [
+        {
+          "identifier": "163",
+          "label": "Part 163 - Savings Associations - Operations",
+          "label_level": "Part 163",
+          "label_description": "Savings Associations - Operations",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 55584,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A - Accounts",
+              "label_level": "Subpart A",
+              "label_description": "Accounts",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 651,
+              "children": [
+                {
+                  "identifier": "163.4",
+                  "label": "\u00a7 163.4 [Reserved]",
+                  "label_level": "\u00a7 163.4",
+                  "label_description": "\u00a7 163.4 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 216
+                },
+                {
+                  "identifier": "163.5",
+                  "label": "\u00a7 163.5 Securities: Statement of non-insurance.",
+                  "label_level": "\u00a7 163.5",
+                  "label_description": "Securities: Statement of non-insurance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 435
+                }
+              ],
+              "descendant_range": "163.4 \u2013 163.5"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B - Operation and Structure",
+              "label_level": "Subpart B",
+              "label_description": "Operation and Structure",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 5392,
+              "children": [
+                {
+                  "identifier": "163.27",
+                  "label": "\u00a7 163.27 Advertising.",
+                  "label_level": "\u00a7 163.27",
+                  "label_description": "Advertising.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 554
+                },
+                {
+                  "identifier": "163.33",
+                  "label": "\u00a7 163.33 Directors, officers, and employees.",
+                  "label_level": "\u00a7 163.33",
+                  "label_description": "Directors, officers, and employees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1144
+                },
+                {
+                  "identifier": "163.36",
+                  "label": "\u00a7 163.36 Tying restriction exception.",
+                  "label_level": "\u00a7 163.36",
+                  "label_description": "Tying restriction exception.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 340
+                },
+                {
+                  "identifier": "163.39",
+                  "label": "\u00a7 163.39 [Reserved]",
+                  "label_level": "\u00a7 163.39",
+                  "label_description": "\u00a7 163.39 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-08-14T20:00:11-0400",
+                  "size": 220
+                },
+                {
+                  "identifier": "163.47",
+                  "label": "\u00a7 163.47 Pension plans.",
+                  "label_level": "\u00a7 163.47",
+                  "label_description": "Pension plans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-08-14T20:00:11-0400",
+                  "size": 3134
+                }
+              ],
+              "descendant_range": "163.27 \u2013 163.47"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C - Securities and Borrowings",
+              "label_level": "Subpart C",
+              "label_description": "Securities and Borrowings",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 17906,
+              "children": [
+                {
+                  "identifier": "163.74",
+                  "label": "\u00a7 163.74 Mutual capital certificates.",
+                  "label_level": "\u00a7 163.74",
+                  "label_description": "Mutual capital certificates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-01-07T03:30:06-0500",
+                  "size": 10301
+                },
+                {
+                  "identifier": "163.76",
+                  "label": "\u00a7 163.76 Offers and sales of securities at an office of a Federal savings association.",
+                  "label_level": "\u00a7 163.76",
+                  "label_description": "Offers and sales of securities at an office of a Federal savings association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-08-14T20:00:11-0400",
+                  "size": 4447
+                },
+                {
+                  "identifier": "163.80",
+                  "label": "\u00a7 163.80 Borrowing limitations.",
+                  "label_level": "\u00a7 163.80",
+                  "label_description": "Borrowing limitations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-08-14T20:00:11-0400",
+                  "size": 3158
+                }
+              ],
+              "descendant_range": "163.74 \u2013 163.80"
+            },
+            {
+              "identifier": "D-E",
+              "label": "Subparts D-E [Reserved]",
+              "label_level": "Subparts D-E",
+              "label_description": "Subparts D-E [Reserved]",
+              "reserved": true,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "F",
+              "label": "Subpart F - Financial Management Policies",
+              "label_level": "Subpart F",
+              "label_description": "Financial Management Policies",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 9544,
+              "children": [
+                {
+                  "identifier": "163.170",
+                  "label": "\u00a7 163.170 Examinations and audits; appraisals; establishment and maintenance of records.",
+                  "label_level": "\u00a7 163.170",
+                  "label_description": "Examinations and audits; appraisals; establishment and maintenance of records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4604
+                },
+                {
+                  "identifier": "163.171",
+                  "label": "\u00a7 163.171 [Reserved]",
+                  "label_level": "\u00a7 163.171",
+                  "label_description": "\u00a7 163.171 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 224
+                },
+                {
+                  "identifier": "163.172",
+                  "label": "\u00a7 163.172 Financial derivatives.",
+                  "label_level": "\u00a7 163.172",
+                  "label_description": "Financial derivatives.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-04-05T01:00:00-0400",
+                  "size": 3355
+                },
+                {
+                  "identifier": "163.176",
+                  "label": "\u00a7 163.176 Interest-rate-risk-management procedures.",
+                  "label_level": "\u00a7 163.176",
+                  "label_description": "Interest-rate-risk-management procedures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1361
+                }
+              ],
+              "descendant_range": "163.170 \u2013 163.176"
+            },
+            {
+              "identifier": "G",
+              "label": "Subpart G - Reporting and Bonding",
+              "label_level": "Subpart G",
+              "label_description": "Reporting and Bonding",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 22091,
+              "children": [
+                {
+                  "identifier": "163.180",
+                  "label": "\u00a7 163.180 Suspicious Activity Reports and other reports and statements.",
+                  "label_level": "\u00a7 163.180",
+                  "label_description": "Suspicious Activity Reports and other reports and statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2022-05-03T22:00:09-0400",
+                  "size": 19616
+                },
+                {
+                  "identifier": "163.200",
+                  "label": "\u00a7 163.200 Conflicts of interest.",
+                  "label_level": "\u00a7 163.200",
+                  "label_description": "Conflicts of interest.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1235
+                },
+                {
+                  "identifier": "163.201",
+                  "label": "\u00a7 163.201 Corporate opportunity.",
+                  "label_level": "\u00a7 163.201",
+                  "label_description": "Corporate opportunity.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1240
+                }
+              ],
+              "descendant_range": "163.180 \u2013 163.201"
+            }
+          ],
+          "descendant_range": "163.4 \u2013 163.201"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

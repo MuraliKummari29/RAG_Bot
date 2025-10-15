@@ -1,0 +1,116 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17246626,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5974024,
+      "children": [
+        {
+          "identifier": "16",
+          "label": "Part 16\u2014Reports by Contract Markets and Swap Execution Facilities",
+          "label_level": "Part 16",
+          "label_description": "Reports by Contract Markets and Swap Execution Facilities",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 15303,
+          "children": [
+            {
+              "identifier": "16.00",
+              "label": "\u00a7 16.00 Clearing member reports.",
+              "label_level": "\u00a7 16.00",
+              "label_description": "Clearing member reports.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3318
+            },
+            {
+              "identifier": "16.01",
+              "label": "\u00a7 16.01 Publication of market data on futures, swaps and options thereon: trading volume, open contracts, prices, and critical dates.",
+              "label_level": "\u00a7 16.01",
+              "label_description": "Publication of market data on futures, swaps and options thereon: trading volume, open contracts, prices, and critical dates.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-06-02T01:00:00-0400",
+              "size": 7821
+            },
+            {
+              "identifier": "16.02",
+              "label": "\u00a7 16.02 Daily trade and supporting data reports.",
+              "label_level": "\u00a7 16.02",
+              "label_description": "Daily trade and supporting data reports.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1069
+            },
+            {
+              "identifier": "16.03-16.05",
+              "label": "\u00a7\u00a7 16.03-16.05 [Reserved]",
+              "label_level": "\u00a7\u00a7 16.03-16.05",
+              "label_description": "\u00a7\u00a7 16.03-16.05 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 242
+            },
+            {
+              "identifier": "16.06",
+              "label": "\u00a7 16.06 Errors or omissions.",
+              "label_level": "\u00a7 16.06",
+              "label_description": "Errors or omissions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 629
+            },
+            {
+              "identifier": "16.07",
+              "label": "\u00a7 16.07 Delegation of authority to the Director of the Division of Data and to the Director of the Division of Market Oversight.",
+              "label_level": "\u00a7 16.07",
+              "label_description": "Delegation of authority to the Director of the Division of Data and to the Director of the Division of Market Oversight.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 2224
+            }
+          ],
+          "descendant_range": "16.00 \u2013 16.07"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

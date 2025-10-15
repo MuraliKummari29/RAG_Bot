@@ -1,0 +1,290 @@
+{
+  "identifier": "16",
+  "label": "Title 16 - Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6329321,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3476828,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Consumer Product Safety Act Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Consumer Product Safety Act Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1312978,
+          "children": [
+            {
+              "identifier": "1212",
+              "label": "Part 1212 - Safety Standard for Multi-Purpose Lighters",
+              "label_level": "Part 1212",
+              "label_description": "Safety Standard for Multi-Purpose Lighters",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 72390,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Requirements for Child-Resistance",
+                  "label_level": "Subpart A",
+                  "label_description": "Requirements for Child-Resistance",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 30019,
+                  "children": [
+                    {
+                      "identifier": "1212.1",
+                      "label": "\u00a7 1212.1 Scope, application, and effective date.",
+                      "label_level": "\u00a7 1212.1",
+                      "label_description": "Scope, application, and effective date.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 705
+                    },
+                    {
+                      "identifier": "1212.2",
+                      "label": "\u00a7 1212.2 Definitions.",
+                      "label_level": "\u00a7 1212.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 3121
+                    },
+                    {
+                      "identifier": "1212.3",
+                      "label": "\u00a7 1212.3 Requirements for multi-purpose lighters.",
+                      "label_level": "\u00a7 1212.3",
+                      "label_description": "Requirements for multi-purpose lighters.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1581
+                    },
+                    {
+                      "identifier": "1212.4",
+                      "label": "\u00a7 1212.4 Test protocol.",
+                      "label_level": "\u00a7 1212.4",
+                      "label_description": "Test protocol.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-03-15T01:00:00-0400",
+                      "size": 22791
+                    },
+                    {
+                      "identifier": "1212.5",
+                      "label": "\u00a7 1212.5 Findings.",
+                      "label_level": "\u00a7 1212.5",
+                      "label_description": "Findings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1821
+                    }
+                  ],
+                  "descendant_range": "1212.1 \u2013 1212.5"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Certification Requirements",
+                  "label_level": "Subpart B",
+                  "label_description": "Certification Requirements",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 20689,
+                  "children": [
+                    {
+                      "identifier": "1212.11",
+                      "label": "\u00a7 1212.11 General.",
+                      "label_level": "\u00a7 1212.11",
+                      "label_description": "General.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1118
+                    },
+                    {
+                      "identifier": "1212.12",
+                      "label": "\u00a7 1212.12 Certificate of compliance.",
+                      "label_level": "\u00a7 1212.12",
+                      "label_description": "Certificate of compliance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 4614
+                    },
+                    {
+                      "identifier": "1212.13",
+                      "label": "\u00a7 1212.13 Certification tests.",
+                      "label_level": "\u00a7 1212.13",
+                      "label_description": "Certification tests.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2429
+                    },
+                    {
+                      "identifier": "1212.14",
+                      "label": "\u00a7 1212.14 Qualification testing.",
+                      "label_level": "\u00a7 1212.14",
+                      "label_description": "Qualification testing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1462
+                    },
+                    {
+                      "identifier": "1212.15",
+                      "label": "\u00a7 1212.15 Specifications.",
+                      "label_level": "\u00a7 1212.15",
+                      "label_description": "Specifications.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1360
+                    },
+                    {
+                      "identifier": "1212.16",
+                      "label": "\u00a7 1212.16 Production testing.",
+                      "label_level": "\u00a7 1212.16",
+                      "label_description": "Production testing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2675
+                    },
+                    {
+                      "identifier": "1212.17",
+                      "label": "\u00a7 1212.17 Recordkeeping and reporting.",
+                      "label_level": "\u00a7 1212.17",
+                      "label_description": "Recordkeeping and reporting.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 5511
+                    },
+                    {
+                      "identifier": "1212.18",
+                      "label": "\u00a7 1212.18 Refusal of importation.",
+                      "label_level": "\u00a7 1212.18",
+                      "label_description": "Refusal of importation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1520
+                    }
+                  ],
+                  "descendant_range": "1212.11 \u2013 1212.18"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Stockpiling",
+                  "label_level": "Subpart C",
+                  "label_description": "Stockpiling",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 2014,
+                  "children": [
+                    {
+                      "identifier": "1212.20",
+                      "label": "\u00a7 1212.20 Stockpiling.",
+                      "label_level": "\u00a7 1212.20",
+                      "label_description": "Stockpiling.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2014
+                    }
+                  ],
+                  "descendant_range": "1212.20"
+                },
+                {
+                  "identifier": "Appendix A to Part 1212",
+                  "label": "Appendix A to Part 1212 - Findings Under the Consumer Product Safety Act\n",
+                  "label_level": "Appendix A to Part 1212",
+                  "label_description": "Findings Under the Consumer Product Safety Act\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-03T00:00:00-0500",
+                  "size": 19668
+                }
+              ],
+              "descendant_range": "1212.1 \u2013 1212.20"
+            }
+          ],
+          "descendant_range": "1101 \u2013 1460"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}

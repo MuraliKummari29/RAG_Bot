@@ -1,0 +1,145 @@
+
+<div class="part" id="part-48"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-09-16/title-17/part-48&quot;,&quot;citation&quot;:&quot;17 CFR Part 48&quot;}">PART 48—REGISTRATION OF FOREIGN BOARDS OF TRADE
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/7/5" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 5</a>, <a href="https://www.govinfo.gov/link/uscode/7/6" class="usc external" target="_blank" rel="noopener noreferrer">6</a> and <a href="https://www.govinfo.gov/link/uscode/7/12a" class="usc external" target="_blank" rel="noopener noreferrer">12a</a>, unless otherwise noted.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/76-FR-80698" class="fr-reference" data-reference="76 FR 80698">76 FR 80698</a>, Dec. 23, 2011, unless otherwise noted.
+</p></div>
+<div class="section" id="48.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-09-16/title-17/section-48.1","citation":"17 CFR 48.1"}'>§ 48.1 Scope.</h4>
+<p>The provisions of this part apply to any foreign board of trade that is registered, required to be registered, or applying to become registered with the Commission in order to provide its identified members or other participants located in the United States with direct access to its electronic trading and order matching system.</p>
+</div>
+
+<div class="section" id="48.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-09-16/title-17/section-48.2","citation":"17 CFR 48.2"}'>§ 48.2 Definitions.</h4>
+<p>For purposes of this part:</p>
+<div id="p-48.2(a)">
+<p class="indent-1" data-title="48.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Foreign board of trade.</em>  Foreign board of trade means any board of trade, exchange or market located outside the United States, its territories or possessions, whether incorporated or unincorporated.</p>
+</div>
+<div id="p-48.2(b)">
+<p class="indent-1" data-title="48.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Foreign board of trade eligible to be registered.</em>  A foreign board of trade eligible to be registered means a foreign board of trade that satisfies the requirements for registration specified in <a href="/on/2024-09-16/title-17/section-48.7" class="cfr external">§ 48.7</a> and:</p>
+<div id="p-48.2(b)(1)">
+<p class="indent-2" data-title="48.2(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Possesses the attributes of an established, organized exchange,</p>
+</div>
+<div id="p-48.2(b)(2)">
+<p class="indent-2" data-title="48.2(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Adheres to appropriate rules prohibiting abusive trading practices,</p>
+</div>
+<div id="p-48.2(b)(3)">
+<p class="indent-2" data-title="48.2(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Enforces appropriate rules to maintain market and financial integrity,</p>
+</div>
+<div id="p-48.2(b)(4)">
+<p class="indent-2" data-title="48.2(b)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Has been authorized by a regulatory process that examines customer and market protections, and</p>
+</div>
+<div id="p-48.2(b)(5)">
+<p class="indent-2" data-title="48.2(b)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> Is subject to continued oversight by a regulator that has power to intervene in the market and the authority to share information with the Commission.</p>
+</div>
+</div>
+<div id="p-48.2(c)">
+<p class="indent-1" data-title="48.2(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Direct access.</em>  Direct access means an explicit grant of authority by a foreign board of trade to an identified member or other participant located in the United States to enter trades directly into the trade matching system of the foreign board of trade.</p>
+</div>
+<div id="p-48.2(d)">
+<p class="indent-1" data-title="48.2(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Linked contract.</em>  Linked contract means a futures, option or swap contract that is made available for trading by direct access by a registered foreign board of trade that settles against any price (including the daily or final settlement price) of one or more contracts listed for trading on a registered entity as defined in section 1a(40) of the Act.</p>
+</div>
+<div id="p-48.2(e)">
+<p class="indent-1" data-title="48.2(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <em class="paragraph-heading">Communications.</em>  Communications means any written or electronic documentation or correspondence issued by or on behalf of the Commission, the United States Department of Justice, or the National Futures Association.</p>
+</div>
+<div id="p-48.2(f)">
+<p class="indent-1" data-title="48.2(f)"><span class="paragraph-hierarchy"><span class="paren">(</span>f<span class="paren">)</span></span> <em class="paragraph-heading">Material change.</em>  Material change means a material change in the information provided to the Commission in support of an application for registration under this part. Subsequent to registration, material change also includes a material change in the operations of the foreign board of trade or its clearing organization and, without limitation, a change in any of the following: The membership or participant criteria of the foreign board of trade or its clearing organization; the location of the management, personnel or operations of the foreign board of trade or its clearing organization; the structure, nature, or operation of the trading or clearing systems; the regulatory or self-regulatory regime applicable to the foreign board of trade, its clearing organization, or their respective members and other participants; the authorization, licensure, registration or recognition of the foreign board of trade or clearing organization; and the ability of the clearing organization to observe the Recommendations for Central Counterparties.</p>
+</div>
+<div id="p-48.2(g)">
+<p class="indent-1" data-title="48.2(g)"><span class="paragraph-hierarchy"><span class="paren">(</span>g<span class="paren">)</span></span> <em class="paragraph-heading">Clearing organization.</em>  Clearing organization means the foreign board of trade, affiliate of the foreign board of trade or any third party clearing house, clearing association, clearing corporation or similar entity, facility or organization that, with respect to any agreement, contract or transaction executed on or through the foreign board of trade, would be:</p>
+<div id="p-48.2(g)(1)">
+<p class="indent-2" data-title="48.2(g)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Defined as a derivatives clearing organization under section 1a(15) of the Act; or</p>
+</div>
+<div id="p-48.2(g)(2)">
+<p class="indent-2" data-title="48.2(g)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Defined as a central counterparty by the Recommendations for Central Counterparties.</p>
+</div>
+</div>
+<div id="p-48.2(h)">
+<p class="indent-1" data-title="48.2(h)"><span class="paragraph-hierarchy"><span class="paren">(</span>h<span class="paren">)</span></span> <em class="paragraph-heading">Swap.</em>  Swap means a swap as defined in section 1a(47) of the Act and any Commission regulation further defining the term adopted thereunder.</p>
+</div>
+<div id="p-48.2(i)">
+<p class="indent-1" data-title="48.2(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> <em class="paragraph-heading">Recommendations for Central Counterparties.</em>  Recommendations for Central Counterparties means:</p>
+<div id="p-48.2(i)(1)">
+<p class="indent-2" data-title="48.2(i)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The current Recommendations for Central Counterparties issued jointly by the Committee on Payment and Settlement Systems and the Technical Committee of the International Organization of Securities Commissions as updated, revised or otherwise amended; or</p>
+</div>
+<div id="p-48.2(i)(2)">
+<p class="indent-2" data-title="48.2(i)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Successor standards, principles and guidance for central counterparties or financial market infrastructures adopted jointly by the Technical Committee of the International Organization of Securities Commissions and the Committee on Payment and Settlement Systems.</p>
+</div>
+</div>
+<div id="p-48.2(j)">
+<p class="indent-1" data-title="48.2(j)"><span class="paragraph-hierarchy"><span class="paren">(</span>j<span class="paren">)</span></span> <em class="paragraph-heading">Affiliate.</em>  An affiliate of a registered foreign board of trade member or other participant means any person, as that term is defined in section 1a(38) of the Act, that:</p>
+<div id="p-48.2(j)(1)">
+<p class="indent-2" data-title="48.2(j)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Owns 50% or more of the member or other participant;</p>
+</div>
+<div id="p-48.2(j)(2)">
+<p class="indent-2" data-title="48.2(j)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Is owned 50% or more by the member or other participant; or</p>
+</div>
+<div id="p-48.2(j)(3)">
+<p class="indent-2" data-title="48.2(j)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Is owned 50% or more by a third person that also owns 50% or more of the member or other participant.</p>
+</div>
+</div>
+<div id="p-48.2(k)"><p class="indent-1" data-title="48.2(k)"><span class="paragraph-hierarchy"><span class="paren">(</span>k<span class="paren">)</span></span> <em class="paragraph-heading">Member or other participant.</em>  Member or other participant means a member or other participant of a foreign board of trade that is registered under this part and any affiliate thereof that has been granted direct access by the foreign board of trade.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/76-FR-80698" class="fr-reference" data-reference="76 FR 80698">76 FR 80698</a>, Dec. 23, 2011, as amended at <a href="https://www.federalregister.gov/citation/89-FR-66208" class="fr-reference" data-reference="89 FR 66208">89 FR 66208</a>, Aug. 15, 2024]
+</p>
+</div>
+
+<div class="section" id="48.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-09-16/title-17/section-48.3","citation":"17 CFR 48.3"}'>§ 48.3 Registration required.</h4>
+<div id="p-48.3(a)">
+<p class="indent-1" data-title="48.3(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> Except as specified in this part, it shall be unlawful for a foreign board of trade to permit direct access to its electronic trading and order matching system unless and until the Commission has issued a valid and current Order of Registration to the foreign board of trade pursuant to the provisions of this part.</p>
+</div>
+<div id="p-48.3(b)"><p class="indent-1" data-title="48.3(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> It shall be unlawful for a foreign board of trade or the clearing organization to make false or misleading statements in or in connection with any application for registration under this part.</p></div>
+</div>
+
+<div class="section" id="48.4">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-09-16/title-17/section-48.4","citation":"17 CFR 48.4"}'>§ 48.4 Registration eligibility and scope.</h4>
+<div id="p-48.4(a)">
+<p class="indent-1" data-title="48.4(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> Only foreign boards of trade eligible to be registered, as defined in <a href="/on/2024-09-16/title-17/part-48/section-48.2#p-48.2(b)" class="cfr external">§ 48.2(b) of this part</a>, are eligible for registration with the Commission pursuant to this part.</p>
+</div>
+<div id="p-48.4(b)">
+<p class="indent-1" data-title="48.4(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> A foreign board of trade may apply for registration under this part in order to permit the members and other participants of the foreign board of trade that are located in the United States to enter trades directly into the trading and order matching system of the foreign board of trade, to the extent that such members or other participants are:</p>
+<div id="p-48.4(b)(1)">
+<p class="indent-2" data-title="48.4(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Entering orders for the member's or other participant's proprietary accounts;</p>
+</div>
+<div id="p-48.4(b)(2)">
+<p class="indent-2" data-title="48.4(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Registered with the Commission as futures commission merchants and are submitting customer orders to the trading system for execution;</p>
+</div>
+<div id="p-48.4(b)(3)">
+<p class="indent-2" data-title="48.4(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Registered with the Commission as a commodity pool operator or commodity trading advisor, or are exempt from such registration pursuant to <a href="/on/2024-09-16/title-17/section-4.13" class="cfr external">§ 4.13</a> or <a href="/on/2024-09-16/title-17/section-4.14" class="cfr external">§ 4.14 of this chapter</a>, and are submitting orders for execution on behalf of a United States pool that the member or other participant operates or an account of a United States customer for which the member or other participant has discretionary authority, respectively, provided that a futures commission merchant registered with the Commission as such or a firm exempt from such registration pursuant to <a href="/on/2024-09-16/title-17/section-30.10" class="cfr external">§ 30.10 of this chapter</a> acts as clearing firm and guarantees, without limitation, all such trades of the commodity pool operator or commodity trading advisor effected through submission of orders to the trading system; or</p>
+</div>
+<div id="p-48.4(b)(4)"><p class="indent-2" data-title="48.4(b)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Registered with the Commission as introducing brokers and are submitting customer orders to the trading system for execution, provided that a futures commission merchant registered with the Commission as such or a firm exempt from such registration pursuant to <a href="/on/2024-09-16/title-17/section-30.10" class="cfr external">§ 30.10 of this chapter</a> acts as a clearing firm and guarantees, without limitation, all trades of the introducing broker effected through submission of orders for United States customers to the trading system.</p></div>
+</div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/76-FR-80698" class="fr-reference" data-reference="76 FR 80698">76 FR 80698</a>, Dec. 23, 2011, as amended at <a href="https://www.federalregister.gov/citation/89-FR-66208" class="fr-reference" data-reference="89 FR 66208">89 FR 66208</a>, Aug. 15, 2024]
+</p>
+</div>
+
+<div class="section" id="48.5">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-09-16/title-17/section-48.5","citation":"17 CFR 48.5"}'>§ 48.5 Registration procedures.</h4>
+<div id="p-48.5(a)">
+<p class="indent-1" data-title="48.5(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> A foreign board of trade seeking registration with the Commission pursuant to this part must electronically file an application for registration with the Secretary of the Commission at its Washington DC headquarters at <em><a href="mailto:FBOTapplications@cftc.gov" class="email">FBOTapplications@cftc.gov</a>.</em></p>
+</div>
+<div id="p-48.5(b)">
+<p class="indent-1" data-title="48.5(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> A complete application for registration must include:</p>
+<div id="p-48.5(b)(1)">
+<p class="indent-2" data-title="48.5(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A completed Form FBOT and Form Supplement S-1, as set forth in the appendix to this part, or any successor forms, and all information and documentation described in such forms; and</p>
+</div>
+<div id="p-48.5(b)(2)">
+<p class="indent-2" data-title="48.5(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Any additional information and documentation necessary, in the discretion of the Commission, to supplement the application including, but not limited to, documentation and information provided during the course of an on-site visit, as applicable, to the foreign board of trade, the clearing organization and the regulatory authority or authorities, to effectively demonstrate that the foreign board of trade and its clearing organization satisfy the registration requirements set forth in § 48.7.</p>
+</div>
+</div>
+<div id="p-48.5(c)">
+<p class="indent-1" data-title="48.5(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> An applicant for registration must identify with particularity any information in the application that will be subject to a request for confidential treatment and must provide support for any request for confidential treatment pursuant to the procedures set forth in <a href="/on/2024-09-16/title-17/section-145.9" class="cfr external">§ 145.9 of this chapter</a>.</p>
+</div>
+<div id="p-48.5(d)">
+<p class="indent-1" data-title="48.5(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> If, upon review, the Commission finds the application for registration to be complete, the Commission may approve or deny the application. In reviewing the application, the Commission will consider, among other things:</p>
+<div id="p-48.5(d)(1)">
+<p class="indent-2" data-title="48.5(d)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Whether the foreign board of trade is eligible to be registered as defined in <a href="/on/2024-09-16/title-17/section-48.2#p-48.2(b)" class="cfr external">§ 48.2(b)</a> and;</p>
+</div>
+<div id="p-48.5(d)(2)">
+<p class="indent-2" data-title="48.5(d)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Whether the foreign board of trade and its clearing organization are subject to comprehensive supervision and regulation by the appropriate governmental authorities in their home country or countries that is comparable to the comprehensive supervision and regulation to which designated contract markets and derivatives clearing organizations are respectively subject under the Act, Commission regulations, and other applicable United States laws and regulations, if any, and;</p>
+</div>
+<div id="p-48.5(d)(3)">
+<p clas

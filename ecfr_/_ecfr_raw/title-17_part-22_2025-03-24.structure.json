@@ -1,0 +1,259 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17293405,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 6020533,
+      "children": [
+        {
+          "identifier": "22",
+          "label": "Part 22\u2014Cleared Swaps",
+          "label_level": "Part 22",
+          "label_description": "Cleared Swaps",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 70183,
+          "children": [
+            {
+              "identifier": "22.1",
+              "label": "\u00a7 22.1 Definitions.",
+              "label_level": "\u00a7 22.1",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 8465
+            },
+            {
+              "identifier": "22.2",
+              "label": "\u00a7 22.2 Futures Commission Merchants: Treatment of Cleared Swaps and Associated Cleared Swaps Customer Collateral.",
+              "label_level": "\u00a7 22.2",
+              "label_description": "Futures Commission Merchants: Treatment of Cleared Swaps and Associated Cleared Swaps Customer Collateral.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2025-03-25T17:40:10-0400",
+              "size": 21774
+            },
+            {
+              "identifier": "22.3",
+              "label": "\u00a7 22.3 Derivatives clearing organizations: Treatment of cleared swaps customer collateral.",
+              "label_level": "\u00a7 22.3",
+              "label_description": "Derivatives clearing organizations: Treatment of cleared swaps customer collateral.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2025-02-24T18:30:36-0500",
+              "size": 4129
+            },
+            {
+              "identifier": "22.4",
+              "label": "\u00a7 22.4 Futures Commission Merchants and derivatives clearing organizations: Permitted Depositories.",
+              "label_level": "\u00a7 22.4",
+              "label_description": "Futures Commission Merchants and derivatives clearing organizations: Permitted Depositories.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1022
+            },
+            {
+              "identifier": "22.5",
+              "label": "\u00a7 22.5 Futures commission merchants and derivatives clearing organizations: Written acknowledgement.",
+              "label_level": "\u00a7 22.5",
+              "label_description": "Futures commission merchants and derivatives clearing organizations: Written acknowledgement.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1806
+            },
+            {
+              "identifier": "22.6",
+              "label": "\u00a7 22.6 Futures commission merchants and derivatives clearing organizations: Naming of Cleared Swaps Customer Accounts.",
+              "label_level": "\u00a7 22.6",
+              "label_description": "Futures commission merchants and derivatives clearing organizations: Naming of Cleared Swaps Customer Accounts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 737
+            },
+            {
+              "identifier": "22.7",
+              "label": "\u00a7 22.7 Permitted depositories: Treatment of Cleared Swaps Customer Collateral.",
+              "label_level": "\u00a7 22.7",
+              "label_description": "Permitted depositories: Treatment of Cleared Swaps Customer Collateral.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 835
+            },
+            {
+              "identifier": "22.8",
+              "label": "\u00a7 22.8 Situs of Cleared Swaps Customer Accounts.",
+              "label_level": "\u00a7 22.8",
+              "label_description": "Situs of Cleared Swaps Customer Accounts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 727
+            },
+            {
+              "identifier": "22.9",
+              "label": "\u00a7 22.9 Denomination of Cleared Swaps Customer Collateral and location of depositories.",
+              "label_level": "\u00a7 22.9",
+              "label_description": "Denomination of Cleared Swaps Customer Collateral and location of depositories.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1393
+            },
+            {
+              "identifier": "22.10",
+              "label": "\u00a7 22.10 Application of other regulatory provisions.",
+              "label_level": "\u00a7 22.10",
+              "label_description": "Application of other regulatory provisions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 450
+            },
+            {
+              "identifier": "22.11",
+              "label": "\u00a7 22.11 Information to be provided regarding Cleared Swaps Customers and their Cleared Swaps.",
+              "label_level": "\u00a7 22.11",
+              "label_description": "Information to be provided regarding Cleared Swaps Customers and their Cleared Swaps.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4496
+            },
+            {
+              "identifier": "22.12",
+              "label": "\u00a7 22.12 Information to be maintained regarding Cleared Swaps Customer Collateral.",
+              "label_level": "\u00a7 22.12",
+              "label_description": "Information to be maintained regarding Cleared Swaps Customer Collateral.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3378
+            },
+            {
+              "identifier": "22.13",
+              "label": "\u00a7 22.13 Additions to Cleared Swaps Customer Collateral.",
+              "label_level": "\u00a7 22.13",
+              "label_description": "Additions to Cleared Swaps Customer Collateral.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2564
+            },
+            {
+              "identifier": "22.14",
+              "label": "\u00a7 22.14 Futures Commission Merchant failure to meet a Cleared Swaps Customer Margin Call in full.",
+              "label_level": "\u00a7 22.14",
+              "label_description": "Futures Commission Merchant failure to meet a Cleared Swaps Customer Margin Call in full.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 6299
+            },
+            {
+              "identifier": "22.15",
+              "label": "\u00a7 22.15 Treatment of Cleared Swaps Customer Collateral on an individual basis.",
+              "label_level": "\u00a7 22.15",
+              "label_description": "Treatment of Cleared Swaps Customer Collateral on an individual basis.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1458
+            },
+            {
+              "identifier": "22.16",
+              "label": "\u00a7 22.16 Disclosures to Cleared Swaps Customers.",
+              "label_level": "\u00a7 22.16",
+              "label_description": "Disclosures to Cleared Swaps Customers.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1836
+            },
+            {
+              "identifier": "22.17",
+              "label": "\u00a7 22.17 Policies and procedures governing disbursements of Cleared Swaps Customer Collateral from Cleared Swaps Customer Accounts.",
+              "label_level": "\u00a7 22.17",
+              "label_description": "Policies and procedures governing disbursements of Cleared Swaps Customer Collateral from Cleared Swaps Customer Accounts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 8814
+            }
+          ],
+          "descendant_range": "22.1 \u2013 22.17"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "identifier": "16",
+  "label": "Title 16\u2014Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6907364,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Federal Trade Commission",
+      "label_level": " Chapter I",
+      "label_description": "Federal Trade Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3114313,
+      "children": [
+        {
+          "identifier": "C",
+          "label": "Subchapter C\u2014Regulations Under Specific Acts of Congress",
+          "label_level": "Subchapter C",
+          "label_description": "Regulations Under Specific Acts of Congress",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 955637,
+          "children": [
+            {
+              "identifier": "310",
+              "label": "Part 310\u2014Telemarketing Sales Rule",
+              "label_level": "Part 310",
+              "label_description": "Telemarketing Sales Rule",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "1"
+              ],
+              "size": 70856,
+              "children": [
+                {
+                  "identifier": "310.1",
+                  "label": "\u00a7 310.1 Scope of regulations in this part.",
+                  "label_level": "\u00a7 310.1",
+                  "label_description": "Scope of regulations in this part.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-03T00:00:00-0500",
+                  "size": 364
+                },
+                {
+                  "identifier": "310.2",
+                  "label": "\u00a7 310.2 Definitions.",
+                  "label_level": "\u00a7 310.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2025-01-13T18:51:59-0500",
+                  "size": 12102
+                },
+                {
+                  "identifier": "310.3",
+                  "label": "\u00a7 310.3 Deceptive telemarketing acts or practices.",
+                  "label_level": "\u00a7 310.3",
+                  "label_description": "Deceptive telemarketing acts or practices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-05-17T19:30:12-0400",
+                  "size": 14312
+                },
+                {
+                  "identifier": "310.4",
+                  "label": "\u00a7 310.4 Abusive telemarketing acts or practices.",
+                  "label_level": "\u00a7 310.4",
+                  "label_description": "Abusive telemarketing acts or practices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-05-17T19:30:12-0400",
+                  "size": 20329
+                },
+                {
+                  "identifier": "310.5",
+                  "label": "\u00a7 310.5 Recordkeeping requirements.",
+                  "label_level": "\u00a7 310.5",
+                  "label_description": "Recordkeeping requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-05-17T19:30:12-0400",
+                  "size": 11456
+                },
+                {
+                  "identifier": "310.6",
+                  "label": "\u00a7 310.6 Exemptions.",
+                  "label_level": "\u00a7 310.6",
+                  "label_description": "Exemptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2025-01-13T18:51:59-0500",
+                  "size": 4584
+                },
+                {
+                  "identifier": "310.7",
+                  "label": "\u00a7 310.7 Actions by states and private persons.",
+                  "label_level": "\u00a7 310.7",
+                  "label_description": "Actions by states and private persons.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-05-17T19:30:12-0400",
+                  "size": 1361
+                },
+                {
+                  "identifier": "310.8",
+                  "label": "\u00a7 310.8 Fee for access to the National Do Not Call Registry.",
+                  "label_level": "\u00a7 310.8",
+                  "label_description": "Fee for access to the National Do Not Call Registry.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2025-09-08T17:50:04-0400",
+                  "size": 5810
+                },
+                {
+                  "identifier": "310.9",
+                  "label": "\u00a7 310.9 Severability.",
+                  "label_level": "\u00a7 310.9",
+                  "label_description": "Severability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-05-17T19:30:12-0400",
+                  "size": 538
+                }
+              ],
+              "descendant_range": "310.1 \u2013 310.9"
+            }
+          ],
+          "descendant_range": "300 \u2013 323"
+        }
+      ],
+      "descendant_range": "0 \u2013 999"
+    }
+  ]
+}

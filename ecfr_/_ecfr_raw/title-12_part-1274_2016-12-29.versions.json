@@ -1,0 +1,50 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1274.1",
+      "name": "\u00a7 1274.1   Definitions.",
+      "part": "1274",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1274.2",
+      "name": "\u00a7 1274.2   Audit requirements.",
+      "part": "1274",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1274.3",
+      "name": "\u00a7 1274.3   Requirements to provide financial and other information to FHFA and the OF.",
+      "part": "1274",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "1274",
+    "result_count": "3",
+    "latest_amendment_date": "2016-12-29",
+    "latest_issue_date": "2017-01-01"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "359.0",
+      "name": "\u00a7 359.0   Scope.",
+      "part": "359",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "359.1",
+      "name": "\u00a7 359.1   Definitions.",
+      "part": "359",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "359.2",
+      "name": "\u00a7 359.2   Golden parachute payments prohibited.",
+      "part": "359",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "359.3",
+      "name": "\u00a7 359.3   Prohibited indemnification payments.",
+      "part": "359",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "359.4",
+      "name": "\u00a7 359.4   Permissible golden parachute payments.",
+      "part": "359",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "359.5",
+      "name": "\u00a7 359.5   Permissible indemnification payments.",
+      "part": "359",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "359.6",
+      "name": "\u00a7 359.6   Filing instructions.",
+      "part": "359",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "359.7",
+      "name": "\u00a7 359.7   Applicability in the event of receivership.",
+      "part": "359",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2021-03-03",
+      "identifier": "359.1",
+      "name": "\u00a7 359.1   Definitions.",
+      "part": "359",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2021-03-03",
+      "identifier": "359.4",
+      "name": "\u00a7 359.4   Permissible golden parachute payments.",
+      "part": "359",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "359",
+    "result_count": "10",
+    "latest_amendment_date": "2016-12-28",
+    "latest_issue_date": "2021-03-03"
+  }
+}

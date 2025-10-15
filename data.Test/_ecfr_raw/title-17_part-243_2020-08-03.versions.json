@@ -1,0 +1,89 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "243.100",
+      "name": "\u00a7 243.100   General rule regarding selective disclosure.",
+      "part": "243",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "243.101",
+      "name": "\u00a7 243.101   Definitions.",
+      "part": "243",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "243.102",
+      "name": "\u00a7 243.102   No effect on antifraud liability.",
+      "part": "243",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "243.103",
+      "name": "\u00a7 243.103   No effect on Exchange Act reporting status.",
+      "part": "243",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2020-06-01",
+      "amendment_date": "2020-06-01",
+      "issue_date": "2020-06-01",
+      "identifier": "243.103",
+      "name": "\u00a7 243.103   No effect on Exchange Act reporting status.",
+      "part": "243",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2020-08-03",
+      "amendment_date": "2020-08-03",
+      "issue_date": "2020-08-03",
+      "identifier": "243.103",
+      "name": "\u00a7 243.103   No effect on Exchange Act reporting status.",
+      "part": "243",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "17",
+    "part": "243",
+    "result_count": "6",
+    "latest_amendment_date": "2020-08-03",
+    "latest_issue_date": "2020-08-03"
+  }
+}

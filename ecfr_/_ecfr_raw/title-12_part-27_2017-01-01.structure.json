@@ -1,0 +1,181 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4823368,
+      "children": [
+        {
+          "identifier": "27",
+          "label": "Part 27 - Fair Housing Home Loan Data System",
+          "label_level": "Part 27",
+          "label_description": "Fair Housing Home Loan Data System",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 25344,
+          "children": [
+            {
+              "identifier": "27.1",
+              "label": "\u00a7 27.1 Scope and OMB control number.",
+              "label_level": "\u00a7 27.1",
+              "label_description": "Scope and OMB control number.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 753
+            },
+            {
+              "identifier": "27.2",
+              "label": "\u00a7 27.2 Definitions.",
+              "label_level": "\u00a7 27.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 3214
+            },
+            {
+              "identifier": "27.3",
+              "label": "\u00a7 27.3 Recordkeeping requirements.",
+              "label_level": "\u00a7 27.3",
+              "label_description": "Recordkeeping requirements.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 10495
+            },
+            {
+              "identifier": "27.4",
+              "label": "\u00a7 27.4 Inquiry/Application Log.",
+              "label_level": "\u00a7 27.4",
+              "label_description": "Inquiry/Application Log.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 3374
+            },
+            {
+              "identifier": "27.5",
+              "label": "\u00a7 27.5 Record retention period.",
+              "label_level": "\u00a7 27.5",
+              "label_description": "Record retention period.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 637
+            },
+            {
+              "identifier": "27.6",
+              "label": "\u00a7 27.6 Substitute monitoring program.",
+              "label_level": "\u00a7 27.6",
+              "label_description": "Substitute monitoring program.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 561
+            },
+            {
+              "identifier": "27.7",
+              "label": "\u00a7 27.7 Availability, submission and use of data.",
+              "label_level": "\u00a7 27.7",
+              "label_description": "Availability, submission and use of data.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2726
+            },
+            {
+              "identifier": "Appendix I to Part 27",
+              "label": "Appendix I to Part 27 - Monthly Home Loan Activity Format\n",
+              "label_level": "Appendix I to Part 27",
+              "label_description": "Monthly Home Loan Activity Format\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 361
+            },
+            {
+              "identifier": "Appendix II to Part 27",
+              "label": "Appendix II to Part 27 - Information for Government Monitoring Purposes\n",
+              "label_level": "Appendix II to Part 27",
+              "label_description": "Information for Government Monitoring Purposes\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2332
+            },
+            {
+              "identifier": "Appendix III to Part 27",
+              "label": "Appendix III to Part 27 - Fair Housing Lending Inquiry/Application Log Sheet\n",
+              "label_level": "Appendix III to Part 27",
+              "label_description": "Fair Housing Lending Inquiry/Application Log Sheet\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 437
+            },
+            {
+              "identifier": "Appendix IV to Part 27",
+              "label": "Appendix IV to Part 27 - Home Loan Data Submission\n",
+              "label_level": "Appendix IV to Part 27",
+              "label_description": "Home Loan Data Submission\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 454
+            }
+          ],
+          "descendant_range": "27.1 \u2013 27.7"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

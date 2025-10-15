@@ -1,0 +1,90 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36883003,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4579522,
+      "children": [
+        {
+          "identifier": "53",
+          "label": "Part 53 - Computer-Security Incident Notification",
+          "label_level": "Part 53",
+          "label_description": "Computer-Security Incident Notification",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 5299,
+          "children": [
+            {
+              "identifier": "53.1",
+              "label": "\u00a7 53.1 Authority, purpose, and scope.",
+              "label_level": "\u00a7 53.1",
+              "label_description": "Authority, purpose, and scope.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2022-04-04T22:10:09-0400",
+              "size": 812
+            },
+            {
+              "identifier": "53.2",
+              "label": "\u00a7 53.2 Definitions.",
+              "label_level": "\u00a7 53.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2022-04-04T22:10:09-0400",
+              "size": 2439
+            },
+            {
+              "identifier": "53.3",
+              "label": "\u00a7 53.3 Notification.",
+              "label_level": "\u00a7 53.3",
+              "label_description": "Notification.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2022-04-04T22:10:09-0400",
+              "size": 643
+            },
+            {
+              "identifier": "53.4",
+              "label": "\u00a7 53.4 Bank service provider notification.",
+              "label_level": "\u00a7 53.4",
+              "label_description": "Bank service provider notification.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2022-04-04T22:10:09-0400",
+              "size": 1405
+            }
+          ],
+          "descendant_range": "53.1 \u2013 53.4"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

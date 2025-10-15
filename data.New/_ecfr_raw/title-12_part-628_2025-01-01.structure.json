@@ -1,0 +1,708 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39777631,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI\u2014Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941526,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1747587,
+          "children": [
+            {
+              "identifier": "628",
+              "label": "Part 628\u2014Capital Adequacy of System Institutions",
+              "label_level": "Part 628",
+              "label_description": "Capital Adequacy of System Institutions",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 284450,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014General Provisions",
+                  "label_level": "Subpart A",
+                  "label_description": "General Provisions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 74577,
+                  "children": [
+                    {
+                      "identifier": "628.1",
+                      "label": "\u00a7 628.1 Purpose, applicability, and reservations of authority.",
+                      "label_level": "\u00a7 628.1",
+                      "label_description": "Purpose, applicability, and reservations of authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4545
+                    },
+                    {
+                      "identifier": "628.2",
+                      "label": "\u00a7 628.2 Definitions.",
+                      "label_level": "\u00a7 628.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2025-01-02T20:50:15-0500",
+                      "size": 64619
+                    },
+                    {
+                      "identifier": "628.3",
+                      "label": "\u00a7 628.3 Operational requirements for certain exposures.",
+                      "label_level": "\u00a7 628.3",
+                      "label_description": "Operational requirements for certain exposures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5171
+                    },
+                    {
+                      "identifier": "628.4-628.9",
+                      "label": "\u00a7\u00a7 628.4-628.9 [Reserved]",
+                      "label_level": "\u00a7\u00a7 628.4-628.9",
+                      "label_description": "\u00a7\u00a7 628.4-628.9 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 242
+                    }
+                  ],
+                  "descendant_range": "628.1 \u2013 628.9"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Capital Ratio Requirements and Buffers",
+                  "label_level": "Subpart B",
+                  "label_description": "Capital Ratio Requirements and Buffers",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 15035,
+                  "children": [
+                    {
+                      "identifier": "628.10",
+                      "label": "\u00a7 628.10 Minimum capital requirements.",
+                      "label_level": "\u00a7 628.10",
+                      "label_description": "Minimum capital requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 3383
+                    },
+                    {
+                      "identifier": "628.11",
+                      "label": "\u00a7 628.11 Capital buffer amounts.",
+                      "label_level": "\u00a7 628.11",
+                      "label_description": "Capital buffer amounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-06-12T18:40:16-0400",
+                      "size": 11402
+                    },
+                    {
+                      "identifier": "628.12-628.19",
+                      "label": "\u00a7\u00a7 628.12-628.19 [Reserved]",
+                      "label_level": "\u00a7\u00a7 628.12-628.19",
+                      "label_description": "\u00a7\u00a7 628.12-628.19 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 250
+                    }
+                  ],
+                  "descendant_range": "628.10 \u2013 628.19"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Definition of Capital",
+                  "label_level": "Subpart C",
+                  "label_description": "Definition of Capital",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 29854,
+                  "children": [
+                    {
+                      "identifier": "628.20",
+                      "label": "\u00a7 628.20 Capital components and eligibility criteria for tier 1 and tier 2 capital instruments.",
+                      "label_level": "\u00a7 628.20",
+                      "label_description": "Capital components and eligibility criteria for tier 1 and tier 2 capital instruments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 19933
+                    },
+                    {
+                      "identifier": "628.21",
+                      "label": "\u00a7 628.21 Capital bylaw or board resolution to include equities in tier 1 and tier 2 capital.",
+                      "label_level": "\u00a7 628.21",
+                      "label_description": "Capital bylaw or board resolution to include equities in tier 1 and tier 2 capital.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 3035
+                    },
+                    {
+                      "identifier": "628.22",
+                      "label": "\u00a7 628.22 Regulatory capital adjustments and deductions.",
+                      "label_level": "\u00a7 628.22",
+                      "label_description": "Regulatory capital adjustments and deductions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 5530
+                    },
+                    {
+                      "identifier": "628.23",
+                      "label": "\u00a7 628.23 Limit on inclusion of third-party capital in total (tier 1 and tier 2) capital.",
+                      "label_level": "\u00a7 628.23",
+                      "label_description": "Limit on inclusion of third-party capital in total (tier 1 and tier 2) capital.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1106
+                    },
+                    {
+                      "identifier": "628.24-628.29",
+                      "label": "\u00a7\u00a7 628.24-628.29 [Reserved]",
+                      "label_level": "\u00a7\u00a7 628.24-628.29",
+                      "label_description": "\u00a7\u00a7 628.24-628.29 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 250
+                    }
+                  ],
+                  "descendant_range": "628.20 \u2013 628.29"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014Risk-Weighted Assets\u2014Standardized Approach",
+                  "label_level": "Subpart D",
+                  "label_description": "Risk-Weighted Assets\u2014Standardized Approach",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 155226,
+                  "children": [
+                    {
+                      "identifier": "628.30",
+                      "label": "\u00a7 628.30 Applicability.",
+                      "label_level": "\u00a7 628.30",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 434
+                    },
+                    {
+                      "generated_id": true,
+                      "identifier": "ECFRbcc60b9a205f4a8",
+                      "label": "Risk-Weighted Assets for General Credit Risk",
+                      "label_level": "Risk-Weighted Assets for General Credit Risk",
+                      "label_description": "Risk-Weighted Assets for General Credit Risk",
+                      "reserved": false,
+                      "type": "subject_group",
+                      "size": 63005,
+                      "children": [
+                        {
+                          "identifier": "628.31",
+                          "label": "\u00a7 628.31 Mechanics for calculating risk-weighted assets for general credit risk.",
+                          "label_level": "\u00a7 628.31",
+                          "label_description": "Mechanics for calculating risk-weighted assets for general credit risk.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 1500
+                        },
+                        {
+                          "identifier": "628.32",
+                          "label": "\u00a7 628.32 General risk weights.",
+                          "label_level": "\u00a7 628.32",
+                          "label_description": "General risk weights.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2025-01-02T20:50:15-0500",
+                          "size": 19629
+                        },
+                        {
+                          "identifier": "628.33",
+                          "label": "\u00a7 628.33 Off-balance sheet exposures.",
+                          "label_level": "\u00a7 628.33",
+                          "label_description": "Off-balance sheet exposures.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2023-03-30T22:00:13-0400",
+                          "size": 3945
+                        },
+                        {
+                          "identifier": "628.34",
+                          "label": "\u00a7 628.34 OTC derivative contracts.",
+                          "label_level": "\u00a7 628.34",
+                          "label_description": "OTC derivative contracts.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2024-06-12T18:40:16-0400",
+                          "size": 10627
+                        },
+                        {
+                          "identifier": "628.35",
+                          "label": "\u00a7 628.35 Cleared transactions.",
+                          "label_level": "\u00a7 628.35",
+                          "label_description": "Cleared transactions.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2023-03-30T22:00:13-0400",
+                          "size": 4314
+                        },
+                        {
+                          "identifier": "628.36",
+                          "label": "\u00a7 628.36 Guarantees and credit derivatives: Substitution treatment.",
+                          "label_level": "\u00a7 628.36",
+                          "label_description": "Guarantees and credit derivatives: Substitution treatment.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2023-03-30T22:00:13-0400",
+                          "size": 9790
+                        },
+                        {
+                          "identifier": "628.37",
+                          "label": "\u00a7 628.37 Collateralized transactions.",
+                          "label_level": "\u00a7 628.37",
+                          "label_description": "Collateralized transactions.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2024-06-12T18:40:16-0400",
+                          "size": 13200
+                        }
+                      ],
+                      "descendant_range": "628.31 \u2013 628.37"
+                    },
+                    {
+                      "generated_id": true,
+                      "identifier": "ECFR05a1111cd07ea0d",
+                      "label": "Risk-Weighted Assets for Unsettled Transactions",
+                      "label_level": "Risk-Weighted Assets for Unsettled Transactions",
+                      "label_description": "Risk-Weighted Assets for Unsettled Transactions",
+                      "reserved": false,
+                      "type": "subject_group",
+                      "size": 5727,
+                      "children": [
+                        {
+                          "identifier": "628.38",
+                          "label": "\u00a7 628.38 Unsettled transactions.",
+                          "label_level": "\u00a7 628.38",
+                          "label_description": "Unsettled transactions.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2024-06-12T18:40:16-0400",
+                          "size": 5477
+                        },
+                        {
+                          "identifier": "628.39-628.40",
+                          "label": "\u00a7\u00a7 628.39-628.40 [Reserved]",
+                          "label_level": "\u00a7\u00a7 628.39-628.40",
+                          "label_description": "\u00a7\u00a7 628.39-628.40 [Reserved]",
+                          "reserved": true,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 250
+                        }
+                      ],
+                      "descendant_range": "628.38 \u2013 628.40"
+                    },
+                    {
+                      "generated_id": true,
+                      "identifier": "ECFRb00945ae83660c0",
+                      "label": "Risk-Weighted Assets for Securitization Exposures",
+                      "label_level": "Risk-Weighted Assets for Securitization Exposures",
+                      "label_description": "Risk-Weighted Assets for Securitization Exposures",
+                      "reserved": false,
+                      "type": "subject_group",
+                      "size": 30639,
+                      "children": [
+                        {
+                          "identifier": "628.41",
+                          "label": "\u00a7 628.41 Operational requirements for securitization exposures.",
+                          "label_level": "\u00a7 628.41",
+                          "label_description": "Operational requirements for securitization exposures.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 6692
+                        },
+                        {
+                          "identifier": "628.42",
+                          "label": "\u00a7 628.42 Risk-weighted assets for securitization exposures.",
+                          "label_level": "\u00a7 628.42",
+                          "label_description": "Risk-weighted assets for securitization exposures.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2023-03-30T22:00:13-0400",
+                          "size": 12086
+                        },
+                        {
+                          "identifier": "628.43",
+                          "label": "\u00a7 628.43 Simplified supervisory formula approach (SSFA) and the gross-up approach.",
+                          "label_level": "\u00a7 628.43",
+                          "label_description": "Simplified supervisory formula approach (SSFA) and the gross-up approach.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2023-03-30T22:00:13-0400",
+                          "size": 9667
+                        },
+                        {
+                          "identifier": "628.44",
+                          "label": "\u00a7 628.44 Securitization exposures to which the SSFA and gross-up approach do not apply.",
+                          "label_level": "\u00a7 628.44",
+                          "label_description": "Securitization exposures to which the SSFA and gross-up approach do not apply.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 540
+                        },
+                        {
+                          "identifier": "628.45",
+                          "label": "\u00a7 628.45 Recognition of credit risk mitigants for securitization exposures.",
+                          "label_level": "\u00a7 628.45",
+                          "label_description": "Recognition of credit risk mitigants for securitization exposures.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 1404
+                        },
+                        {
+                          "identifier": "628.46-628.50",
+                          "label": "\u00a7\u00a7 628.46-628.50 [Reserved]",
+                          "label_level": "\u00a7\u00a7 628.46-628.50",
+                          "label_description": "\u00a7\u00a7 628.46-628.50 [Reserved]",
+                          "reserved": true,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 250
+                        }
+                      ],
+                      "descendant_range": "628.41 \u2013 628.50"
+                    },
+                    {
+                      "generated_id": true,
+                      "identifier": "ECFR6411189b5d879c2",
+                      "label": "Risk-Weighted Assets for Equity Exposures",
+                      "label_level": "Risk-Weighted Assets for Equity Exposures",
+                      "label_description": "Risk-Weighted Assets for Equity Exposures",
+                      "reserved": false,
+                      "type": "subject_group",
+                      "size": 15381,
+                      "children": [
+                        {
+                          "identifier": "628.51",
+                          "label": "\u00a7 628.51 Introduction and exposure measurement.",
+                          "label_level": "\u00a7 628.51",
+                          "label_description": "Introduction and exposure measurement.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 2645
+                        },
+                        {
+                          "identifier": "628.52",
+                          "label": "\u00a7 628.52 Simple risk-weight approach (SRWA).",
+                          "label_level": "\u00a7 628.52",
+                          "label_description": "Simple risk-weight approach (SRWA).",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2023-03-30T22:00:13-0400",
+                          "size": 8392
+                        },
+                        {
+                          "identifier": "628.53",
+                          "label": "\u00a7 628.53 Equity exposures to investment funds.",
+                          "label_level": "\u00a7 628.53",
+                          "label_description": "Equity exposures to investment funds.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 4094
+                        },
+                        {
+                          "identifier": "628.54-628.60",
+                          "label": "\u00a7\u00a7 628.54-628.60 [Reserved]",
+                          "label_level": "\u00a7\u00a7 628.54-628.60",
+                          "label_description": "\u00a7\u00a7 628.54-628.60 [Reserved]",
+                          "reserved": true,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 250
+                        }
+                      ],
+                      "descendant_range": "628.51 \u2013 628.60"
+                    },
+                    {
+                      "generated_id": true,
+                      "identifier": "ECFR39d126e68b1d0a6",
+                      "label": "Disclosures",
+                      "label_level": "Disclosures",
+                      "label_description": "Disclosures",
+                      "reserved": false,
+                      "type": "subject_group",
+                      "size": 40040,
+                      "children": [
+                        {
+                          "identifier": "628.61",
+                          "label": "\u00a7 628.61 Purpose and scope.",
+                          "label_level": "\u00a7 628.61",
+                          "label_description": "Purpose and scope.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 384
+                        },
+                        {
+                          "identifier": "628.62",
+                          "label": "\u00a7 628.62 Disclosure requirements.",
+                          "label_level": "\u00a7 628.62",
+                          "label_description": "Disclosure requirements.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 2687
+                        },
+                        {
+                          "identifier": "628.63",
+                          "label": "\u00a7 628.63 Disclosures.",
+                          "label_level": "\u00a7 628.63",
+                          "label_description": "Disclosures.",
+                          "reserved": false,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2025-01-02T20:50:15-0500",
+                          "size": 36719
+                        },
+                        {
+                          "identifier": "628.64-628.99",
+                          "label": "\u00a7\u00a7 628.64-628.99 [Reserved]",
+                          "label_level": "\u00a7\u00a7 628.64-628.99",
+                          "label_description": "\u00a7\u00a7 628.64-628.99 [Reserved]",
+                          "reserved": true,
+                          "type": "section",
+                          "volumes": [
+                            "7"
+                          ],
+                          "received_on": "2017-01-07T00:00:00-0500",
+                          "size": 250
+                        }
+                      ],
+                      "descendant_range": "628.61 \u2013 628.99"
+                    }
+                  ],
+                  "descendant_range": "628.30 \u2013 628.99"
+                },
+                {
+                  "identifier": "E-F",
+                  "label": "Subparts E-F [Reserved]",
+                  "label_level": "Subparts E-F",
+                  "label_description": "Subparts E-F [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "G",
+                  "label": "Subpart G\u2014Transition Provisions",
+                  "label_level": "Subpart G",
+                  "label_description": "Transition Provisions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 6312,
+                  "children": [
+                    {
+                      "identifier": "628.300",
+                      "label": "\u00a7 628.300 Transitions.",
+                      "label_level": "\u00a7 628.300",
+                      "label_description": "Transitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-06-12T18:40:16-0400",
+                      "size": 3688
+                    },
+                    {
+                      "identifier": "628.301",
+                      "label": "\u00a7 628.301 Initial compliance and reporting requirements.",
+                      "label_level": "\u00a7 628.301",
+                      "label_description": "Initial compliance and reporting requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2624
+                    }
+                  ],
+                  "descendant_range": "628.300 \u2013 628.301"
+                },
+                {
+                  "identifier": "Appendix A to Part 628",
+                  "label": "Appendix A to Part 628\u2014Loan-to-Value Limits for High Volatility Commercial Real Estate Exposures\n",
+                  "label_level": "Appendix A to Part 628",
+                  "label_description": "Loan-to-Value Limits for High Volatility Commercial Real Estate Exposures\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2025-01-02T20:50:15-0500",
+                  "size": 3446
+                }
+              ],
+              "descendant_range": "628.1 \u2013 628.301"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

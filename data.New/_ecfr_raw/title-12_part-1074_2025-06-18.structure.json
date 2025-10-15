@@ -1,0 +1,103 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39805603,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8269433,
+      "children": [
+        {
+          "identifier": "1074",
+          "label": "Part 1074\u2014Rulemaking and Guidance",
+          "label_level": "Part 1074",
+          "label_description": "Rulemaking and Guidance",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "9"
+          ],
+          "size": 5397,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014[Reserved]",
+              "label_level": "Subpart A\u2014",
+              "label_description": "Subpart A\u2014[Reserved]",
+              "reserved": true,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Use of Supervisory Guidance",
+              "label_level": "Subpart B",
+              "label_description": "Use of Supervisory Guidance",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "9"
+              ],
+              "size": 1015,
+              "children": [
+                {
+                  "identifier": "1074.2",
+                  "label": "\u00a7 1074.2 Purpose.",
+                  "label_level": "\u00a7 1074.2",
+                  "label_description": "Purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2021-03-16T22:00:07-0400",
+                  "size": 548
+                },
+                {
+                  "identifier": "1074.3",
+                  "label": "\u00a7 1074.3 Implementation of the Statement Clarifying the Role of Supervisory Guidance.",
+                  "label_level": "\u00a7 1074.3",
+                  "label_description": "Implementation of the Statement Clarifying the Role of Supervisory Guidance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "9"
+                  ],
+                  "received_on": "2021-03-16T22:00:07-0400",
+                  "size": 467
+                }
+              ],
+              "descendant_range": "1074.2 \u2013 1074.3"
+            },
+            {
+              "identifier": "Appendix A to Part 1074",
+              "label": "Appendix A to Part 1074\u2014Statement Clarifying the Role of Supervisory Guidance\n",
+              "label_level": "Appendix A to Part 1074",
+              "label_description": "Statement Clarifying the Role of Supervisory Guidance\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 4382
+            }
+          ],
+          "descendant_range": "1074.2 \u2013 1074.3"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

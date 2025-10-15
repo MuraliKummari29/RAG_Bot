@@ -1,0 +1,89 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2644846,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2392769,
+          "children": [
+            {
+              "identifier": "724",
+              "label": "Part 724 - Trustees and Custodians of Certain Tax-Advantaged Savings Plans",
+              "label_level": "Part 724",
+              "label_description": "Trustees and Custodians of Certain Tax-Advantaged Savings Plans",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 3822,
+              "children": [
+                {
+                  "identifier": "724.1",
+                  "label": "\u00a7 724.1 Federal credit unions acting as trustees and custodians of certain tax-advantaged savings plans.",
+                  "label_level": "\u00a7 724.1",
+                  "label_description": "Federal credit unions acting as trustees and custodians of certain tax-advantaged savings plans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1940
+                },
+                {
+                  "identifier": "724.2",
+                  "label": "\u00a7 724.2 Self-directed plans.",
+                  "label_level": "\u00a7 724.2",
+                  "label_description": "Self-directed plans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1175
+                },
+                {
+                  "identifier": "724.3",
+                  "label": "\u00a7 724.3 Appointment of successor trustee or custodian.",
+                  "label_level": "\u00a7 724.3",
+                  "label_description": "Appointment of successor trustee or custodian.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 707
+                }
+              ],
+              "descendant_range": "724.1 \u2013 724.3"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

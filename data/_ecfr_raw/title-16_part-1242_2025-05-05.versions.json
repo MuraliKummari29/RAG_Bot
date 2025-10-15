@@ -1,0 +1,141 @@
+{
+  "content_versions": [
+    {
+      "date": "2025-04-23",
+      "amendment_date": "2025-04-23",
+      "issue_date": "2025-04-23",
+      "identifier": "1242.1",
+      "name": "\u00a7 1242.1   Scope, purpose, application, and exemptions.",
+      "part": "1242",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2025-04-23",
+      "amendment_date": "2025-04-23",
+      "issue_date": "2025-04-23",
+      "identifier": "1242.2",
+      "name": "\u00a7 1242.2   Definitions.",
+      "part": "1242",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2025-04-23",
+      "amendment_date": "2025-04-23",
+      "issue_date": "2025-04-23",
+      "identifier": "1242.3",
+      "name": "\u00a7 1242.3   General requirements.",
+      "part": "1242",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2025-04-23",
+      "amendment_date": "2025-04-23",
+      "issue_date": "2025-04-23",
+      "identifier": "1242.4",
+      "name": "\u00a7 1242.4   Performance requirements.",
+      "part": "1242",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2025-04-23",
+      "amendment_date": "2025-04-23",
+      "issue_date": "2025-04-23",
+      "identifier": "1242.5",
+      "name": "\u00a7 1242.5   Test methods.",
+      "part": "1242",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2025-04-23",
+      "amendment_date": "2025-04-23",
+      "issue_date": "2025-04-23",
+      "identifier": "1242.6",
+      "name": "\u00a7 1242.6   Marking and labeling.",
+      "part": "1242",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2025-04-23",
+      "amendment_date": "2025-04-23",
+      "issue_date": "2025-04-23",
+      "identifier": "1242.7",
+      "name": "\u00a7 1242.7   Instructional literature.",
+      "part": "1242",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2025-04-23",
+      "amendment_date": "2025-04-23",
+      "issue_date": "2025-04-23",
+      "identifier": "1242.8",
+      "name": "\u00a7 1242.8   Incorporation by reference.",
+      "part": "1242",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2025-04-23",
+      "amendment_date": "2025-04-23",
+      "issue_date": "2025-04-23",
+      "identifier": "1242.9",
+      "name": "\u00a7 1242.9   Severability.",
+      "part": "1242",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2025-05-05",
+      "amendment_date": "2025-05-05",
+      "issue_date": "2025-05-05",
+      "identifier": "1242.8",
+      "name": "\u00a7 1242.8   Incorporation by reference.",
+      "part": "1242",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "16",
+    "part": "1242",
+    "result_count": "10",
+    "latest_amendment_date": "2025-05-05",
+    "latest_issue_date": "2025-05-05"
+  }
+}

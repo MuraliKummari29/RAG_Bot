@@ -1,0 +1,63 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-10-02",
+      "amendment_date": "2016-10-02",
+      "issue_date": "2016-12-22",
+      "identifier": "1230.1",
+      "name": "\u00a7 1230.1   Scope.",
+      "part": "1230",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2016-10-02",
+      "amendment_date": "2016-10-02",
+      "issue_date": "2016-12-22",
+      "identifier": "1230.2",
+      "name": "\u00a7 1230.2   Requirements for frame child carriers.",
+      "part": "1230",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2022-09-01",
+      "amendment_date": "2022-09-01",
+      "issue_date": "2022-09-01",
+      "identifier": "1230.2",
+      "name": "\u00a7 1230.2   Requirements for frame child carriers.",
+      "part": "1230",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2022-12-05",
+      "amendment_date": "2022-12-05",
+      "issue_date": "2022-12-05",
+      "identifier": "1230.2",
+      "name": "\u00a7 1230.2   Requirements for frame child carriers.",
+      "part": "1230",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "16",
+    "part": "1230",
+    "result_count": "4",
+    "latest_amendment_date": "2022-12-05",
+    "latest_issue_date": "2022-12-05"
+  }
+}

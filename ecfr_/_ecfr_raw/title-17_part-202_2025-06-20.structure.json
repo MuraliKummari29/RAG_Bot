@@ -1,0 +1,287 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17295064,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10991795,
+      "children": [
+        {
+          "identifier": "202",
+          "label": "Part 202\u2014Informal and Other Procedures",
+          "label_level": "Part 202",
+          "label_description": "Informal and Other Procedures",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "3"
+          ],
+          "size": 86640,
+          "children": [
+            {
+              "identifier": "202.1",
+              "label": "\u00a7 202.1 General.",
+              "label_level": "\u00a7 202.1",
+              "label_description": "General.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 3157
+            },
+            {
+              "identifier": "202.2",
+              "label": "\u00a7 202.2 Pre-filing assistance and interpretative advice.",
+              "label_level": "\u00a7 202.2",
+              "label_description": "Pre-filing assistance and interpretative advice.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1363
+            },
+            {
+              "identifier": "202.3",
+              "label": "\u00a7 202.3 Processing of filings.",
+              "label_level": "\u00a7 202.3",
+              "label_description": "Processing of filings.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2025-03-25T17:40:10-0400",
+              "size": 6567
+            },
+            {
+              "identifier": "202.3a",
+              "label": "\u00a7 202.3a Instructions for filing fees.",
+              "label_level": "\u00a7 202.3a",
+              "label_description": "Instructions for filing fees.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2022-10-12T21:50:06-0400",
+              "size": 8108
+            },
+            {
+              "identifier": "202.4",
+              "label": "\u00a7 202.4 Facilitating administrative hearings.",
+              "label_level": "\u00a7 202.4",
+              "label_description": "Facilitating administrative hearings.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2591
+            },
+            {
+              "identifier": "202.5",
+              "label": "\u00a7 202.5 Enforcement activities.",
+              "label_level": "\u00a7 202.5",
+              "label_description": "Enforcement activities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 5775
+            },
+            {
+              "identifier": "202.6",
+              "label": "\u00a7 202.6 Adoption, revision, and rescission of rules and regulations of general application.",
+              "label_level": "\u00a7 202.6",
+              "label_description": "Adoption, revision, and rescission of rules and regulations of general application.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2767
+            },
+            {
+              "identifier": "202.7",
+              "label": "\u00a7 202.7 Submittals.",
+              "label_level": "\u00a7 202.7",
+              "label_description": "Submittals.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1365
+            },
+            {
+              "identifier": "202.8",
+              "label": "\u00a7 202.8 Small entity compliance guides.",
+              "label_level": "\u00a7 202.8",
+              "label_description": "Small entity compliance guides.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2022-06-02T21:50:10-0400",
+              "size": 1019
+            },
+            {
+              "identifier": "202.9",
+              "label": "\u00a7 202.9 Small entity enforcement penalty reduction policy.",
+              "label_level": "\u00a7 202.9",
+              "label_description": "Small entity enforcement penalty reduction policy.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2022-06-02T21:50:10-0400",
+              "size": 4439
+            },
+            {
+              "identifier": "202.10",
+              "label": "\u00a7 202.10 Policy statement of the Securities and Exchange Commission concerning subpoenas to members of the news media.",
+              "label_level": "\u00a7 202.10",
+              "label_description": "Policy statement of the Securities and Exchange Commission concerning subpoenas to members of the news media.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 7136
+            },
+            {
+              "identifier": "202.12",
+              "label": "\u00a7 202.12 Policy statement concerning cooperation by individuals in its investigations and related enforcement actions.",
+              "label_level": "\u00a7 202.12",
+              "label_description": "Policy statement concerning cooperation by individuals in its investigations and related enforcement actions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 9112
+            },
+            {
+              "identifier": "202.13",
+              "label": "\u00a7 202.13 Informal procedure with respect to applications under the Investment Company Act of 1940.",
+              "label_level": "\u00a7 202.13",
+              "label_description": "Informal procedure with respect to applications under the Investment Company Act of 1940.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2021-06-15T21:50:08-0400",
+              "size": 1965
+            },
+            {
+              "identifier": "202.14",
+              "label": "\u00a7 202.14 Policy statement concerning agency referrals for potential criminal enforcement.",
+              "label_level": "\u00a7 202.14",
+              "label_description": "Policy statement concerning agency referrals for potential criminal enforcement.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "3"
+              ],
+              "received_on": "2025-06-23T17:40:06-0400",
+              "size": 1685
+            },
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014Public Company Accounting Oversight Board (Regulation P)",
+              "label_level": "Subpart A",
+              "label_description": "Public Company Accounting Oversight Board (Regulation P)",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "3"
+              ],
+              "size": 29591,
+              "children": [
+                {
+                  "identifier": "202.140",
+                  "label": "\u00a7 202.140 Interim Commission review of PCAOB inspection reports.",
+                  "label_level": "\u00a7 202.140",
+                  "label_description": "Interim Commission review of PCAOB inspection reports.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 10578
+                },
+                {
+                  "identifier": "202.150",
+                  "label": "\u00a7 202.150 Commission approval of appointment or removal from office of Public Company Accounting Oversight Board hearing officers.",
+                  "label_level": "\u00a7 202.150",
+                  "label_description": "Commission approval of appointment or removal from office of Public Company Accounting Oversight Board hearing officers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2019-04-04T20:30:06-0400",
+                  "size": 675
+                },
+                {
+                  "identifier": "202.170",
+                  "label": "\u00a7 202.170 Initiation of disapproval proceedings for PCAOB proposed rules.",
+                  "label_level": "\u00a7 202.170",
+                  "label_description": "Initiation of disapproval proceedings for PCAOB proposed rules.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2727
+                },
+                {
+                  "identifier": "202.190",
+                  "label": "\u00a7 202.190 Public Company Accounting Oversight Board budget approval process.",
+                  "label_level": "\u00a7 202.190",
+                  "label_description": "Public Company Accounting Oversight Board budget approval process.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 15611
+                }
+              ],
+              "descendant_range": "202.140 \u2013 202.190"
+            }
+          ],
+          "descendant_range": "202.1 \u2013 202.190"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "369.1",
+      "name": "\u00a7 369.1   Purpose and scope.",
+      "part": "369",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "369.2",
+      "name": "\u00a7 369.2   Definitions.",
+      "part": "369",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "369.3",
+      "name": "\u00a7 369.3   Loan-to-deposit ratio screen.",
+      "part": "369",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "369.4",
+      "name": "\u00a7 369.4   Credit needs determination.",
+      "part": "369",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "369.5",
+      "name": "\u00a7 369.5   Sanctions.",
+      "part": "369",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "369",
+    "result_count": "5",
+    "latest_amendment_date": "2016-12-28",
+    "latest_issue_date": "2017-01-01"
+  }
+}

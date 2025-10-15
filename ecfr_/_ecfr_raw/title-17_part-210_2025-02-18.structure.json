@@ -1,0 +1,1840 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17237204,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10972668,
+      "children": [
+        {
+          "identifier": "210",
+          "label": "Part 210\u2014Form and Content of and Requirements for Financial Statements, Securities Act of 1933, Securities Exchange Act of 1934, Investment Company Act of 1940, Investment Advisers Act of 1940, and Energy Policy and Conservation Act of 1975",
+          "label_level": "Part 210",
+          "label_description": "Form and Content of and Requirements for Financial Statements, Securities Act of 1933, Securities Exchange Act of 1934, Investment Company Act of 1940, Investment Advisers Act of 1940, and Energy Policy and Conservation Act of 1975",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "3"
+          ],
+          "size": 568314,
+          "children": [
+            {
+              "generated_id": true,
+              "identifier": "ECFR8bf2a0f20b6a007",
+              "label": "Application of Regulation S-X (17 CFR Part 210)",
+              "label_level": "Application of Regulation S-X (17 CFR Part 210)",
+              "label_description": "Application of Regulation S-X (17 CFR Part 210)",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 28096,
+              "children": [
+                {
+                  "identifier": "210.1-01",
+                  "label": "\u00a7 210.1-01 Application of Regulation S-X (17 CFR part 210).",
+                  "label_level": "\u00a7 210.1-01",
+                  "label_description": "Application of Regulation S-X (17 CFR part 210).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2186
+                },
+                {
+                  "identifier": "210.1-02",
+                  "label": "\u00a7 210.1-02 Definitions of terms used in Regulation S-X (17 CFR part 210).",
+                  "label_level": "\u00a7 210.1-02",
+                  "label_description": "Definitions of terms used in Regulation S-X (17 CFR part 210).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-07-02T19:30:30-0400",
+                  "size": 25910
+                }
+              ],
+              "descendant_range": "210.1-01 \u2013 210.1-02"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR2f5dcb24c1c571e",
+              "label": "Qualifications and Reports of Accountants",
+              "label_level": "Qualifications and Reports of Accountants",
+              "label_description": "Qualifications and Reports of Accountants",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 64434,
+              "children": [
+                {
+                  "identifier": "210.2-01",
+                  "label": "\u00a7 210.2-01 Qualifications of accountants.",
+                  "label_level": "\u00a7 210.2-01",
+                  "label_description": "Qualifications of accountants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-06-10T21:50:05-0400",
+                  "size": 51631
+                },
+                {
+                  "identifier": "210.2-02",
+                  "label": "\u00a7 210.2-02 Accountants' reports and attestation reports.",
+                  "label_level": "\u00a7 210.2-02",
+                  "label_description": "Accountants' reports and attestation reports.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 5955
+                },
+                {
+                  "identifier": "210.2-03",
+                  "label": "\u00a7 210.2-03 Examination of financial statements by foreign government auditors.",
+                  "label_level": "\u00a7 210.2-03",
+                  "label_description": "Examination of financial statements by foreign government auditors.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 628
+                },
+                {
+                  "identifier": "210.2-04",
+                  "label": "\u00a7 210.2-04 Examination of financial statements of persons other than the registrant.",
+                  "label_level": "\u00a7 210.2-04",
+                  "label_description": "Examination of financial statements of persons other than the registrant.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 510
+                },
+                {
+                  "identifier": "210.2-05",
+                  "label": "\u00a7 210.2-05 Examination of financial statements by more than one accountant.",
+                  "label_level": "\u00a7 210.2-05",
+                  "label_description": "Examination of financial statements by more than one accountant.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1030
+                },
+                {
+                  "identifier": "210.2-06",
+                  "label": "\u00a7 210.2-06 Retention of audit and review records.",
+                  "label_level": "\u00a7 210.2-06",
+                  "label_description": "Retention of audit and review records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2357
+                },
+                {
+                  "identifier": "210.2-07",
+                  "label": "\u00a7 210.2-07 Communication with audit committees.",
+                  "label_level": "\u00a7 210.2-07",
+                  "label_description": "Communication with audit committees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2323
+                }
+              ],
+              "descendant_range": "210.2-01 \u2013 210.2-07"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRc7e266859632387",
+              "label": "General Instructions as to Financial Statements",
+              "label_level": "General Instructions as to Financial Statements",
+              "label_description": "General Instructions as to Financial Statements",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 68423,
+              "children": [
+                {
+                  "identifier": "210.3-01",
+                  "label": "\u00a7 210.3-01 Consolidated balance sheets.",
+                  "label_level": "\u00a7 210.3-01",
+                  "label_description": "Consolidated balance sheets.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-07-02T19:30:30-0400",
+                  "size": 4789
+                },
+                {
+                  "identifier": "210.3-02",
+                  "label": "\u00a7 210.3-02 Consolidated statements of comprehensive income and cash flows.",
+                  "label_level": "\u00a7 210.3-02",
+                  "label_description": "Consolidated statements of comprehensive income and cash flows.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 2325
+                },
+                {
+                  "identifier": "210.3-03",
+                  "label": "\u00a7 210.3-03 Instructions to statement of comprehensive income requirements.",
+                  "label_level": "\u00a7 210.3-03",
+                  "label_description": "Instructions to statement of comprehensive income requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 2510
+                },
+                {
+                  "identifier": "210.3-04",
+                  "label": "\u00a7 210.3-04 Changes in stockholders' equity and noncontrolling interests.",
+                  "label_level": "\u00a7 210.3-04",
+                  "label_description": "Changes in stockholders' equity and noncontrolling interests.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 1347
+                },
+                {
+                  "identifier": "210.3-05",
+                  "label": "\u00a7 210.3-05 Financial statements of businesses acquired or to be acquired.",
+                  "label_level": "\u00a7 210.3-05",
+                  "label_description": "Financial statements of businesses acquired or to be acquired.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-07-02T19:30:30-0400",
+                  "size": 15810
+                },
+                {
+                  "identifier": "210.3-06",
+                  "label": "\u00a7 210.3-06 Financial statements covering a period of nine to twelve months.",
+                  "label_level": "\u00a7 210.3-06",
+                  "label_description": "Financial statements covering a period of nine to twelve months.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-01-06T01:00:08-0500",
+                  "size": 1561
+                },
+                {
+                  "identifier": "210.3-07 - 210.3-08",
+                  "label": "\u00a7\u00a7 210.3-07-210.3-08 [Reserved]",
+                  "label_level": "\u00a7\u00a7 210.3-07-210.3-08",
+                  "label_description": "\u00a7\u00a7 210.3-07-210.3-08 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 285
+                },
+                {
+                  "identifier": "210.3-09",
+                  "label": "\u00a7 210.3-09 Separate financial statements of subsidiaries not consolidated and 50 percent or less owned persons.",
+                  "label_level": "\u00a7 210.3-09",
+                  "label_description": "Separate financial statements of subsidiaries not consolidated and 50 percent or less owned persons.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-01-06T01:00:08-0500",
+                  "size": 4268
+                },
+                {
+                  "identifier": "210.3-10",
+                  "label": "\u00a7 210.3-10 Financial statements of guarantors and issuers of guaranteed securities registered or being registered.",
+                  "label_level": "\u00a7 210.3-10",
+                  "label_description": "Financial statements of guarantors and issuers of guaranteed securities registered or being registered.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-01-08T01:20:05-0500",
+                  "size": 3214
+                },
+                {
+                  "identifier": "210.3-11",
+                  "label": "\u00a7 210.3-11 Financial statements of an inactive registrant.",
+                  "label_level": "\u00a7 210.3-11",
+                  "label_description": "Financial statements of an inactive registrant.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1314
+                },
+                {
+                  "identifier": "210.3-12",
+                  "label": "\u00a7 210.3-12 Age of financial statements at effective date of registration statement or at mailing date of proxy statement.",
+                  "label_level": "\u00a7 210.3-12",
+                  "label_description": "Age of financial statements at effective date of registration statement or at mailing date of proxy statement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2019-02-22T20:30:05-0500",
+                  "size": 4779
+                },
+                {
+                  "identifier": "210.3-13",
+                  "label": "\u00a7 210.3-13 Filing of other financial statements in certain cases.",
+                  "label_level": "\u00a7 210.3-13",
+                  "label_description": "Filing of other financial statements in certain cases.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 998
+                },
+                {
+                  "identifier": "210.3-14",
+                  "label": "\u00a7 210.3-14 Special instructions for financial statements of real estate operations acquired or to be acquired.",
+                  "label_level": "\u00a7 210.3-14",
+                  "label_description": "Special instructions for financial statements of real estate operations acquired or to be acquired.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-07-02T19:30:30-0400",
+                  "size": 12976
+                },
+                {
+                  "identifier": "210.3-15",
+                  "label": "\u00a7 210.3-15 Special provisions as to real estate investment trusts.",
+                  "label_level": "\u00a7 210.3-15",
+                  "label_description": "Special provisions as to real estate investment trusts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 546
+                },
+                {
+                  "identifier": "210.3-16",
+                  "label": "\u00a7 210.3-16 Financial statements of affiliates whose securities collateralize an issue registered or being registered.",
+                  "label_level": "\u00a7 210.3-16",
+                  "label_description": "Financial statements of affiliates whose securities collateralize an issue registered or being registered.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-01-08T01:20:05-0500",
+                  "size": 1539
+                },
+                {
+                  "identifier": "210.3-17",
+                  "label": "\u00a7 210.3-17 Financial statements of natural persons.",
+                  "label_level": "\u00a7 210.3-17",
+                  "label_description": "Financial statements of natural persons.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 1736
+                },
+                {
+                  "identifier": "210.3-18",
+                  "label": "\u00a7 210.3-18 Special provisions as to registered management investment companies and companies required to be registered as management investment companies.",
+                  "label_level": "\u00a7 210.3-18",
+                  "label_description": "Special provisions as to registered management investment companies and companies required to be registered as management investment companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-01-06T01:00:08-0500",
+                  "size": 3481
+                },
+                {
+                  "identifier": "210.3-19",
+                  "label": "\u00a7 210.3-19 [Reserved]",
+                  "label_level": "\u00a7 210.3-19",
+                  "label_description": "\u00a7 210.3-19 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 228
+                },
+                {
+                  "identifier": "210.3-20",
+                  "label": "\u00a7 210.3-20 Currency for financial statements.",
+                  "label_level": "\u00a7 210.3-20",
+                  "label_description": "Currency for financial statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 4717
+                }
+              ],
+              "descendant_range": "210.3-01 \u2013 210.3-20"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRf2de477083de549",
+              "label": "Consolidated and Combined Financial Statements",
+              "label_level": "Consolidated and Combined Financial Statements",
+              "label_description": "Consolidated and Combined Financial Statements",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 3504,
+              "children": [
+                {
+                  "identifier": "210.3A-01",
+                  "label": "\u00a7 210.3A-01 [Reserved]",
+                  "label_level": "\u00a7 210.3A-01",
+                  "label_description": "\u00a7 210.3A-01 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 232
+                },
+                {
+                  "identifier": "210.3A-02",
+                  "label": "\u00a7 210.3A-02 Consolidated financial statements of the registrant and its subsidiaries.",
+                  "label_level": "\u00a7 210.3A-02",
+                  "label_description": "Consolidated financial statements of the registrant and its subsidiaries.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 2198
+                },
+                {
+                  "identifier": "210.3A-03",
+                  "label": "\u00a7 210.3A-03 Statement as to principles of consolidation or combination followed.",
+                  "label_level": "\u00a7 210.3A-03",
+                  "label_description": "Statement as to principles of consolidation or combination followed.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 842
+                },
+                {
+                  "identifier": "210.3A-04",
+                  "label": "\u00a7 210.3A-04 [Reserved]",
+                  "label_level": "\u00a7 210.3A-04",
+                  "label_description": "\u00a7 210.3A-04 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 232
+                }
+              ],
+              "descendant_range": "210.3A-01 \u2013 210.3A-04"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR17a750bbf4f5043",
+              "label": "Rules of General Application",
+              "label_level": "Rules of General Application",
+              "label_description": "Rules of General Application",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 61837,
+              "children": [
+                {
+                  "identifier": "210.4-01",
+                  "label": "\u00a7 210.4-01 Form, order, and terminology.",
+                  "label_level": "\u00a7 210.4-01",
+                  "label_description": "Form, order, and terminology.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 2948
+                },
+                {
+                  "identifier": "210.4-02",
+                  "label": "\u00a7 210.4-02 Items not material.",
+                  "label_level": "\u00a7 210.4-02",
+                  "label_description": "Items not material.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 438
+                },
+                {
+                  "identifier": "210.4-03",
+                  "label": "\u00a7 210.4-03 Inapplicable captions and omission of unrequired or inapplicable financial statements.",
+                  "label_level": "\u00a7 210.4-03",
+                  "label_description": "Inapplicable captions and omission of unrequired or inapplicable financial statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 643
+                },
+                {
+                  "identifier": "210.4-04",
+                  "label": "\u00a7 210.4-04 Omission of substantially identical notes.",
+                  "label_level": "\u00a7 210.4-04",
+                  "label_description": "Omission of substantially identical notes.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 702
+                },
+                {
+                  "identifier": "210.4-05 - 210.4-06",
+                  "label": "\u00a7\u00a7 210.4-05-210.4-06 [Reserved]",
+                  "label_level": "\u00a7\u00a7 210.4-05-210.4-06",
+                  "label_description": "\u00a7\u00a7 210.4-05-210.4-06 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 285
+                },
+                {
+                  "identifier": "210.4-07",
+                  "label": "\u00a7 210.4-07 Discount on shares.",
+                  "label_level": "\u00a7 210.4-07",
+                  "label_description": "Discount on shares.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 398
+                },
+                {
+                  "identifier": "210.4-08",
+                  "label": "\u00a7 210.4-08 General notes to financial statements.",
+                  "label_level": "\u00a7 210.4-08",
+                  "label_description": "General notes to financial statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2025-02-19T18:40:08-0500",
+                  "size": 12878
+                },
+                {
+                  "identifier": "210.4-9",
+                  "label": "\u00a7 210.4-9 [Reserved]",
+                  "label_level": "\u00a7 210.4-9",
+                  "label_description": "\u00a7 210.4-9 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 224
+                },
+                {
+                  "identifier": "210.4-10",
+                  "label": "\u00a7 210.4-10 Financial accounting and reporting for oil and gas producing activities pursuant to the Federal securities laws and the Energy Policy and Conservation Act of 1975.",
+                  "label_level": "\u00a7 210.4-10",
+                  "label_description": "Financial accounting and reporting for oil and gas producing activities pursuant to the Federal securities laws and the Energy Policy and Conservation Act of 1975.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2025-02-19T18:40:08-0500",
+                  "size": 43321
+                }
+              ],
+              "descendant_range": "210.4-01 \u2013 210.4-10"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR15666770601dd20",
+              "label": "Commercial and Industrial Companies",
+              "label_level": "Commercial and Industrial Companies",
+              "label_description": "Commercial and Industrial Companies",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 30591,
+              "children": [
+                {
+                  "identifier": "210.5-01",
+                  "label": "\u00a7 210.5-01 Application of \u00a7\u00a7 210.5-01 to 210.5-04.",
+                  "label_level": "\u00a7 210.5-01",
+                  "label_description": "Application of \u00a7\u00a7 210.5-01 to 210.5-04.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 928
+                },
+                {
+                  "identifier": "210.5-02",
+                  "label": "\u00a7 210.5-02 Balance sheets.",
+                  "label_level": "\u00a7 210.5-02",
+                  "label_description": "Balance sheets.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 19705
+                },
+                {
+                  "identifier": "210.5-03",
+                  "label": "\u00a7 210.5-03 Statements of comprehensive income.",
+                  "label_level": "\u00a7 210.5-03",
+                  "label_description": "Statements of comprehensive income.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2019-06-26T20:00:05-0400",
+                  "size": 5643
+                },
+                {
+                  "identifier": "210.5-04",
+                  "label": "\u00a7 210.5-04 What schedules are to be filed.",
+                  "label_level": "\u00a7 210.5-04",
+                  "label_description": "What schedules are to be filed.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 4315
+                }
+              ],
+              "descendant_range": "210.5 \u2013 210.5-04"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR3946f7e8787fba4",
+              "label": "Registered Investment Companies and Business Development Companies",
+              "label_level": "Registered Investment Companies and Business Development Companies",
+              "label_description": "Registered Investment Companies and Business Development Companies",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 57378,
+              "children": [
+                {
+                  "identifier": "210.6-01",
+                  "label": "\u00a7 210.6-01 Application of \u00a7\u00a7 210.6-01 to 210.6-11.",
+                  "label_level": "\u00a7 210.6-01",
+                  "label_description": "Application of \u00a7\u00a7 210.6-01 to 210.6-11.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-05-17T22:10:05-0400",
+                  "size": 516
+                },
+                {
+                  "identifier": "210.6-02",
+                  "label": "\u00a7 210.6-02 Definition of certain terms.",
+                  "label_level": "\u00a7 210.6-02",
+                  "label_description": "Definition of certain terms.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-01-06T01:00:08-0500",
+                  "size": 2216
+                },
+                {
+                  "identifier": "210.6-03",
+                  "label": "\u00a7 210.6-03 Special rules of general application to registered investment companies and business development companies.",
+                  "label_level": "\u00a7 210.6-03",
+                  "label_description": "Special rules of general application to registered investment companies and business development companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-03-09T21:00:08-0500",
+                  "size": 11977
+                },
+                {
+                  "identifier": "210.6-04",
+                  "label": "\u00a7 210.6-04 Balance sheets.",
+                  "label_level": "\u00a7 210.6-04",
+                  "label_description": "Balance sheets.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 5977
+                },
+                {
+                  "identifier": "210.6-05",
+                  "label": "\u00a7 210.6-05 Statements of net assets.",
+                  "label_level": "\u00a7 210.6-05",
+                  "label_description": "Statements of net assets.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 1668
+                },
+                {
+                  "identifier": "210.6-06",
+                  "label": "\u00a7 210.6-06 Special provisions applicable to the balance sheets of issuers of face-amount certificates.",
+                  "label_level": "\u00a7 210.6-06",
+                  "label_description": "Special provisions applicable to the balance sheets of issuers of face-amount certificates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4583
+                },
+                {
+                  "identifier": "210.6-07",
+                  "label": "\u00a7 210.6-07 Statements of operations.",
+                  "label_level": "\u00a7 210.6-07",
+                  "label_description": "Statements of operations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 7771
+                },
+                {
+                  "identifier": "210.6-08",
+                  "label": "\u00a7 210.6-08 Special provisions applicable to the statements of operations of issuers of face-amount certificates.",
+                  "label_level": "\u00a7 210.6-08",
+                  "label_description": "Special provisions applicable to the statements of operations of issuers of face-amount certificates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4236
+                },
+                {
+                  "identifier": "210.6-09",
+                  "label": "\u00a7 210.6-09 Statements of changes in net assets.",
+                  "label_level": "\u00a7 210.6-09",
+                  "label_description": "Statements of changes in net assets.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 2077
+                },
+                {
+                  "identifier": "210.6-10",
+                  "label": "\u00a7 210.6-10 What schedules are to be filed.",
+                  "label_level": "\u00a7 210.6-10",
+                  "label_description": "What schedules are to be filed.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 7508
+                },
+                {
+                  "identifier": "210.6-11",
+                  "label": "\u00a7 210.6-11 Financial statements of funds acquired or to be acquired.",
+                  "label_level": "\u00a7 210.6-11",
+                  "label_description": "Financial statements of funds acquired or to be acquired.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-01-06T01:00:08-0500",
+                  "size": 8849
+                }
+              ],
+              "descendant_range": "210.6 \u2013 210.6-11"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR7cada7047121ceb",
+              "label": "Employee Stock Purchase, Savings and Similar Plans",
+              "label_level": "Employee Stock Purchase, Savings and Similar Plans",
+              "label_description": "Employee Stock Purchase, Savings and Similar Plans",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 9500,
+              "children": [
+                {
+                  "identifier": "210.6A-01",
+                  "label": "\u00a7 210.6A-01 Application of \u00a7\u00a7 210.6A-01 to 210.6A-05.",
+                  "label_level": "\u00a7 210.6A-01",
+                  "label_description": "Application of \u00a7\u00a7 210.6A-01 to 210.6A-05.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 488
+                },
+                {
+                  "identifier": "210.6A-02",
+                  "label": "\u00a7 210.6A-02 Special rules applicable to employee stock purchase, savings and similar plans.",
+                  "label_level": "\u00a7 210.6A-02",
+                  "label_description": "Special rules applicable to employee stock purchase, savings and similar plans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1975
+                },
+                {
+                  "identifier": "210.6A-03",
+                  "label": "\u00a7 210.6A-03 Statements of financial condition.",
+                  "label_level": "\u00a7 210.6A-03",
+                  "label_description": "Statements of financial condition.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1894
+                },
+                {
+                  "identifier": "210.6A-04",
+                  "label": "\u00a7 210.6A-04 Statements of comprehensive income and changes in plan equity.",
+                  "label_level": "\u00a7 210.6A-04",
+                  "label_description": "Statements of comprehensive income and changes in plan equity.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 2764
+                },
+                {
+                  "identifier": "210.6A-05",
+                  "label": "\u00a7 210.6A-05 What schedules are to be filed.",
+                  "label_level": "\u00a7 210.6A-05",
+                  "label_description": "What schedules are to be filed.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 2379
+                }
+              ],
+              "descendant_range": "210.6A \u2013 210.6A-05"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR42c972aa54af0b6",
+              "label": "Insurance Companies",
+              "label_level": "Insurance Companies",
+              "label_description": "Insurance Companies",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 21563,
+              "children": [
+                {
+                  "identifier": "210.7-01",
+                  "label": "\u00a7 210.7-01 Application of \u00a7\u00a7 210.7-01 to 210.7-05.",
+                  "label_level": "\u00a7 210.7-01",
+                  "label_description": "Application of \u00a7\u00a7 210.7-01 to 210.7-05.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 354
+                },
+                {
+                  "identifier": "210.7-02",
+                  "label": "\u00a7 210.7-02 General requirement.",
+                  "label_level": "\u00a7 210.7-02",
+                  "label_description": "General requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1014
+                },
+                {
+                  "identifier": "210.7-03",
+                  "label": "\u00a7 210.7-03 Balance sheets.",
+                  "label_level": "\u00a7 210.7-03",
+                  "label_description": "Balance sheets.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2025-02-19T18:40:08-0500",
+                  "size": 10638
+                },
+                {
+                  "identifier": "210.7-04",
+                  "label": "\u00a7 210.7-04 Statements of comprehensive income.",
+                  "label_level": "\u00a7 210.7-04",
+                  "label_description": "Statements of comprehensive income.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 5373
+                },
+                {
+                  "identifier": "210.7-05",
+                  "label": "\u00a7 210.7-05 What schedules are to be filed.",
+                  "label_level": "\u00a7 210.7-05",
+                  "label_description": "What schedules are to be filed.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 4184
+                }
+              ],
+              "descendant_range": "210.7 \u2013 210.7-05"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR9da2cb911847a61",
+              "label": "Article 8 Financial Statements of Smaller Reporting Companies",
+              "label_level": "Article 8 Financial Statements of Smaller Reporting Companies",
+              "label_description": "Article 8 Financial Statements of Smaller Reporting Companies",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 15038,
+              "children": [
+                {
+                  "identifier": "210.8-01",
+                  "label": "\u00a7 210.8-01 General requirements for Article 8.",
+                  "label_level": "\u00a7 210.8-01",
+                  "label_description": "General requirements for Article 8.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-04-15T18:50:23-0400",
+                  "size": 3384
+                },
+                {
+                  "identifier": "210.8-02",
+                  "label": "\u00a7 210.8-02 Annual financial statements.",
+                  "label_level": "\u00a7 210.8-02",
+                  "label_description": "Annual financial statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-07-02T19:30:30-0400",
+                  "size": 859
+                },
+                {
+                  "identifier": "210.8-03",
+                  "label": "\u00a7 210.8-03 Interim financial statements.",
+                  "label_level": "\u00a7 210.8-03",
+                  "label_description": "Interim financial statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 5250
+                },
+                {
+                  "identifier": "210.8-04",
+                  "label": "\u00a7 210.8-04 Financial statements of businesses acquired or to be acquired.",
+                  "label_level": "\u00a7 210.8-04",
+                  "label_description": "Financial statements of businesses acquired or to be acquired.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-01-06T01:00:08-0500",
+                  "size": 473
+                },
+                {
+                  "identifier": "210.8-05",
+                  "label": "\u00a7 210.8-05 Pro forma financial information.",
+                  "label_level": "\u00a7 210.8-05",
+                  "label_description": "Pro forma financial information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-01-06T01:00:08-0500",
+                  "size": 662
+                },
+                {
+                  "identifier": "210.8-06",
+                  "label": "\u00a7 210.8-06 Real estate operations acquired or to be acquired.",
+                  "label_level": "\u00a7 210.8-06",
+                  "label_description": "Real estate operations acquired or to be acquired.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-01-06T01:00:08-0500",
+                  "size": 461
+                },
+                {
+                  "identifier": "210.8-07",
+                  "label": "\u00a7 210.8-07 Limited partnerships.",
+                  "label_level": "\u00a7 210.8-07",
+                  "label_description": "Limited partnerships.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1587
+                },
+                {
+                  "identifier": "210.8-08",
+                  "label": "\u00a7 210.8-08 Age of financial statements.",
+                  "label_level": "\u00a7 210.8-08",
+                  "label_description": "Age of financial statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2362
+                }
+              ],
+              "descendant_range": "210.8-01 \u2013 210.8-08"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR74cf2de9d15f959",
+              "label": "Bank Holding Companies",
+              "label_level": "Bank Holding Companies",
+              "label_description": "Bank Holding Companies",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 17952,
+              "children": [
+                {
+                  "identifier": "210.9-01",
+                  "label": "\u00a7 210.9-01 Application of \u00a7\u00a7 210.9-01 to 210.9-07.",
+                  "label_level": "\u00a7 210.9-01",
+                  "label_description": "Application of \u00a7\u00a7 210.9-01 to 210.9-07.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-05-18T22:10:05-0400",
+                  "size": 571
+                },
+                {
+                  "identifier": "210.9-02",
+                  "label": "\u00a7 210.9-02 General requirement.",
+                  "label_level": "\u00a7 210.9-02",
+                  "label_description": "General requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 377
+                },
+                {
+                  "identifier": "210.9-03",
+                  "label": "\u00a7 210.9-03 Balance sheets.",
+                  "label_level": "\u00a7 210.9-03",
+                  "label_description": "Balance sheets.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2025-02-19T18:40:08-0500",
+                  "size": 9516
+                },
+                {
+                  "identifier": "210.9-04",
+                  "label": "\u00a7 210.9-04 Statements of comprehensive income.",
+                  "label_level": "\u00a7 210.9-04",
+                  "label_description": "Statements of comprehensive income.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 4162
+                },
+                {
+                  "identifier": "210.9-05",
+                  "label": "\u00a7 210.9-05 Foreign activities.",
+                  "label_level": "\u00a7 210.9-05",
+                  "label_description": "Foreign activities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 2116
+                },
+                {
+                  "identifier": "210.9-06",
+                  "label": "\u00a7 210.9-06 Condensed financial information of registrant.",
+                  "label_level": "\u00a7 210.9-06",
+                  "label_description": "Condensed financial information of registrant.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2018-11-07T00:00:00-0500",
+                  "size": 982
+                },
+                {
+                  "identifier": "210.9-07",
+                  "label": "\u00a7 210.9-07 [Reserved]",
+                  "label_level": "\u00a7 210.9-07",
+                  "label_description": "\u00a7 210.9-07 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 228
+                }
+              ],
+              "descendant_range": "210.9 \u2013 210.9-07"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR4b741595bf06dbe",
+              "label": "Interim Financial Statements",
+              "label_level": "Interim Financial Statements",
+              "label_description": "Interim Financial Statements",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 11547,
+              "children": [
+                {
+                  "identifier": "210.10-01",
+                  "label": "\u00a7 210.10-01 Interim financial statements.",
+                  "label_level": "\u00a7 210.10-01",
+                  "label_description": "Interim financial statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-07-02T19:30:30-0400",
+                  "size": 11547
+                }
+              ],
+              "descendant_range": "210.10-01"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRe89caad9df79748",
+              "label": "Pro Forma Financial Information",
+              "label_level": "Pro Forma Financial Information",
+              "label_description": "Pro Forma Financial Information",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 27279,
+              "children": [
+                {
+                  "identifier": "210.11-01",
+                  "label": "\u00a7 210.11-01 Presentation requirements.",
+                  "label_level": "\u00a7 210.11-01",
+                  "label_description": "Presentation requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-05-18T22:10:05-0400",
+                  "size": 8430
+                },
+                {
+                  "identifier": "210.11-02",
+                  "label": "\u00a7 210.11-02 Preparation requirements.",
+                  "label_level": "\u00a7 210.11-02",
+                  "label_description": "Preparation requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 17146
+                },
+                {
+                  "identifier": "210.11-03",
+                  "label": "\u00a7 210.11-03 Presentation of financial forecast.",
+                  "label_level": "\u00a7 210.11-03",
+                  "label_description": "Presentation of financial forecast.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-01-06T01:00:08-0500",
+                  "size": 1703
+                }
+              ],
+              "descendant_range": "210.11-01 \u2013 210.11-03"
+            },
+            {
+              "label": "Form and Content of Schedules",
+              "label_level": "Form and Content of Schedules",
+              "label_description": "Form and Content of Schedules",
+              "reserved": false,
+              "type": "hed1",
+              "size": 0
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRba732fd3cf5b2c6",
+              "label": "General",
+              "label_level": "General",
+              "label_description": "General",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 6063,
+              "children": [
+                {
+                  "identifier": "210.12-01",
+                  "label": "\u00a7 210.12-01 Application of \u00a7\u00a7 210.12-01 to 210.12-29.",
+                  "label_level": "\u00a7 210.12-01",
+                  "label_description": "Application of \u00a7\u00a7 210.12-01 to 210.12-29.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 449
+                },
+                {
+                  "identifier": "210.12-02 - 210.12-03",
+                  "label": "\u00a7\u00a7 210.12-02-210.12-03 [Reserved]",
+                  "label_level": "\u00a7\u00a7 210.12-02-210.12-03",
+                  "label_description": "\u00a7\u00a7 210.12-02-210.12-03 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 293
+                },
+                {
+                  "identifier": "210.12-04",
+                  "label": "\u00a7 210.12-04 Condensed financial information of registrant.",
+                  "label_level": "\u00a7 210.12-04",
+                  "label_description": "Condensed financial information of registrant.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1726
+                },
+                {
+                  "identifier": "210.12-05 - 210.12-08",
+                  "label": "\u00a7 210.12-05--210.12-08 [Reserved]",
+                  "label_level": "\u00a7 210.12-05--210.12-08",
+                  "label_description": "\u00a7 210.12-05--210.12-08 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 292
+                },
+                {
+                  "identifier": "210.12-09",
+                  "label": "\u00a7 210.12-09 Valuation and qualifying accounts.",
+                  "label_level": "\u00a7 210.12-09",
+                  "label_description": "Valuation and qualifying accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 3010
+                },
+                {
+                  "identifier": "210.12-10 - 210.12-11",
+                  "label": "\u00a7\u00a7 210.12-10-210.12-11 [Reserved]",
+                  "label_level": "\u00a7\u00a7 210.12-10-210.12-11",
+                  "label_description": "\u00a7\u00a7 210.12-10-210.12-11 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 293
+                }
+              ],
+              "descendant_range": "210.12 \u2013 210.12-11"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR23bbb4f7065376a",
+              "label": "For Management Investment Companies",
+              "label_level": "For Management Investment Companies",
+              "label_description": "For Management Investment Companies",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 69888,
+              "children": [
+                {
+                  "identifier": "210.12-12",
+                  "label": "\u00a7 210.12-12 Investments in securities of unaffiliated issuers.",
+                  "label_level": "\u00a7 210.12-12",
+                  "label_description": "Investments in securities of unaffiliated issuers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 7497
+                },
+                {
+                  "identifier": "210.12-12A",
+                  "label": "\u00a7 210.12-12A Investments\u2014securities sold short.",
+                  "label_level": "\u00a7 210.12-12A",
+                  "label_description": "Investments\u2014securities sold short.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 2765
+                },
+                {
+                  "identifier": "210.12-12B",
+                  "label": "\u00a7 210.12-12B Summary schedule of investments in securities of unaffiliated issuers.",
+                  "label_level": "\u00a7 210.12-12B",
+                  "label_description": "Summary schedule of investments in securities of unaffiliated issuers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 10138
+                },
+                {
+                  "identifier": "210.12-12C",
+                  "label": "\u00a7 210.12-12C [Reserved]",
+                  "label_level": "\u00a7 210.12-12C",
+                  "label_description": "\u00a7 210.12-12C [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-24T00:00:00-0500",
+                  "size": 236
+                },
+                {
+                  "identifier": "210.12-13",
+                  "label": "\u00a7 210.12-13 Open option contracts written.",
+                  "label_level": "\u00a7 210.12-13",
+                  "label_description": "Open option contracts written.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 4799
+                },
+                {
+                  "identifier": "210.12-13A",
+                  "label": "\u00a7 210.12-13A Open futures contracts.",
+                  "label_level": "\u00a7 210.12-13A",
+                  "label_description": "Open futures contracts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 2529
+                },
+                {
+                  "identifier": "210.12-13B",
+                  "label": "\u00a7 210.12-13B Open forward foreign currency contracts.",
+                  "label_level": "\u00a7 210.12-13B",
+                  "label_description": "Open forward foreign currency contracts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 2306
+                },
+                {
+                  "identifier": "210.12-13C",
+                  "label": "\u00a7 210.12-13C Open swap contracts.",
+                  "label_level": "\u00a7 210.12-13C",
+                  "label_description": "Open swap contracts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 5432
+                },
+                {
+                  "identifier": "210.12-13D",
+                  "label": "\u00a7 210.12-13D Investments other than those presented in \u00a7\u00a7 210.12-12, 12-12A, 12-12B, 12-13, 12-13A, 12-13B, and 12-13C.",
+                  "label_level": "\u00a7 210.12-13D",
+                  "label_description": "Investments other than those presented in \u00a7\u00a7 210.12-12, 12-12A, 12-12B, 12-13, 12-13A, 12-13B, and 12-13C.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 3074
+                },
+                {
+                  "identifier": "210.12-14",
+                  "label": "\u00a7 210.12-14 Investments in and advances to affiliates.",
+                  "label_level": "\u00a7 210.12-14",
+                  "label_description": "Investments in and advances to affiliates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 7937
+                },
+                {
+                  "identifier": "210.12-15",
+                  "label": "\u00a7 210.12-15 Summary of investments\u2014other than investments in related parties.",
+                  "label_level": "\u00a7 210.12-15",
+                  "label_description": "Summary of investments\u2014other than investments in related parties.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 7217
+                },
+                {
+                  "identifier": "210.12-16",
+                  "label": "\u00a7 210.12-16 Supplementary insurance information.",
+                  "label_level": "\u00a7 210.12-16",
+                  "label_description": "Supplementary insurance information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 4973
+                },
+                {
+                  "identifier": "210.12-17",
+                  "label": "\u00a7 210.12-17 Reinsurance.",
+                  "label_level": "\u00a7 210.12-17",
+                  "label_description": "Reinsurance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 4391
+                },
+                {
+                  "identifier": "210.12-18",
+                  "label": "\u00a7 210.12-18 Supplemental information (for property-casualty insurance underwriters).",
+                  "label_level": "\u00a7 210.12-18",
+                  "label_description": "Supplemental information (for property-casualty insurance underwriters).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 6594
+                }
+              ],
+              "descendant_range": "210.12-12 \u2013 210.12-18"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRbc41dff2e08cc2c",
+              "label": "For Face-Amount Certificate Investment Companies",
+              "label_level": "For Face-Amount Certificate Investment Companies",
+              "label_description": "For Face-Amount Certificate Investment Companies",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 37732,
+              "children": [
+                {
+                  "identifier": "210.12-21",
+                  "label": "\u00a7 210.12-21 Investments in securities of unaffiliated issuers.",
+                  "label_level": "\u00a7 210.12-21",
+                  "label_description": "Investments in securities of unaffiliated issuers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 4277
+                },
+                {
+                  "identifier": "210.12-22",
+                  "label": "\u00a7 210.12-22 Investments in and advances to affiliates and income thereon.",
+                  "label_level": "\u00a7 210.12-22",
+                  "label_description": "Investments in and advances to affiliates and income thereon.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 6358
+                },
+                {
+                  "identifier": "210.12-23",
+                  "label": "\u00a7 210.12-23 Mortgage loans on real estate and interest earned on mortgages.\n<sup>1</sup>",
+                  "label_level": "\u00a7 210.12-23",
+                  "label_description": "Mortgage loans on real estate and interest earned on mortgages. <sup>1</sup>",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 9208
+                },
+                {
+                  "identifier": "210.12-24",
+                  "label": "\u00a7 210.12-24 Real estate owned and rental income.\n<sup>1</sup>",
+                  "label_level": "\u00a7 210.12-24",
+                  "label_description": "Real estate owned and rental income. <sup>1</sup>",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 7224
+                },
+                {
+                  "identifier": "210.12-25",
+                  "label": "\u00a7 210.12-25 Supplementary profit and loss information.",
+                  "label_level": "\u00a7 210.12-25",
+                  "label_description": "Supplementary profit and loss information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 2700
+                },
+                {
+                  "identifier": "210.12-26",
+                  "label": "\u00a7 210.12-26 Certificate reserves.",
+                  "label_level": "\u00a7 210.12-26",
+                  "label_description": "Certificate reserves.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 5443
+                },
+                {
+                  "identifier": "210.12-27",
+                  "label": "\u00a7 210.12-27 Qualified assets on deposit.\n<sup>1</sup>",
+                  "label_level": "\u00a7 210.12-27",
+                  "label_description": "Qualified assets on deposit. <sup>1</sup>",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 2522
+                }
+              ],
+              "descendant_range": "210.12-21 \u2013 210.12-27"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR754fbf365e45c75",
+              "label": "For Certain Real Estate Companies",
+              "label_level": "For Certain Real Estate Companies",
+              "label_description": "For Certain Real Estate Companies",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 17196,
+              "children": [
+                {
+                  "identifier": "210.12-28",
+                  "label": "\u00a7 210.12-28 Real estate and accumulated depreciation.\n<sup>1</sup>",
+                  "label_level": "\u00a7 210.12-28",
+                  "label_description": "Real estate and accumulated depreciation. <sup>1</sup>",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 9350
+                },
+                {
+                  "identifier": "210.12-29",
+                  "label": "\u00a7 210.12-29 Mortgage loans on real estate.\n<sup>1</sup>",
+                  "label_level": "\u00a7 210.12-29",
+                  "label_description": "Mortgage loans on real estate. <sup>1</sup>",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 7846
+                }
+              ],
+              "descendant_range": "210.12-28 \u2013 210.12-29"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRc7891dcdf48dd01",
+              "label": "Financial and Non-Financial Disclosures for Certain Securities Registered or Being Registered",
+              "label_level": "Financial and Non-Financial Disclosures for Certain Securities Registered or Being Registered",
+              "label_description": "Financial and Non-Financial Disclosures for Certain Securities Registered or Being Registered",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 14083,
+              "children": [
+                {
+                  "identifier": "210.13-01",
+                  "label": "\u00a7 210.13-01 Guarantors and issuers of guaranteed securities registered or being registered.",
+                  "label_level": "\u00a7 210.13-01",
+                  "label_description": "Guarantors and issuers of guaranteed securities registered or being registered.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-01-08T01:20:05-0500",
+                  "size": 7509
+                },
+                {
+                  "identifier": "210.13-02",
+                  "label": "\u00a7 210.13-02 Affiliates whose securities collateralize securities registered or being registered.",
+                  "label_level": "\u00a7 210.13-02",
+                  "label_description": "Affiliates whose securities collateralize securities registered or being registered.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2021-01-08T01:20:05-0500",
+                  "size": 6574
+                }
+              ],
+              "descendant_range": "210.13-01 \u2013 210.13-02"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR4793d6fc3332423",
+              "label": "\u2014XXX",
+              "label_level": "\u2014XXX",
+              "label_description": "\u2014XXX",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 446,
+              "children": [
+                {
+                  "identifier": "210.14-01-02",
+                  "label": "\u00a7\u00a7 210.14-01-02 xxx",
+                  "label_level": "\u00a7\u00a7 210.14-01-02",
+                  "label_description": "xxx",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2025-01-24T18:30:24-0500",
+                  "size": 446
+                }
+              ],
+              "descendant_range": "210.14"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRfed992ee94edc3d",
+              "label": "Acquisitions of Businesses by a Shell Company (Other Than a Business Combination Related Shell Company)",
+              "label_level": "Acquisitions of Businesses by a Shell Company (Other Than a Business Combination Related Shell Company)",
+              "label_description": "Acquisitions of Businesses by a Shell Company (Other Than a Business Combination Related Shell Company)",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 5764,
+              "children": [
+                {
+                  "identifier": "210.15-01",
+                  "label": "\u00a7 210.15-01 Acquisitions of businesses by a shell company (other than a business combination related shell company).",
+                  "label_level": "\u00a7 210.15-01",
+                  "label_description": "Acquisitions of businesses by a shell company (other than a business combination related shell company).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2024-07-02T19:30:30-0400",
+                  "size": 5764
+                }
+              ],
+              "descendant_range": "210.15-01"
+            }
+          ],
+          "descendant_range": "210.1-01 \u2013 210.15-01"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

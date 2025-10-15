@@ -1,0 +1,246 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17246626,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5974024,
+      "children": [
+        {
+          "identifier": "150",
+          "label": "Part 150\u2014Limits on Positions",
+          "label_level": "Part 150",
+          "label_description": "Limits on Positions",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "2"
+          ],
+          "size": 123342,
+          "children": [
+            {
+              "identifier": "150.1",
+              "label": "\u00a7 150.1 Definitions.",
+              "label_level": "\u00a7 150.1",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 16827
+            },
+            {
+              "identifier": "150.2",
+              "label": "\u00a7 150.2 Federal speculative position limits.",
+              "label_level": "\u00a7 150.2",
+              "label_description": "Federal speculative position limits.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 5308
+            },
+            {
+              "identifier": "150.3",
+              "label": "\u00a7 150.3 Exemptions.",
+              "label_level": "\u00a7 150.3",
+              "label_description": "Exemptions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-03-16T22:00:06-0400",
+              "size": 14362
+            },
+            {
+              "identifier": "150.4",
+              "label": "\u00a7 150.4 Aggregation of positions.",
+              "label_level": "\u00a7 150.4",
+              "label_description": "Aggregation of positions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 16853
+            },
+            {
+              "identifier": "150.5",
+              "label": "\u00a7 150.5 Exchange-set speculative position limits and exemptions therefrom.",
+              "label_level": "\u00a7 150.5",
+              "label_description": "Exchange-set speculative position limits and exemptions therefrom.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 16837
+            },
+            {
+              "identifier": "150.6",
+              "label": "\u00a7 150.6 Scope.",
+              "label_level": "\u00a7 150.6",
+              "label_description": "Scope.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-03-16T22:00:06-0400",
+              "size": 1027
+            },
+            {
+              "identifier": "150.7",
+              "label": "\u00a7 150.7 [Reserved]",
+              "label_level": "\u00a7 150.7",
+              "label_description": "\u00a7 150.7 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-03-16T22:00:06-0400",
+              "size": 216
+            },
+            {
+              "identifier": "150.8",
+              "label": "\u00a7 150.8 Severability.",
+              "label_level": "\u00a7 150.8",
+              "label_description": "Severability.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-03-16T22:00:06-0400",
+              "size": 592
+            },
+            {
+              "identifier": "150.9",
+              "label": "\u00a7 150.9 Process for recognizing non-enumerated bona fide hedging transactions or positions with respect to Federal speculative position limits.",
+              "label_level": "\u00a7 150.9",
+              "label_description": "Process for recognizing non-enumerated bona fide hedging transactions or positions with respect to Federal speculative position limits.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 18406
+            },
+            {
+              "identifier": "Appendix A to Part 150",
+              "label": "Appendix A to Part 150\u2014List of Enumerated Bona Fide Hedges\n",
+              "label_level": "Appendix A to Part 150",
+              "label_description": "List of Enumerated Bona Fide Hedges\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 6892
+            },
+            {
+              "identifier": "Appendix B to Part 150",
+              "label": "Appendix B to Part 150\u2014Guidance on Gross Hedging Positions and Positions Held During the Spot Period\n",
+              "label_level": "Appendix B to Part 150",
+              "label_description": "Guidance on Gross Hedging Positions and Positions Held During the Spot Period\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 3604
+            },
+            {
+              "identifier": "Appendix C to Part 150",
+              "label": "Appendix C to Part 150\u2014Guidance Regarding the Definition of Referenced Contract\n",
+              "label_level": "Appendix C to Part 150",
+              "label_description": "Guidance Regarding the Definition of Referenced Contract\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 5652
+            },
+            {
+              "identifier": "Appendix D to Part 150",
+              "label": "Appendix D to Part 150\u2014Commodities Listed as Substantially the Same for Purposes of the Term \u201cLocation Basis Contract\u201d as Used in the Referenced Contract Definition\n",
+              "label_level": "Appendix D to Part 150",
+              "label_description": "Commodities Listed as Substantially the Same for Purposes of the Term \u201cLocation Basis Contract\u201d as Used in the Referenced Contract Definition\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 1018
+            },
+            {
+              "identifier": "Appendix E to Part 150",
+              "label": "Appendix E to Part 150\u2014Speculative Position Limit Levels\n",
+              "label_level": "Appendix E to Part 150",
+              "label_description": "Speculative Position Limit Levels\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 2517
+            },
+            {
+              "identifier": "Appendix F to Part 150",
+              "label": "Appendix F to Part 150\u2014Guidance on, and Acceptable Practices in, Compliance With the Requirements for Exchange-Set Limits and Position Accountability on Commodity Derivative Contracts\n",
+              "label_level": "Appendix F to Part 150",
+              "label_description": "Guidance on, and Acceptable Practices in, Compliance With the Requirements for Exchange-Set Limits and Position Accountability on Commodity Derivative Contracts\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 2869
+            },
+            {
+              "identifier": "Appendix G to Part 150",
+              "label": "Appendix G to Part 150\u2014Guidance on Spread Transaction Exemptions Granted for Contracts that are Subject to Federal Speculative Position Limits\n",
+              "label_level": "Appendix G to Part 150",
+              "label_description": "Guidance on Spread Transaction Exemptions Granted for Contracts that are Subject to Federal Speculative Position Limits\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 10362
+            }
+          ],
+          "descendant_range": "150.1 \u2013 150.9"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

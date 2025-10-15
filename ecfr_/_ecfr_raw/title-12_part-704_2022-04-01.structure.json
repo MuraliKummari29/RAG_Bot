@@ -1,0 +1,375 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36883003,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2871397,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2612519,
+          "children": [
+            {
+              "identifier": "704",
+              "label": "Part 704 - Corporate Credit Unions",
+              "label_level": "Part 704",
+              "label_description": "Corporate Credit Unions",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 256099,
+              "children": [
+                {
+                  "identifier": "704.1",
+                  "label": "\u00a7 704.1 Scope.",
+                  "label_level": "\u00a7 704.1",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-10-05T22:00:08-0400",
+                  "size": 1582
+                },
+                {
+                  "identifier": "704.2",
+                  "label": "\u00a7 704.2 Definitions.",
+                  "label_level": "\u00a7 704.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2022-01-05T01:10:06-0500",
+                  "size": 32555
+                },
+                {
+                  "identifier": "704.3",
+                  "label": "\u00a7 704.3 Corporate credit union capital.",
+                  "label_level": "\u00a7 704.3",
+                  "label_description": "Corporate credit union capital.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 23240
+                },
+                {
+                  "identifier": "704.4",
+                  "label": "\u00a7 704.4 Prompt corrective action.",
+                  "label_level": "\u00a7 704.4",
+                  "label_description": "Prompt corrective action.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2022-04-04T22:10:09-0400",
+                  "size": 29621
+                },
+                {
+                  "identifier": "704.5",
+                  "label": "\u00a7 704.5 Investments.",
+                  "label_level": "\u00a7 704.5",
+                  "label_description": "Investments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-12-16T21:20:05-0500",
+                  "size": 8738
+                },
+                {
+                  "identifier": "704.6",
+                  "label": "\u00a7 704.6 Credit risk management.",
+                  "label_level": "\u00a7 704.6",
+                  "label_description": "Credit risk management.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-12-16T21:20:05-0500",
+                  "size": 8919
+                },
+                {
+                  "identifier": "704.7",
+                  "label": "\u00a7 704.7 Lending.",
+                  "label_level": "\u00a7 704.7",
+                  "label_description": "Lending.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-12-16T21:20:05-0500",
+                  "size": 3837
+                },
+                {
+                  "identifier": "704.8",
+                  "label": "\u00a7 704.8 Asset and liability management.",
+                  "label_level": "\u00a7 704.8",
+                  "label_description": "Asset and liability management.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-12-16T21:20:05-0500",
+                  "size": 8905
+                },
+                {
+                  "identifier": "704.9",
+                  "label": "\u00a7 704.9 Liquidity management.",
+                  "label_level": "\u00a7 704.9",
+                  "label_description": "Liquidity management.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2363
+                },
+                {
+                  "identifier": "704.10",
+                  "label": "\u00a7 704.10 Investment action plan.",
+                  "label_level": "\u00a7 704.10",
+                  "label_description": "Investment action plan.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1888
+                },
+                {
+                  "identifier": "704.11",
+                  "label": "\u00a7 704.11 Credit Union Service Organizations (CUSOs).",
+                  "label_level": "\u00a7 704.11",
+                  "label_description": "Credit Union Service Organizations (CUSOs).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-12-16T21:20:05-0500",
+                  "size": 5795
+                },
+                {
+                  "identifier": "704.12",
+                  "label": "\u00a7 704.12 Permissible services.",
+                  "label_level": "\u00a7 704.12",
+                  "label_description": "Permissible services.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5022
+                },
+                {
+                  "identifier": "704.13",
+                  "label": "\u00a7 704.13 Board responsibilities.",
+                  "label_level": "\u00a7 704.13",
+                  "label_description": "Board responsibilities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2411
+                },
+                {
+                  "identifier": "704.14",
+                  "label": "\u00a7 704.14 Representation.",
+                  "label_level": "\u00a7 704.14",
+                  "label_description": "Representation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-12-16T21:20:05-0500",
+                  "size": 6412
+                },
+                {
+                  "identifier": "704.15",
+                  "label": "\u00a7 704.15 Audit and reporting requirements.",
+                  "label_level": "\u00a7 704.15",
+                  "label_description": "Audit and reporting requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 16437
+                },
+                {
+                  "identifier": "704.16",
+                  "label": "\u00a7 704.16 Contracts/written agreements.",
+                  "label_level": "\u00a7 704.16",
+                  "label_description": "Contracts/written agreements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 492
+                },
+                {
+                  "identifier": "704.17",
+                  "label": "\u00a7 704.17 State-chartered corporate credit unions.",
+                  "label_level": "\u00a7 704.17",
+                  "label_description": "State-chartered corporate credit unions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 951
+                },
+                {
+                  "identifier": "704.18",
+                  "label": "\u00a7 704.18 Fidelity bond coverage.",
+                  "label_level": "\u00a7 704.18",
+                  "label_description": "Fidelity bond coverage.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-10-24T11:30:08-0400",
+                  "size": 7277
+                },
+                {
+                  "identifier": "704.19",
+                  "label": "\u00a7 704.19 Disclosure of executive compensation.",
+                  "label_level": "\u00a7 704.19",
+                  "label_description": "Disclosure of executive compensation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-12-16T21:20:05-0500",
+                  "size": 3248
+                },
+                {
+                  "identifier": "704.20",
+                  "label": "\u00a7 704.20 [Reserved]",
+                  "label_level": "\u00a7 704.20",
+                  "label_description": "\u00a7 704.20 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-10-05T22:00:08-0400",
+                  "size": 220
+                },
+                {
+                  "identifier": "704.21",
+                  "label": "\u00a7 704.21 Enterprise risk management.",
+                  "label_level": "\u00a7 704.21",
+                  "label_description": "Enterprise risk management.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-12-16T21:20:05-0500",
+                  "size": 1034
+                },
+                {
+                  "identifier": "704.22",
+                  "label": "\u00a7 704.22 Membership fees.",
+                  "label_level": "\u00a7 704.22",
+                  "label_description": "Membership fees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-10-05T22:00:08-0400",
+                  "size": 1285
+                },
+                {
+                  "identifier": "Appendix A to Part 704",
+                  "label": "Appendix A to Part 704 - Capital Prioritization and Model Forms\n",
+                  "label_level": "Appendix A to Part 704",
+                  "label_description": "Capital Prioritization and Model Forms\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-10-05T22:00:08-0400",
+                  "size": 17865
+                },
+                {
+                  "identifier": "Appendix B to Part 704",
+                  "label": "Appendix B to Part 704 - Expanded Authorities and Requirements\n",
+                  "label_level": "Appendix B to Part 704",
+                  "label_description": "Expanded Authorities and Requirements\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-10-05T22:00:08-0400",
+                  "size": 7770
+                },
+                {
+                  "identifier": "Appendix C to Part 704",
+                  "label": "Appendix C to Part 704 - Risk-Based Capital Credit Risk-Weight Categories\n",
+                  "label_level": "Appendix C to Part 704",
+                  "label_description": "Risk-Based Capital Credit Risk-Weight Categories\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2020-10-05T22:00:08-0400",
+                  "size": 58232
+                }
+              ],
+              "descendant_range": "704.1 \u2013 704.22"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

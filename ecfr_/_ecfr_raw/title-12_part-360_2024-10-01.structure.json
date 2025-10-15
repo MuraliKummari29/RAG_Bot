@@ -1,0 +1,298 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39718874,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III\u2014Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5692864,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4752199,
+          "children": [
+            {
+              "identifier": "360",
+              "label": "Part 360\u2014Resolution and Receivership Rules",
+              "label_level": "Part 360",
+              "label_description": "Resolution and Receivership Rules",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5",
+                "6"
+              ],
+              "size": 236974,
+              "children": [
+                {
+                  "identifier": "360.1",
+                  "label": "\u00a7 360.1 Least-cost resolution.",
+                  "label_level": "\u00a7 360.1",
+                  "label_description": "Least-cost resolution.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1648
+                },
+                {
+                  "identifier": "360.2",
+                  "label": "\u00a7 360.2 Federal Home Loan banks as secured creditors.",
+                  "label_level": "\u00a7 360.2",
+                  "label_description": "Federal Home Loan banks as secured creditors.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5002
+                },
+                {
+                  "identifier": "360.3",
+                  "label": "\u00a7 360.3 Priorities.",
+                  "label_level": "\u00a7 360.3",
+                  "label_description": "Priorities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6222
+                },
+                {
+                  "identifier": "360.4",
+                  "label": "\u00a7 360.4 Administrative expenses.",
+                  "label_level": "\u00a7 360.4",
+                  "label_description": "Administrative expenses.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 806
+                },
+                {
+                  "identifier": "360.5",
+                  "label": "\u00a7 360.5 Definition of qualified financial contracts.",
+                  "label_level": "\u00a7 360.5",
+                  "label_description": "Definition of qualified financial contracts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-04-26T01:00:00-0400",
+                  "size": 3361
+                },
+                {
+                  "identifier": "360.6",
+                  "label": "\u00a7 360.6 Treatment of financial assets transferred in connection with a securitization or participation.",
+                  "label_level": "\u00a7 360.6",
+                  "label_description": "Treatment of financial assets transferred in connection with a securitization or participation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 36050
+                },
+                {
+                  "identifier": "360.7",
+                  "label": "\u00a7 360.7 Post-insolvency interest.",
+                  "label_level": "\u00a7 360.7",
+                  "label_description": "Post-insolvency interest.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2859
+                },
+                {
+                  "identifier": "360.8",
+                  "label": "\u00a7 360.8 Method for determining deposit and other liability account balances at a failed insured depository institution.",
+                  "label_level": "\u00a7 360.8",
+                  "label_description": "Method for determining deposit and other liability account balances at a failed insured depository institution.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 6857
+                },
+                {
+                  "identifier": "360.9",
+                  "label": "\u00a7 360.9 Large-bank deposit insurance determination modernization.",
+                  "label_level": "\u00a7 360.9",
+                  "label_description": "Large-bank deposit insurance determination modernization.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-04-26T01:00:00-0400",
+                  "size": 14529
+                },
+                {
+                  "identifier": "360.10",
+                  "label": "\u00a7 360.10 Resolution plans required for insured depository institutions with $100 billion or more in total assets; informational filings required for insured depository institutions with at least $50 billion but less than $100 billion in total assets.",
+                  "label_level": "\u00a7 360.10",
+                  "label_description": "Resolution plans required for insured depository institutions with $100 billion or more in total assets; informational filings required for insured depository institutions with at least $50 billion but less than $100 billion in total assets.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2024-10-02T21:51:12-0400",
+                  "size": 69443
+                },
+                {
+                  "identifier": "360.11",
+                  "label": "\u00a7 360.11 Records of failed insured depository institutions.",
+                  "label_level": "\u00a7 360.11",
+                  "label_description": "Records of failed insured depository institutions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 4640
+                },
+                {
+                  "identifier": "Appendix A to Part 360",
+                  "label": "Appendix A to Part 360\u2014Non-Monetary Transaction File Structure\n",
+                  "label_level": "Appendix A to Part 360",
+                  "label_description": "Non-Monetary Transaction File Structure\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2024-06-12T18:40:16-0400",
+                  "size": 5860
+                },
+                {
+                  "identifier": "Appendix B to Part 360",
+                  "label": "Appendix B to Part 360\u2014Debit/Credit File Structure\n",
+                  "label_level": "Appendix B to Part 360",
+                  "label_description": "Debit/Credit File Structure\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2024-06-12T18:40:16-0400",
+                  "size": 5558
+                },
+                {
+                  "identifier": "Appendix C to Part 360",
+                  "label": "Appendix C to Part 360\u2014Deposit File Structure\n",
+                  "label_level": "Appendix C to Part 360",
+                  "label_description": "Deposit File Structure\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2024-06-12T18:40:16-0400",
+                  "size": 32089
+                },
+                {
+                  "identifier": "Appendix D to Part 360",
+                  "label": "Appendix D to Part 360\u2014Sweep/Automated Credit Account File Structure\n",
+                  "label_level": "Appendix D to Part 360",
+                  "label_description": "Sweep/Automated Credit Account File Structure\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2024-06-12T18:40:16-0400",
+                  "size": 9337
+                },
+                {
+                  "identifier": "Appendix E to Part 360",
+                  "label": "Appendix E to Part 360\u2014Hold File Structure\n",
+                  "label_level": "Appendix E to Part 360",
+                  "label_description": "Hold File Structure\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2024-06-12T18:40:16-0400",
+                  "size": 6874
+                },
+                {
+                  "identifier": "Appendix F to Part 360",
+                  "label": "Appendix F to Part 360\u2014Customer File Structure\n",
+                  "label_level": "Appendix F to Part 360",
+                  "label_description": "Customer File Structure\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2024-06-12T18:40:16-0400",
+                  "size": 14124
+                },
+                {
+                  "identifier": "Appendix G to Part 360",
+                  "label": "Appendix G to Part 360\u2014Deposit-Customer Join File Structure\n",
+                  "label_level": "Appendix G to Part 360",
+                  "label_description": "Deposit-Customer Join File Structure\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2024-06-12T18:40:16-0400",
+                  "size": 9807
+                },
+                {
+                  "identifier": "Appendix H to Part 360",
+                  "label": "Appendix H to Part 360\u2014Possible File Combinations for Deposit Data\n",
+                  "label_level": "Appendix H to Part 360",
+                  "label_description": "Possible File Combinations for Deposit Data\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1908
+                }
+              ],
+              "descendant_range": "360.1 \u2013 360.11"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

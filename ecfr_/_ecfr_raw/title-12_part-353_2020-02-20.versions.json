@@ -1,0 +1,128 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "353.1",
+      "name": "\u00a7 353.1   Purpose and scope.",
+      "part": "353",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "353.2",
+      "name": "\u00a7 353.2   Definitions.",
+      "part": "353",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-28",
+      "amendment_date": "2016-12-28",
+      "issue_date": "2017-01-01",
+      "identifier": "353.3",
+      "name": "\u00a7 353.3   Reports and records.",
+      "part": "353",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2020-01-21",
+      "amendment_date": "2020-01-21",
+      "issue_date": "2020-01-21",
+      "identifier": "353.1",
+      "name": "\u00a7 353.1   Purpose and scope.",
+      "part": "353",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2020-01-21",
+      "amendment_date": "2020-01-21",
+      "issue_date": "2020-01-21",
+      "identifier": "353.2",
+      "name": "\u00a7 353.2   Definitions.",
+      "part": "353",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2020-01-21",
+      "amendment_date": "2020-01-21",
+      "issue_date": "2020-01-21",
+      "identifier": "353.3",
+      "name": "\u00a7 353.3   Reports and records.",
+      "part": "353",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2020-02-20",
+      "amendment_date": "2020-02-20",
+      "issue_date": "2020-02-20",
+      "identifier": "353.1",
+      "name": "\u00a7 353.1   Purpose and scope.",
+      "part": "353",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2020-02-20",
+      "amendment_date": "2020-02-20",
+      "issue_date": "2020-02-20",
+      "identifier": "353.2",
+      "name": "\u00a7 353.2   Definitions.",
+      "part": "353",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2020-02-20",
+      "amendment_date": "2020-02-20",
+      "issue_date": "2020-02-20",
+      "identifier": "353.3",
+      "name": "\u00a7 353.3   Reports and records.",
+      "part": "353",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "353",
+    "result_count": "9",
+    "latest_amendment_date": "2020-02-20",
+    "latest_issue_date": "2020-02-20"
+  }
+}

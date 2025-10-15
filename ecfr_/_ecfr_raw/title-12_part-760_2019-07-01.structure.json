@@ -1,0 +1,206 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36340194,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2682371,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2429998,
+          "children": [
+            {
+              "identifier": "760",
+              "label": "Part 760 - Loans in Areas Having Special Flood Hazards",
+              "label_level": "Part 760",
+              "label_description": "Loans in Areas Having Special Flood Hazards",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 37975,
+              "children": [
+                {
+                  "identifier": "760.1",
+                  "label": "\u00a7 760.1 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 760.1",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 940
+                },
+                {
+                  "identifier": "760.2",
+                  "label": "\u00a7 760.2 Definitions.",
+                  "label_level": "\u00a7 760.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-07-03T06:30:05-0400",
+                  "size": 6364
+                },
+                {
+                  "identifier": "760.3",
+                  "label": "\u00a7 760.3 Requirement to purchase flood insurance where available.",
+                  "label_level": "\u00a7 760.3",
+                  "label_description": "Requirement to purchase flood insurance where available.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2019-07-03T06:30:05-0400",
+                  "size": 4347
+                },
+                {
+                  "identifier": "760.4",
+                  "label": "\u00a7 760.4 Exemptions.",
+                  "label_level": "\u00a7 760.4",
+                  "label_description": "Exemptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1504
+                },
+                {
+                  "identifier": "760.5",
+                  "label": "\u00a7 760.5 Escrow requirement.",
+                  "label_level": "\u00a7 760.5",
+                  "label_description": "Escrow requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 7459
+                },
+                {
+                  "identifier": "760.6",
+                  "label": "\u00a7 760.6 Required use of standard flood hazard determination form.",
+                  "label_level": "\u00a7 760.6",
+                  "label_description": "Required use of standard flood hazard determination form.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1053
+                },
+                {
+                  "identifier": "760.7",
+                  "label": "\u00a7 760.7 Force placement of flood insurance.",
+                  "label_level": "\u00a7 760.7",
+                  "label_description": "Force placement of flood insurance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2670
+                },
+                {
+                  "identifier": "760.8",
+                  "label": "\u00a7 760.8 Determination fees.",
+                  "label_level": "\u00a7 760.8",
+                  "label_description": "Determination fees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1845
+                },
+                {
+                  "identifier": "760.9",
+                  "label": "\u00a7 760.9 Notice of special flood hazards and availability of Federal disaster relief assistance.",
+                  "label_level": "\u00a7 760.9",
+                  "label_description": "Notice of special flood hazards and availability of Federal disaster relief assistance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4010
+                },
+                {
+                  "identifier": "760.10",
+                  "label": "\u00a7 760.10 Notice of servicer's identity.",
+                  "label_level": "\u00a7 760.10",
+                  "label_description": "Notice of servicer's identity.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1461
+                },
+                {
+                  "identifier": "Appendix A to Part 760",
+                  "label": "Appendix A to Part 760 - Sample Form of Notice of Special Flood Hazards and Availability of Federal Disaster Relief Assistance\n",
+                  "label_level": "Appendix A to Part 760",
+                  "label_description": "Sample Form of Notice of Special Flood Hazards and Availability of Federal Disaster Relief Assistance\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4874
+                },
+                {
+                  "identifier": "Appendix B to Part 760",
+                  "label": "Appendix B to Part 760 - Sample Clause for Option to Escrow for Outstanding Loans\n",
+                  "label_level": "Appendix B to Part 760",
+                  "label_description": "Sample Clause for Option to Escrow for Outstanding Loans\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1448
+                }
+              ],
+              "descendant_range": "760.1 \u2013 760.10"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

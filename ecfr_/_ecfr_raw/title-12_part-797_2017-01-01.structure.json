@@ -1,0 +1,420 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2644846,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations Affecting the Operations of the National Credit Union Administration",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations Affecting the Operations of the National Credit Union Administration",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 252077,
+          "children": [
+            {
+              "identifier": "797",
+              "label": "Part 797 - Procedures for Debt Collection",
+              "label_level": "Part 797",
+              "label_description": "Procedures for Debt Collection",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 36732,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Scope, Purpose, Definitions and Delegation of Authority",
+                  "label_level": "Subpart A",
+                  "label_description": "Scope, Purpose, Definitions and Delegation of Authority",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 6764,
+                  "children": [
+                    {
+                      "identifier": "797.1",
+                      "label": "\u00a7 797.1 Scope.",
+                      "label_level": "\u00a7 797.1",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1682
+                    },
+                    {
+                      "identifier": "797.2",
+                      "label": "\u00a7 797.2 Purpose.",
+                      "label_level": "\u00a7 797.2",
+                      "label_description": "Purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1254
+                    },
+                    {
+                      "identifier": "797.3",
+                      "label": "\u00a7 797.3 Definitions.",
+                      "label_level": "\u00a7 797.3",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2751
+                    },
+                    {
+                      "identifier": "797.4",
+                      "label": "\u00a7 797.4 Delegation of authority.",
+                      "label_level": "\u00a7 797.4",
+                      "label_description": "Delegation of authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1077
+                    }
+                  ],
+                  "descendant_range": "797.1 \u2013 797.4"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Administrative Offset",
+                  "label_level": "Subpart B",
+                  "label_description": "Administrative Offset",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 13604,
+                  "children": [
+                    {
+                      "identifier": "797.5",
+                      "label": "\u00a7 797.5 Authority and scope.",
+                      "label_level": "\u00a7 797.5",
+                      "label_description": "Authority and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 677
+                    },
+                    {
+                      "identifier": "797.6",
+                      "label": "\u00a7 797.6 Administrative offset prior to completion of procedures.",
+                      "label_level": "\u00a7 797.6",
+                      "label_description": "Administrative offset prior to completion of procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 703
+                    },
+                    {
+                      "identifier": "797.7",
+                      "label": "\u00a7 797.7 Procedures.",
+                      "label_level": "\u00a7 797.7",
+                      "label_description": "Procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3221
+                    },
+                    {
+                      "identifier": "797.8",
+                      "label": "\u00a7 797.8 Right to agency review.",
+                      "label_level": "\u00a7 797.8",
+                      "label_description": "Right to agency review.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 933
+                    },
+                    {
+                      "identifier": "797.9",
+                      "label": "\u00a7 797.9 Review procedures.",
+                      "label_level": "\u00a7 797.9",
+                      "label_description": "Review procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2317
+                    },
+                    {
+                      "identifier": "797.10",
+                      "label": "\u00a7 797.10 Special review.",
+                      "label_level": "\u00a7 797.10",
+                      "label_description": "Special review.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1520
+                    },
+                    {
+                      "identifier": "797.11",
+                      "label": "\u00a7 797.11 Interest, administrative costs, and penalties.",
+                      "label_level": "\u00a7 797.11",
+                      "label_description": "Interest, administrative costs, and penalties.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 464
+                    },
+                    {
+                      "identifier": "797.12",
+                      "label": "\u00a7 797.12 Refunds.",
+                      "label_level": "\u00a7 797.12",
+                      "label_description": "Refunds.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 344
+                    },
+                    {
+                      "identifier": "797.13",
+                      "label": "\u00a7 797.13 Requests for administrative offset where NCUA is the creditor agency.",
+                      "label_level": "\u00a7 797.13",
+                      "label_description": "Requests for administrative offset where NCUA is the creditor agency.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 855
+                    },
+                    {
+                      "identifier": "797.14",
+                      "label": "\u00a7 797.14 Requests for administrative offset from other federal agencies where NCUA is the paying agency.",
+                      "label_level": "\u00a7 797.14",
+                      "label_description": "Requests for administrative offset from other federal agencies where NCUA is the paying agency.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 980
+                    },
+                    {
+                      "identifier": "797.15",
+                      "label": "\u00a7 797.15 Administrative offset against amounts payable from Civil Service Retirement and Disability Fund.",
+                      "label_level": "\u00a7 797.15",
+                      "label_description": "Administrative offset against amounts payable from Civil Service Retirement and Disability Fund.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 761
+                    },
+                    {
+                      "identifier": "797.16",
+                      "label": "\u00a7 797.16 Stay of offset.",
+                      "label_level": "\u00a7 797.16",
+                      "label_description": "Stay of offset.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 829
+                    }
+                  ],
+                  "descendant_range": "797.5 \u2013 797.16"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Salary Offset",
+                  "label_level": "Subpart C",
+                  "label_description": "Salary Offset",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 16364,
+                  "children": [
+                    {
+                      "identifier": "797.17",
+                      "label": "\u00a7 797.17 Authority and scope.",
+                      "label_level": "\u00a7 797.17",
+                      "label_description": "Authority and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1818
+                    },
+                    {
+                      "identifier": "797.18",
+                      "label": "\u00a7 797.18 Notice requirements where NCUA is the creditor agency.",
+                      "label_level": "\u00a7 797.18",
+                      "label_description": "Notice requirements where NCUA is the creditor agency.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3618
+                    },
+                    {
+                      "identifier": "797.19",
+                      "label": "\u00a7 797.19 Review of NCUA records related to the debt.",
+                      "label_level": "\u00a7 797.19",
+                      "label_description": "Review of NCUA records related to the debt.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 901
+                    },
+                    {
+                      "identifier": "797.20",
+                      "label": "\u00a7 797.20 Procedures to request a hearing.",
+                      "label_level": "\u00a7 797.20",
+                      "label_description": "Procedures to request a hearing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1318
+                    },
+                    {
+                      "identifier": "797.21",
+                      "label": "\u00a7 797.21 Hearing procedures.",
+                      "label_level": "\u00a7 797.21",
+                      "label_description": "Hearing procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4181
+                    },
+                    {
+                      "identifier": "797.22",
+                      "label": "\u00a7 797.22 Voluntary repayment agreement.",
+                      "label_level": "\u00a7 797.22",
+                      "label_description": "Voluntary repayment agreement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1217
+                    },
+                    {
+                      "identifier": "797.23",
+                      "label": "\u00a7 797.23 Certification where NCUA is the creditor agency.",
+                      "label_level": "\u00a7 797.23",
+                      "label_description": "Certification where NCUA is the creditor agency.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1392
+                    },
+                    {
+                      "identifier": "797.24",
+                      "label": "\u00a7 797.24 Certification where NCUA is the paying agency.",
+                      "label_level": "\u00a7 797.24",
+                      "label_description": "Certification where NCUA is the paying agency.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 985
+                    },
+                    {
+                      "identifier": "797.25",
+                      "label": "\u00a7 797.25 Recovery from final check or other payments due a separated employee.",
+                      "label_level": "\u00a7 797.25",
+                      "label_description": "Recovery from final check or other payments due a separated employee.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 934
+                    }
+                  ],
+                  "descendant_range": "797.17 \u2013 797.25"
+                }
+              ],
+              "descendant_range": "797.1 \u2013 797.25"
+            }
+          ],
+          "descendant_range": "790 \u2013 799"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

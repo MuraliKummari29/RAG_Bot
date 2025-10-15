@@ -1,0 +1,116 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4823368,
+      "children": [
+        {
+          "identifier": "191",
+          "label": "Part 191 - Preemption of State Due-on-Sale Laws",
+          "label_level": "Part 191",
+          "label_description": "Preemption of State Due-on-Sale Laws",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 19286,
+          "children": [
+            {
+              "identifier": "191.1",
+              "label": "\u00a7 191.1 Authority, purpose, and scope.",
+              "label_level": "\u00a7 191.1",
+              "label_description": "Authority, purpose, and scope.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1025
+            },
+            {
+              "identifier": "191.2",
+              "label": "\u00a7 191.2 Definitions.",
+              "label_level": "\u00a7 191.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 6865
+            },
+            {
+              "identifier": "191.3",
+              "label": "\u00a7 191.3 Loans originated by Federal savings associations.",
+              "label_level": "\u00a7 191.3",
+              "label_description": "Loans originated by Federal savings associations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 986
+            },
+            {
+              "identifier": "191.4",
+              "label": "\u00a7 191.4 Loans originated by lenders other than Federal savings associations.",
+              "label_level": "\u00a7 191.4",
+              "label_description": "Loans originated by lenders other than Federal savings associations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 4584
+            },
+            {
+              "identifier": "191.5",
+              "label": "\u00a7 191.5 Limitation on exercise of due-on-sale clauses.",
+              "label_level": "\u00a7 191.5",
+              "label_description": "Limitation on exercise of due-on-sale clauses.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 5337
+            },
+            {
+              "identifier": "191.6",
+              "label": "\u00a7 191.6 Interpretations.",
+              "label_level": "\u00a7 191.6",
+              "label_description": "Interpretations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 489
+            }
+          ],
+          "descendant_range": "191.1 \u2013 191.6"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

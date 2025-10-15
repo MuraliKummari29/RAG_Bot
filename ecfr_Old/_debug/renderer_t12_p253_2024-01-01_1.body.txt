@@ -1,0 +1,139 @@
+
+<div class="part" id="part-253"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-01-01/title-12/part-253&quot;,&quot;citation&quot;:&quot;12 CFR Part 253&quot;}">PART 253—REGULATIONS IMPLEMENTING THE ADJUSTABLE INTEREST RATE (LIBOR) ACT (REGULATION ZZ)
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/5801" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5801</a> <em>et seq.</em>
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/88-FR-5220" class="fr-reference" data-reference="88 FR 5220">88 FR 5220</a>, Jan. 26, 2023, unless otherwise noted.
+</p></div>
+<div class="section" id="253.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-01-01/title-12/section-253.1","citation":"12 CFR 253.1"}'>§ 253.1 Authority, purpose, and scope.</h4>
+<div id="p-253.1(a)">
+<p class="indent-1" data-title="253.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Authority.</em>  The Board of Governors of the Federal Reserve System (Board) has issued this part (Regulation ZZ) under the authority of <a href="https://www.govinfo.gov/link/plaw/117/public/103" class="publ external" target="_blank" rel="noopener noreferrer">Public Law 117-103</a>, division U (the “Adjustable Interest Rate (LIBOR) Act”), codified at <a href="https://www.govinfo.gov/link/uscode/12/5801" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5801</a> <em>et seq.</em></p>
+</div>
+<div id="p-253.1(b)">
+<p class="indent-1" data-title="253.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Purpose.</em>  The purposes of the Adjustable Interest Rate (LIBOR) Act are to establish a clear and uniform process, on a nationwide basis, for replacing the overnight and one-, three-, six-, and 12-month tenors of U.S. dollar LIBOR in existing contracts that do not provide for the use of a clearly defined or practicable replacement benchmark rate; to preclude litigation related to such existing contracts; to allow existing contracts that reference LIBOR but provide for the use of a clearly defined and practicable replacement rate to operate according to their terms; and to address LIBOR references in Federal law.<sup>[<a class="footnote-reference" href="#253.1-footnote-148" id="253.1-footref-148">148</a>] </sup>  This part implements the statute by defining terms used in the statute and identifying Board-selected benchmark replacements for LIBOR contracts.</p>
+
+</div>
+<div id="p-253.1(c)"><p class="indent-1" data-title="253.1(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Scope.</em>  As described in <a href="/on/2024-01-01/title-12/section-253.3" class="cfr external">§ 253.3</a>, the Adjustable Interest Rate (LIBOR) Act and this part apply by their terms to existing contracts governed by Federal law or the law of any state that reference the overnight and one-, three-, six-, and 12-month tenors of U.S. dollar LIBOR and do not have fallback provisions providing for the use of a clearly defined and practicable replacement benchmark rate following the LIBOR replacement date, unless the parties to that contract agree in writing that the contract is not subject to the Adjustable Interest Rate (LIBOR) Act. This part does not apply to or affect existing or prospective contracts that do not reference the overnight or one-, three-, six-, or 12-month tenors of U.S. dollar LIBOR, and except as provided in <a href="/on/2024-01-01/title-12/section-253.3#p-253.3(a)(1)(iii)" class="cfr external">§ 253.3(a)(1)(iii)</a> and <a href="/on/2024-01-01/title-12/section-253.3#p-253.3(a)(1)(c)" class="cfr external">(c)</a>, generally does not apply to or affect LIBOR contracts that have fallback provisions providing for the use of a clearly defined and practicable replacement benchmark for LIBOR (either directly or through selection by a determining person), even if that rate differs from the otherwise applicable Board-selected benchmark replacement. Any determining person's selection of the applicable Board-selected benchmark replacement pursuant to <a href="/on/2024-01-01/title-12/section-253.3#p-253.3(c)" class="cfr external">§ 253.3(c)</a> is subject to <a href="/on/2024-01-01/title-12/section-253.4" class="cfr external">§§ 253.4</a>, <a href="/on/2024-01-01/title-12/section-253.5" class="cfr external">253.5</a> (including any benchmark replacement conforming changes made by a calculating person), <a href="/on/2024-01-01/title-12/section-253.6" class="cfr external">§§ 253.6</a>, and <a href="/on/2024-01-01/title-12/section-253.7" class="cfr external">253.7</a>.</p></div>
+<div class="box box-published no-footer footnotes">
+<div class="seal-block seal-block-header"><div class="seal-content"><h6>
+              Footnotes -
+              <a href="/on/2024-01-01/title-12/section-253.1" class="cfr external">253.1</a></h6></div></div>
+<div class="content-block"><div class="footnote" id="253.1-footnote-148"><p><sup>[<a class="footnote-reference" href="#253.1-footref-148">148</a>]</sup> The act does not affect the ability of parties to use any appropriate benchmark rate in new contracts.</p></div></div>
+</div>
+</div>
+
+<div class="section" id="253.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-01-01/title-12/section-253.2","citation":"12 CFR 253.2"}'>§ 253.2 Definitions.</h4>
+<div id="p-253.2(30-day%20Average%20SOFR)">
+<p class="indent-1" data-title="253.2 “30-day Average SOFR”" data-term="true"><em class="paragraph-hierarchy">30-day Average SOFR</em>   means the 30-calendar-day compounded average of SOFR, as published by the Federal Reserve Bank of New York or any successor administrator.</p>
+</div>
+<div id="p-253.2(90-day%20Average%20SOFR)">
+<p class="indent-1" data-title="253.2 “90-day Average SOFR”" data-term="true"><em class="paragraph-hierarchy">90-day Average SOFR</em>   means the 90-calendar-day compounded average of SOFR, as published by the Federal Reserve Bank of New York or any successor administrator.</p>
+</div>
+<div id="p-253.2(Benchmark)">
+<p class="indent-1" data-title="253.2 “Benchmark”" data-term="true"><em class="paragraph-hierarchy">Benchmark</em>   means an index of interest rates or dividend rates that is used, in whole or in part, as the basis of or as a reference for calculating or determining any valuation, payment, or other measurement.</p>
+</div>
+<div id="p-253.2(Benchmark%20administrator)">
+<p class="indent-1" data-title="253.2 “Benchmark administrator”" data-term="true"><em class="paragraph-hierarchy">Benchmark administrator</em>   means a person that publishes a benchmark for use by third parties.</p>
+</div>
+<div id="p-253.2(Benchmark%20replacement)">
+<p class="indent-1" data-title="253.2 “Benchmark replacement”" data-term="true"><em class="paragraph-hierarchy">Benchmark replacement</em>   means a benchmark, or an interest rate or dividend rate (which may or may not be based in whole or in part on a prior setting of LIBOR) to replace LIBOR or any interest rate or dividend rate based on LIBOR, whether on a temporary, permanent, or indefinite basis, under or with respect to a LIBOR contract.</p>
+</div>
+<div id="p-253.2(Benchmark%20replacement%20conforming%20change)">
+<p class="indent-1" data-title="253.2 “Benchmark replacement conforming change”" data-term="true"><em class="paragraph-hierarchy">Benchmark replacement conforming change</em>   means any technical, administrative, or operational change, alteration, or modification that:</p>
+<div id="p-253.2(Benchmark%20replacement%20conforming%20change)(1)">
+<p class="indent-2" data-title="253.2 “Benchmark replacement conforming change” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The Board determines, in its discretion, would address one or more issues affecting the implementation, administration, and calculation of the Board-selected benchmark replacement in LIBOR contracts; or</p>
+</div>
+<div id="p-253.2(Benchmark%20replacement%20conforming%20change)(2)">
+<p class="indent-2" data-title="253.2 “Benchmark replacement conforming change” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Solely with respect to a LIBOR contract that is not a consumer loan, in the reasonable judgment of a calculating person, are otherwise necessary or appropriate to permit the implementation, administration, and calculation of the Board-selected benchmark replacement under or with respect to a LIBOR contract after giving due consideration to any benchmark replacement conforming changes determined by the Board under paragraph (1) of this definition.</p>
+</div>
+</div>
+<div id="p-253.2(Board-selected%20benchmark%20replacement)">
+<p class="indent-1" data-title="253.2 “Board-selected benchmark replacement”" data-term="true"><em class="paragraph-hierarchy">Board-selected benchmark replacement</em>   means the benchmark replacements identified in <a href="/on/2024-01-01/title-12/section-253.4" class="cfr external">§ 253.4</a>.</p>
+</div>
+<div id="p-253.2(Business%20day)">
+<p class="indent-1" data-title="253.2 “Business day”" data-term="true"><em class="paragraph-hierarchy">Business day</em>   means any day except for:</p>
+<div id="p-253.2(Business%20day)(1)">
+<p class="indent-2" data-title="253.2 “Business day” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A Saturday;</p>
+</div>
+<div id="p-253.2(Business%20day)(2)">
+<p class="indent-2" data-title="253.2 “Business day” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> A Sunday;</p>
+</div>
+<div id="p-253.2(Business%20day)(3)">
+<p class="indent-2" data-title="253.2 “Business day” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> A day on which the Securities Industry and Financial Markets Association recommends that the fixed income departments of its members be closed for the entire day for purposes of trading in United States Government securities; or</p>
+</div>
+<div id="p-253.2(Business%20day)(4)">
+<p class="indent-2" data-title="253.2 “Business day” (4)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> A day on which the Federal Reserve Bank of New York, with advance notice, chooses not to publish its Treasury repurchase agreement reference rates if participants in the Treasury repurchase agreement market broadly expect to treat that day as a holiday.</p>
+</div>
+</div>
+<div id="p-253.2(Calculating%20person)">
+<p class="indent-1" data-title="253.2 “Calculating person”" data-term="true"><em class="paragraph-hierarchy">Calculating person</em>   means, with respect to any LIBOR contract, any person, including the determining person, responsible for calculating or determining any valuation, payment, or other measurement based on a benchmark.</p>
+</div>
+<div id="p-253.2(CME%20Term%20SOFR)">
+<p class="indent-1" data-title="253.2 “CME Term SOFR”" data-term="true"><em class="paragraph-hierarchy">CME Term SOFR</em>   means the CME Term SOFR Reference Rates published for one-, three-, six-, and 12-month tenors as administered by CME Group Benchmark Administration, Ltd. (or any successor administrator thereof).</p>
+</div>
+<div id="p-253.2(Consumer)">
+<p class="indent-1" data-title="253.2 “Consumer”" data-term="true"><em class="paragraph-hierarchy">Consumer</em>   has the same meaning as in section 103 of the Truth in Lending Act (<a href="https://www.govinfo.gov/link/uscode/15/1602" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 1602</a>).</p>
+</div>
+<div id="p-253.2(Consumer%20loan)">
+<p class="indent-1" data-title="253.2 “Consumer loan”" data-term="true"><em class="paragraph-hierarchy">Consumer loan</em>   means a consumer credit transaction.</p>
+</div>
+<div id="p-253.2(Credit)">
+<p class="indent-1" data-title="253.2 “Credit”" data-term="true"><em class="paragraph-hierarchy">Credit</em>   has the same meaning as in section 103 of the Truth in Lending Act (<a href="https://www.govinfo.gov/link/uscode/15/1602" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 1602</a>).</p>
+</div>
+<div id="p-253.2(Derivative%20transaction)">
+<p class="indent-1" data-title="253.2 “Derivative transaction”" data-term="true"><em class="paragraph-hierarchy">Derivative transaction</em>   means a contract that would satisfy the criteria to be a “Protocol Covered Document” under the International Swaps and Derivatives Association (ISDA) protocol (<em>see</em> appendix A to this part) but for the fact that one or more parties to such contract is not an “Adhering Party” as such term is used in the ISDA protocol, provided that, for purposes of this definition, “Protocol Effective Date” as such term is used in the ISDA protocol means the LIBOR replacement date for the relevant LIBOR contract.</p>
+</div>
+<div id="p-253.2(Derivative%20transaction%20fallback%20observation%20day)">
+<p class="indent-1" data-title="253.2 “Derivative transaction fallback observation day”" data-term="true"><em class="paragraph-hierarchy">Derivative transaction fallback observation day</em>   means the day that is two payment business days prior to the payment date for the relevant calculation period.</p>
+</div>
+<div id="p-253.2(Determining%20person)">
+<p class="indent-1" data-title="253.2 “Determining person”" data-term="true"><em class="paragraph-hierarchy">Determining person</em>   means, with respect to any LIBOR contract, any person with the sole authority, right, or obligation, including on a temporary basis (as identified by the LIBOR contract or by the governing law of the LIBOR contract, as appropriate) to determine a benchmark replacement, whether or not the person's authority, right, or obligation is subject to any contingencies specified in the LIBOR contract or by the governing law of the LIBOR contract.</p>
+</div>
+<div id="p-253.2(Fallback%20provisions)">
+<p class="indent-1" data-title="253.2 “Fallback provisions”" data-term="true"><em class="paragraph-hierarchy">Fallback provisions</em>   means terms in a LIBOR contract for determining a benchmark replacement, including any terms relating to the date on which the benchmark replacement becomes effective.</p>
+</div>
+<div id="p-253.2(Federal%20Housing%20Finance%20Agency%20(FHFA)-regulated%20entity)">
+<p class="indent-1" data-title="253.2 “Federal Housing Finance Agency (FHFA)-regulated entity”" data-term="true"><em class="paragraph-hierarchy">Federal Housing Finance Agency (FHFA)-regulated entity</em>   has the same meaning as “regulated entity” in <a href="https://www.govinfo.gov/link/uscode/12/4502" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 4502(20)</a>.</p>
+</div>
+<div id="p-253.2(Federal%20Family%20Education%20Loan%20Program%20(FFELP)%20asset-backed%20securitization%20(ABS))">
+<p class="indent-1" data-title="253.2 “Federal Family Education Loan Program (FFELP) asset-backed securitization (ABS)”" data-term="true"><em class="paragraph-hierarchy">Federal Family Education Loan Program (FFELP) asset-backed securitization (ABS)</em>   means an asset-backed security for which more than 50 percent of the collateral pool consists of FFELP loans, as reported in the most recent servicer report available on the LIBOR replacement date.</p>
+</div>
+<div id="p-253.2(FHFA-regulated-entity%20contract)">
+<p class="indent-1" data-title="253.2 “FHFA-regulated-entity contract”" data-term="true"><em class="paragraph-hierarchy">FHFA-regulated-entity contract</em>   means a LIBOR contract that is a commercial or multifamily mortgage loan that has been purchased or guaranteed, in whole or in part, by an FHFA-regulated entity, or for which an FHFA-regulated entity is identified as a party in the transaction documents, and that is:</p>
+<div id="p-253.2(FHFA-regulated-entity%20contract)(1)">
+<p class="indent-2" data-title="253.2 “FHFA-regulated-entity contract” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A commercial or multifamily mortgage-backed security (other than a security backed by consumer loans);</p>
+</div>
+<div id="p-253.2(FHFA-regulated-entity%20contract)(2)">
+<p class="indent-2" data-title="253.2 “FHFA-regulated-entity contract” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> A collateralized mortgage obligation;</p>
+</div>
+<div id="p-253.2(FHFA-regulated-entity%20contract)(3)">
+<p class="indent-2" data-title="253.2 “FHFA-regulated-entity contract” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> A credit risk transfer transaction; or</p>
+</div>
+<div id="p-253.2(FHFA-regulated-entity%20contract)(4)">
+<p class="indent-2" data-title="253.2 “FHFA-regulated-entity contract” (4)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> A Federal Home Loan Bank advance.</p>
+</div>
+</div>
+<div id="p-253.2(ISDA%20protocol)">
+<p class="indent-1" data-title="253.2 “ISDA protocol”" data-term="true"><em class="paragraph-hierarchy">ISDA protocol</em>   means the ISDA 2020 IBOR Fallbacks Protocol published by the International Swaps and Derivatives Association, Inc., on October 23, 2020, and minor or technical amendments thereto (<em>see</em> appendix A to this part).</p>
+</div>
+<div id="p-253.2(LIBOR)">
+<p class="indent-1" data-title="253.2 “LIBOR”" data-term="true"><em class="paragraph-hierarchy">LIBOR,</em>   as used in this part:</p>
+<div id="p-253.2(LIBOR)(1)">
+<p class="indent-2" data-title="253.2 “LIBOR” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Means the overnight and one-, three-, six-, and 12-month tenors of U.S. dollar LIBOR (formerly known as the London interbank offered rate) as administered by ICE Benchmark Administration Limited (or any predecessor or successor administrator thereof); and</p>
+</div>
+<div id="p-253.2(LIBOR)(2)">
+<p class="indent-2" data-title="253.2 “LIBOR” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Does not include the one-week or two-month tenors of U.S. dollar LIBOR.</p>
+</div>
+</div>
+<div id="p-253.2(LIBOR%20contract)">
+<p class="indent-1" data-title="253.2 “LIBOR contract”" data-term="true"><em class="paragraph-hierarchy">LIBOR contract</em>   means any contract, agreement, indenture, organizational document, guarantee, mortgage, deed of trust, lease, security (whether representing debt or equity, including any interest in a corporation, a partnership, or a limited liability company), instrument, or other obligation or asset that, by its terms, uses LIBOR as a benchmark.</p>
+</div>
+<div id="p-253.2(LIBOR%20replacement%20date)">
+<p class="indent-1" data-title="253.2 “LIBOR replacement date”" data-term="true"><em class="paragraph-hierarchy">LIBOR replacement date</em>   means the first London banking day after June 30, 2023, unless the Board determines that any LIBOR tenor will cease to be published or cease to be representative on a different date.</p>
+</div>
+<div id="p-253.2(Relevant%20benchmark%20administrator)">
+<p class="indent-1" data-title="253.2 “Relevant benchmark administrator”" data-term="true"><em class="paragraph-hierarchy">Releva

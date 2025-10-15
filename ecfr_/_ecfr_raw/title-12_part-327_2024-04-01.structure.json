@@ -1,0 +1,472 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39604334,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III\u2014Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5655208,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4720425,
+          "children": [
+            {
+              "identifier": "327",
+              "label": "Part 327\u2014Assessments",
+              "label_level": "Part 327",
+              "label_description": "Assessments",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 442668,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014In General",
+                  "label_level": "Subpart A",
+                  "label_description": "In General",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 425544,
+                  "children": [
+                    {
+                      "identifier": "327.1",
+                      "label": "\u00a7 327.1 Purpose and scope.",
+                      "label_level": "\u00a7 327.1",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1028
+                    },
+                    {
+                      "identifier": "327.2",
+                      "label": "\u00a7 327.2 Certified statements.",
+                      "label_level": "\u00a7 327.2",
+                      "label_description": "Certified statements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5923
+                    },
+                    {
+                      "identifier": "327.3",
+                      "label": "\u00a7 327.3 Payment of assessments.",
+                      "label_level": "\u00a7 327.3",
+                      "label_description": "Payment of assessments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 8126
+                    },
+                    {
+                      "identifier": "327.4",
+                      "label": "\u00a7 327.4 Assessment rates.",
+                      "label_level": "\u00a7 327.4",
+                      "label_description": "Assessment rates.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 5780
+                    },
+                    {
+                      "identifier": "327.5",
+                      "label": "\u00a7 327.5 Assessment base.",
+                      "label_level": "\u00a7 327.5",
+                      "label_description": "Assessment base.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 13221
+                    },
+                    {
+                      "identifier": "327.6",
+                      "label": "\u00a7 327.6 Mergers and consolidations; other terminations of insurance.",
+                      "label_level": "\u00a7 327.6",
+                      "label_description": "Mergers and consolidations; other terminations of insurance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5762
+                    },
+                    {
+                      "identifier": "327.7",
+                      "label": "\u00a7 327.7 Payment of interest on assessment underpayments and overpayments.",
+                      "label_level": "\u00a7 327.7",
+                      "label_description": "Payment of interest on assessment underpayments and overpayments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2638
+                    },
+                    {
+                      "identifier": "327.8",
+                      "label": "\u00a7 327.8 Definitions.",
+                      "label_level": "\u00a7 327.8",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 13413
+                    },
+                    {
+                      "identifier": "327.9",
+                      "label": "\u00a7 327.9 [Reserved]",
+                      "label_level": "\u00a7 327.9",
+                      "label_description": "\u00a7 327.9 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 216
+                    },
+                    {
+                      "identifier": "327.10",
+                      "label": "\u00a7 327.10 Assessment rate schedules.",
+                      "label_level": "\u00a7 327.10",
+                      "label_description": "Assessment rate schedules.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 57086
+                    },
+                    {
+                      "identifier": "327.11",
+                      "label": "\u00a7 327.11 Surcharges and assessments required to raise the reserve ratio of the DIF to 1.35 percent.",
+                      "label_level": "\u00a7 327.11",
+                      "label_description": "Surcharges and assessments required to raise the reserve ratio of the DIF to 1.35 percent.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 26905
+                    },
+                    {
+                      "identifier": "327.12",
+                      "label": "\u00a7 327.12 Prepayment of quarterly risk-based assessments.",
+                      "label_level": "\u00a7 327.12",
+                      "label_description": "Prepayment of quarterly risk-based assessments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 11449
+                    },
+                    {
+                      "identifier": "327.13",
+                      "label": "\u00a7 327.13 Special Assessment Pursuant to March 12, 2023, Systemic Risk Determination.",
+                      "label_level": "\u00a7 327.13",
+                      "label_description": "Special Assessment Pursuant to March 12, 2023, Systemic Risk Determination.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 17486
+                    },
+                    {
+                      "identifier": "327.15",
+                      "label": "\u00a7 327.15 Emergency special assessments.",
+                      "label_level": "\u00a7 327.15",
+                      "label_description": "Emergency special assessments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3181
+                    },
+                    {
+                      "identifier": "327.16",
+                      "label": "\u00a7 327.16 Assessment pricing methods\u2014beginning the first assessment period after June 30, 2016, where the reserve ratio of the DIF as of the end of the prior assessment period has reached or exceeded 1.15 percent.",
+                      "label_level": "\u00a7 327.16",
+                      "label_description": "Assessment pricing methods\u2014beginning the first assessment period after June 30, 2016, where the reserve ratio of the DIF as of the end of the prior assessment period has reached or exceeded 1.15 percent.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 81331
+                    },
+                    {
+                      "identifier": "327.17",
+                      "label": "\u00a7 327.17 Mitigating the Deposit Insurance Assessment Effect of Participation in the Money Market Mutual Fund Liquidity Facility, the Paycheck Protection Program Liquidity Facility, and the Paycheck Protection Program.",
+                      "label_level": "\u00a7 327.17",
+                      "label_description": "Mitigating the Deposit Insurance Assessment Effect of Participation in the Money Market Mutual Fund Liquidity Facility, the Paycheck Protection Program Liquidity Facility, and the Paycheck Protection Program.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2020-06-29T20:30:09-0400",
+                      "size": 11828
+                    },
+                    {
+                      "identifier": "Appendix A to Subpart A of Part 327",
+                      "label": "Appendix A to Subpart A of Part 327\u2014Method to Derive Pricing Multipliers and Uniform Amount\n",
+                      "label_level": "Appendix A to Subpart A of Part 327",
+                      "label_description": "Method to Derive Pricing Multipliers and Uniform Amount\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 35345
+                    },
+                    {
+                      "identifier": "Appendix B to Subpart A of Part 327",
+                      "label": "Appendix B to Subpart A of Part 327\u2014Conversion of Scorecard Measures into Score\n",
+                      "label_level": "Appendix B to Subpart A of Part 327",
+                      "label_description": "Conversion of Scorecard Measures into Score\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2420
+                    },
+                    {
+                      "identifier": "Appendix C to Subpart A of Part 327",
+                      "label": "Appendix C to Subpart A of Part 327\u2014Description of Concentration Measures\n",
+                      "label_level": "Appendix C to Subpart A of Part 327",
+                      "label_description": "Description of Concentration Measures\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 71539
+                    },
+                    {
+                      "identifier": "Appendix D to Subpart A of Part 327",
+                      "label": "Appendix D to Subpart A of Part 327\u2014Description of the Loss Severity Measure\n",
+                      "label_level": "Appendix D to Subpart A of Part 327",
+                      "label_description": "Description of the Loss Severity Measure\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 9115
+                    },
+                    {
+                      "identifier": "Appendix E to Subpart A of Part 327",
+                      "label": "Appendix E to Subpart A of Part 327\u2014Mitigating the Deposit Insurance Assessment Effect of Participation in the Money Market Mutual Fund Liquidity Facility, the Paycheck Protection Program Liquidity Facility, and the Paycheck Protection Program\n",
+                      "label_level": "Appendix E to Subpart A of Part 327",
+                      "label_description": "Mitigating the Deposit Insurance Assessment Effect of Participation in the Money Market Mutual Fund Liquidity Facility, the Paycheck Protection Program Liquidity Facility, and the Paycheck Protection Program\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 41752
+                    }
+                  ],
+                  "descendant_range": "327.1 \u2013 327.17"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Implementation of One-Time Assessment Credit",
+                  "label_level": "Subpart B",
+                  "label_description": "Implementation of One-Time Assessment Credit",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 16445,
+                  "children": [
+                    {
+                      "identifier": "327.30",
+                      "label": "\u00a7 327.30 Purpose and scope.",
+                      "label_level": "\u00a7 327.30",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1062
+                    },
+                    {
+                      "identifier": "327.31",
+                      "label": "\u00a7 327.31 Definitions.",
+                      "label_level": "\u00a7 327.31",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2277
+                    },
+                    {
+                      "identifier": "327.32",
+                      "label": "\u00a7 327.32 Determination of aggregate credit amount.",
+                      "label_level": "\u00a7 327.32",
+                      "label_description": "Determination of aggregate credit amount.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 333
+                    },
+                    {
+                      "identifier": "327.33",
+                      "label": "\u00a7 327.33 Determination of eligible institution's credit amount.",
+                      "label_level": "\u00a7 327.33",
+                      "label_description": "Determination of eligible institution's credit amount.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1870
+                    },
+                    {
+                      "identifier": "327.34",
+                      "label": "\u00a7 327.34 Transferability of credits.",
+                      "label_level": "\u00a7 327.34",
+                      "label_description": "Transferability of credits.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1986
+                    },
+                    {
+                      "identifier": "327.35",
+                      "label": "\u00a7 327.35 Application of credits.",
+                      "label_level": "\u00a7 327.35",
+                      "label_description": "Application of credits.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2019-12-02T11:00:10-0500",
+                      "size": 2823
+                    },
+                    {
+                      "identifier": "327.36",
+                      "label": "\u00a7 327.36 Requests for review of credit amount.",
+                      "label_level": "\u00a7 327.36",
+                      "label_description": "Requests for review of credit amount.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6094
+                    }
+                  ],
+                  "descendant_range": "327.30 \u2013 327.36"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Implementation of Dividend Requirements",
+                  "label_level": "Subpart C",
+                  "label_description": "Implementation of Dividend Requirements",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 679,
+                  "children": [
+                    {
+                      "identifier": "327.50",
+                      "label": "\u00a7 327.50 Dividends.",
+                      "label_level": "\u00a7 327.50",
+                      "label_description": "Dividends.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 679
+                    }
+                  ],
+                  "descendant_range": "327.50"
+                }
+              ],
+              "descendant_range": "327.1 \u2013 327.50"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

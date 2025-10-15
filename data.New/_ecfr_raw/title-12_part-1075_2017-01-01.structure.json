@@ -1,0 +1,181 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X - Bureau of Consumer Financial Protection",
+      "label_level": " Chapter X",
+      "label_description": "Bureau of Consumer Financial Protection",
+      "reserved": false,
+      "type": "chapter",
+      "size": 6371290,
+      "children": [
+        {
+          "identifier": "1075",
+          "label": "Part 1075 - Consumer Financial Civil Penalty Fund Rule",
+          "label_level": "Part 1075",
+          "label_description": "Consumer Financial Civil Penalty Fund Rule",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "9"
+          ],
+          "size": 21959,
+          "children": [
+            {
+              "identifier": "1075.100",
+              "label": "\u00a7 1075.100 Scope and purpose.",
+              "label_level": "\u00a7 1075.100",
+              "label_description": "Scope and purpose.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 976
+            },
+            {
+              "identifier": "1075.101",
+              "label": "\u00a7 1075.101 Definitions.",
+              "label_level": "\u00a7 1075.101",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2679
+            },
+            {
+              "identifier": "1075.102",
+              "label": "\u00a7 1075.102 Fund administrator.",
+              "label_level": "\u00a7 1075.102",
+              "label_description": "Fund administrator.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1562
+            },
+            {
+              "identifier": "1075.103",
+              "label": "\u00a7 1075.103 Eligible victims.",
+              "label_level": "\u00a7 1075.103",
+              "label_description": "Eligible victims.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 431
+            },
+            {
+              "identifier": "1075.104",
+              "label": "\u00a7 1075.104 Payments to victims.",
+              "label_level": "\u00a7 1075.104",
+              "label_description": "Payments to victims.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 3587
+            },
+            {
+              "identifier": "1075.105",
+              "label": "\u00a7 1075.105 Allocating funds from the Civil Penalty Fund - in general.",
+              "label_level": "\u00a7 1075.105",
+              "label_description": "Allocating funds from the Civil Penalty Fund - in general.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2787
+            },
+            {
+              "identifier": "1075.106",
+              "label": "\u00a7 1075.106 Allocating funds to classes of victims.",
+              "label_level": "\u00a7 1075.106",
+              "label_description": "Allocating funds to classes of victims.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 4238
+            },
+            {
+              "identifier": "1075.107",
+              "label": "\u00a7 1075.107 Allocating funds to consumer education and financial literacy programs.",
+              "label_level": "\u00a7 1075.107",
+              "label_description": "Allocating funds to consumer education and financial literacy programs.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 811
+            },
+            {
+              "identifier": "1075.108",
+              "label": "\u00a7 1075.108 Distributing payments to victims.",
+              "label_level": "\u00a7 1075.108",
+              "label_description": "Distributing payments to victims.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2692
+            },
+            {
+              "identifier": "1075.109",
+              "label": "\u00a7 1075.109 When payments to victims are impracticable.",
+              "label_level": "\u00a7 1075.109",
+              "label_description": "When payments to victims are impracticable.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1608
+            },
+            {
+              "identifier": "1075.110",
+              "label": "\u00a7 1075.110 Reporting requirements.",
+              "label_level": "\u00a7 1075.110",
+              "label_description": "Reporting requirements.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 588
+            }
+          ],
+          "descendant_range": "1075.100 \u2013 1075.110"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

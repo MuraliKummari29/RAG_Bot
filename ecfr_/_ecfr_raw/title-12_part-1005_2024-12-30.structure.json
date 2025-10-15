@@ -1,0 +1,471 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39751434,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8199962,
+      "children": [
+        {
+          "identifier": "1005",
+          "label": "Part 1005\u2014Electronic Fund Transfers (Regulation E)",
+          "label_level": "Part 1005",
+          "label_description": "Electronic Fund Transfers (Regulation E)",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "8"
+          ],
+          "size": 847293,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General",
+              "label_level": "Subpart A",
+              "label_description": "General",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 174816,
+              "children": [
+                {
+                  "identifier": "1005.1",
+                  "label": "\u00a7 1005.1 Authority and purpose.",
+                  "label_level": "\u00a7 1005.1",
+                  "label_description": "Authority and purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1200
+                },
+                {
+                  "identifier": "1005.2",
+                  "label": "\u00a7 1005.2 Definitions.",
+                  "label_level": "\u00a7 1005.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2019-04-02T20:00:07-0400",
+                  "size": 7199
+                },
+                {
+                  "identifier": "1005.3",
+                  "label": "\u00a7 1005.3 Coverage.",
+                  "label_level": "\u00a7 1005.3",
+                  "label_description": "Coverage.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 8238
+                },
+                {
+                  "identifier": "1005.4",
+                  "label": "\u00a7 1005.4 General disclosure requirements; jointly offered services.",
+                  "label_level": "\u00a7 1005.4",
+                  "label_description": "General disclosure requirements; jointly offered services.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2387
+                },
+                {
+                  "identifier": "1005.5",
+                  "label": "\u00a7 1005.5 Issuance of access devices.",
+                  "label_level": "\u00a7 1005.5",
+                  "label_description": "Issuance of access devices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1442
+                },
+                {
+                  "identifier": "1005.6",
+                  "label": "\u00a7 1005.6 Liability of consumer for unauthorized transfers.",
+                  "label_level": "\u00a7 1005.6",
+                  "label_description": "Liability of consumer for unauthorized transfers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4066
+                },
+                {
+                  "identifier": "1005.7",
+                  "label": "\u00a7 1005.7 Initial disclosures.",
+                  "label_level": "\u00a7 1005.7",
+                  "label_description": "Initial disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3218
+                },
+                {
+                  "identifier": "1005.8",
+                  "label": "\u00a7 1005.8 Change in terms notice; error resolution notice.",
+                  "label_level": "\u00a7 1005.8",
+                  "label_description": "Change in terms notice; error resolution notice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1929
+                },
+                {
+                  "identifier": "1005.9",
+                  "label": "\u00a7 1005.9 Receipts at electronic terminals; periodic statements.",
+                  "label_level": "\u00a7 1005.9",
+                  "label_description": "Receipts at electronic terminals; periodic statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 6194
+                },
+                {
+                  "identifier": "1005.10",
+                  "label": "\u00a7 1005.10 Preauthorized transfers.",
+                  "label_level": "\u00a7 1005.10",
+                  "label_description": "Preauthorized transfers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2024-12-31T19:51:12-0500",
+                  "size": 4535
+                },
+                {
+                  "identifier": "1005.11",
+                  "label": "\u00a7 1005.11 Procedures for resolving errors.",
+                  "label_level": "\u00a7 1005.11",
+                  "label_description": "Procedures for resolving errors.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 8384
+                },
+                {
+                  "identifier": "1005.12",
+                  "label": "\u00a7 1005.12 Relation to other laws.",
+                  "label_level": "\u00a7 1005.12",
+                  "label_description": "Relation to other laws.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5710
+                },
+                {
+                  "identifier": "1005.13",
+                  "label": "\u00a7 1005.13 Administrative enforcement; record retention.",
+                  "label_level": "\u00a7 1005.13",
+                  "label_description": "Administrative enforcement; record retention.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1146
+                },
+                {
+                  "identifier": "1005.14",
+                  "label": "\u00a7 1005.14 Electronic fund transfer service provider not holding consumer's account.",
+                  "label_level": "\u00a7 1005.14",
+                  "label_description": "Electronic fund transfer service provider not holding consumer's account.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4751
+                },
+                {
+                  "identifier": "1005.15",
+                  "label": "\u00a7 1005.15 Electronic fund transfer of government benefits.",
+                  "label_level": "\u00a7 1005.15",
+                  "label_description": "Electronic fund transfer of government benefits.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 10558
+                },
+                {
+                  "identifier": "1005.16",
+                  "label": "\u00a7 1005.16 Disclosures at automated teller machines.",
+                  "label_level": "\u00a7 1005.16",
+                  "label_description": "Disclosures at automated teller machines.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1644
+                },
+                {
+                  "identifier": "1005.17",
+                  "label": "\u00a7 1005.17 Requirements for overdraft services.",
+                  "label_level": "\u00a7 1005.17",
+                  "label_description": "Requirements for overdraft services.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 8479
+                },
+                {
+                  "identifier": "1005.18",
+                  "label": "\u00a7 1005.18 Requirements for financial institutions offering prepaid accounts.",
+                  "label_level": "\u00a7 1005.18",
+                  "label_description": "Requirements for financial institutions offering prepaid accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 65895
+                },
+                {
+                  "identifier": "1005.19",
+                  "label": "\u00a7 1005.19 Internet posting of prepaid account agreements.",
+                  "label_level": "\u00a7 1005.19",
+                  "label_description": "Internet posting of prepaid account agreements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 14656
+                },
+                {
+                  "identifier": "1005.20",
+                  "label": "\u00a7 1005.20 Requirements for gift cards and gift certificates.",
+                  "label_level": "\u00a7 1005.20",
+                  "label_description": "Requirements for gift cards and gift certificates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 13185
+                }
+              ],
+              "descendant_range": "1005.1 \u2013 1005.20"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Requirements for Remittance Transfers",
+              "label_level": "Subpart B",
+              "label_description": "Requirements for Remittance Transfers",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 61424,
+              "children": [
+                {
+                  "identifier": "1005.30",
+                  "label": "\u00a7 1005.30 Remittance transfer definitions.",
+                  "label_level": "\u00a7 1005.30",
+                  "label_description": "Remittance transfer definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 4934
+                },
+                {
+                  "identifier": "1005.31",
+                  "label": "\u00a7 1005.31 Disclosures.",
+                  "label_level": "\u00a7 1005.31",
+                  "label_description": "Disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 18781
+                },
+                {
+                  "identifier": "1005.32",
+                  "label": "\u00a7 1005.32 Estimates.",
+                  "label_level": "\u00a7 1005.32",
+                  "label_description": "Estimates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 12783
+                },
+                {
+                  "identifier": "1005.33",
+                  "label": "\u00a7 1005.33 Procedures for resolving errors.",
+                  "label_level": "\u00a7 1005.33",
+                  "label_description": "Procedures for resolving errors.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 15714
+                },
+                {
+                  "identifier": "1005.34",
+                  "label": "\u00a7 1005.34 Procedures for cancellation and refund of remittance transfers.",
+                  "label_level": "\u00a7 1005.34",
+                  "label_description": "Procedures for cancellation and refund of remittance transfers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1432
+                },
+                {
+                  "identifier": "1005.35",
+                  "label": "\u00a7 1005.35 Acts of agents.",
+                  "label_level": "\u00a7 1005.35",
+                  "label_description": "Acts of agents.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 362
+                },
+                {
+                  "identifier": "1005.36",
+                  "label": "\u00a7 1005.36 Transfers scheduled before the date of transfer.",
+                  "label_level": "\u00a7 1005.36",
+                  "label_description": "Transfers scheduled before the date of transfer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 7418
+                }
+              ],
+              "descendant_range": "1005.30 \u2013 1005.36"
+            },
+            {
+              "identifier": "Appendix A to Part 1005",
+              "label": "Appendix A to Part 1005\u2014Model Disclosure Clauses and Forms\n",
+              "label_level": "Appendix A to Part 1005",
+              "label_description": "Model Disclosure Clauses and Forms\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-03-30T22:00:13-0400",
+              "size": 31246
+            },
+            {
+              "identifier": "Appendix B to Part 1005",
+              "label": "Appendix B to Part 1005 [Reserved]\n",
+              "label_level": "Appendix B to Part 1005",
+              "label_description": "Appendix B to Part 1005 [Reserved]\n",
+              "reserved": true,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 301
+            },
+            {
+              "identifier": "Appendix C to Part 1005",
+              "label": "Appendix C to Part 1005\u2014Issuance of Official Interpretations\n",
+              "label_level": "Appendix C to Part 1005",
+              "label_description": "Issuance of Official Interpretations\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2023-04-20T21:40:13-0400",
+              "size": 1370
+            },
+            {
+              "identifier": "Supplement I to Part 1005",
+              "label": "Supplement I to Part 1005\u2014Official Interpretations\n",
+              "label_level": "Supplement I to Part 1005",
+              "label_description": "Official Interpretations\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "8"
+              ],
+              "received_on": "2024-12-31T19:51:12-0500",
+              "size": 578136
+            }
+          ],
+          "descendant_range": "1005.1 \u2013 1005.36"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

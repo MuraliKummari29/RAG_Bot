@@ -1,0 +1,129 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4823368,
+      "children": [
+        {
+          "identifier": "157",
+          "label": "Part 157 - Deposits",
+          "label_level": "Part 157",
+          "label_description": "Deposits",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 3267,
+          "children": [
+            {
+              "identifier": "157.1",
+              "label": "\u00a7 157.1 What does this part do?",
+              "label_level": "\u00a7 157.1",
+              "label_description": "What does this part do?",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 313
+            },
+            {
+              "identifier": "157.10",
+              "label": "\u00a7 157.10 What authorities govern the issuance of deposit accounts by Federal savings associations?",
+              "label_level": "\u00a7 157.10",
+              "label_description": "What authorities govern the issuance of deposit accounts by Federal savings associations?",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 576
+            },
+            {
+              "identifier": "157.11",
+              "label": "\u00a7 157.11 To what extent does Federal law preempt deposit-related state laws?",
+              "label_level": "\u00a7 157.11",
+              "label_description": "To what extent does Federal law preempt deposit-related state laws?",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 489
+            },
+            {
+              "identifier": "157.12-157.13",
+              "label": "\u00a7\u00a7 157.12-157.13 [Reserved]",
+              "label_level": "\u00a7\u00a7 157.12-157.13",
+              "label_description": "\u00a7\u00a7 157.12-157.13 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 250
+            },
+            {
+              "identifier": "157.14",
+              "label": "\u00a7 157.14 What interest rate may I pay on accounts?",
+              "label_level": "\u00a7 157.14",
+              "label_description": "What interest rate may I pay on accounts?",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 594
+            },
+            {
+              "identifier": "157.15",
+              "label": "\u00a7 157.15 Who owns a deposit account?",
+              "label_level": "\u00a7 157.15",
+              "label_description": "Who owns a deposit account?",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 386
+            },
+            {
+              "identifier": "157.20",
+              "label": "\u00a7 157.20 What records should I maintain on deposit activities?",
+              "label_level": "\u00a7 157.20",
+              "label_description": "What records should I maintain on deposit activities?",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 659
+            }
+          ],
+          "descendant_range": "157.1 \u2013 157.20"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

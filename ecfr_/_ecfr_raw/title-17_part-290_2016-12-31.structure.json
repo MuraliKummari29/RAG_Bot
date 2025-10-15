@@ -1,0 +1,103 @@
+{
+  "identifier": "17",
+  "label": "Title 17 - Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 15167929,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 9421247,
+      "children": [
+        {
+          "identifier": "290",
+          "label": "Part 290 - General Rules and Regulations Pursuant to Section 9(a) of the European Bank for Reconstruction and Development Act",
+          "label_level": "Part 290",
+          "label_description": "General Rules and Regulations Pursuant to Section 9(a) of the European Bank for Reconstruction and Development Act",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "4"
+          ],
+          "size": 9623,
+          "children": [
+            {
+              "identifier": "290.1",
+              "label": "\u00a7 290.1 Applicability of this part.",
+              "label_level": "\u00a7 290.1",
+              "label_description": "Applicability of this part.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 502
+            },
+            {
+              "identifier": "290.2",
+              "label": "\u00a7 290.2 Periodic reports.",
+              "label_level": "\u00a7 290.2",
+              "label_description": "Periodic reports.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1084
+            },
+            {
+              "identifier": "290.3",
+              "label": "\u00a7 290.3 Reports with respect to proposed distribution of obligations.",
+              "label_level": "\u00a7 290.3",
+              "label_description": "Reports with respect to proposed distribution of obligations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 700
+            },
+            {
+              "identifier": "290.4",
+              "label": "\u00a7 290.4 Preparation and filing of reports.",
+              "label_level": "\u00a7 290.4",
+              "label_description": "Preparation and filing of reports.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 1182
+            },
+            {
+              "identifier": "290.101",
+              "label": "\u00a7 290.101 Schedule A. Information required in reports pursuant to \u00a7 290.3.",
+              "label_level": "\u00a7 290.101",
+              "label_description": "Schedule A. Information required in reports pursuant to \u00a7 290.3.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 6155
+            }
+          ],
+          "descendant_range": "290.1 \u2013 290.101"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

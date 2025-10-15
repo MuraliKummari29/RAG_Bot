@@ -1,0 +1,262 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37158406,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1942407,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1748191,
+          "children": [
+            {
+              "identifier": "612",
+              "label": "Part 612 - Standards of Conduct and Referral of Known or Suspected Criminal Violations",
+              "label_level": "Part 612",
+              "label_description": "Standards of Conduct and Referral of Known or Suspected Criminal Violations",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 45798,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - Standards of Conduct",
+                  "label_level": "Subpart A",
+                  "label_description": "Standards of Conduct",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 38508,
+                  "children": [
+                    {
+                      "identifier": "612.2130",
+                      "label": "\u00a7 612.2130 Definitions.",
+                      "label_level": "\u00a7 612.2130",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 7103
+                    },
+                    {
+                      "identifier": "612.2135",
+                      "label": "\u00a7 612.2135 Standards of conduct - core principles.",
+                      "label_level": "\u00a7 612.2135",
+                      "label_description": "Standards of conduct - core principles.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 2088
+                    },
+                    {
+                      "identifier": "612.2137",
+                      "label": "\u00a7 612.2137 Elements of a Standards of Conduct Program.",
+                      "label_level": "\u00a7 612.2137",
+                      "label_description": "Elements of a Standards of Conduct Program.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 8982
+                    },
+                    {
+                      "identifier": "612.2140",
+                      "label": "\u00a7 612.2140 [Reserved]",
+                      "label_level": "\u00a7 612.2140",
+                      "label_description": "\u00a7 612.2140 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 228
+                    },
+                    {
+                      "identifier": "612.2145",
+                      "label": "\u00a7 612.2145 Disclosing and reporting conflicts of interest.",
+                      "label_level": "\u00a7 612.2145",
+                      "label_description": "Disclosing and reporting conflicts of interest.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 3894
+                    },
+                    {
+                      "identifier": "612.2150",
+                      "label": "\u00a7 612.2150 Prohibited conduct.",
+                      "label_level": "\u00a7 612.2150",
+                      "label_description": "Prohibited conduct.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 8033
+                    },
+                    {
+                      "identifier": "612.2155-612.2165",
+                      "label": "\u00a7\u00a7 612.2155-612.2165 [Reserved]",
+                      "label_level": "\u00a7\u00a7 612.2155-612.2165",
+                      "label_description": "\u00a7\u00a7 612.2155-612.2165 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 266
+                    },
+                    {
+                      "identifier": "612.2170",
+                      "label": "\u00a7 612.2170 Standards of Conduct Official.",
+                      "label_level": "\u00a7 612.2170",
+                      "label_description": "Standards of Conduct Official.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 4836
+                    },
+                    {
+                      "identifier": "612.2180",
+                      "label": "\u00a7 612.2180 Standards of conduct for agents.",
+                      "label_level": "\u00a7 612.2180",
+                      "label_description": "Standards of conduct for agents.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 2812
+                    },
+                    {
+                      "identifier": "612.2260-612.2270",
+                      "label": "\u00a7\u00a7 612.2260-612.2270 [Reserved]",
+                      "label_level": "\u00a7\u00a7 612.2260-612.2270",
+                      "label_description": "\u00a7\u00a7 612.2260-612.2270 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 266
+                    }
+                  ],
+                  "descendant_range": "612.2130 \u2013 612.2270"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Referral of Known or Suspected Criminal Violations",
+                  "label_level": "Subpart B",
+                  "label_description": "Referral of Known or Suspected Criminal Violations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 7290,
+                  "children": [
+                    {
+                      "identifier": "612.2300",
+                      "label": "\u00a7 612.2300 Purpose and scope.",
+                      "label_level": "\u00a7 612.2300",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2626
+                    },
+                    {
+                      "identifier": "612.2301",
+                      "label": "\u00a7 612.2301 Referrals.",
+                      "label_level": "\u00a7 612.2301",
+                      "label_description": "Referrals.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3543
+                    },
+                    {
+                      "identifier": "612.2302",
+                      "label": "\u00a7 612.2302 Notification of board of directors and bonding company.",
+                      "label_level": "\u00a7 612.2302",
+                      "label_description": "Notification of board of directors and bonding company.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 695
+                    },
+                    {
+                      "identifier": "612.2303",
+                      "label": "\u00a7 612.2303 Institution responsibilities.",
+                      "label_level": "\u00a7 612.2303",
+                      "label_description": "Institution responsibilities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 426
+                    }
+                  ],
+                  "descendant_range": "612.2300 \u2013 612.2303"
+                }
+              ],
+              "descendant_range": "612.2130 \u2013 612.2303"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

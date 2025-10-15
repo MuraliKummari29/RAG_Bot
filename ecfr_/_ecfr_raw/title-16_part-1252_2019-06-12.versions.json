@@ -1,0 +1,50 @@
+{
+  "content_versions": [
+    {
+      "date": "2019-06-12",
+      "amendment_date": "2019-06-12",
+      "issue_date": "2019-06-12",
+      "identifier": "1252.1",
+      "name": "\u00a7 1252.1   Children's products, children's toys, and child care articles containing lead, ASTM F963 elements, and phthalates in engineered wood products and testing requirements.",
+      "part": "1252",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2019-06-12",
+      "amendment_date": "2019-06-12",
+      "issue_date": "2019-06-12",
+      "identifier": "1252.2",
+      "name": "\u00a7 1252.2   Definitions.",
+      "part": "1252",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2019-06-12",
+      "amendment_date": "2019-06-12",
+      "issue_date": "2019-06-12",
+      "identifier": "1252.3",
+      "name": "\u00a7 1252.3   Determinations for engineered wood products.",
+      "part": "1252",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "16",
+    "part": "1252",
+    "result_count": "3",
+    "latest_amendment_date": "2019-06-12",
+    "latest_issue_date": "2019-06-12"
+  }
+}

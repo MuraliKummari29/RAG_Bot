@@ -1,0 +1,180 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36686935,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2738916,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2480038,
+          "children": [
+            {
+              "identifier": "712",
+              "label": "Part 712 - Credit Union Service Organizations (CUSOs)",
+              "label_level": "Part 712",
+              "label_description": "Credit Union Service Organizations (CUSOs)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 26567,
+              "children": [
+                {
+                  "identifier": "712.1",
+                  "label": "\u00a7 712.1 What does this part cover?",
+                  "label_level": "\u00a7 712.1",
+                  "label_description": "What does this part cover?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1994
+                },
+                {
+                  "identifier": "712.2",
+                  "label": "\u00a7 712.2 How much can an FCU invest in or loan to CUSOs, and what parties may participate?",
+                  "label_level": "\u00a7 712.2",
+                  "label_description": "How much can an FCU invest in or loan to CUSOs, and what parties may participate?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3562
+                },
+                {
+                  "identifier": "712.3",
+                  "label": "\u00a7 712.3 What are the characteristics of and what requirements apply to CUSOs?",
+                  "label_level": "\u00a7 712.3",
+                  "label_description": "What are the characteristics of and what requirements apply to CUSOs?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2021-11-29T21:11:14-0500",
+                  "size": 6106
+                },
+                {
+                  "identifier": "712.4",
+                  "label": "\u00a7 712.4 What must a FICU and a CUSO do to maintain separate corporate identities?",
+                  "label_level": "\u00a7 712.4",
+                  "label_description": "What must a FICU and a CUSO do to maintain separate corporate identities?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2259
+                },
+                {
+                  "identifier": "712.5",
+                  "label": "\u00a7 712.5 What activities and services are preapproved for CUSOs?",
+                  "label_level": "\u00a7 712.5",
+                  "label_description": "What activities and services are preapproved for CUSOs?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2021-11-29T21:11:14-0500",
+                  "size": 5522
+                },
+                {
+                  "identifier": "712.6",
+                  "label": "\u00a7 712.6 What activities and services are prohibited for CUSOs?",
+                  "label_level": "\u00a7 712.6",
+                  "label_description": "What activities and services are prohibited for CUSOs?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 646
+                },
+                {
+                  "identifier": "712.8",
+                  "label": "\u00a7 712.8 What transaction and compensation limits might apply to individuals related to both an FCU and a CUSO?",
+                  "label_level": "\u00a7 712.8",
+                  "label_description": "What transaction and compensation limits might apply to individuals related to both an FCU and a CUSO?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2371
+                },
+                {
+                  "identifier": "712.9",
+                  "label": "\u00a7 712.9 [Reserved]",
+                  "label_level": "\u00a7 712.9",
+                  "label_description": "\u00a7 712.9 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 216
+                },
+                {
+                  "identifier": "712.10",
+                  "label": "\u00a7 712.10 How can a state supervisory authority obtain an exemption for FISCUs from compliance with \u00a7 712.3(d)(1), (2), and (3)?",
+                  "label_level": "\u00a7 712.10",
+                  "label_description": "How can a state supervisory authority obtain an exemption for FISCUs from compliance with \u00a7 712.3(d)(1), (2), and (3)?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2587
+                },
+                {
+                  "identifier": "712.11",
+                  "label": "\u00a7 712.11 What requirements apply to subsidiary CUSOs?",
+                  "label_level": "\u00a7 712.11",
+                  "label_description": "What requirements apply to subsidiary CUSOs?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1304
+                }
+              ],
+              "descendant_range": "712.1 \u2013 712.11"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

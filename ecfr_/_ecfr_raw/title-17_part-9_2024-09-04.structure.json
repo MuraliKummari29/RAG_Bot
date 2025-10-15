@@ -1,0 +1,436 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17246626,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5974024,
+      "children": [
+        {
+          "identifier": "9",
+          "label": "Part 9\u2014Rules Relating to Review of Exchange Disciplinary, Access Denial or Other Adverse Actions",
+          "label_level": "Part 9",
+          "label_description": "Rules Relating to Review of Exchange Disciplinary, Access Denial or Other Adverse Actions",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 49836,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General Provisions",
+              "label_level": "Subpart A",
+              "label_description": "General Provisions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 19554,
+              "children": [
+                {
+                  "identifier": "9.1",
+                  "label": "\u00a7 9.1 Scope of rules.",
+                  "label_level": "\u00a7 9.1",
+                  "label_description": "Scope of rules.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2018-03-15T01:00:00-0400",
+                  "size": 2397
+                },
+                {
+                  "identifier": "9.2",
+                  "label": "\u00a7 9.2 Definitions.",
+                  "label_level": "\u00a7 9.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 4416
+                },
+                {
+                  "identifier": "9.3",
+                  "label": "\u00a7 9.3 Provisions referenced.",
+                  "label_level": "\u00a7 9.3",
+                  "label_description": "Provisions referenced.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2018-03-15T01:00:00-0400",
+                  "size": 665
+                },
+                {
+                  "identifier": "9.4",
+                  "label": "\u00a7 9.4 Filing and service; official docket.",
+                  "label_level": "\u00a7 9.4",
+                  "label_description": "Filing and service; official docket.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 4251
+                },
+                {
+                  "identifier": "9.5",
+                  "label": "\u00a7 9.5 Motions.",
+                  "label_level": "\u00a7 9.5",
+                  "label_description": "Motions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1224
+                },
+                {
+                  "identifier": "9.6",
+                  "label": "\u00a7 9.6 Sanctions for noncompliance.",
+                  "label_level": "\u00a7 9.6",
+                  "label_description": "Sanctions for noncompliance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 642
+                },
+                {
+                  "identifier": "9.7",
+                  "label": "\u00a7 9.7 Settlement.",
+                  "label_level": "\u00a7 9.7",
+                  "label_description": "Settlement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 669
+                },
+                {
+                  "identifier": "9.8",
+                  "label": "\u00a7 9.8 Practice before the Commission.",
+                  "label_level": "\u00a7 9.8",
+                  "label_description": "Practice before the Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 2245
+                },
+                {
+                  "identifier": "9.9",
+                  "label": "\u00a7 9.9 Waiver of rules; delegation of authority.",
+                  "label_level": "\u00a7 9.9",
+                  "label_description": "Waiver of rules; delegation of authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2018-03-15T01:00:00-0400",
+                  "size": 3045
+                }
+              ],
+              "descendant_range": "9.1 \u2013 9.9"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Notice and Effective Date of Disciplinary Action or Access Denial Action",
+              "label_level": "Subpart B",
+              "label_description": "Notice and Effective Date of Disciplinary Action or Access Denial Action",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 9645,
+              "children": [
+                {
+                  "identifier": "9.10",
+                  "label": "\u00a7 9.10 [Reserved]",
+                  "label_level": "\u00a7 9.10",
+                  "label_description": "\u00a7 9.10 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 212
+                },
+                {
+                  "identifier": "9.11",
+                  "label": "\u00a7 9.11 Form, contents and delivery of notice of disciplinary or access denial action.",
+                  "label_level": "\u00a7 9.11",
+                  "label_description": "Form, contents and delivery of notice of disciplinary or access denial action.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 5500
+                },
+                {
+                  "identifier": "9.12",
+                  "label": "\u00a7 9.12 Effective date of disciplinary or access denial action.",
+                  "label_level": "\u00a7 9.12",
+                  "label_description": "Effective date of disciplinary or access denial action.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2018-03-15T01:00:00-0400",
+                  "size": 2849
+                },
+                {
+                  "identifier": "9.13",
+                  "label": "\u00a7 9.13 Publication of notice.",
+                  "label_level": "\u00a7 9.13",
+                  "label_description": "Publication of notice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2018-03-15T01:00:00-0400",
+                  "size": 850
+                },
+                {
+                  "identifier": "9.14-9.19",
+                  "label": "\u00a7\u00a7 9.14-9.19 [Reserved]",
+                  "label_level": "\u00a7\u00a7 9.14-9.19",
+                  "label_description": "\u00a7\u00a7 9.14-9.19 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 234
+                }
+              ],
+              "descendant_range": "9.10 \u2013 9.19"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Initial Procedure With Respect to Appeals",
+              "label_level": "Subpart C",
+              "label_description": "Initial Procedure With Respect to Appeals",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 13590,
+              "children": [
+                {
+                  "identifier": "9.20",
+                  "label": "\u00a7 9.20 Notice of appeal.",
+                  "label_level": "\u00a7 9.20",
+                  "label_description": "Notice of appeal.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2324
+                },
+                {
+                  "identifier": "9.21",
+                  "label": "\u00a7 9.21 Record of exchange proceeding.",
+                  "label_level": "\u00a7 9.21",
+                  "label_description": "Record of exchange proceeding.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1674
+                },
+                {
+                  "identifier": "9.22",
+                  "label": "\u00a7 9.22 Appeal brief.",
+                  "label_level": "\u00a7 9.22",
+                  "label_description": "Appeal brief.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1890
+                },
+                {
+                  "identifier": "9.23",
+                  "label": "\u00a7 9.23 Answering brief.",
+                  "label_level": "\u00a7 9.23",
+                  "label_description": "Answering brief.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 990
+                },
+                {
+                  "identifier": "9.24",
+                  "label": "\u00a7 9.24 Petition for stay pending review.",
+                  "label_level": "\u00a7 9.24",
+                  "label_description": "Petition for stay pending review.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2018-03-15T01:00:00-0400",
+                  "size": 3986
+                },
+                {
+                  "identifier": "9.25",
+                  "label": "\u00a7 9.25 Limited participation of interested persons.",
+                  "label_level": "\u00a7 9.25",
+                  "label_description": "Limited participation of interested persons.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1073
+                },
+                {
+                  "identifier": "9.26",
+                  "label": "\u00a7 9.26 Participation of Commission staff.",
+                  "label_level": "\u00a7 9.26",
+                  "label_description": "Participation of Commission staff.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 1419
+                },
+                {
+                  "identifier": "9.27-9.29",
+                  "label": "\u00a7\u00a7 9.27-9.29 [Reserved]",
+                  "label_level": "\u00a7\u00a7 9.27-9.29",
+                  "label_description": "\u00a7\u00a7 9.27-9.29 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 234
+                }
+              ],
+              "descendant_range": "9.20 \u2013 9.29"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Commission Review of Disciplinary, Access Denial or Other Adverse Action",
+              "label_level": "Subpart D",
+              "label_description": "Commission Review of Disciplinary, Access Denial or Other Adverse Action",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 7047,
+              "children": [
+                {
+                  "identifier": "9.30",
+                  "label": "\u00a7 9.30 Scope of review.",
+                  "label_level": "\u00a7 9.30",
+                  "label_description": "Scope of review.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 773
+                },
+                {
+                  "identifier": "9.31",
+                  "label": "\u00a7 9.31 Commission review of disciplinary or access denial action on its own motion.",
+                  "label_level": "\u00a7 9.31",
+                  "label_description": "Commission review of disciplinary or access denial action on its own motion.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 2449
+                },
+                {
+                  "identifier": "9.32",
+                  "label": "\u00a7 9.32 Oral argument.",
+                  "label_level": "\u00a7 9.32",
+                  "label_description": "Oral argument.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1127
+                },
+                {
+                  "identifier": "9.33",
+                  "label": "\u00a7 9.33 Final decision by the Commission.",
+                  "label_level": "\u00a7 9.33",
+                  "label_description": "Final decision by the Commission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2698
+                }
+              ],
+              "descendant_range": "9.30 \u2013 9.33"
+            }
+          ],
+          "descendant_range": "9.1 \u2013 9.33"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

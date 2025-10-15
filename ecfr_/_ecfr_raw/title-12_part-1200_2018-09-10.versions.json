@@ -1,0 +1,128 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1200.1",
+      "name": "\u00a7 1200.1   Federal Housing Finance Agency.",
+      "part": "1200",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1200.2",
+      "name": "\u00a7 1200.2   Organization of the Federal Housing Finance Agency.",
+      "part": "1200",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1200.3",
+      "name": "\u00a7 1200.3   Official logo and seal.",
+      "part": "1200",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2017-01-01",
+      "identifier": "1200.4",
+      "name": "\u00a7 1200.4   OMB control numbers assigned under the Paperwork Reduction Act.",
+      "part": "1200",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-08-09",
+      "amendment_date": "2018-08-09",
+      "issue_date": "2018-08-09",
+      "identifier": "1200.4",
+      "name": "\u00a7 1200.4   OMB control numbers assigned under the Paperwork Reduction Act.",
+      "part": "1200",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-08-09",
+      "amendment_date": "2018-08-09",
+      "issue_date": "2018-09-02",
+      "identifier": "1200.4",
+      "name": "\u00a7 1200.4   OMB control numbers assigned under the Paperwork Reduction Act.",
+      "part": "1200",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-09-10",
+      "amendment_date": "2018-09-10",
+      "issue_date": "2018-09-10",
+      "identifier": "1200.4",
+      "name": "\u00a7 1200.4   OMB control numbers assigned under the Paperwork Reduction Act.",
+      "part": "1200",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-29",
+      "amendment_date": "2016-12-29",
+      "issue_date": "2023-03-29",
+      "identifier": "1200.2",
+      "name": "\u00a7 1200.2   Organization of the Federal Housing Finance Agency.",
+      "part": "1200",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2018-09-10",
+      "amendment_date": "2018-09-10",
+      "issue_date": "2024-06-11",
+      "identifier": "1200.4",
+      "name": "\u00a7 1200.4   OMB control numbers assigned under the Paperwork Reduction Act.",
+      "part": "1200",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "1200",
+    "result_count": "9",
+    "latest_amendment_date": "2018-09-10",
+    "latest_issue_date": "2024-06-11"
+  }
+}

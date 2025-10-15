@@ -1,0 +1,342 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39616997,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII\u2014Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2547014,
+      "children": [
+        {
+          "identifier": "E",
+          "label": "Subchapter E\u2014Housing Goals and Mission",
+          "label_level": "Subchapter E",
+          "label_description": "Housing Goals and Mission",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 353104,
+          "children": [
+            {
+              "identifier": "1293",
+              "label": "Part 1293\u2014Fair Lending Oversight and Equitable Housing Finance",
+              "label_level": "Part 1293",
+              "label_description": "Fair Lending Oversight and Equitable Housing Finance",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 22661,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014General",
+                  "label_level": "Subpart A",
+                  "label_description": "General",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 6796,
+                  "children": [
+                    {
+                      "identifier": "1293.1",
+                      "label": "\u00a7 1293.1 General.",
+                      "label_level": "\u00a7 1293.1",
+                      "label_description": "General.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-07-16T19:00:20-0400",
+                      "size": 932
+                    },
+                    {
+                      "identifier": "1293.2",
+                      "label": "\u00a7 1293.2 Definitions.",
+                      "label_level": "\u00a7 1293.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-07-16T19:00:20-0400",
+                      "size": 4610
+                    },
+                    {
+                      "identifier": "1293.3",
+                      "label": "\u00a7 1293.3 Compliance and enforcement.",
+                      "label_level": "\u00a7 1293.3",
+                      "label_description": "Compliance and enforcement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-07-16T19:00:20-0400",
+                      "size": 608
+                    },
+                    {
+                      "identifier": "1293.4",
+                      "label": "\u00a7 1293.4 Preservation of authority.",
+                      "label_level": "\u00a7 1293.4",
+                      "label_description": "Preservation of authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-07-16T19:00:20-0400",
+                      "size": 392
+                    },
+                    {
+                      "identifier": "1293.5-1293.10",
+                      "label": "\u00a7\u00a7 1293.5-1293.10 [Reserved]",
+                      "label_level": "\u00a7\u00a7 1293.5-1293.10",
+                      "label_description": "\u00a7\u00a7 1293.5-1293.10 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-07-16T19:00:20-0400",
+                      "size": 254
+                    }
+                  ],
+                  "descendant_range": "1293.1 \u2013 1293.10"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Fair Housing, Fair Lending, and Unfair or Deceptive Acts or Practices Compliance",
+                  "label_level": "Subpart B",
+                  "label_description": "Fair Housing, Fair Lending, and Unfair or Deceptive Acts or Practices Compliance",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 2365,
+                  "children": [
+                    {
+                      "identifier": "1293.11",
+                      "label": "\u00a7 1293.11 Regulated entity compliance.",
+                      "label_level": "\u00a7 1293.11",
+                      "label_description": "Regulated entity compliance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-07-16T19:00:20-0400",
+                      "size": 1155
+                    },
+                    {
+                      "identifier": "1293.12",
+                      "label": "\u00a7 1293.12 Reports, data, and certifications.",
+                      "label_level": "\u00a7 1293.12",
+                      "label_description": "Reports, data, and certifications.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-07-16T19:00:20-0400",
+                      "size": 952
+                    },
+                    {
+                      "identifier": "1293.13-1293.20",
+                      "label": "\u00a7\u00a7 1293.13-1293.20 [Reserved]",
+                      "label_level": "\u00a7\u00a7 1293.13-1293.20",
+                      "label_description": "\u00a7\u00a7 1293.13-1293.20 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-07-16T19:00:20-0400",
+                      "size": 258
+                    }
+                  ],
+                  "descendant_range": "1293.11 \u2013 1293.20"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Enterprise Equitable Housing Finance Planning",
+                  "label_level": "Subpart C",
+                  "label_description": "Enterprise Equitable Housing Finance Planning",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 12866,
+                  "children": [
+                    {
+                      "identifier": "1293.21",
+                      "label": "\u00a7 1293.21 General.",
+                      "label_level": "\u00a7 1293.21",
+                      "label_description": "General.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-07-16T19:00:20-0400",
+                      "size": 1047
+                    },
+                    {
+                      "identifier": "1293.22",
+                      "label": "\u00a7 1293.22 Equitable housing finance plans and updates.",
+                      "label_level": "\u00a7 1293.22",
+                      "label_description": "Equitable housing finance plans and updates.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-07-16T19:00:20-0400",
+                      "size": 3506
+                    },
+                    {
+                      "identifier": "1293.23",
+                      "label": "\u00a7 1293.23 Performance reports.",
+                      "label_level": "\u00a7 1293.23",
+                      "label_description": "Performance reports.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-07-16T19:00:20-0400",
+                      "size": 3305
+                    },
+                    {
+                      "identifier": "1293.24",
+                      "label": "\u00a7 1293.24 Public engagement.",
+                      "label_level": "\u00a7 1293.24",
+                      "label_description": "Public engagement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-07-16T19:00:20-0400",
+                      "size": 732
+                    },
+                    {
+                      "identifier": "1293.25",
+                      "label": "\u00a7 1293.25 Program requirements.",
+                      "label_level": "\u00a7 1293.25",
+                      "label_description": "Program requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-07-16T19:00:20-0400",
+                      "size": 2941
+                    },
+                    {
+                      "identifier": "1293.26",
+                      "label": "\u00a7 1293.26 Enterprise board equitable housing and mission responsibilities.",
+                      "label_level": "\u00a7 1293.26",
+                      "label_description": "Enterprise board equitable housing and mission responsibilities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-07-16T19:00:20-0400",
+                      "size": 660
+                    },
+                    {
+                      "identifier": "1293.27",
+                      "label": "\u00a7 1293.27 Program evaluation.",
+                      "label_level": "\u00a7 1293.27",
+                      "label_description": "Program evaluation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-07-16T19:00:20-0400",
+                      "size": 417
+                    },
+                    {
+                      "identifier": "1293.28-1293.30",
+                      "label": "\u00a7\u00a7 1293.28-1293.30 [Reserved]",
+                      "label_level": "\u00a7\u00a7 1293.28-1293.30",
+                      "label_description": "\u00a7\u00a7 1293.28-1293.30 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-07-16T19:00:20-0400",
+                      "size": 258
+                    }
+                  ],
+                  "descendant_range": "1293.21 \u2013 1293.30"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014[Reserved]",
+                  "label_level": "Subpart D\u2014",
+                  "label_description": "Subpart D\u2014[Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E\u2014Data Collection",
+                  "label_level": "Subpart E",
+                  "label_description": "Data Collection",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 634,
+                  "children": [
+                    {
+                      "identifier": "1293.41",
+                      "label": "\u00a7 1293.41 Required Enterprise data collection and reporting.",
+                      "label_level": "\u00a7 1293.41",
+                      "label_description": "Required Enterprise data collection and reporting.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2024-07-16T19:00:20-0400",
+                      "size": 634
+                    }
+                  ],
+                  "descendant_range": "1293.41"
+                }
+              ],
+              "descendant_range": "1293.1 \u2013 1293.41"
+            }
+          ],
+          "descendant_range": "1281 \u2013 1299"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

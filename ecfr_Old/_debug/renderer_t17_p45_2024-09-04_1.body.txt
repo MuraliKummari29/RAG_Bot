@@ -1,0 +1,139 @@
+
+<div class="part" id="part-45"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-09-04/title-17/part-45&quot;,&quot;citation&quot;:&quot;17 CFR Part 45&quot;}">PART 45—SWAP DATA RECORDKEEPING AND REPORTING REQUIREMENTS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/7/6r" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 6r</a>, <a href="https://www.govinfo.gov/link/uscode/7/7" class="usc external" target="_blank" rel="noopener noreferrer">7</a>, <a href="https://www.govinfo.gov/link/uscode/7/7a-1" class="usc external" target="_blank" rel="noopener noreferrer">7a-1</a>, <a href="https://www.govinfo.gov/link/uscode/7/7b-3" class="usc external" target="_blank" rel="noopener noreferrer">7b-3</a>, <a href="https://www.govinfo.gov/link/uscode/7/12a" class="usc external" target="_blank" rel="noopener noreferrer">12a</a>, and <a href="https://www.govinfo.gov/link/uscode/7/24a" class="usc external" target="_blank" rel="noopener noreferrer">24a</a>, as amended by Title VII of the Wall Street Reform and Consumer Protection Act of 2010, <a href="https://www.govinfo.gov/link/plaw/111/public/203" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 111-203</a>, 124 Stat. 1376 (2010), unless otherwise noted.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/77-FR-2197" class="fr-reference" data-reference="77 FR 2197">77 FR 2197</a>, Jan. 13, 2012, unless otherwise noted.
+</p></div>
+<div class="section" id="45.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-09-04/title-17/section-45.1","citation":"17 CFR 45.1"}'>§ 45.1 Definitions.</h4>
+<div id="p-45.1(a)">
+<p class="indent-1" data-title="45.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> As used in this part:</p>
+<div id="p-45.1(a)(Allocation)">
+<p class="indent-2" data-title="45.1(a) “Allocation”" data-term="true"><em class="paragraph-hierarchy">Allocation</em>   means the process by which an agent, having facilitated a single swap transaction on behalf of several clients, allocates a portion of the executed swap to the clients.</p>
+</div>
+<div id="p-45.1(a)(As%20soon%20as%20technologically%20practicable)">
+<p class="indent-2" data-title="45.1(a) “As soon as technologically practicable”" data-term="true"><em class="paragraph-hierarchy">As soon as technologically practicable</em>   means as soon as possible, taking into consideration the prevalence, implementation, and use of technology by comparable market participants.</p>
+</div>
+<div id="p-45.1(a)(Asset%20class)">
+<p class="indent-2" data-title="45.1(a) “Asset class”" data-term="true"><em class="paragraph-hierarchy">Asset class</em>   means a broad category of commodities, including, without limitation, any “excluded commodity” as defined in section 1a(19) of the Act, with common characteristics underlying a swap. The asset classes include interest rate, foreign exchange, credit, equity, other commodity, and such other asset classes as may be determined by the Commission.</p>
+</div>
+<div id="p-45.1(a)(Business%20day)">
+<p class="indent-2" data-title="45.1(a) “Business day”" data-term="true"><em class="paragraph-hierarchy">Business day</em>   means the twenty-four-hour day, on all days except Saturdays, Sundays, and legal holidays, in the location of the swap execution facility, designated contract market, or reporting counterparty reporting data for the swap.</p>
+</div>
+<div id="p-45.1(a)(Business%20hours)">
+<p class="indent-2" data-title="45.1(a) “Business hours”" data-term="true"><em class="paragraph-hierarchy">Business hours</em>   means consecutive hours during one or more consecutive business days.</p>
+</div>
+<div id="p-45.1(a)(Clearing%20swap)">
+<p class="indent-2" data-title="45.1(a) “Clearing swap”" data-term="true"><em class="paragraph-hierarchy">Clearing swap</em>   means a swap created pursuant to the rules of a derivatives clearing organization that has a derivatives clearing organization as a counterparty, including any swap that replaces an original swap that was extinguished upon acceptance of such original swap by the derivatives clearing organization for clearing.</p>
+</div>
+<div id="p-45.1(a)(Collateral%20data)">
+<p class="indent-2" data-title="45.1(a) “Collateral data”" data-term="true"><em class="paragraph-hierarchy">Collateral data</em>   means the data elements necessary to report information about the money, securities, or other property posted or received by a swap counterparty to margin, guarantee, or secure a swap, as specified in appendix 1 to this part.</p>
+</div>
+<div id="p-45.1(a)(Derivatives%20clearing%20organization)">
+<p class="indent-2" data-title="45.1(a) “Derivatives clearing organization”" data-term="true"><em class="paragraph-hierarchy">Derivatives clearing organization</em>   means a derivatives clearing organization, as defined by <a href="/on/2024-09-04/title-17/section-1.3" class="cfr external">§ 1.3 of this chapter</a>, that is registered with the Commission.</p>
+</div>
+<div id="p-45.1(a)(Electronic%20reporting)">
+<p class="indent-2" data-title="45.1(a) “Electronic reporting”" data-term="true"><em class="paragraph-hierarchy">Electronic reporting</em>   (“report electronically”) means the reporting of data normalized in data elements as required by the data standard or standards used by the swap data repository to which the data is reported. Except where specifically otherwise provided in this chapter, electronic reporting does not include submission of an image of a document or text file.</p>
+</div>
+<div id="p-45.1(a)(Execution)">
+<p class="indent-2" data-title="45.1(a) “Execution”" data-term="true"><em class="paragraph-hierarchy">Execution</em>   means an agreement by the parties, by any method, to the terms of a swap that legally binds the parties to such swap terms under applicable law.</p>
+</div>
+<div id="p-45.1(a)(Execution%20date)">
+<p class="indent-2" data-title="45.1(a) “Execution date”" data-term="true"><em class="paragraph-hierarchy">Execution date</em>   means the date of execution of a particular swap. The execution date for a clearing swap that replaces an original swap is the date on which the original swap has been accepted for clearing.</p>
+</div>
+<div id="p-45.1(a)(Financial%20entity)">
+<p class="indent-2" data-title="45.1(a) “Financial entity”" data-term="true"><em class="paragraph-hierarchy">Financial entity</em>   has the meaning set forth in CEA section 2(h)(7)(C).</p>
+</div>
+<div id="p-45.1(a)(Global%20Legal%20Entity%20Identifier%20System)">
+<p class="indent-2" data-title="45.1(a) “Global Legal Entity Identifier System”" data-term="true"><em class="paragraph-hierarchy">Global Legal Entity Identifier System</em>   means the system established and overseen by the Legal Entity Identifier Regulatory Oversight Committee for the unique identification of legal entities and individuals.</p>
+</div>
+<div id="p-45.1(a)(Legal%20entity%20identifier%20or%20LEI)">
+<p class="indent-2" data-title="45.1(a) “Legal entity identifier or LEI”" data-term="true"><span class="paragraph-hierarchy"><em>Legal entity identifier</em> or <em>LEI</em></span>   means a unique code assigned to swap counterparties and entities in accordance with the standards set by the Global Legal Entity Identifier System.</p>
+</div>
+<div id="p-45.1(a)(Legal%20Entity%20Identifier%20Regulatory%20Oversight%20Committee)">
+<p class="indent-2" data-title="45.1(a) “Legal Entity Identifier Regulatory Oversight Committee”" data-term="true"><em class="paragraph-hierarchy">Legal Entity Identifier Regulatory Oversight Committee</em>   means the group charged with the oversight of the Global Legal Entity Identifier System that was established by the Finance Ministers and the Central Bank Governors of the Group of Twenty nations and the Financial Stability Board, under the Charter of the Regulatory Oversight Committee for the Global Legal Entity Identifier System dated November 5, 2012, or any successor thereof.</p>
+</div>
+<div id="p-45.1(a)(Life-cycle%20event)">
+<p class="indent-2" data-title="45.1(a) “Life-cycle event”" data-term="true"><em class="paragraph-hierarchy">Life-cycle event</em>   means any event that would result in a change to required swap creation data previously reported to a swap data repository in connection with a swap. Examples of such events include, without limitation, a counterparty change resulting from an assignment or novation; a partial or full termination of the swap; a change to the end date for the swap; a change in the cash flows or rates originally reported; availability of a legal entity identifier for a swap counterparty previously identified by some other identifier; or a corporate action affecting a security or securities on which the swap is based (e.g., a merger, dividend, stock split, or bankruptcy).</p>
+</div>
+<div id="p-45.1(a)(Life-cycle-event%20data)">
+<p class="indent-2" data-title="45.1(a) “Life-cycle-event data”" data-term="true"><em class="paragraph-hierarchy">Life-cycle-event data</em>   means all of the data elements necessary to fully report any life cycle event.</p>
+</div>
+<div id="p-45.1(a)(Mixed%20swap)">
+<p class="indent-2" data-title="45.1(a) “Mixed swap”" data-term="true"><em class="paragraph-hierarchy">Mixed swap</em>   has the meaning set forth in CEA section 1a(47)(D), and refers to an instrument that is in part a swap subject to the jurisdiction of the Commission, and in part a security-based swap subject to the jurisdiction of the Securities and Exchange Commission.</p>
+</div>
+<div id="p-45.1(a)(Multi-asset%20swap)">
+<p class="indent-2" data-title="45.1(a) “Multi-asset swap”" data-term="true"><em class="paragraph-hierarchy">Multi-asset swap</em>   means a swap that does not have one easily identifiable primary underlying notional item, but instead involves multiple underlying notional items within the Commission's jurisdiction that belong to different asset classes.</p>
+</div>
+<div id="p-45.1(a)(Non-SD%2FMSP%2FDCO%20counterparty)">
+<p class="indent-2" data-title="45.1(a) “Non-SD/MSP/DCO counterparty”" data-term="true"><em class="paragraph-hierarchy">Non-SD/MSP/DCO counterparty</em>   means a swap counterparty that is not a swap dealer, major swap participant, or derivatives clearing organization.</p>
+</div>
+<div id="p-45.1(a)(Non-SD%2FMSP%2FDCO%20reporting%20counterparty)">
+<p class="indent-2" data-title="45.1(a) “Non-SD/MSP/DCO reporting counterparty”" data-term="true"><em class="paragraph-hierarchy">Non-SD/MSP/DCO reporting counterparty</em>   means a reporting counterparty that is not a swap dealer, major swap participant, or derivatives clearing organization.</p>
+</div>
+<div id="p-45.1(a)(Novation)">
+<p class="indent-2" data-title="45.1(a) “Novation”" data-term="true"><em class="paragraph-hierarchy">Novation</em>   means the process by which a party to a swap legally transfers all or part of its rights, liabilities, duties, and obligations under the swap to a new legal party other than the counterparty to the swap under applicable law.</p>
+</div>
+<div id="p-45.1(a)(Off-facility%20swap)">
+<p class="indent-2" data-title="45.1(a) “Off-facility swap”" data-term="true"><em class="paragraph-hierarchy">Off-facility swap</em>   means any swap transaction that is not executed on or pursuant to the rules of a swap execution facility or designated contract market.</p>
+</div>
+<div id="p-45.1(a)(Open%20swap)">
+<p class="indent-2" data-title="45.1(a) “Open swap”" data-term="true"><em class="paragraph-hierarchy">Open swap</em>   means an executed swap transaction that has not reached maturity or expiration, and has not been fully exercised, closed out, or terminated.</p>
+</div>
+<div id="p-45.1(a)(Original%20swap)">
+<p class="indent-2" data-title="45.1(a) “Original swap”" data-term="true"><em class="paragraph-hierarchy">Original swap</em>   means a swap that has been accepted for clearing by a derivatives clearing organization.</p>
+</div>
+<div id="p-45.1(a)(Reporting%20counterparty)">
+<p class="indent-2" data-title="45.1(a) “Reporting counterparty”" data-term="true"><em class="paragraph-hierarchy">Reporting counterparty</em>   means the counterparty required to report swap data pursuant to this part, selected as provided in <a href="/on/2024-09-04/title-17/section-45.8" class="cfr external">§ 45.8</a>.</p>
+</div>
+<div id="p-45.1(a)(Required%20swap%20continuation%20data)">
+<p class="indent-2" data-title="45.1(a) “Required swap continuation data”" data-term="true"><em class="paragraph-hierarchy">Required swap continuation data</em>   means all of the data elements that must be reported during the existence of a swap to ensure that all swap data concerning the swap in the swap data repository remains current and accurate, and includes all changes to the required swap creation data occurring during the existence of the swap. For this purpose, required swap continuation data includes:</p>
+<div id="p-45.1(a)(Required%20swap%20continuation%20data)(i)">
+<p class="indent-3" data-title="45.1(a) “Required swap continuation data” (i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> All life-cycle-event data for the swap; and</p>
+</div>
+<div id="p-45.1(a)(Required%20swap%20continuation%20data)(ii)">
+<p class="indent-3" data-title="45.1(a) “Required swap continuation data” (ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> All swap valuation, margin, and collateral data for the swap.</p>
+</div>
+</div>
+<div id="p-45.1(a)(Required%20swap%20creation%20data)">
+<p class="indent-2" data-title="45.1(a) “Required swap creation data”" data-term="true"><em class="paragraph-hierarchy">Required swap creation data</em>   means all data for a swap required to be reported pursuant to <a href="/on/2024-09-04/title-17/section-45.3" class="cfr external">§ 45.3</a> for the swap data elements in appendix 1 to this part.</p>
+</div>
+<div id="p-45.1(a)(Swap)">
+<p class="indent-2" data-title="45.1(a) “Swap”" data-term="true"><em class="paragraph-hierarchy">Swap</em>   means any swap, as defined by <a href="/on/2024-09-04/title-17/section-1.3" class="cfr external">§ 1.3 of this chapter</a>, as well as any foreign exchange forward, as defined by section 1a(24) of the Act, or foreign exchange swap, as defined by section 1a(25) of the Act.</p>
+</div>
+<div id="p-45.1(a)(Swap%20data)">
+<p class="indent-2" data-title="45.1(a) “Swap data”" data-term="true"><em class="paragraph-hierarchy">Swap data</em>   means the specific data elements in appendix 1 to this part required to be reported to a swap data repository pursuant to this part or made available to the Commission pursuant to <a href="/on/2024-09-04/title-17/part-49" class="cfr external">part 49 of this chapter</a>, as applicable.</p>
+</div>
+<div id="p-45.1(a)(Swap%20data%20validation%20procedures)">
+<p class="indent-2" data-title="45.1(a) “Swap data validation procedures”" data-term="true"><em class="paragraph-hierarchy">Swap data validation procedures</em>   means procedures established by a swap data repository pursuant to <a href="/on/2024-09-04/title-17/section-49.10" class="cfr external">§ 49.10 of this chapter</a> to accept, validate, and process swap data reported to the swap data repository pursuant to <a href="/on/2024-09-04/title-17/part-45" class="cfr external">part 45 of this chapter</a>.</p>
+</div>
+<div id="p-45.1(a)(Swap%20execution%20facility)">
+<p class="indent-2" data-title="45.1(a) “Swap execution facility”" data-term="true"><em class="paragraph-hierarchy">Swap execution facility</em>   means a trading system or platform that is a swap execution facility as defined in CEA section 1a(50) and in <a href="/on/2024-09-04/title-17/section-1.3" class="cfr external">§ 1.3 of this chapter</a> and that is registered with the Commission pursuant to CEA section 5h and <a href="/on/2024-09-04/title-17/part-37" class="cfr external">part 37 of this chapter</a>.</p>
+</div>
+<div id="p-45.1(a)(Swap%20transaction%20and%20pricing%20data)">
+<p class="indent-2" data-title="45.1(a) “Swap transaction and pricing data”" data-term="true"><em class="paragraph-hierarchy">Swap transaction and pricing data</em>   means all data elements for a swap in appendix A to <a href="/on/2024-09-04/title-17/part-43" class="cfr external">part 43 of this chapter</a> that are required to be reported or publicly disseminated pursuant to <a href="/on/2024-09-04/title-17/part-43" class="cfr external">part 43 of this chapter</a>.</p>
+</div>
+<div id="p-45.1(a)(Unique%20transaction%20identifier)">
+<p class="indent-2" data-title="45.1(a) “Unique transaction identifier”" data-term="true"><em class="paragraph-hierarchy">Unique transaction identifier</em>   means a unique alphanumeric identifier with a maximum length of 52 characters constructed solely from the upper-case alphabetic characters A to Z or the digits 0 to 9, inclusive in both cases, generated for each swap pursuant to <a href="/on/2024-09-04/title-17/section-45.5" class="cfr external">§ 45.5</a>.</p>
+</div>
+<div id="p-45.1(a)(Valuation%20data)">
+<p class="indent-2" data-title="45.1(a) “Valuation data”" data-term="true"><em class="paragraph-hierarchy">Valuation data</em>   means the data elements necessary to report information about the daily mark of the transaction, pursuant to section 4s(h)(3)(B)(iii) of the Act, and to <a href="/on/2024-09-04/title-17/section-23.431" class="cfr external">§ 23.431 of this chapter</a>, if applicable, as specified in appendix 1 to this part.</p>
+</div>
+</div>
+<div id="p-45.1(b)"><p class="indent-1" data-title="45.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Other defined terms.</em>  Terms not defined in this part have the meanings assigned to the terms in <a href="/on/2024-09-04/title-17/section-1.3" class="cfr external">§ 1.3 of this chapter</a>.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/85-FR-75559" class="fr-reference" data-reference="85 FR 75559">85 FR 75559</a>, Nov. 25, 2020, as amended at <a href="https://www.federalregister.gov/citation/85-FR-75654" class="fr-reference" data-reference="85 FR 75654">85 FR 75654</a>, Nov. 25, 2020]
+</p>
+</div>
+
+<div class="section" id="45.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-09-04/title-17/section-45.2","citation":"17 CFR 45.2"}'>§ 45.2 Swap recordkeeping.</h4>
+<div id="p-45.2(a)">
+<p class="indent-1" data-title="45.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Recordkeeping by swap execution facilities, designated contract markets, derivatives clearing organizations, swap dealers, and major swap participants.</em>  Each swap execution facility, designated contract market, derivatives clearing organization, swap dealer, and major swap participant shall keep full, complete, and systematic records, together with all pertinent data and memoranda, of all activities relating to the business of such entity or person with respect to swaps, as prescribed by the Commission. Such records shall include, without limitation, the following:</p>
+<div id="p-45.2(a)(1)">
+<p class="indent-2" data-title="45.2(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> For swap execution facilities, all records required by <a href="/on/2024-09-04/title-17/part-37" class="cfr external">part 37 of this chapter</a>.</p>
+</div>
+<div id="p-45.2(a)(2)">
+<p class="indent-2" data-title="45.2(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> For designated contract markets, all records required by <a href="/on/202

@@ -1,0 +1,148 @@
+
+<div class="part" id="part-1075"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2017-01-01/title-12/part-1075&quot;,&quot;citation&quot;:&quot;12 CFR Part 1075&quot;}">PART 1075 - CONSUMER FINANCIAL CIVIL PENALTY FUND RULE
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/5512" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5512(b)(1)</a>, <a href="https://www.govinfo.gov/link/uscode/12/5497" class="usc external" target="_blank" rel="noopener noreferrer">5497(d)</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/78-FR-26501" class="fr-reference" data-reference="78 FR 26501">78 FR 26501</a>, May 7, 2013, unless otherwise noted.
+</p></div>
+<div class="section" id="1075.100">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-01-01/title-12/section-1075.100","citation":"12 CFR 1075.100"}'>§ 1075.100 Scope and purpose.</h4>
+<p>Section 1017(d)(1) of the Dodd-Frank Wall Street Reform and Consumer Protection Act of 2010, <a href="https://www.govinfo.gov/link/plaw/111/public/203" class="publ external" target="_blank" rel="noopener noreferrer">Public Law 111-203</a>, 124 Stat. 1978 (<a href="https://www.govinfo.gov/link/uscode/12/5497" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5497(d)</a>) (Dodd-Frank Act) establishes the “Consumer Financial Civil Penalty Fund.” This part describes the conditions under which victims will be eligible for payments from the Consumer Financial Civil Penalty Fund and the amounts of the payments they may receive. This part also establishes procedures and guidelines for allocating funds from the Consumer Financial Civil Penalty Fund to classes of victims and distributing such funds to individual victims, and for allocating funds to consumer education and financial literacy programs. This part also establishes reporting requirements.</p>
+</div>
+
+<div class="section" id="1075.101">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-01-01/title-12/section-1075.101","citation":"12 CFR 1075.101"}'>§ 1075.101 Definitions.</h4>
+<p>For the purposes of this part, the following definitions apply:</p>
+<div id="p-1075.101(Bureau)">
+<p class="indent-1" data-title="1075.101 “Bureau”" data-term="true"><em class="paragraph-hierarchy">Bureau</em>   means the Bureau of Consumer Financial Protection.</p>
+</div>
+<div id="p-1075.101(Bureau%20enforcement%20action)">
+<p class="indent-1" data-title="1075.101 “Bureau enforcement action”" data-term="true"><em class="paragraph-hierarchy">Bureau enforcement action</em>   means any judicial or administrative action or proceeding in which the Bureau has obtained relief with respect to a violation.</p>
+</div>
+<div id="p-1075.101(Chief%20Financial%20Officer)">
+<p class="indent-1" data-title="1075.101 “Chief Financial Officer”" data-term="true"><em class="paragraph-hierarchy">Chief Financial Officer</em>   means the Chief Financial Officer of the Bureau or any Bureau employee to whom that officer has delegated authority to act under this part. In the absence of a Chief Financial Officer of the Bureau, the Director shall designate an alternative official of the Bureau to perform the functions of the Chief Financial Officer under this part.</p>
+</div>
+<div id="p-1075.101(Civil%20Penalty%20Fund)">
+<p class="indent-1" data-title="1075.101 “Civil Penalty Fund”" data-term="true"><em class="paragraph-hierarchy">Civil Penalty Fund</em>   means the Consumer Financial Civil Penalty Fund established by <a href="https://www.govinfo.gov/link/uscode/12/5497" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5497(d)</a>.</p>
+</div>
+<div id="p-1075.101(Civil%20Penalty%20Fund%20Governance%20Board)">
+<p class="indent-1" data-title="1075.101 “Civil Penalty Fund Governance Board”" data-term="true"><em class="paragraph-hierarchy">Civil Penalty Fund Governance Board</em>   means the body, comprised of senior Bureau officials, established by the Director of the Bureau to advise on matters relating to the Civil Penalty Fund.</p>
+</div>
+<div id="p-1075.101(Class%20of%20victims)">
+<p class="indent-1" data-title="1075.101 “Class of victims”" data-term="true"><em class="paragraph-hierarchy">Class of victims</em>   means a group of similarly situated victims who suffered harm from the same or similar violations for which the Bureau obtained relief in a Bureau enforcement action.</p>
+</div>
+<div id="p-1075.101(Defendant)">
+<p class="indent-1" data-title="1075.101 “Defendant”" data-term="true"><em class="paragraph-hierarchy">Defendant</em>   means a party in a Bureau enforcement action that is found or alleged to have committed a violation.</p>
+</div>
+<div id="p-1075.101(Final%20order)">
+<p class="indent-1" data-title="1075.101 “Final order”" data-term="true"><em class="paragraph-hierarchy">Final order</em>   means a consent order or settlement issued by a court or by the Bureau, or an appealable order issued by a court or by the Bureau as to which the time for filing an appeal has expired and no appeals are pending. For purposes of this definition, “appeals” include petitions for reconsideration, review, rehearing, and certiorari.</p>
+</div>
+<div id="p-1075.101(Person)">
+<p class="indent-1" data-title="1075.101 “Person”" data-term="true"><em class="paragraph-hierarchy">Person</em>   means an individual, partnership, company, corporation, association (incorporated or unincorporated), trust, estate, cooperative organization, or other entity.</p>
+</div>
+<div id="p-1075.101(Redress)">
+<p class="indent-1" data-title="1075.101 “Redress”" data-term="true"><em class="paragraph-hierarchy">Redress</em>   means any amounts—including but not limited to restitution, refunds, and damages—that a final order requires a defendant:</p>
+<div id="p-1075.101(Redress)(1)">
+<p class="indent-2" data-title="1075.101 “Redress” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> To distribute, credit, or otherwise pay to those harmed by a violation; or</p>
+</div>
+<div id="p-1075.101(Redress)(2)">
+<p class="indent-2" data-title="1075.101 “Redress” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> To pay to the Bureau or another intermediary for distribution to those harmed by the violation.</p>
+</div>
+</div>
+<div id="p-1075.101(Victim)">
+<p class="indent-1" data-title="1075.101 “Victim”" data-term="true"><em class="paragraph-hierarchy">Victim</em>   means a person harmed as a result of a violation.</p>
+</div>
+<div id="p-1075.101(Violation)"><p class="indent-1" data-title="1075.101 “Violation”" data-term="true"><em class="paragraph-hierarchy">Violation</em>   means any act or omission that constitutes a violation of law for which the Bureau is authorized to obtain relief pursuant to <a href="https://www.govinfo.gov/link/uscode/12/5565" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5565(a)</a>.</p></div>
+</div>
+
+<div class="section" id="1075.102">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-01-01/title-12/section-1075.102","citation":"12 CFR 1075.102"}'>§ 1075.102 Fund administrator.</h4>
+<div id="p-1075.102(a)">
+<p class="indent-1" data-title="1075.102(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">In general.</em>  There is established the position of Civil Penalty Fund Administrator (Fund Administrator). The Fund Administrator will report to the Chief Financial Officer. The Chief Financial Officer may, to the extent permitted by applicable law, relieve the Fund Administrator of the duties of that position without notice, without cause, and prior to the naming of a successor Fund Administrator.</p>
+</div>
+<div id="p-1075.102(b)">
+<p class="indent-1" data-title="1075.102(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Powers and duties.</em>  The Fund Administrator will have the powers and duties assigned to that official in this part.</p>
+</div>
+<div id="p-1075.102(c)">
+<p class="indent-1" data-title="1075.102(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Interpretation of these regulations.</em> </p>
+<div id="p-1075.102(c)(1)">
+<p class="indent-2" data-title="1075.102(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> On its own initiative or at the Fund Administrator's request, the Civil Penalty Fund Governance Board may advise or direct the Fund Administrator on the administration of the Civil Penalty Fund, including regarding the interpretation of this part and its application to particular facts and circumstances.</p>
+</div>
+<div id="p-1075.102(c)(2)">
+<p class="indent-2" data-title="1075.102(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The Fund Administrator must follow any written directions that the Civil Penalty Fund Governance Board provides pursuant to <a href="/on/2017-01-01/title-12/section-1075.102#p-1075.102(c)(1)" class="cfr external">paragraph (c)(1)</a> of this section.</p>
+</div>
+</div>
+<div id="p-1075.102(d)"><p class="indent-1" data-title="1075.102(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Unavailability of the Fund Administrator.</em>  If there is no Fund Administrator or if the Fund Administrator is otherwise unavailable, the Chief Financial Officer will perform the functions and duties of the Fund Administrator.</p></div>
+</div>
+
+<div class="section" id="1075.103">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-01-01/title-12/section-1075.103","citation":"12 CFR 1075.103"}'>§ 1075.103 Eligible victims.</h4>
+<p>A victim is eligible for payment from the Civil Penalty Fund if a final order in a Bureau enforcement action imposed a civil penalty for the violation or violations that harmed the victim.</p>
+</div>
+
+<div class="section" id="1075.104">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-01-01/title-12/section-1075.104","citation":"12 CFR 1075.104"}'>§ 1075.104 Payments to victims.</h4>
+<div id="p-1075.104(a)">
+<p class="indent-1" data-title="1075.104(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">In general.</em>  The Bureau will use funds in the Civil Penalty Fund for payments to compensate eligible victims' uncompensated harm, as described in to <a href="/on/2017-01-01/title-12/section-1075.104#p-1075.104(b)" class="cfr external">paragraph (b)</a> of this section.</p>
+</div>
+<div id="p-1075.104(b)">
+<p class="indent-1" data-title="1075.104(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Victims' uncompensated harm.</em> </p>
+<div id="p-1075.104(b)(1)">
+<p class="indent-2" data-title="1075.104(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A victim's uncompensated harm is the victim's compensable harm, as described in <a href="/on/2017-01-01/title-12/section-1075.104#p-1075.104(c)" class="cfr external">paragraph (c)</a> of this section, minus any compensation for that harm that the victim has received or is reasonably expected to receive.</p>
+</div>
+<div id="p-1075.104(b)(2)">
+<p class="indent-2" data-title="1075.104(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> For purposes of <a href="/on/2017-01-01/title-12/section-1075.104#p-1075.104(b)(1)" class="cfr external">paragraph (b)(1)</a> of this section, a victim has received or is reasonably expected to receive compensation in the amount of:</p>
+<div id="p-1075.104(b)(2)(i)">
+<p class="indent-3" data-title="1075.104(b)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Any Civil Penalty Fund payment that the victim has previously received or will receive as a result of a previous allocation from the Civil Penalty Fund to the victim's class;</p>
+</div>
+<div id="p-1075.104(b)(2)(ii)">
+<p class="indent-3" data-title="1075.104(b)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Any redress that a final order in a Bureau enforcement action orders to be distributed, credited, or otherwise paid to the victim, and that has not been suspended or waived and that the Chief Financial Officer has not determined to be uncollectible; and</p>
+</div>
+<div id="p-1075.104(b)(2)(iii)">
+<p class="indent-3" data-title="1075.104(b)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Any other redress that the Bureau knows that has been distributed, credited, or otherwise paid to the victim, or has been paid to an intermediary for distribution to the victim, to the extent that:</p>
+<div id="p-1075.104(b)(2)(iii)(A)">
+<p class="indent-4" data-title="1075.104(b)(2)(iii)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> That redress compensates the victim for the same harm as would be compensated by a Civil Penalty Fund payment; and</p>
+</div>
+<div id="p-1075.104(b)(2)(iii)(B)">
+<p class="indent-4" data-title="1075.104(b)(2)(iii)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> It is not unduly burdensome, in light of the amounts at stake, to determine the amount of that redress or the extent to which it compensates the victim for the same harm as would be compensated by a Civil Penalty Fund payment.</p>
+</div>
+</div>
+</div>
+<div id="p-1075.104(b)(3)">
+<p class="indent-2" data-title="1075.104(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> If the Fund Administrator deems it impracticable to assess the uncompensated harm of individual victims in a class, each individual victim's uncompensated harm will be the victim's share of the aggregate uncompensated harm of the victim's class.</p>
+</div>
+</div>
+<div id="p-1075.104(c)">
+<p class="indent-1" data-title="1075.104(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Victims' compensable harm.</em>  Victims' compensable harm for purposes of this part is as follows:</p>
+<div id="p-1075.104(c)(1)">
+<p class="indent-2" data-title="1075.104(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> If a final order in a Bureau enforcement action ordered redress for a class of victims, the compensable harm of each victim in the class is equal to that victim's share of the total redress ordered, including any amounts that are suspended or waived.</p>
+</div>
+<div id="p-1075.104(c)(2)">
+<p class="indent-2" data-title="1075.104(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> If a final order in a Bureau enforcement action does not order redress for a class of victims, those victims' compensable harm is as follows:</p>
+<div id="p-1075.104(c)(2)(i)">
+<p class="indent-3" data-title="1075.104(c)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> If the Bureau sought redress for a class of victims but a court or administrative tribunal denied that request for redress in the final order, the victims in that class have no compensable harm.</p>
+</div>
+<div id="p-1075.104(c)(2)(ii)">
+<p class="indent-3" data-title="1075.104(c)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Except as provided in <a href="/on/2017-01-01/title-12/section-1075.104#p-1075.104(c)(2)(i)" class="cfr external">paragraph (c)(2)(i)</a> of this section, if the final order in the Bureau enforcement action specifies the amount of the victims' harm, including by prescribing a formula for calculating that harm, each victim's compensable harm is equal to that victim's share of the amount specified.</p>
+</div>
+<div id="p-1075.104(c)(2)(iii)"><p class="indent-3" data-title="1075.104(c)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Except as provided in <a href="/on/2017-01-01/title-12/section-1075.104#p-1075.104(c)(2)(i)" class="cfr external">paragraph (c)(2)(i)</a> of this section, if the final order in the Bureau enforcement action does not specify the amount of the victims' harm, each victim's compensable harm is equal to the victim's out-of-pocket losses that resulted from the violation or violations for which a civil penalty was imposed, except to the extent such losses are impracticable to determine.</p></div>
+</div>
+</div>
+</div>
+
+<div class="section" id="1075.105">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-01-01/title-12/section-1075.105","citation":"12 CFR 1075.105"}'>§ 1075.105 Allocating funds from the Civil Penalty Fund—in general.</h4>
+<div id="p-1075.105(a)">
+<p class="indent-1" data-title="1075.105(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">In general.</em>  The Fund Administrator will allocate Civil Penalty Fund funds specified in <a href="/on/2017-01-01/title-12/section-1075.105#p-1075.105(c)" class="cfr external">paragraph (c)</a> of this section to classes of victims and to consumer education and financial literacy programs as appropriate according to the schedule established in <a href="/on/2017-01-01/title-12/section-1075.105#p-1075.105(b)" class="cfr external">paragraph (b)</a> of this section and the guidelines established in <a href="/on/2017-01-01/title-12/section-1075.106" class="cfr external">§§ 1075.106</a> and <a href="/on/2017-01-01/title-12/section-1075.107" class="cfr external">1075.107</a>.</p>
+</div>
+<div id="p-1075.105(b)">
+<p class="indent-1" data-title="1075.105(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Schedule for making allocations.</em> </p>
+<div id="p-1075.105(b)(1)">
+<p class="indent-2" data-title="1075.105(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Within 60 days of May 7, 2013, the Fund Administrator will establish, and publish on <em><a href="http://www.consumerfinance.gov" class="external" target="_blank" rel="noopener noreferrer">www.consumerfinance.gov</a></em>, a schedule for allocating funds in the Civil Penalty Fund, in accordance with the following:</p>
+<div id="p-1075.105(b)(1)(i)">
+<p class="indent-3" data-title="1075.105(b)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> The schedule will establish six-month periods and identify the start and end dates of those periods. The start date of one period will be the day immediately after the end date of the preceding period.</p>
+</div>
+<div id="p-1075.105(b)(1)(ii)">
+<p class="indent-3" data-title="1075.105(b)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Notwithstanding <a href="/on/2017-01-01/title-12/section-1075.105#p-1075.105(b)(1)(i)" class="cfr external">paragraph (b)(1)(i)</a> of this section, the first and second periods may be longer or shorter than six months to allow future six-month periods to start and end on dates that better serve admin

@@ -1,0 +1,219 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39777631,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 11905540,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 11841994,
+          "children": [
+            {
+              "identifier": "213",
+              "label": "Part 213\u2014Consumer Leasing (Regulation M)",
+              "label_level": "Part 213",
+              "label_description": "Consumer Leasing (Regulation M)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 104331,
+              "children": [
+                {
+                  "identifier": "213.1",
+                  "label": "\u00a7 213.1 Authority, scope, purpose, and enforcement.",
+                  "label_level": "\u00a7 213.1",
+                  "label_description": "Authority, scope, purpose, and enforcement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1741
+                },
+                {
+                  "identifier": "213.2",
+                  "label": "\u00a7 213.2 Definitions.",
+                  "label_level": "\u00a7 213.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4893
+                },
+                {
+                  "identifier": "213.3",
+                  "label": "\u00a7 213.3 General disclosure requirements.",
+                  "label_level": "\u00a7 213.3",
+                  "label_description": "General disclosure requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4466
+                },
+                {
+                  "identifier": "213.4",
+                  "label": "\u00a7 213.4 Content of disclosures.",
+                  "label_level": "\u00a7 213.4",
+                  "label_description": "Content of disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 11655
+                },
+                {
+                  "identifier": "213.5",
+                  "label": "\u00a7 213.5 Renegotiations, extensions, and assumptions.",
+                  "label_level": "\u00a7 213.5",
+                  "label_description": "Renegotiations, extensions, and assumptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1935
+                },
+                {
+                  "identifier": "213.6",
+                  "label": "\u00a7 213.6 [Reserved]",
+                  "label_level": "\u00a7 213.6",
+                  "label_description": "\u00a7 213.6 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 216
+                },
+                {
+                  "identifier": "213.7",
+                  "label": "\u00a7 213.7 Advertising.",
+                  "label_level": "\u00a7 213.7",
+                  "label_description": "Advertising.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 4881
+                },
+                {
+                  "identifier": "213.8",
+                  "label": "\u00a7 213.8 Record retention.",
+                  "label_level": "\u00a7 213.8",
+                  "label_description": "Record retention.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 508
+                },
+                {
+                  "identifier": "213.9",
+                  "label": "\u00a7 213.9 Relation to state laws.",
+                  "label_level": "\u00a7 213.9",
+                  "label_description": "Relation to state laws.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1725
+                },
+                {
+                  "identifier": "Appendix A to Part 213",
+                  "label": "Appendix A to Part 213\u2014Model Forms\n",
+                  "label_level": "Appendix A to Part 213",
+                  "label_description": "Model Forms\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 808
+                },
+                {
+                  "identifier": "Appendix B to Part 213",
+                  "label": "Appendix B to Part 213\u2014Federal Enforcement Agencies\n",
+                  "label_level": "Appendix B to Part 213",
+                  "label_description": "Federal Enforcement Agencies\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 3070
+                },
+                {
+                  "identifier": "Appendix C to Part 213",
+                  "label": "Appendix C to Part 213\u2014Issuance of Staff Interpretations\n",
+                  "label_level": "Appendix C to Part 213",
+                  "label_description": "Issuance of Staff Interpretations\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 907
+                },
+                {
+                  "identifier": "Supplement I to Part 213",
+                  "label": "Supplement I to Part 213\u2014Official Staff Commentary to Regulation M\n",
+                  "label_level": "Supplement I to Part 213",
+                  "label_description": "Official Staff Commentary to Regulation M\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2025-01-02T20:50:15-0500",
+                  "size": 67526
+                }
+              ],
+              "descendant_range": "213.1 \u2013 213.9"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

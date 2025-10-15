@@ -1,0 +1,226 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X - Bureau of Consumer Financial Protection",
+      "label_level": " Chapter X",
+      "label_description": "Bureau of Consumer Financial Protection",
+      "reserved": false,
+      "type": "chapter",
+      "size": 6371290,
+      "children": [
+        {
+          "identifier": "1011",
+          "label": "Part 1011 - Purchasers' Revocation Rights, Sales Practices and Standards (Regulation K)",
+          "label_level": "Part 1011",
+          "label_description": "Purchasers' Revocation Rights, Sales Practices and Standards (Regulation K)",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "8"
+          ],
+          "size": 17203,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A - Purchasers' Revocation Rights",
+              "label_level": "Subpart A",
+              "label_description": "Purchasers' Revocation Rights",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 3282,
+              "children": [
+                {
+                  "identifier": "1011.1",
+                  "label": "\u00a7 1011.1 General.",
+                  "label_level": "\u00a7 1011.1",
+                  "label_description": "General.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 524
+                },
+                {
+                  "identifier": "1011.2",
+                  "label": "\u00a7 1011.2 Revocation regardless of registration.",
+                  "label_level": "\u00a7 1011.2",
+                  "label_description": "Revocation regardless of registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 716
+                },
+                {
+                  "identifier": "1011.4",
+                  "label": "\u00a7 1011.4 Contract requirements and revocation.",
+                  "label_level": "\u00a7 1011.4",
+                  "label_description": "Contract requirements and revocation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1485
+                },
+                {
+                  "identifier": "1011.5",
+                  "label": "\u00a7 1011.5 Reimbursement.",
+                  "label_level": "\u00a7 1011.5",
+                  "label_description": "Reimbursement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 557
+                }
+              ],
+              "descendant_range": "1011.1 \u2013 1011.5"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B - Sales Practices and Standards",
+              "label_level": "Subpart B",
+              "label_description": "Sales Practices and Standards",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 12211,
+              "children": [
+                {
+                  "identifier": "1011.10",
+                  "label": "\u00a7 1011.10 General.",
+                  "label_level": "\u00a7 1011.10",
+                  "label_description": "General.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 622
+                },
+                {
+                  "identifier": "1011.15",
+                  "label": "\u00a7 1011.15 Unlawful sales practices - statutory provisions.",
+                  "label_level": "\u00a7 1011.15",
+                  "label_description": "Unlawful sales practices - statutory provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1359
+                },
+                {
+                  "identifier": "1011.20",
+                  "label": "\u00a7 1011.20 Unlawful sales practices - regulatory provisions.",
+                  "label_level": "\u00a7 1011.20",
+                  "label_description": "Unlawful sales practices - regulatory provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2831
+                },
+                {
+                  "identifier": "1011.25",
+                  "label": "\u00a7 1011.25 Misleading sales practices.",
+                  "label_level": "\u00a7 1011.25",
+                  "label_description": "Misleading sales practices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6247
+                },
+                {
+                  "identifier": "1011.27",
+                  "label": "\u00a7 1011.27 Fair housing.",
+                  "label_level": "\u00a7 1011.27",
+                  "label_description": "Fair housing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 448
+                },
+                {
+                  "identifier": "1011.30",
+                  "label": "\u00a7 1011.30 Persons to whom subpart B is inapplicable.",
+                  "label_level": "\u00a7 1011.30",
+                  "label_description": "Persons to whom subpart B is inapplicable.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 704
+                }
+              ],
+              "descendant_range": "1011.10 \u2013 1011.30"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C - Advertising Disclaimers",
+              "label_level": "Subpart C",
+              "label_description": "Advertising Disclaimers",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "8"
+              ],
+              "size": 1710,
+              "children": [
+                {
+                  "identifier": "1011.50",
+                  "label": "\u00a7 1011.50 Advertising disclaimers; subdivisions registered and effective with the Bureau.",
+                  "label_level": "\u00a7 1011.50",
+                  "label_description": "Advertising disclaimers; subdivisions registered and effective with the Bureau.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "8"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1710
+                }
+              ],
+              "descendant_range": "1011.50"
+            }
+          ],
+          "descendant_range": "1011.1 \u2013 1011.50"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

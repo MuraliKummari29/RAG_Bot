@@ -1,0 +1,193 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37419550,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 11285971,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 11222399,
+          "children": [
+            {
+              "identifier": "235",
+              "label": "Part 235\u2014Debit Card Interchange Fees and Routing (Regulation II)",
+              "label_level": "Part 235",
+              "label_description": "Debit Card Interchange Fees and Routing (Regulation II)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "4"
+              ],
+              "size": 100995,
+              "children": [
+                {
+                  "identifier": "235.1",
+                  "label": "\u00a7 235.1 Authority and purpose.",
+                  "label_level": "\u00a7 235.1",
+                  "label_description": "Authority and purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1148
+                },
+                {
+                  "identifier": "235.2",
+                  "label": "\u00a7 235.2 Definitions.",
+                  "label_level": "\u00a7 235.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 5042
+                },
+                {
+                  "identifier": "235.3",
+                  "label": "\u00a7 235.3 Reasonable and proportional interchange transaction fees.",
+                  "label_level": "\u00a7 235.3",
+                  "label_description": "Reasonable and proportional interchange transaction fees.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 925
+                },
+                {
+                  "identifier": "235.4",
+                  "label": "\u00a7 235.4 Fraud-prevention adjustment.",
+                  "label_level": "\u00a7 235.4",
+                  "label_description": "Fraud-prevention adjustment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 3416
+                },
+                {
+                  "identifier": "235.5",
+                  "label": "\u00a7 235.5 Exemptions.",
+                  "label_level": "\u00a7 235.5",
+                  "label_description": "Exemptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-07-05T19:50:14-0400",
+                  "size": 5555
+                },
+                {
+                  "identifier": "235.6",
+                  "label": "\u00a7 235.6 Prohibition on circumvention, evasion, and net compensation.",
+                  "label_level": "\u00a7 235.6",
+                  "label_description": "Prohibition on circumvention, evasion, and net compensation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1515
+                },
+                {
+                  "identifier": "235.7",
+                  "label": "\u00a7 235.7 Limitations on payment card restrictions.",
+                  "label_level": "\u00a7 235.7",
+                  "label_description": "Limitations on payment card restrictions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-07-05T19:50:14-0400",
+                  "size": 4656
+                },
+                {
+                  "identifier": "235.8",
+                  "label": "\u00a7 235.8 Reporting requirements and record retention.",
+                  "label_level": "\u00a7 235.8",
+                  "label_description": "Reporting requirements and record retention.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1528
+                },
+                {
+                  "identifier": "235.9",
+                  "label": "\u00a7 235.9 Administrative enforcement.",
+                  "label_level": "\u00a7 235.9",
+                  "label_description": "Administrative enforcement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 3836
+                },
+                {
+                  "identifier": "235.10",
+                  "label": "\u00a7 235.10 Effective and compliance dates.",
+                  "label_level": "\u00a7 235.10",
+                  "label_description": "Effective and compliance dates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 356
+                },
+                {
+                  "identifier": "Appendix A to Part 235",
+                  "label": "Appendix A to Part 235\u2014Official Board Commentary on Regulation II\n",
+                  "label_level": "Appendix A to Part 235",
+                  "label_description": "Official Board Commentary on Regulation II\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2023-07-05T19:50:14-0400",
+                  "size": 73018
+                }
+              ],
+              "descendant_range": "235.1 \u2013 235.10"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

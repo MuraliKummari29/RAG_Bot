@@ -1,0 +1,127 @@
+
+<div class="part" id="part-234"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-04-15/title-12/part-234&quot;,&quot;citation&quot;:&quot;12 CFR Part 234&quot;}">PART 234—DESIGNATED FINANCIAL MARKET UTILITIES (REGULATION HH)
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/5461" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5461</a> <em>et seq.</em>
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/77-FR-45919" class="fr-reference" data-reference="77 FR 45919">77 FR 45919</a>, Aug. 2, 2012, unless otherwise noted.
+</p></div>
+<div class="section" id="234.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-04-15/title-12/section-234.1","citation":"12 CFR 234.1"}'>§ 234.1 Authority, purpose, and scope.</h4>
+<div id="p-234.1(a)">
+<p class="indent-1" data-title="234.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Authority.</em>  This part is issued under the authority of sections 805, 806, and 810 of the Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank Act) (<a href="https://www.govinfo.gov/link/plaw/111/public/203" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 111-203</a>, 124 Stat. 1376; <a href="https://www.govinfo.gov/link/uscode/12/5464" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5464</a>, <a href="https://www.govinfo.gov/link/uscode/12/5465" class="usc external" target="_blank" rel="noopener noreferrer">5465</a>, and <a href="https://www.govinfo.gov/link/uscode/12/5469" class="usc external" target="_blank" rel="noopener noreferrer">5469</a>).</p>
+</div>
+<div id="p-234.1(b)"><p class="indent-1" data-title="234.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Purpose and scope.</em>  This part establishes risk-management standards governing the operations related to the payment, clearing, and settlement activities of designated financial market utilities. In addition, this part sets out requirements and procedures for a designated financial market utility that proposes to make a change to its rules, procedures, or operations that could materially affect the nature or level of risks presented by the designated financial market utility and for which the Board is the Supervisory Agency (as defined below). The risk management standards do not apply, however, to a designated financial market utility that is a derivatives clearing organization registered under section 5b of the Commodity Exchange Act (<a href="https://www.govinfo.gov/link/uscode/7/7a-1" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 7a-1</a>) or a clearing agency registered with the Securities and Exchange Commission under section 17A of the Securities Exchange Act of 1934 (<a href="https://www.govinfo.gov/link/uscode/15/78q-1" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78q-1</a>), which are governed by the risk-management standards promulgated by the Commodity Futures Trading Commission or the Securities and Exchange Commission, respectively, for which each is the Supervisory Agency. This part also sets out standards, restrictions, and guidelines regarding a Federal Reserve Bank establishing and maintaining an account for, and providing services to, a designated financial market utility. In addition, this part sets forth the terms under which a Reserve Bank may pay a designated financial market utility interest on the designated financial market utility's balances held at the Reserve Bank.</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/77-FR-45919" class="fr-reference" data-reference="77 FR 45919">77 FR 45919</a>, Aug. 2, 2012, as amended at <a href="https://www.federalregister.gov/citation/78-FR-76979" class="fr-reference" data-reference="78 FR 76979">78 FR 76979</a>, Dec. 20, 2013]
+</p>
+</div>
+
+<div class="section" id="234.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-04-15/title-12/section-234.2","citation":"12 CFR 234.2"}'>§ 234.2 Definitions.</h4>
+<div id="p-234.2(a)">
+<p class="indent-1" data-title="234.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Backtest</em>  means the <em>ex post</em> comparison of realized outcomes with margin model forecasts to analyze and monitor model performance and overall margin coverage.</p>
+</div>
+<div id="p-234.2(b)">
+<p class="indent-1" data-title="234.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Central counterparty</em>  means an entity that interposes itself between counterparties to contracts traded in one or more financial markets, becoming the buyer to every seller and the seller to every buyer.</p>
+</div>
+<div id="p-234.2(c)">
+<p class="indent-1" data-title="234.2(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Central securities depository</em>  means an entity that provides securities accounts and central safekeeping services.</p>
+</div>
+<div id="p-234.2(d)">
+<p class="indent-1" data-title="234.2(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Critical operations</em>  and <em>critical services</em> refer to any operations or services that the designated financial market utility identifies under <a href="/on/2024-04-15/title-12/section-234.3#p-234.3(a)(3)(iii)(A)" class="cfr external">§ 234.3(a)(3)(iii)(A)</a>.</p>
+</div>
+<div id="p-234.2(e)">
+<p class="indent-1" data-title="234.2(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <em class="paragraph-heading">Designated financial market utility</em>  means a financial market utility that is currently designated by the Financial Stability Oversight Council under section 804 of the Dodd-Frank Act (<a href="https://www.govinfo.gov/link/uscode/12/5463" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5463</a>).</p>
+</div>
+<div id="p-234.2(f)">
+<p class="indent-1" data-title="234.2(f)"><span class="paragraph-hierarchy"><span class="paren">(</span>f<span class="paren">)</span></span> <em class="paragraph-heading">Financial market utility</em>  has the same meaning as the term is defined in section 803(6) of the Dodd-Frank Act (<a href="https://www.govinfo.gov/link/uscode/12/5462" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5462(6)</a>).</p>
+</div>
+<div id="p-234.2(g)">
+<p class="indent-1" data-title="234.2(g)"><span class="paragraph-hierarchy"><span class="paren">(</span>g<span class="paren">)</span></span> <em class="paragraph-heading">Link</em>  means, for purposes of <a href="/on/2024-04-15/title-12/section-234.3#p-234.3(a)(20)" class="cfr external">§ 234.3(a)(20)</a>, a set of contractual and operational arrangements between two or more central counterparties, central securities depositories, or securities settlement systems, or between one or more of these financial market utilities and one or more trade repositories, that connect them directly or indirectly, such as for the purposes of participating in settlement, cross margining, or expanding their services to additional instruments and participants.</p>
+</div>
+<div id="p-234.2(h)">
+<p class="indent-1" data-title="234.2(h)"><span class="paragraph-hierarchy"><span class="paren">(</span>h<span class="paren">)</span></span> <em class="paragraph-heading">Operational risk</em>  means the risk that deficiencies in information systems or internal processes, human errors, management failures, or disruptions from external events will result in the reduction, deterioration, or breakdown of services provided by the designated financial market utility.</p>
+</div>
+<div id="p-234.2(i)">
+<p class="indent-1" data-title="234.2(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> <em class="paragraph-heading">Orderly wind-down</em>  means the actions of a designated financial market utility to effect the permanent cessation, sale, or transfer of one or more of its critical operations or services in a manner that would not increase the risk of significant liquidity or credit problems spreading among financial institutions or markets and thereby threaten the stability of the U.S. financial system.</p>
+</div>
+<div id="p-234.2(j)">
+<p class="indent-1" data-title="234.2(j)"><span class="paragraph-hierarchy"><span class="paren">(</span>j<span class="paren">)</span></span> <em class="paragraph-heading">Recovery</em>  means, for purposes of <a href="/on/2024-04-15/title-12/section-234.3#p-234.3(a)(3)" class="cfr external">§ 234.3(a)(3)</a> and <a href="/on/2024-04-15/title-12/section-234.3#p-234.3(a)(15)" class="cfr external">(15)</a>, the actions of a designated financial market utility, consistent with its rules, procedures, and other <em>ex ante</em> contractual arrangements, to address any uncovered loss, liquidity shortfall, or capital inadequacy, whether arising from participant default or other causes (such as business, operational, or other structural weaknesses), including actions to replenish any depleted prefunded financial resources and liquidity arrangements, as necessary to maintain the designated financial market utility's viability as a going concern and to continue its provision of critical services.</p>
+</div>
+<div id="p-234.2(k)">
+<p class="indent-1" data-title="234.2(k)"><span class="paragraph-hierarchy"><span class="paren">(</span>k<span class="paren">)</span></span> <em class="paragraph-heading">Securities settlement system</em>  means an entity that enables securities to be transferred and settled by book entry and allows transfers of securities free of or against payment.</p>
+</div>
+<div id="p-234.2(l)">
+<p class="indent-1" data-title="234.2(l)"><span class="paragraph-hierarchy"><span class="paren">(</span>l<span class="paren">)</span></span> <em class="paragraph-heading">Stress test</em>  means the estimation of credit or liquidity exposures that would result from the realization of potential stress scenarios, such as extreme price changes, multiple defaults, and changes in other valuation inputs and assumptions.</p>
+</div>
+<div id="p-234.2(m)">
+<p class="indent-1" data-title="234.2(m)"><span class="paragraph-hierarchy"><span class="paren">(</span>m<span class="paren">)</span></span> <em class="paragraph-heading">Supervisory Agency</em>  has the same meaning as the term is defined in section 803(8) of the Dodd-Frank Act (<a href="https://www.govinfo.gov/link/uscode/12/5462" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5462(8)</a>).</p>
+</div>
+<div id="p-234.2(n)">
+<p class="indent-1" data-title="234.2(n)"><span class="paragraph-hierarchy"><span class="paren">(</span>n<span class="paren">)</span></span> <em class="paragraph-heading">Third party</em>  means any entity, other than a participant of a designated financial market utility acting in that capacity, with which a designated financial market utility maintains a business arrangement, by contract or otherwise.</p>
+</div>
+<div id="p-234.2(o)"><p class="indent-1" data-title="234.2(o)"><span class="paragraph-hierarchy"><span class="paren">(</span>o<span class="paren">)</span></span> <em class="paragraph-heading">Trade repository</em>  means an entity that maintains a centralized electronic record of transaction data, such as a swap data repository or a security-based swap data repository.</p></div>
+<p class="citation">[Reg. HH, <a href="https://www.federalregister.gov/citation/89-FR-18765" class="fr-reference" data-reference="89 FR 18765">89 FR 18765</a>, Mar. 15, 2024]
+</p>
+</div>
+
+<div class="section" id="234.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-04-15/title-12/section-234.3","citation":"12 CFR 234.3"}'>§ 234.3 Standards for designated financial market utilities.</h4>
+<div id="p-234.3(a)">
+<p class="indent-1" data-title="234.3(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> A designated financial market utility must implement rules, procedures, or operations designed to ensure that it meets or exceeds the following risk-management standards with respect to its payment, clearing, and settlement activities.</p>
+<div id="p-234.3(a)(1)">
+<p class="indent-2" data-title="234.3(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Legal basis.</em>  The designated financial market utility has a well-founded, clear, transparent, and enforceable legal basis for each material aspect of its activities in all relevant jurisdictions.</p>
+</div>
+<div id="p-234.3(a)(2)">
+<p class="indent-2" data-title="234.3(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Governance.</em>  The designated financial market utility has governance arrangements that—</p>
+<div id="p-234.3(a)(2)(i)">
+<p class="indent-3" data-title="234.3(a)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Are clear, transparent, and documented;</p>
+</div>
+<div id="p-234.3(a)(2)(ii)">
+<p class="indent-3" data-title="234.3(a)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Promote the safety and efficiency of the designated financial market utility;</p>
+</div>
+<div id="p-234.3(a)(2)(iii)">
+<p class="indent-3" data-title="234.3(a)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Support the stability of the broader financial system, other relevant public interest considerations such as fostering fair and efficient markets, and the legitimate interests of relevant stakeholders, including the designated financial market utility's owners, participants, and participants' customers; and</p>
+</div>
+<div id="p-234.3(a)(2)(iv)">
+<p class="indent-3" data-title="234.3(a)(2)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> Are designed to ensure—</p>
+<div id="p-234.3(a)(2)(iv)(A)">
+<p class="indent-4" data-title="234.3(a)(2)(iv)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> Lines of responsibility and accountability are clear and direct;</p>
+</div>
+<div id="p-234.3(a)(2)(iv)(B)">
+<p class="indent-4" data-title="234.3(a)(2)(iv)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> The roles and responsibilities of the board of directors and senior management are clearly specified;</p>
+</div>
+<div id="p-234.3(a)(2)(iv)(C)">
+<p class="indent-4" data-title="234.3(a)(2)(iv)(C)"><span class="paragraph-hierarchy"><span class="paren">(</span>C<span class="paren">)</span></span> The board of directors consists of suitable individuals having appropriate skills to fulfill its multiple roles;</p>
+</div>
+<div id="p-234.3(a)(2)(iv)(D)">
+<p class="indent-4" data-title="234.3(a)(2)(iv)(D)"><span class="paragraph-hierarchy"><span class="paren">(</span>D<span class="paren">)</span></span> The board of directors includes a majority of individuals who are not executives, officers, or employees of the designated financial market utility or an affiliate of the designated financial market utility;</p>
+</div>
+<div id="p-234.3(a)(2)(iv)(E)">
+<p class="indent-4" data-title="234.3(a)(2)(iv)(E)"><span class="paragraph-hierarchy"><span class="paren">(</span>E<span class="paren">)</span></span> The board of directors establishes policies and procedures to identify, address, and manage potential conflicts of interest of board members and to review its performance and the performance of individual board members on a regular basis;</p>
+</div>
+<div id="p-234.3(a)(2)(iv)(F)">
+<p class="indent-4" data-title="234.3(a)(2)(iv)(F)"><span class="paragraph-hierarchy"><span class="paren">(</span>F<span class="paren">)</span></span> The board of directors establishes a clear, documented risk-management framework that includes the designated financial market utility's risk-tolerance policy, assigns responsibilities and accountability for risk decisions, and addresses decisionmaking in crises and emergencies;</p>
+</div>
+<div id="p-234.3(a)(2)(iv)(G)">
+<p class="indent-4" data-title="234.3(a)(2)(iv)(G)"><span class="paragraph-hierarchy"><span class="paren">(</span>G<span class="paren">)</span></span> Senior management has the appropriate experience, skills, and integrity necessary to discharge operational and risk-management responsibilities;</p>
+</div>
+<div id="p-234.3(a)(2)(iv)(H)">
+<p class="indent-4" data-title="234.3(a)(2)(iv)(H)"><span class="paragraph-hierarchy"><span class="paren">(</span>H<span class="paren">)</span></span> The risk-management function has sufficient authority, resources, and independence from other operations of the designated financial market utility, and has a direct reporting line to and is overseen by a committee of the board of directors;</p>
+</div>
+<div id="p-234.3(a)(2)(iv)(I)">
+<p class="indent-4" data-title="234.3(a)(2)(iv)(I)"><span class="paragraph-hierarchy"><span class="paren">(</span>I<span class="paren">)</span></span> The internal audit function has sufficient authority, resources, and independence from management, and has a direct reporting line to and is overseen by a committee of the board of directors; and</p>
+</div>
+<div id="p-234.3(a)(2)(iv)(J)">
+<p class="indent-4" data-title="234.3(a)(2)(iv)(J)"><span class="paragraph-hierarchy"><span class="paren">(</span>J<span class="paren">)</span></span> Major decisions of the board of directors are clearly disclosed to relevant stakeholders, including the designated financial market utility's owners, participants, and participants' customers, and, where there is a broad market impact, the public.</p>
+</div>
+</div>
+</div>
+<div id="p-234.3(a)(3)">
+<p class="indent-2" data-title="234.3(a)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> <em class="paragraph-heading">Framework for the comprehensive management of risks.</em>  The designated financial market utility has a sound risk-management framework for comprehensively managing legal, credit, liquidity, operational, general business, custody, investment, and other risks that arise in or are borne by the designated financial market utility. This framework is subject to periodic review and includes—</p>
+<div id="p-234.3(a)(3)(i)">
+<p class="indent-3" data-title="234.3(a)(3)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Risk-management policies, procedures, and systems that enable the designated financial market utility to identify, measure, monitor, and manage the risks that arise in or are borne by the designated financial market utility, including those posed by other entities as a result of interdependencies;</p>
+</div>
+<div id="p-234.3(a)(3)(ii)">
+<p class="indent-3" data-title="234.3(a)(3)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Risk-management policies, procedures, and systems that enable the designated financial market utility to identify, measure, monitor, and manage the material risks that it poses to other entities, such as other financial market utilities, trade repositories, settlement ban

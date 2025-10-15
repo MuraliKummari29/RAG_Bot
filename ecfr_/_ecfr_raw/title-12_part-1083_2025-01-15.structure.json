@@ -1,0 +1,51 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39785242,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8210804,
+      "children": [
+        {
+          "identifier": "1083",
+          "label": "Part 1083\u2014Civil Penalty Adjustments",
+          "label_level": "Part 1083",
+          "label_description": "Civil Penalty Adjustments",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "9"
+          ],
+          "size": 3358,
+          "children": [
+            {
+              "identifier": "1083.1",
+              "label": "\u00a7 1083.1 Adjustment of civil penalty amounts.",
+              "label_level": "\u00a7 1083.1",
+              "label_description": "Adjustment of civil penalty amounts.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2025-01-16T19:50:52-0500",
+              "size": 3358
+            }
+          ],
+          "descendant_range": "1083.1"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

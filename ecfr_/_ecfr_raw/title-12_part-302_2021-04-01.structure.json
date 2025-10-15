@@ -1,0 +1,102 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36457483,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5070027,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Procedure and Rules of Practice",
+          "label_level": "Subchapter A",
+          "label_description": "Procedure and Rules of Practice",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 827801,
+          "children": [
+            {
+              "identifier": "302",
+              "label": "Part 302 - Use of Supervisory Guidance",
+              "label_level": "Part 302",
+              "label_description": "Use of Supervisory Guidance",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 5998,
+              "children": [
+                {
+                  "identifier": "302.1",
+                  "label": "\u00a7 302.1 Purpose.",
+                  "label_level": "\u00a7 302.1",
+                  "label_description": "Purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 484
+                },
+                {
+                  "identifier": "302.2",
+                  "label": "\u00a7 302.2 Implementation of the Statement Clarifying the Role of Supervisory Guidance.",
+                  "label_level": "\u00a7 302.2",
+                  "label_description": "Implementation of the Statement Clarifying the Role of Supervisory Guidance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 459
+                },
+                {
+                  "identifier": "302.3",
+                  "label": "\u00a7 302.3 Rule of construction.",
+                  "label_level": "\u00a7 302.3",
+                  "label_description": "Rule of construction.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 402
+                },
+                {
+                  "identifier": "Appendix A to Part 302",
+                  "label": "Appendix A to Part 302 - Statement Clarifying the Role of Supervisory Guidance\n",
+                  "label_level": "Appendix A to Part 302",
+                  "label_description": "Statement Clarifying the Role of Supervisory Guidance\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2021-04-02T22:00:08-0400",
+                  "size": 4653
+                }
+              ],
+              "descendant_range": "302.1 \u2013 302.3"
+            }
+          ],
+          "descendant_range": "300 \u2013 313"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36865735,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10789987,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 10733938,
+          "children": [
+            {
+              "identifier": "206",
+              "label": "Part 206 - Limitations on Interbank Liabilities (Regulation F)",
+              "label_level": "Part 206",
+              "label_description": "Limitations on Interbank Liabilities (Regulation F)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 18339,
+              "children": [
+                {
+                  "identifier": "206.1",
+                  "label": "\u00a7 206.1 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 206.1",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2020-01-17T04:00:07-0500",
+                  "size": 840
+                },
+                {
+                  "identifier": "206.2",
+                  "label": "\u00a7 206.2 Definitions.",
+                  "label_level": "\u00a7 206.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2020-01-17T04:00:07-0500",
+                  "size": 3555
+                },
+                {
+                  "identifier": "206.3",
+                  "label": "\u00a7 206.3 Prudential standards.",
+                  "label_level": "\u00a7 206.3",
+                  "label_description": "Prudential standards.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2020-01-17T04:00:07-0500",
+                  "size": 3857
+                },
+                {
+                  "identifier": "206.4",
+                  "label": "\u00a7 206.4 Credit exposure.",
+                  "label_level": "\u00a7 206.4",
+                  "label_description": "Credit exposure.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2020-01-17T04:00:07-0500",
+                  "size": 5433
+                },
+                {
+                  "identifier": "206.5",
+                  "label": "\u00a7 206.5 Capital levels of correspondents.",
+                  "label_level": "\u00a7 206.5",
+                  "label_description": "Capital levels of correspondents.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2020-01-17T04:00:07-0500",
+                  "size": 4079
+                },
+                {
+                  "identifier": "206.6",
+                  "label": "\u00a7 206.6 Waiver.",
+                  "label_level": "\u00a7 206.6",
+                  "label_description": "Waiver.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 575
+                }
+              ],
+              "descendant_range": "206.1 \u2013 206.6"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "identifier": "16",
+  "label": "Title 16 - Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6398557,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3542061,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Consumer Product Safety Act Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Consumer Product Safety Act Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1349460,
+          "children": [
+            {
+              "identifier": "1252",
+              "label": "Part 1252 - Children's Products, Children's Toys, and Child Care Articles: Determinations Regarding Lead, ASTM F963 Elements, and Phthalates for Engineered Wood Products",
+              "label_level": "Part 1252",
+              "label_description": "Children's Products, Children's Toys, and Child Care Articles: Determinations Regarding Lead, ASTM F963 Elements, and Phthalates for Engineered Wood Products",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 6695,
+              "children": [
+                {
+                  "identifier": "1252.1",
+                  "label": "\u00a7 1252.1 Children's products, children's toys, and child care articles containing lead, ASTM F963 elements, and phthalates in engineered wood products and testing requirements.",
+                  "label_level": "\u00a7 1252.1",
+                  "label_description": "Children's products, children's toys, and child care articles containing lead, ASTM F963 elements, and phthalates in engineered wood products and testing requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2019-06-13T20:00:05-0400",
+                  "size": 2342
+                },
+                {
+                  "identifier": "1252.2",
+                  "label": "\u00a7 1252.2 Definitions.",
+                  "label_level": "\u00a7 1252.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2019-06-13T20:00:05-0400",
+                  "size": 1780
+                },
+                {
+                  "identifier": "1252.3",
+                  "label": "\u00a7 1252.3 Determinations for engineered wood products.",
+                  "label_level": "\u00a7 1252.3",
+                  "label_description": "Determinations for engineered wood products.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2019-06-13T20:00:05-0400",
+                  "size": 2573
+                }
+              ],
+              "descendant_range": "1252.1 \u2013 1252.3"
+            }
+          ],
+          "descendant_range": "1101 \u2013 1460"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}

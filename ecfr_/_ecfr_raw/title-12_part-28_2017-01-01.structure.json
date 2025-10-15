@@ -1,0 +1,434 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4823368,
+      "children": [
+        {
+          "identifier": "28",
+          "label": "Part 28 - International Banking Activities",
+          "label_level": "Part 28",
+          "label_description": "International Banking Activities",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 63430,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A - Foreign Operations of National Banks",
+              "label_level": "Subpart A",
+              "label_description": "Foreign Operations of National Banks",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 5351,
+              "children": [
+                {
+                  "identifier": "28.1",
+                  "label": "\u00a7 28.1 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 28.1",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 804
+                },
+                {
+                  "identifier": "28.2",
+                  "label": "\u00a7 28.2 Definitions.",
+                  "label_level": "\u00a7 28.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1601
+                },
+                {
+                  "identifier": "28.3",
+                  "label": "\u00a7 28.3 Filing requirements for foreign operations of a national bank.",
+                  "label_level": "\u00a7 28.3",
+                  "label_description": "Filing requirements for foreign operations of a national bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1325
+                },
+                {
+                  "identifier": "28.4",
+                  "label": "\u00a7 28.4 Permissible activities.",
+                  "label_level": "\u00a7 28.4",
+                  "label_description": "Permissible activities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 992
+                },
+                {
+                  "identifier": "28.5",
+                  "label": "\u00a7 28.5 Filing of notice.",
+                  "label_level": "\u00a7 28.5",
+                  "label_description": "Filing of notice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 629
+                }
+              ],
+              "descendant_range": "28.1 \u2013 28.5"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B - Federal Branches and Agencies of Foreign Banks",
+              "label_level": "Subpart B",
+              "label_description": "Federal Branches and Agencies of Foreign Banks",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 46913,
+              "children": [
+                {
+                  "identifier": "28.10",
+                  "label": "\u00a7 28.10 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 28.10",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1135
+                },
+                {
+                  "identifier": "28.11",
+                  "label": "\u00a7 28.11 Definitions.",
+                  "label_level": "\u00a7 28.11",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 8000
+                },
+                {
+                  "identifier": "28.12",
+                  "label": "\u00a7 28.12 Approval of a Federal branch or agency.",
+                  "label_level": "\u00a7 28.12",
+                  "label_description": "Approval of a Federal branch or agency.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 10369
+                },
+                {
+                  "identifier": "28.13",
+                  "label": "\u00a7 28.13 Permissible activities.",
+                  "label_level": "\u00a7 28.13",
+                  "label_description": "Permissible activities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2314
+                },
+                {
+                  "identifier": "28.14",
+                  "label": "\u00a7 28.14 Limitations based upon capital of a foreign bank.",
+                  "label_level": "\u00a7 28.14",
+                  "label_description": "Limitations based upon capital of a foreign bank.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1250
+                },
+                {
+                  "identifier": "28.15",
+                  "label": "\u00a7 28.15 Capital equivalency deposits.",
+                  "label_level": "\u00a7 28.15",
+                  "label_description": "Capital equivalency deposits.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4588
+                },
+                {
+                  "identifier": "28.16",
+                  "label": "\u00a7 28.16 Deposit-taking by an uninsured Federal branch.",
+                  "label_level": "\u00a7 28.16",
+                  "label_description": "Deposit-taking by an uninsured Federal branch.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5568
+                },
+                {
+                  "identifier": "28.17",
+                  "label": "\u00a7 28.17 Notice of change in activity or operations.",
+                  "label_level": "\u00a7 28.17",
+                  "label_description": "Notice of change in activity or operations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 572
+                },
+                {
+                  "identifier": "28.18",
+                  "label": "\u00a7 28.18 Recordkeeping and reporting.",
+                  "label_level": "\u00a7 28.18",
+                  "label_description": "Recordkeeping and reporting.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2423
+                },
+                {
+                  "identifier": "28.19",
+                  "label": "\u00a7 28.19 Enforcement.",
+                  "label_level": "\u00a7 28.19",
+                  "label_description": "Enforcement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 590
+                },
+                {
+                  "identifier": "28.20",
+                  "label": "\u00a7 28.20 Maintenance of assets.",
+                  "label_level": "\u00a7 28.20",
+                  "label_description": "Maintenance of assets.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3314
+                },
+                {
+                  "identifier": "28.21",
+                  "label": "\u00a7 28.21 Service of process.",
+                  "label_level": "\u00a7 28.21",
+                  "label_description": "Service of process.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 371
+                },
+                {
+                  "identifier": "28.22",
+                  "label": "\u00a7 28.22 Voluntary liquidation.",
+                  "label_level": "\u00a7 28.22",
+                  "label_description": "Voluntary liquidation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1807
+                },
+                {
+                  "identifier": "28.23",
+                  "label": "\u00a7 28.23 Procedures for closing of some of a foreign bank's Federal branches and/or agencies.",
+                  "label_level": "\u00a7 28.23",
+                  "label_description": "Procedures for closing of some of a foreign bank's Federal branches and/or agencies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 578
+                },
+                {
+                  "identifier": "28.24",
+                  "label": "\u00a7 28.24 Termination of a Federal branch or agency.",
+                  "label_level": "\u00a7 28.24",
+                  "label_description": "Termination of a Federal branch or agency.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2550
+                },
+                {
+                  "identifier": "28.25",
+                  "label": "\u00a7 28.25 Change in control.",
+                  "label_level": "\u00a7 28.25",
+                  "label_description": "Change in control.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 891
+                },
+                {
+                  "identifier": "28.26",
+                  "label": "\u00a7 28.26 Loan production offices.",
+                  "label_level": "\u00a7 28.26",
+                  "label_description": "Loan production offices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 593
+                }
+              ],
+              "descendant_range": "28.10 \u2013 28.26"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C - International Lending Supervision",
+              "label_level": "Subpart C",
+              "label_description": "International Lending Supervision",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 11166,
+              "children": [
+                {
+                  "identifier": "28.50",
+                  "label": "\u00a7 28.50 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 28.50",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 968
+                },
+                {
+                  "identifier": "28.51",
+                  "label": "\u00a7 28.51 Definitions.",
+                  "label_level": "\u00a7 28.51",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1990
+                },
+                {
+                  "identifier": "28.52",
+                  "label": "\u00a7 28.52 Allocated transfer risk reserve.",
+                  "label_level": "\u00a7 28.52",
+                  "label_description": "Allocated transfer risk reserve.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5540
+                },
+                {
+                  "identifier": "28.53",
+                  "label": "\u00a7 28.53 Accounting for fees on international loans.",
+                  "label_level": "\u00a7 28.53",
+                  "label_description": "Accounting for fees on international loans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 843
+                },
+                {
+                  "identifier": "28.54",
+                  "label": "\u00a7 28.54 Reporting and disclosure of international assets.",
+                  "label_level": "\u00a7 28.54",
+                  "label_description": "Reporting and disclosure of international assets.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1825
+                }
+              ],
+              "descendant_range": "28.50 \u2013 28.54"
+            }
+          ],
+          "descendant_range": "28.1 \u2013 28.54"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

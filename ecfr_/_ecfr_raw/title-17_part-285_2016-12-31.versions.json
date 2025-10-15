@@ -1,0 +1,63 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "285.1",
+      "name": "\u00a7 285.1   Applicability of part.",
+      "part": "285",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "285.2",
+      "name": "\u00a7 285.2   Periodic reports.",
+      "part": "285",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "285.3",
+      "name": "\u00a7 285.3   Reports with respect to proposed distribution of primary obligations.",
+      "part": "285",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "285.4",
+      "name": "\u00a7 285.4   Preparation and filing of reports.",
+      "part": "285",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "17",
+    "part": "285",
+    "result_count": "4",
+    "latest_amendment_date": "2016-12-31",
+    "latest_issue_date": "2016-12-31"
+  }
+}

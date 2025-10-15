@@ -1,0 +1,457 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36883003,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2871397,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2612519,
+          "children": [
+            {
+              "identifier": "703",
+              "label": "Part 703 - Investment and Deposit Activities",
+              "label_level": "Part 703",
+              "label_description": "Investment and Deposit Activities",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 82729,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - General Investment and Deposit Activities",
+                  "label_level": "Subpart A",
+                  "label_description": "General Investment and Deposit Activities",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 58879,
+                  "children": [
+                    {
+                      "identifier": "703.1",
+                      "label": "\u00a7 703.1 Purpose and scope.",
+                      "label_level": "\u00a7 703.1",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-07-05T01:00:00-0400",
+                      "size": 2137
+                    },
+                    {
+                      "identifier": "703.2",
+                      "label": "\u00a7 703.2 Definitions.",
+                      "label_level": "\u00a7 703.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-04-04T22:10:09-0400",
+                      "size": 12140
+                    },
+                    {
+                      "identifier": "703.3",
+                      "label": "\u00a7 703.3 Investment policies.",
+                      "label_level": "\u00a7 703.3",
+                      "label_description": "Investment policies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2818
+                    },
+                    {
+                      "identifier": "703.4",
+                      "label": "\u00a7 703.4 Recordkeeping and documentation requirements.",
+                      "label_level": "\u00a7 703.4",
+                      "label_description": "Recordkeeping and documentation requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1720
+                    },
+                    {
+                      "identifier": "703.5",
+                      "label": "\u00a7 703.5 Discretionary control over investments and investment advisers.",
+                      "label_level": "\u00a7 703.5",
+                      "label_description": "Discretionary control over investments and investment advisers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2500
+                    },
+                    {
+                      "identifier": "703.6",
+                      "label": "\u00a7 703.6 Credit analysis.",
+                      "label_level": "\u00a7 703.6",
+                      "label_description": "Credit analysis.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 753
+                    },
+                    {
+                      "identifier": "703.7",
+                      "label": "\u00a7 703.7 Notice of non-compliant investments.",
+                      "label_level": "\u00a7 703.7",
+                      "label_description": "Notice of non-compliant investments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 866
+                    },
+                    {
+                      "identifier": "703.8",
+                      "label": "\u00a7 703.8 Broker-dealers.",
+                      "label_level": "\u00a7 703.8",
+                      "label_description": "Broker-dealers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-27T21:00:07-0500",
+                      "size": 2023
+                    },
+                    {
+                      "identifier": "703.9",
+                      "label": "\u00a7 703.9 Safekeeping of investments.",
+                      "label_level": "\u00a7 703.9",
+                      "label_description": "Safekeeping of investments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1517
+                    },
+                    {
+                      "identifier": "703.10",
+                      "label": "\u00a7 703.10 Monitoring non-security investments.",
+                      "label_level": "\u00a7 703.10",
+                      "label_description": "Monitoring non-security investments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1229
+                    },
+                    {
+                      "identifier": "703.11",
+                      "label": "\u00a7 703.11 Valuing securities.",
+                      "label_level": "\u00a7 703.11",
+                      "label_description": "Valuing securities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1491
+                    },
+                    {
+                      "identifier": "703.12",
+                      "label": "\u00a7 703.12 Monitoring securities.",
+                      "label_level": "\u00a7 703.12",
+                      "label_description": "Monitoring securities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1945
+                    },
+                    {
+                      "identifier": "703.13",
+                      "label": "\u00a7 703.13 Permissible investment activities.",
+                      "label_level": "\u00a7 703.13",
+                      "label_description": "Permissible investment activities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-04-04T22:10:09-0400",
+                      "size": 5348
+                    },
+                    {
+                      "identifier": "703.14",
+                      "label": "\u00a7 703.14 Permissible investments.",
+                      "label_level": "\u00a7 703.14",
+                      "label_description": "Permissible investments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-04-04T22:10:09-0400",
+                      "size": 10482
+                    },
+                    {
+                      "identifier": "703.15",
+                      "label": "\u00a7 703.15 Prohibited investment activities.",
+                      "label_level": "\u00a7 703.15",
+                      "label_description": "Prohibited investment activities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 364
+                    },
+                    {
+                      "identifier": "703.16",
+                      "label": "\u00a7 703.16 Prohibited investments.",
+                      "label_level": "\u00a7 703.16",
+                      "label_description": "Prohibited investments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-04-04T22:10:09-0400",
+                      "size": 2575
+                    },
+                    {
+                      "identifier": "703.17",
+                      "label": "\u00a7 703.17 Conflicts of interest.",
+                      "label_level": "\u00a7 703.17",
+                      "label_description": "Conflicts of interest.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1033
+                    },
+                    {
+                      "identifier": "703.18",
+                      "label": "\u00a7 703.18 Grandfathered investments.",
+                      "label_level": "\u00a7 703.18",
+                      "label_description": "Grandfathered investments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2185
+                    },
+                    {
+                      "identifier": "703.19",
+                      "label": "\u00a7 703.19 Investment pilot program.",
+                      "label_level": "\u00a7 703.19",
+                      "label_description": "Investment pilot program.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2720
+                    },
+                    {
+                      "identifier": "703.20",
+                      "label": "\u00a7 703.20 Request for additional authority.",
+                      "label_level": "\u00a7 703.20",
+                      "label_description": "Request for additional authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 3033
+                    }
+                  ],
+                  "descendant_range": "703.1 \u2013 703.20"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Derivatives",
+                  "label_level": "Subpart B",
+                  "label_description": "Derivatives",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 23850,
+                  "children": [
+                    {
+                      "identifier": "703.101",
+                      "label": "\u00a7 703.101 Purpose and scope.",
+                      "label_level": "\u00a7 703.101",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-06-28T22:10:07-0400",
+                      "size": 1220
+                    },
+                    {
+                      "identifier": "703.102",
+                      "label": "\u00a7 703.102 Definitions.",
+                      "label_level": "\u00a7 703.102",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-06-28T22:10:07-0400",
+                      "size": 3792
+                    },
+                    {
+                      "identifier": "703.103",
+                      "label": "\u00a7 703.103 Requirements related to the characteristics of permissible Interest Rate Risk Derivatives.",
+                      "label_level": "\u00a7 703.103",
+                      "label_description": "Requirements related to the characteristics of permissible Interest Rate Risk Derivatives.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-06-28T22:10:07-0400",
+                      "size": 1017
+                    },
+                    {
+                      "identifier": "703.104",
+                      "label": "\u00a7 703.104 Requirements for Counterparty agreements, collateral and Margining.",
+                      "label_level": "\u00a7 703.104",
+                      "label_description": "Requirements for Counterparty agreements, collateral and Margining.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-06-28T22:10:07-0400",
+                      "size": 1455
+                    },
+                    {
+                      "identifier": "703.105",
+                      "label": "\u00a7 703.105 Reporting requirements.",
+                      "label_level": "\u00a7 703.105",
+                      "label_description": "Reporting requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-06-28T22:10:07-0400",
+                      "size": 2277
+                    },
+                    {
+                      "identifier": "703.106",
+                      "label": "\u00a7 703.106 Operational support requirements.",
+                      "label_level": "\u00a7 703.106",
+                      "label_description": "Operational support requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-06-28T22:10:07-0400",
+                      "size": 6257
+                    },
+                    {
+                      "identifier": "703.107",
+                      "label": "\u00a7 703.107 External service providers.",
+                      "label_level": "\u00a7 703.107",
+                      "label_description": "External service providers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-06-28T22:10:07-0400",
+                      "size": 1343
+                    },
+                    {
+                      "identifier": "703.108",
+                      "label": "\u00a7 703.108 Notification and application requirements.",
+                      "label_level": "\u00a7 703.108",
+                      "label_description": "Notification and application requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-06-28T22:10:07-0400",
+                      "size": 4930
+                    },
+                    {
+                      "identifier": "703.109",
+                      "label": "\u00a7 703.109 Regulatory violation or unsafe and unsound condition.",
+                      "label_level": "\u00a7 703.109",
+                      "label_description": "Regulatory violation or unsafe and unsound condition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-06-28T22:10:07-0400",
+                      "size": 1559
+                    }
+                  ],
+                  "descendant_range": "703.101 \u2013 703.109"
+                }
+              ],
+              "descendant_range": "703.1 \u2013 703.109"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

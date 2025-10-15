@@ -1,0 +1,199 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37095499,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII - Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1986717,
+      "children": [
+        {
+          "identifier": "E",
+          "label": "Subchapter E - Housing Goals and Mission",
+          "label_level": "Subchapter E",
+          "label_description": "Housing Goals and Mission",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 327848,
+          "children": [
+            {
+              "identifier": "1281",
+              "label": "Part 1281 - Federal Home Loan Bank Housing Goals",
+              "label_level": "Part 1281",
+              "label_description": "Federal Home Loan Bank Housing Goals",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 29476,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - General",
+                  "label_level": "Subpart A",
+                  "label_description": "General",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 9165,
+                  "children": [
+                    {
+                      "identifier": "1281.1",
+                      "label": "\u00a7 1281.1 Definitions.",
+                      "label_level": "\u00a7 1281.1",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2020-08-31T18:00:11-0400",
+                      "size": 9165
+                    }
+                  ],
+                  "descendant_range": "1281.1"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Housing Goals",
+                  "label_level": "Subpart B",
+                  "label_description": "Housing Goals",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 19140,
+                  "children": [
+                    {
+                      "identifier": "1281.10",
+                      "label": "\u00a7 1281.10 General.",
+                      "label_level": "\u00a7 1281.10",
+                      "label_description": "General.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2020-08-31T18:00:11-0400",
+                      "size": 685
+                    },
+                    {
+                      "identifier": "1281.11",
+                      "label": "\u00a7 1281.11 Bank housing goals.",
+                      "label_level": "\u00a7 1281.11",
+                      "label_description": "Bank housing goals.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2020-08-31T18:00:11-0400",
+                      "size": 4972
+                    },
+                    {
+                      "identifier": "1281.12",
+                      "label": "\u00a7 1281.12 General counting requirements.",
+                      "label_level": "\u00a7 1281.12",
+                      "label_description": "General counting requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2020-08-31T18:00:11-0400",
+                      "size": 1714
+                    },
+                    {
+                      "identifier": "1281.13",
+                      "label": "\u00a7 1281.13 Special counting requirements.",
+                      "label_level": "\u00a7 1281.13",
+                      "label_description": "Special counting requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2020-08-31T18:00:11-0400",
+                      "size": 4727
+                    },
+                    {
+                      "identifier": "1281.14",
+                      "label": "\u00a7 1281.14 Determination of compliance with housing goals; notice of determination.",
+                      "label_level": "\u00a7 1281.14",
+                      "label_description": "Determination of compliance with housing goals; notice of determination.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2020-08-31T18:00:11-0400",
+                      "size": 3441
+                    },
+                    {
+                      "identifier": "1281.15",
+                      "label": "\u00a7 1281.15 Housing plans.",
+                      "label_level": "\u00a7 1281.15",
+                      "label_description": "Housing plans.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2020-08-31T18:00:11-0400",
+                      "size": 3601
+                    }
+                  ],
+                  "descendant_range": "1281.10 \u2013 1281.15"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Reporting Requirements",
+                  "label_level": "Subpart C",
+                  "label_description": "Reporting Requirements",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "10"
+                  ],
+                  "size": 1171,
+                  "children": [
+                    {
+                      "identifier": "1281.20",
+                      "label": "\u00a7 1281.20 Reporting requirements.",
+                      "label_level": "\u00a7 1281.20",
+                      "label_description": "Reporting requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "10"
+                      ],
+                      "received_on": "2020-08-31T18:00:11-0400",
+                      "size": 1171
+                    }
+                  ],
+                  "descendant_range": "1281.20"
+                }
+              ],
+              "descendant_range": "1281.1 \u2013 1281.20"
+            }
+          ],
+          "descendant_range": "1281 \u2013 1299"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

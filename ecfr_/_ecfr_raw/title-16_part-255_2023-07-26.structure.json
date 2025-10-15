@@ -1,0 +1,141 @@
+{
+  "identifier": "16",
+  "label": "Title 16\u2014Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6686068,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Federal Trade Commission",
+      "label_level": " Chapter I",
+      "label_description": "Federal Trade Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3005139,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Guides and Trade Practice Rules",
+          "label_level": "Subchapter B",
+          "label_description": "Guides and Trade Practice Rules",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 346250,
+          "children": [
+            {
+              "identifier": "255",
+              "label": "Part 255\u2014Guides Concerning Use of Endorsements and Testimonials in Advertising",
+              "label_level": "Part 255",
+              "label_description": "Guides Concerning Use of Endorsements and Testimonials in Advertising",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "1"
+              ],
+              "size": 75739,
+              "children": [
+                {
+                  "identifier": "255.0",
+                  "label": "\u00a7 255.0 Purpose and definitions.",
+                  "label_level": "\u00a7 255.0",
+                  "label_description": "Purpose and definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-07-27T20:00:52-0400",
+                  "size": 15978
+                },
+                {
+                  "identifier": "255.1",
+                  "label": "\u00a7 255.1 General considerations.",
+                  "label_level": "\u00a7 255.1",
+                  "label_description": "General considerations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-07-27T20:00:52-0400",
+                  "size": 12633
+                },
+                {
+                  "identifier": "255.2",
+                  "label": "\u00a7 255.2 Consumer endorsements.",
+                  "label_level": "\u00a7 255.2",
+                  "label_description": "Consumer endorsements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-07-27T20:00:52-0400",
+                  "size": 19969
+                },
+                {
+                  "identifier": "255.3",
+                  "label": "\u00a7 255.3 Expert endorsements.",
+                  "label_level": "\u00a7 255.3",
+                  "label_description": "Expert endorsements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-07-27T20:00:52-0400",
+                  "size": 6687
+                },
+                {
+                  "identifier": "255.4",
+                  "label": "\u00a7 255.4 Endorsements by organizations.",
+                  "label_level": "\u00a7 255.4",
+                  "label_description": "Endorsements by organizations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-07-27T20:00:52-0400",
+                  "size": 3389
+                },
+                {
+                  "identifier": "255.5",
+                  "label": "\u00a7 255.5 Disclosure of material connections.",
+                  "label_level": "\u00a7 255.5",
+                  "label_description": "Disclosure of material connections.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-07-27T20:00:52-0400",
+                  "size": 16592
+                },
+                {
+                  "identifier": "255.6",
+                  "label": "\u00a7 255.6 Endorsements directed to children.",
+                  "label_level": "\u00a7 255.6",
+                  "label_description": "Endorsements directed to children.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-07-27T20:00:52-0400",
+                  "size": 491
+                }
+              ],
+              "descendant_range": "255.0 \u2013 255.6"
+            }
+          ],
+          "descendant_range": "17 \u2013 260"
+        }
+      ],
+      "descendant_range": "0 \u2013 999"
+    }
+  ]
+}

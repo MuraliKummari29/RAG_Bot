@@ -1,0 +1,1004 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37172101,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 11070481,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 11006912,
+          "children": [
+            {
+              "identifier": "208",
+              "label": "Part 208 - Membership of State Banking Institutions in the Federal Reserve System (Regulation H)",
+              "label_level": "Part 208",
+              "label_description": "Membership of State Banking Institutions in the Federal Reserve System (Regulation H)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 332199,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - General Membership and Branching Requirements",
+                  "label_level": "Subpart A",
+                  "label_description": "General Membership and Branching Requirements",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 34616,
+                  "children": [
+                    {
+                      "identifier": "208.1",
+                      "label": "\u00a7 208.1 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 208.1",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2336
+                    },
+                    {
+                      "identifier": "208.2",
+                      "label": "\u00a7 208.2 Definitions.",
+                      "label_level": "\u00a7 208.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2020-01-07T03:30:06-0500",
+                      "size": 3794
+                    },
+                    {
+                      "identifier": "208.3",
+                      "label": "\u00a7 208.3 Application and conditions for membership in the Federal Reserve System.",
+                      "label_level": "\u00a7 208.3",
+                      "label_description": "Application and conditions for membership in the Federal Reserve System.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6593
+                    },
+                    {
+                      "identifier": "208.4",
+                      "label": "\u00a7 208.4 Capital adequacy.",
+                      "label_level": "\u00a7 208.4",
+                      "label_description": "Capital adequacy.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1132
+                    },
+                    {
+                      "identifier": "208.5",
+                      "label": "\u00a7 208.5 Dividends and other distributions.",
+                      "label_level": "\u00a7 208.5",
+                      "label_description": "Dividends and other distributions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4950
+                    },
+                    {
+                      "identifier": "208.6",
+                      "label": "\u00a7 208.6 Establishment and maintenance of branches.",
+                      "label_level": "\u00a7 208.6",
+                      "label_description": "Establishment and maintenance of branches.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2021-02-19T21:00:08-0500",
+                      "size": 7268
+                    },
+                    {
+                      "identifier": "208.7",
+                      "label": "\u00a7 208.7 Prohibition against use of interstate branches primarily for deposit production.",
+                      "label_level": "\u00a7 208.7",
+                      "label_description": "Prohibition against use of interstate branches primarily for deposit production.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 8543
+                    }
+                  ],
+                  "descendant_range": "208.1 \u2013 208.7"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Investments and Loans",
+                  "label_level": "Subpart B",
+                  "label_description": "Investments and Loans",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 54823,
+                  "children": [
+                    {
+                      "identifier": "208.20",
+                      "label": "\u00a7 208.20 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 208.20",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1093
+                    },
+                    {
+                      "identifier": "208.21",
+                      "label": "\u00a7 208.21 Investments in premises and securities.",
+                      "label_level": "\u00a7 208.21",
+                      "label_description": "Investments in premises and securities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3260
+                    },
+                    {
+                      "identifier": "208.22",
+                      "label": "\u00a7 208.22 Community development and public welfare investments.",
+                      "label_level": "\u00a7 208.22",
+                      "label_description": "Community development and public welfare investments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 7068
+                    },
+                    {
+                      "identifier": "208.23",
+                      "label": "\u00a7 208.23 Agricultural loan loss amortization.",
+                      "label_level": "\u00a7 208.23",
+                      "label_description": "Agricultural loan loss amortization.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5288
+                    },
+                    {
+                      "identifier": "208.24",
+                      "label": "\u00a7 208.24 Letters of credit and acceptances.",
+                      "label_level": "\u00a7 208.24",
+                      "label_description": "Letters of credit and acceptances.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2382
+                    },
+                    {
+                      "identifier": "208.25",
+                      "label": "\u00a7 208.25 Loans in areas having special flood hazards.",
+                      "label_level": "\u00a7 208.25",
+                      "label_description": "Loans in areas having special flood hazards.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2022-05-31T22:10:09-0400",
+                      "size": 35732
+                    }
+                  ],
+                  "descendant_range": "208.20 \u2013 208.25"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Bank Securities and Securities-Related Activities",
+                  "label_level": "Subpart C",
+                  "label_description": "Bank Securities and Securities-Related Activities",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 51875,
+                  "children": [
+                    {
+                      "identifier": "208.30",
+                      "label": "\u00a7 208.30 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 208.30",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1098
+                    },
+                    {
+                      "identifier": "208.31",
+                      "label": "\u00a7 208.31 State member banks as transfer agents.",
+                      "label_level": "\u00a7 208.31",
+                      "label_description": "State member banks as transfer agents.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 877
+                    },
+                    {
+                      "identifier": "208.32",
+                      "label": "\u00a7 208.32 Notice of disciplinary sanctions imposed by registered clearing agency.",
+                      "label_level": "\u00a7 208.32",
+                      "label_description": "Notice of disciplinary sanctions imposed by registered clearing agency.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 10625
+                    },
+                    {
+                      "identifier": "208.33",
+                      "label": "\u00a7 208.33 Application for stay or review of disciplinary sanctions imposed by registered clearing agency.",
+                      "label_level": "\u00a7 208.33",
+                      "label_description": "Application for stay or review of disciplinary sanctions imposed by registered clearing agency.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1520
+                    },
+                    {
+                      "identifier": "208.34",
+                      "label": "\u00a7 208.34 Recordkeeping and confirmation of certain securities transactions effected by State member banks.",
+                      "label_level": "\u00a7 208.34",
+                      "label_description": "Recordkeeping and confirmation of certain securities transactions effected by State member banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 25187
+                    },
+                    {
+                      "identifier": "208.35",
+                      "label": "\u00a7 208.35 Qualification requirements for transactions in certain securities. [Reserved]",
+                      "label_level": "\u00a7 208.35",
+                      "label_description": "\u00a7 208.35 Qualification requirements for transactions in certain securities. [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 287
+                    },
+                    {
+                      "identifier": "208.36",
+                      "label": "\u00a7 208.36 Reporting requirements for State member banks subject to the Securities Exchange Act of 1934.",
+                      "label_level": "\u00a7 208.36",
+                      "label_description": "Reporting requirements for State member banks subject to the Securities Exchange Act of 1934.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2020-12-03T21:20:07-0500",
+                      "size": 9361
+                    },
+                    {
+                      "identifier": "208.37",
+                      "label": "\u00a7 208.37 Government securities sales practices.",
+                      "label_level": "\u00a7 208.37",
+                      "label_description": "Government securities sales practices.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2022-03-25T21:40:07-0400",
+                      "size": 2920
+                    }
+                  ],
+                  "descendant_range": "208.30 \u2013 208.37"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D - Prompt Corrective Action",
+                  "label_level": "Subpart D",
+                  "label_description": "Prompt Corrective Action",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 27798,
+                  "children": [
+                    {
+                      "identifier": "208.40",
+                      "label": "\u00a7 208.40 Authority, purpose, scope, other supervisory authority, and disclosure of capital categories.",
+                      "label_level": "\u00a7 208.40",
+                      "label_description": "Authority, purpose, scope, other supervisory authority, and disclosure of capital categories.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3184
+                    },
+                    {
+                      "identifier": "208.41",
+                      "label": "\u00a7 208.41 Definitions for purposes of this subpart.",
+                      "label_level": "\u00a7 208.41",
+                      "label_description": "Definitions for purposes of this subpart.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2018-01-05T00:00:00-0500",
+                      "size": 4983
+                    },
+                    {
+                      "identifier": "208.42",
+                      "label": "\u00a7 208.42 Notice of capital category.",
+                      "label_level": "\u00a7 208.42",
+                      "label_description": "Notice of capital category.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1997
+                    },
+                    {
+                      "identifier": "208.43",
+                      "label": "\u00a7 208.43 Capital measures and capital category definitions.",
+                      "label_level": "\u00a7 208.43",
+                      "label_description": "Capital measures and capital category definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2020-06-02T23:41:01-0400",
+                      "size": 6833
+                    },
+                    {
+                      "identifier": "208.44",
+                      "label": "\u00a7 208.44 Capital restoration plans.",
+                      "label_level": "\u00a7 208.44",
+                      "label_description": "Capital restoration plans.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2021-02-19T21:00:08-0500",
+                      "size": 7402
+                    },
+                    {
+                      "identifier": "208.45",
+                      "label": "\u00a7 208.45 Mandatory and discretionary supervisory actions under section 38.",
+                      "label_level": "\u00a7 208.45",
+                      "label_description": "Mandatory and discretionary supervisory actions under section 38.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3399
+                    }
+                  ],
+                  "descendant_range": "208.40 \u2013 208.45"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E - Real Estate Lending, Appraisal Standards, and Minimum Requirements for Appraisal Management Companies",
+                  "label_level": "Subpart E",
+                  "label_description": "Real Estate Lending, Appraisal Standards, and Minimum Requirements for Appraisal Management Companies",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 3160,
+                  "children": [
+                    {
+                      "identifier": "208.50",
+                      "label": "\u00a7 208.50 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 208.50",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1206
+                    },
+                    {
+                      "identifier": "208.51",
+                      "label": "\u00a7 208.51 Real estate lending standards.",
+                      "label_level": "\u00a7 208.51",
+                      "label_description": "Real estate lending standards.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1954
+                    }
+                  ],
+                  "descendant_range": "208.50 \u2013 208.51"
+                },
+                {
+                  "identifier": "F",
+                  "label": "Subpart F - Miscellaneous Requirements",
+                  "label_level": "Subpart F",
+                  "label_description": "Miscellaneous Requirements",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 18719,
+                  "children": [
+                    {
+                      "identifier": "208.60",
+                      "label": "\u00a7 208.60 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 208.60",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1205
+                    },
+                    {
+                      "identifier": "208.61",
+                      "label": "\u00a7 208.61 Bank security procedures.",
+                      "label_level": "\u00a7 208.61",
+                      "label_description": "Bank security procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3908
+                    },
+                    {
+                      "identifier": "208.62",
+                      "label": "\u00a7 208.62 Suspicious activity reports.",
+                      "label_level": "\u00a7 208.62",
+                      "label_description": "Suspicious activity reports.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 8544
+                    },
+                    {
+                      "identifier": "208.63",
+                      "label": "\u00a7 208.63 Procedures for monitoring Bank Secrecy Act compliance.",
+                      "label_level": "\u00a7 208.63",
+                      "label_description": "Procedures for monitoring Bank Secrecy Act compliance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2215
+                    },
+                    {
+                      "identifier": "208.64",
+                      "label": "\u00a7 208.64 Frequency of examination.",
+                      "label_level": "\u00a7 208.64",
+                      "label_description": "Frequency of examination.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2020-12-03T21:20:07-0500",
+                      "size": 2847
+                    }
+                  ],
+                  "descendant_range": "208.60 \u2013 208.64"
+                },
+                {
+                  "identifier": "G",
+                  "label": "Subpart G - Financial Subsidiaries of State Member Banks",
+                  "label_level": "Subpart G",
+                  "label_description": "Financial Subsidiaries of State Member Banks",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 25564,
+                  "children": [
+                    {
+                      "identifier": "208.71",
+                      "label": "\u00a7 208.71 What are the requirements to invest in or control a financial subsidiary?",
+                      "label_level": "\u00a7 208.71",
+                      "label_description": "What are the requirements to invest in or control a financial subsidiary?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2464
+                    },
+                    {
+                      "identifier": "208.72",
+                      "label": "\u00a7 208.72 What activities may a financial subsidiary conduct?",
+                      "label_level": "\u00a7 208.72",
+                      "label_description": "What activities may a financial subsidiary conduct?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1966
+                    },
+                    {
+                      "identifier": "208.73",
+                      "label": "\u00a7 208.73 What additional provisions are applicable to state member banks with financial subsidiaries?",
+                      "label_level": "\u00a7 208.73",
+                      "label_description": "What additional provisions are applicable to state member banks with financial subsidiaries?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5594
+                    },
+                    {
+                      "identifier": "208.74",
+                      "label": "\u00a7 208.74 What happens if the state member bank or a depository institution affiliate fails to continue to meet certain requirements?",
+                      "label_level": "\u00a7 208.74",
+                      "label_description": "What happens if the state member bank or a depository institution affiliate fails to continue to meet certain requirements?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4666
+                    },
+                    {
+                      "identifier": "208.75",
+                      "label": "\u00a7 208.75 What happens if the state member bank or any of its insured depository institution affiliates receives less than a \u201csatisfactory\u201d CRA rating?",
+                      "label_level": "\u00a7 208.75",
+                      "label_description": "What happens if the state member bank or any of its insured depository institution affiliates receives less than a \u201csatisfactory\u201d CRA rating?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1866
+                    },
+                    {
+                      "identifier": "208.76",
+                      "label": "\u00a7 208.76 What Federal Reserve approvals are necessary for financial subsidiaries?",
+                      "label_level": "\u00a7 208.76",
+                      "label_description": "What Federal Reserve approvals are necessary for financial subsidiaries?",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3459
+                    },
+                    {
+                      "identifier": "208.77",
+                      "label": "\u00a7 208.77 Definitions.",
+                      "label_level": "\u00a7 208.77",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5549
+                    }
+                  ],
+                  "descendant_range": "208.71 \u2013 208.77"
+                },
+                {
+                  "identifier": "H",
+                  "label": "Subpart H - Consumer Protection in Sales of Insurance",
+                  "label_level": "Subpart H",
+                  "label_description": "Consumer Protection in Sales of Insurance",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 16689,
+                  "children": [
+                    {
+                      "identifier": "208.81",
+                      "label": "\u00a7 208.81 Purpose and scope.",
+                      "label_level": "\u00a7 208.81",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 567
+                    },
+                    {
+                      "identifier": "208.82",
+                      "label": "\u00a7 208.82 Definitions for purposes of this subpart.",
+                      "label_level": "\u00a7 208.82",
+                      "label_description": "Definitions for purposes of this subpart.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3746
+                    },
+                    {
+                      "identifier": "208.83",
+                      "label": "\u00a7 208.83 Prohibited practices.",
+                      "label_level": "\u00a7 208.83",
+                      "label_description": "Prohibited practices.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2646
+                    },
+                    {
+                      "identifier": "208.84",
+                      "label": "\u00a7 208.84 What you must disclose.",
+                      "label_level": "\u00a7 208.84",
+                      "label_description": "What you must disclose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 7091
+                    },
+                    {
+                      "identifier": "208.85",
+                      "label": "\u00a7 208.85 Where insurance activities may take place.",
+                      "label_level": "\u00a7 208.85",
+                      "label_description": "Where insurance activities may take place.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1187
+                    },
+                    {
+                      "identifier": "208.86",
+                      "label": "\u00a7 208.86 Qualification and licensing requirements for insurance sales personnel.",
+                      "label_level": "\u00a7 208.86",
+                      "label_description": "Qualification and licensing requirements for insurance sales personnel.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 612
+                    },
+                    {
+                      "identifier": "Appendix A to Subpart H of Part 208",
+                      "label": "Appendix A to Subpart H of Part 208 - Consumer Grievance Process\n",
+                      "label_level": "Appendix A to Subpart H of Part 208",
+                      "label_description": "Consumer Grievance Process\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 840
+                    }
+                  ],
+                  "descendant_range": "208.81 \u2013 208.86"
+                },
+                {
+                  "identifier": "I",
+                  "label": "Subpart I [Reserved]",
+                  "label_level": "Subpart I",
+                  "label_description": "Subpart I [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "J",
+                  "label": "Subpart J - Interpretations",
+                  "label_level": "Subpart J",
+                  "label_description": "Interpretations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 16556,
+                  "children": [
+                    {
+                      "identifier": "208.110",
+                      "label": "\u00a7 208.110 Sale of bank's money orders off premises as establishment of branch office.",
+                      "label_level": "\u00a7 208.110",
+                      "label_description": "Sale of bank's money orders off premises as establishment of branch office.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1651
+                    },
+                    {
+                      "identifier": "208.111",
+                      "label": "\u00a7 208.111 Obligations concerning institutional customers.",
+                      "label_level": "\u00a7 208.111",
+                      "label_description": "Obligations concerning institutional customers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 8768
+                    },
+                    {
+                      "identifier": "208.112",
+                      "label": "\u00a7 208.112 Policy statement on section 9(13) of the Federal Reserve Act.",
+                      "label_level": "\u00a7 208.112",
+                      "label_description": "Policy statement on section 9(13) of the Federal Reserve Act.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2023-02-08T21:20:15-0500",
+                      "size": 6137
+                    }
+                  ],
+                  "descendant_range": "208.110 \u2013 208.112"
+                },
+                {
+                  "identifier": "K",
+                  "label": "Subpart K - Forms, Instructions and Reports",
+                  "label_level": "Subpart K",
+                  "label_description": "Forms, Instructions and Reports",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "2"
+                  ],
+                  "size": 8270,
+                  "children": [
+                    {
+                      "identifier": "208.120",
+                      "label": "\u00a7 208.120 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 208.120",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2019-07-23T21:00:09-0400",
+                      "size": 805
+                    },
+                    {
+                      "identifier": "208.121",
+                      "label": "\u00a7 208.121 Definitions.",
+                      "label_level": "\u00a7 208.121",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2020-12-03T21:20:07-0500",
+                      "size": 3644
+                    },
+                    {
+                      "identifier": "208.122",
+                      "label": "\u00a7 208.122 Reporting.",
+                      "label_level": "\u00a7 208.122",
+                      "label_description": "Reporting.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2019-07-23T21:00:09-0400",
+                      "size": 2039
+                    },
+                    {
+                      "identifier": "208.123",
+                      "label": "\u00a7 208.123 Reduced reporting.",
+                      "label_level": "\u00a7 208.123",
+                      "label_description": "Reduced reporting.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2019-07-23T21:00:09-0400",
+                      "size": 482
+                    },
+                    {
+                      "identifier": "208.124",
+                      "label": "\u00a7 208.124 Reservation of authority.",
+                      "label_level": "\u00a7 208.124",
+                      "label_description": "Reservation of authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "2"
+                      ],
+                      "received_on": "2019-07-23T21:00:09-0400",
+                      "size": 1300
+                    }
+                  ],
+                  "descendant_range": "208.120 \u2013 208.124"
+                },
+                {
+                  "identifier": "Appendixes A-B to Part 208",
+                  "label": "Appendixes A-B to Part 208 [Reserved]\n",
+                  "label_level": "Appendixes A-B to Part 208",
+                  "label_description": "Appendixes A-B to Part 208 [Reserved]\n",
+                  "reserved": true,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2019-05-14T10:30:16-0400",
+                  "size": 312
+                },
+                {
+                  "identifier": "Appendix C to Part 208",
+                  "label": "Appendix C to Part 208 - Interagency Guidelines for Real Estate Lending Policies\n",
+                  "label_level": "Appendix C to Part 208",
+                  "label_description": "Interagency Guidelines for Real Estate Lending Policies\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 24797
+                },
+                {
+                  "identifier": "Appendix D-1 to Part 208",
+                  "label": "Appendix D-1 to Part 208 - Interagency Guidelines Establishing Standards for Safety and Soundness\n",
+                  "label_level": "Appendix D-1 to Part 208",
+                  "label_description": "Interagency Guidelines Establishing Standards for Safety and Soundness\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 14976
+                },
+                {
+                  "identifier": "Appendix D-2 to Part 208",
+                  "label": "Appendix D-2 to Part 208 - Interagency Guidelines Establishing Information Security Standards\n",
+                  "label_level": "Appendix D-2 to Part 208",
+                  "label_description": "Interagency Guidelines Establishing Information Security Standards\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 33732
+                },
+                {
+                  "identifier": "Appendixes E-F to Part 208",
+                  "label": "Appendixes E-F to Part 208 [Reserved]\n",
+                  "label_level": "Appendixes E-F to Part 208",
+                  "label_description": "Appendixes E-F to Part 208 [Reserved]\n",
+                  "reserved": true,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2019-05-14T10:30:16-0400",
+                  "size": 312
+                }
+              ],
+              "descendant_range": "208.1 \u2013 208.124"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38313215,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5077037,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4281455,
+          "children": [
+            {
+              "identifier": "364",
+              "label": "Part 364 - Standards for Safety and Soundness",
+              "label_level": "Part 364",
+              "label_description": "Standards for Safety and Soundness",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 49357,
+              "children": [
+                {
+                  "identifier": "364.100",
+                  "label": "\u00a7 364.100 Purpose.",
+                  "label_level": "\u00a7 364.100",
+                  "label_description": "Purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 464
+                },
+                {
+                  "identifier": "364.101",
+                  "label": "\u00a7 364.101 Standards for safety and soundness.",
+                  "label_level": "\u00a7 364.101",
+                  "label_description": "Standards for safety and soundness.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1863
+                },
+                {
+                  "identifier": "Appendix A to Part 364",
+                  "label": "Appendix A to Part 364 - Interagency Guidelines Establishing Standards for Safety and Soundness\n",
+                  "label_level": "Appendix A to Part 364",
+                  "label_description": "Interagency Guidelines Establishing Standards for Safety and Soundness\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2018-04-26T01:00:00-0400",
+                  "size": 14815
+                },
+                {
+                  "identifier": "Appendix B to Part 364",
+                  "label": "Appendix B to Part 364 - Interagency Guidelines Establishing Information Security Standards\n",
+                  "label_level": "Appendix B to Part 364",
+                  "label_description": "Interagency Guidelines Establishing Information Security Standards\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 32215
+                }
+              ],
+              "descendant_range": "364.100 \u2013 364.101"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

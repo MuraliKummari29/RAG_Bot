@@ -1,0 +1,297 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941318,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Administrative Provisions",
+          "label_level": "Subchapter A",
+          "label_description": "Administrative Provisions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 193761,
+          "children": [
+            {
+              "identifier": "606",
+              "label": "Part 606 - Enforcement of Nondiscrimination on the Basis of Handicap in Programs or Activities Conducted by the Farm Credit Administration",
+              "label_level": "Part 606",
+              "label_description": "Enforcement of Nondiscrimination on the Basis of Handicap in Programs or Activities Conducted by the Farm Credit Administration",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 27392,
+              "children": [
+                {
+                  "identifier": "606.601",
+                  "label": "\u00a7 606.601 Purpose.",
+                  "label_level": "\u00a7 606.601",
+                  "label_description": "Purpose.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 587
+                },
+                {
+                  "identifier": "606.602",
+                  "label": "\u00a7 606.602 Application.",
+                  "label_level": "\u00a7 606.602",
+                  "label_description": "Application.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1173
+                },
+                {
+                  "identifier": "606.603",
+                  "label": "\u00a7 606.603 Definitions.",
+                  "label_level": "\u00a7 606.603",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4848
+                },
+                {
+                  "identifier": "606.604-606.609",
+                  "label": "\u00a7\u00a7 606.604-606.609 [Reserved]",
+                  "label_level": "\u00a7\u00a7 606.604-606.609",
+                  "label_description": "\u00a7\u00a7 606.604-606.609 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "606.610",
+                  "label": "\u00a7 606.610 Self-evaluation.",
+                  "label_level": "\u00a7 606.610",
+                  "label_description": "Self-evaluation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1264
+                },
+                {
+                  "identifier": "606.611",
+                  "label": "\u00a7 606.611 Notice.",
+                  "label_level": "\u00a7 606.611",
+                  "label_description": "Notice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 685
+                },
+                {
+                  "identifier": "606.612-606.629",
+                  "label": "\u00a7\u00a7 606.612-606.629 [Reserved]",
+                  "label_level": "\u00a7\u00a7 606.612-606.629",
+                  "label_description": "\u00a7\u00a7 606.612-606.629 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "606.630",
+                  "label": "\u00a7 606.630 General prohibitions against discrimination.",
+                  "label_level": "\u00a7 606.630",
+                  "label_description": "General prohibitions against discrimination.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3744
+                },
+                {
+                  "identifier": "606.631-606.639",
+                  "label": "\u00a7\u00a7 606.631-606.639 [Reserved]",
+                  "label_level": "\u00a7\u00a7 606.631-606.639",
+                  "label_description": "\u00a7\u00a7 606.631-606.639 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "606.640",
+                  "label": "\u00a7 606.640 Employment.",
+                  "label_level": "\u00a7 606.640",
+                  "label_description": "Employment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 640
+                },
+                {
+                  "identifier": "606.641-606.648",
+                  "label": "\u00a7\u00a7 606.641-606.648 [Reserved]",
+                  "label_level": "\u00a7\u00a7 606.641-606.648",
+                  "label_description": "\u00a7\u00a7 606.641-606.648 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "606.649",
+                  "label": "\u00a7 606.649 Program accessibility: Discrimination prohibited.",
+                  "label_level": "\u00a7 606.649",
+                  "label_description": "Program accessibility: Discrimination prohibited.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 616
+                },
+                {
+                  "identifier": "606.650",
+                  "label": "\u00a7 606.650 Program accessibility: Existing facilities.",
+                  "label_level": "\u00a7 606.650",
+                  "label_description": "Program accessibility: Existing facilities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 4766
+                },
+                {
+                  "identifier": "606.651",
+                  "label": "\u00a7 606.651 Program accessibility: New construction and alterations.",
+                  "label_level": "\u00a7 606.651",
+                  "label_description": "Program accessibility: New construction and alterations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 715
+                },
+                {
+                  "identifier": "606.652-606.659",
+                  "label": "\u00a7\u00a7 606.652-606.659 [Reserved]",
+                  "label_level": "\u00a7\u00a7 606.652-606.659",
+                  "label_description": "\u00a7\u00a7 606.652-606.659 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "606.660",
+                  "label": "\u00a7 606.660 Communications.",
+                  "label_level": "\u00a7 606.660",
+                  "label_description": "Communications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3076
+                },
+                {
+                  "identifier": "606.661-606.669",
+                  "label": "\u00a7\u00a7 606.661-606.669 [Reserved]",
+                  "label_level": "\u00a7\u00a7 606.661-606.669",
+                  "label_description": "\u00a7\u00a7 606.661-606.669 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "606.670",
+                  "label": "\u00a7 606.670 Compliance procedures.",
+                  "label_level": "\u00a7 606.670",
+                  "label_description": "Compliance procedures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3472
+                },
+                {
+                  "identifier": "606.671-606.999",
+                  "label": "\u00a7\u00a7 606.671-606.999 [Reserved]",
+                  "label_level": "\u00a7\u00a7 606.671-606.999",
+                  "label_description": "\u00a7\u00a7 606.671-606.999 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 258
+                }
+              ],
+              "descendant_range": "606.601 \u2013 606.999"
+            }
+          ],
+          "descendant_range": "600 \u2013 608"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

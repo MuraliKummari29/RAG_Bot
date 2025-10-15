@@ -1,0 +1,154 @@
+
+<div class="part" id="part-1016"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2018-09-17/title-12/part-1016&quot;,&quot;citation&quot;:&quot;12 CFR Part 1016&quot;}">PART 1016 - PRIVACY OF CONSUMER FINANCIAL INFORMATION (REGULATION P)
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/5512" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5512</a>, <a href="https://www.govinfo.gov/link/uscode/12/5581" class="usc external" target="_blank" rel="noopener noreferrer">5581</a>; <a href="https://www.govinfo.gov/link/uscode/15/6804" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 6804</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/76-FR-79028" class="fr-reference" data-reference="76 FR 79028">76 FR 79028</a>, Dec. 21, 2011, unless otherwise noted.
+</p></div>
+<div class="section" id="1016.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2018-09-17/title-12/section-1016.1","citation":"12 CFR 1016.1"}'>§ 1016.1 Purpose and scope.</h4>
+<div id="p-1016.1(a)">
+<p class="indent-1" data-title="1016.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Purpose.</em>  This part governs the treatment of nonpublic personal information about consumers by the financial institutions listed in <a href="/on/2018-09-17/title-12/section-1016.1#p-1016.1(b)" class="cfr external">paragraph (b)</a> of this section. This part:</p>
+<div id="p-1016.1(a)(1)">
+<p class="indent-2" data-title="1016.1(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Requires a financial institution to provide notice to customers about its privacy policies and practices;</p>
+</div>
+<div id="p-1016.1(a)(2)">
+<p class="indent-2" data-title="1016.1(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Describes the conditions under which a financial institution may disclose nonpublic personal information about consumers to nonaffiliated third parties; and</p>
+</div>
+<div id="p-1016.1(a)(3)">
+<p class="indent-2" data-title="1016.1(a)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Provides a method for consumers to prevent a financial institution from disclosing that information to most nonaffiliated third parties by “opting out” of that disclosure, subject to the exceptions in <a href="/on/2018-09-17/title-12/section-1016.13" class="cfr external">§§ 1016.13</a>, <a href="/on/2018-09-17/title-12/section-1016.14" class="cfr external">1016.14</a>, and <a href="/on/2018-09-17/title-12/section-1016.15" class="cfr external">1016.15</a>.</p>
+</div>
+</div>
+<div id="p-1016.1(b)">
+<p class="indent-1" data-title="1016.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Scope.</em> </p>
+<div id="p-1016.1(b)(1)">
+<p class="indent-2" data-title="1016.1(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> This part applies only to nonpublic personal information about individuals who obtain financial products or services primarily for personal, family, or household purposes from the institutions listed below. This part does not apply to information about companies or about individuals who obtain financial products or services for business, commercial, or agricultural purposes. This part applies to those financial institutions and other persons for which the Bureau of Consumer Financial Protection (Bureau) has rulemaking authority pursuant to section 504(a)(1)(A) of the Gramm-Leach-Bliley Act (GLB Act) (<a href="https://www.govinfo.gov/link/uscode/15/6804" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 6804(a)(1)(A)</a>). Specifically, this part applies to any financial institution and other covered person or service provider that is subject to Subtitle A of Title V of the GLB Act, including third parties that are not financial institutions but that receive nonpublic personal information from financial institutions with whom they are not affiliated. This part does not apply to certain motor vehicle dealers described in <a href="https://www.govinfo.gov/link/uscode/12/5519" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5519</a> or to entities for which the Securities and Exchange Commission or the Commodity Futures Trading Commission has rulemaking authority pursuant to sections 504(a)(1)(A)-(B) of the GLB Act (<a href="https://www.govinfo.gov/link/uscode/15/6804" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 6804(a)(1)(A)-(B)</a>). Except as otherwise specifically provided herein, entities to which this part applies are referred to in this part as “you.”</p>
+</div>
+<div id="p-1016.1(b)(2)">
+<p class="indent-2" data-title="1016.1(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> </p>
+<div id="p-1016.1(b)(2)(i)">
+<p class="indent-3" data-title="1016.1(b)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Nothing in this part modifies, limits, or supersedes the standards governing individually identifiable health information promulgated by the Secretary of Health and Human Services under the authority of sections 262 and 264 of the Health Insurance Portability and Accountability Act of 1996 (<a href="https://www.govinfo.gov/link/uscode/42/1320d-1320d-8" class="usc external" target="_blank" rel="noopener noreferrer">42 U.S.C. 1320d-1320d-8</a>).</p>
+</div>
+<div id="p-1016.1(b)(2)(ii)">
+<p class="indent-3" data-title="1016.1(b)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Any institution of higher education that complies with the Federal Educational Rights and Privacy Act (FERPA), <a href="https://www.govinfo.gov/link/uscode/20/1232g" class="usc external" target="_blank" rel="noopener noreferrer">20 U.S.C. 1232g</a>, and its implementing regulations, <a href="/on/2018-09-17/title-34/part-99" class="cfr external">34 CFR part 99</a>, and that is also a financial institution described in <a href="/on/2018-09-17/title-12/part-1016/section-1016.3#p-1016.3(l)(3)" class="cfr external">§ 1016.3(l)(3) of this part</a>, shall be deemed to be in compliance with this part if it is in compliance with FERPA.</p>
+</div>
+</div>
+<div id="p-1016.1(b)(3)">
+<p class="indent-2" data-title="1016.1(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Nothing in this part shall apply to:</p>
+<div id="p-1016.1(b)(3)(i)">
+<p class="indent-3" data-title="1016.1(b)(3)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> A financial institution that is a person described in section 1029(a) of the Consumer Financial Protection Act of 2010, title X of the Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank Act), <a href="https://www.govinfo.gov/link/plaw/111/public/203" class="publ external" target="_blank" rel="noopener noreferrer">Public Law 111-203</a>, 124 Stat. 1376 (<a href="https://www.govinfo.gov/link/uscode/12/5519" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 5519(a)</a>);</p>
+</div>
+<div id="p-1016.1(b)(3)(ii)">
+<p class="indent-3" data-title="1016.1(b)(3)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> A financial institution or other person subject to the jurisdiction on the Commodity Futures Trading Commission under <a href="https://www.govinfo.gov/link/uscode/7/7b-2" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 7b-2</a>;</p>
+</div>
+<div id="p-1016.1(b)(3)(iii)">
+<p class="indent-3" data-title="1016.1(b)(3)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> A broker or dealer that is registered under the Securities Exchange Act of 1934 (<a href="https://www.govinfo.gov/link/uscode/15/78a" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78a</a> <em>et seq.;</em>)</p>
+</div>
+<div id="p-1016.1(b)(3)(iv)">
+<p class="indent-3" data-title="1016.1(b)(3)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> A registered investment adviser, properly registered by or on behalf of either the Securities Exchange Commission or any state, with respect to its investment advisory activities and its activities incidental to those investment advisory activities;</p>
+</div>
+<div id="p-1016.1(b)(3)(v)">
+<p class="indent-3" data-title="1016.1(b)(3)(v)"><span class="paragraph-hierarchy"><span class="paren">(</span>v<span class="paren">)</span></span> An investment company that is registered under the Investment Company Act of 1940 (<a href="https://www.govinfo.gov/link/uscode/15/80a-1" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 80a-1</a> <em>et seq.;</em>) or</p>
+</div>
+<div id="p-1016.1(b)(3)(vi)"><p class="indent-3" data-title="1016.1(b)(3)(vi)"><span class="paragraph-hierarchy"><span class="paren">(</span>vi<span class="paren">)</span></span> An insurance company, with respect to its insurance activities and its activities incidental to those insurance activities, that is subject to supervision by a state insurance regulator.</p></div>
+</div>
+</div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/76-FR-79028" class="fr-reference" data-reference="76 FR 79028">76 FR 79028</a>, Dec. 21, 2011, as amended at <a href="https://www.federalregister.gov/citation/79-FR-64081" class="fr-reference" data-reference="79 FR 64081">79 FR 64081</a>, Oct. 28, 2014]
+</p>
+</div>
+
+<div class="section" id="1016.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2018-09-17/title-12/section-1016.2","citation":"12 CFR 1016.2"}'>§ 1016.2 Model privacy form and examples.</h4>
+<div id="p-1016.2(a)">
+<p class="indent-1" data-title="1016.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Model privacy form.</em>  Use of the model privacy form in the appendix to this part, consistent with the instructions in the appendix constitutes compliance with the notice content requirements of §§ 1016.6 and 1016.7 of this part, although use of the model privacy form is not required.</p>
+</div>
+<div id="p-1016.2(b)"><p class="indent-1" data-title="1016.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Examples.</em>  The examples in this part are not exclusive. Compliance with an example, to the extent applicable, constitutes compliance with this part.</p></div>
+</div>
+
+<div class="section" id="1016.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2018-09-17/title-12/section-1016.3","citation":"12 CFR 1016.3"}'>§ 1016.3 Definitions.</h4>
+<p>As used in this part, unless the context requires otherwise:</p>
+<div id="p-1016.3(a)">
+<p class="indent-1" data-title="1016.3(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> </p>
+<div id="p-1016.3(a)(1)">
+<p class="indent-2" data-title="1016.3(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Affiliate</em>  means any company that controls, is controlled by, or is under common control with another company.</p>
+</div>
+<div id="p-1016.3(a)(2)">
+<p class="indent-2" data-title="1016.3(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Examples in the case of a credit union.</em> </p>
+<div id="p-1016.3(a)(2)(i)">
+<p class="indent-3" data-title="1016.3(a)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> An affiliate of a Federal credit union is a credit union service organization (CUSO), as provided in <a href="/on/2018-09-17/title-12/part-712" class="cfr external">12 CFR part 712</a>, that is controlled by the Federal credit union.</p>
+</div>
+<div id="p-1016.3(a)(2)(ii)">
+<p class="indent-3" data-title="1016.3(a)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> An affiliate of a federally-insured, state-chartered credit union is a company that is controlled by the credit union.</p>
+</div>
+</div>
+</div>
+<div id="p-1016.3(b)">
+<p class="indent-1" data-title="1016.3(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> </p>
+<div id="p-1016.3(b)(1)">
+<p class="indent-2" data-title="1016.3(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Clear and conspicuous</em>  means that a notice is reasonably understandable and designed to call attention to the nature and significance of the information in the notice.</p>
+</div>
+<div id="p-1016.3(b)(2)">
+<p class="indent-2" data-title="1016.3(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Examples</em> —</p>
+<div id="p-1016.3(b)(2)(i)">
+<p class="indent-3" data-title="1016.3(b)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> <em class="paragraph-heading">Reasonably understandable.</em>  You make your notice reasonably understandable if you:</p>
+<div id="p-1016.3(b)(2)(i)(A)">
+<p class="indent-4" data-title="1016.3(b)(2)(i)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> Present the information in the notice in clear, concise sentences, paragraphs, and sections;</p>
+</div>
+<div id="p-1016.3(b)(2)(i)(B)">
+<p class="indent-4" data-title="1016.3(b)(2)(i)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> Use short explanatory sentences or bullet lists whenever possible;</p>
+</div>
+<div id="p-1016.3(b)(2)(i)(C)">
+<p class="indent-4" data-title="1016.3(b)(2)(i)(C)"><span class="paragraph-hierarchy"><span class="paren">(</span>C<span class="paren">)</span></span> Use definite, concrete, everyday words and active voice whenever possible;</p>
+</div>
+<div id="p-1016.3(b)(2)(i)(D)">
+<p class="indent-4" data-title="1016.3(b)(2)(i)(D)"><span class="paragraph-hierarchy"><span class="paren">(</span>D<span class="paren">)</span></span> Avoid multiple negatives;</p>
+</div>
+<div id="p-1016.3(b)(2)(i)(E)">
+<p class="indent-4" data-title="1016.3(b)(2)(i)(E)"><span class="paragraph-hierarchy"><span class="paren">(</span>E<span class="paren">)</span></span> Avoid legal and highly technical business terminology whenever possible; and</p>
+</div>
+<div id="p-1016.3(b)(2)(i)(F)">
+<p class="indent-4" data-title="1016.3(b)(2)(i)(F)"><span class="paragraph-hierarchy"><span class="paren">(</span>F<span class="paren">)</span></span> Avoid explanations that are imprecise and readily subject to different interpretations.</p>
+</div>
+</div>
+<div id="p-1016.3(b)(2)(ii)">
+<p class="indent-3" data-title="1016.3(b)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> <em class="paragraph-heading">Designed to call attention.</em>  You design your notice to call attention to the nature and significance of the information in it if you:</p>
+<div id="p-1016.3(b)(2)(ii)(A)">
+<p class="indent-4" data-title="1016.3(b)(2)(ii)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> Use a plain-language heading to call attention to the notice;</p>
+</div>
+<div id="p-1016.3(b)(2)(ii)(B)">
+<p class="indent-4" data-title="1016.3(b)(2)(ii)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> Use a typeface and type size that are easy to read;</p>
+</div>
+<div id="p-1016.3(b)(2)(ii)(C)">
+<p class="indent-4" data-title="1016.3(b)(2)(ii)(C)"><span class="paragraph-hierarchy"><span class="paren">(</span>C<span class="paren">)</span></span> Provide wide margins and ample line spacing;</p>
+</div>
+<div id="p-1016.3(b)(2)(ii)(D)">
+<p class="indent-4" data-title="1016.3(b)(2)(ii)(D)"><span class="paragraph-hierarchy"><span class="paren">(</span>D<span class="paren">)</span></span> Use boldface or italics for key words; and</p>
+</div>
+<div id="p-1016.3(b)(2)(ii)(E)">
+<p class="indent-4" data-title="1016.3(b)(2)(ii)(E)"><span class="paragraph-hierarchy"><span class="paren">(</span>E<span class="paren">)</span></span> In a form that combines your notice with other information, use distinctive type size, style, and graphic devices, such as shading or sidebars, when you combine your notice with other information.</p>
+</div>
+</div>
+<div id="p-1016.3(b)(2)(iii)">
+<p class="indent-3" data-title="1016.3(b)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> <em class="paragraph-heading">Notices on Web sites.</em>  If you provide a notice on a Web site, you design your notice to call attention to the nature and significance of the information in it if you use text or visual cues to encourage scrolling down the page if necessary to view the entire notice and ensure that other elements on the Web site (such as text, graphics, hyperlinks, or sound) do not distract attention from the notice, and you either:</p>
+<div id="p-1016.3(b)(2)(iii)(A)">
+<p class="indent-4" data-title="1016.3(b)(2)(iii)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> Place the notice on a screen that consumers frequently access, such as a page on which transactions are conducted; or</p>
+</div>
+<div id="p-1016.3(b)(2)(iii)(B)">
+<p class="indent-4" data-title="1016.3(b)(2)(iii)(B)"><span class="paragraph-hierarchy"><span class="paren">(</span>B<span class="paren">)</span></span> Place a link on a screen that consumers frequently access, such as a page on which transactions are conducted, that connects directly to the notice and is labeled appropriately to convey the importance, nature, and relevance of the notice.</p>
+</div>
+</div>
+</div>
+</div>
+<div id="p-1016.3(c)">
+<p class="indent-1" data-title="1016.3(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Collect</em>  means to obtain information that you organize or can retrieve by the name of an individual or by identifying number, symbol, or other identifying particular assigned to the individual, irrespective of the source of the underlying information.</p>
+</div>
+<div id="p-1016.3(d)">
+<p class="indent-1" data-title="1016.3(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Company</em>  means any corporation, limited liability company, business trust, general or limited partnership, association, or similar organization.</p>
+</div>
+<div id="p-1016.3(e)">
+<p class="indent-1" data-title="1016.3(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> </p>
+<div id="p-1016.3(e)(1)">
+<p class="indent-2" data-title="1016.3(e)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Consumer</em>  means an individual who obtains or has obtained a financial pro

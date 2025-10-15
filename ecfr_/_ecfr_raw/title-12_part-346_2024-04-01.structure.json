@@ -1,0 +1,193 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39604334,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III\u2014Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5655208,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4720425,
+          "children": [
+            {
+              "identifier": "346",
+              "label": "Part 346\u2014Disclosure and Reporting of CRA-Related Agreements",
+              "label_level": "Part 346",
+              "label_description": "Disclosure and Reporting of CRA-Related Agreements",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 55019,
+              "children": [
+                {
+                  "identifier": "346.1",
+                  "label": "\u00a7 346.1 Purpose and scope of this part.",
+                  "label_level": "\u00a7 346.1",
+                  "label_description": "Purpose and scope of this part.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1831
+                },
+                {
+                  "identifier": "346.2",
+                  "label": "\u00a7 346.2 Definition of covered agreement.",
+                  "label_level": "\u00a7 346.2",
+                  "label_description": "Definition of covered agreement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 7814
+                },
+                {
+                  "identifier": "346.3",
+                  "label": "\u00a7 346.3 CRA communications.",
+                  "label_level": "\u00a7 346.3",
+                  "label_description": "CRA communications.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 11187
+                },
+                {
+                  "identifier": "346.4",
+                  "label": "\u00a7 346.4 Fulfillment of the CRA.",
+                  "label_level": "\u00a7 346.4",
+                  "label_description": "Fulfillment of the CRA.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 3145
+                },
+                {
+                  "identifier": "346.5",
+                  "label": "\u00a7 346.5 Related agreements considered a single agreement.",
+                  "label_level": "\u00a7 346.5",
+                  "label_description": "Related agreements considered a single agreement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1249
+                },
+                {
+                  "identifier": "346.6",
+                  "label": "\u00a7 346.6 Disclosure of covered agreements.",
+                  "label_level": "\u00a7 346.6",
+                  "label_description": "Disclosure of covered agreements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 6844
+                },
+                {
+                  "identifier": "346.7",
+                  "label": "\u00a7 346.7 Annual reports.",
+                  "label_level": "\u00a7 346.7",
+                  "label_description": "Annual reports.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 12455
+                },
+                {
+                  "identifier": "346.8",
+                  "label": "\u00a7 346.8 Release of information under FOIA.",
+                  "label_level": "\u00a7 346.8",
+                  "label_description": "Release of information under FOIA.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 661
+                },
+                {
+                  "identifier": "346.9",
+                  "label": "\u00a7 346.9 Compliance provisions.",
+                  "label_level": "\u00a7 346.9",
+                  "label_description": "Compliance provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2484
+                },
+                {
+                  "identifier": "346.10",
+                  "label": "\u00a7 346.10 Transition provisions.",
+                  "label_level": "\u00a7 346.10",
+                  "label_description": "Transition provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 1775
+                },
+                {
+                  "identifier": "346.11",
+                  "label": "\u00a7 346.11 Other definitions and rules of construction used in this part.",
+                  "label_level": "\u00a7 346.11",
+                  "label_description": "Other definitions and rules of construction used in this part.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-04-02T20:00:14-0400",
+                  "size": 5574
+                }
+              ],
+              "descendant_range": "346.1 \u2013 346.11"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

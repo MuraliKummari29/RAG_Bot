@@ -1,0 +1,102 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "287.1",
+      "name": "\u00a7 287.1   Applicability of this part.",
+      "part": "287",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "287.2",
+      "name": "\u00a7 287.2   Periodic reports.",
+      "part": "287",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "287.3",
+      "name": "\u00a7 287.3   Reports with respect to proposed distribution of primary obligations.",
+      "part": "287",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "287.4",
+      "name": "\u00a7 287.4   Preparation and filing of reports.",
+      "part": "287",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "287.101",
+      "name": "\u00a7 287.101   Schedule A - Information required in reports pursuant to \u00a7 287.3.",
+      "part": "287",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2023-03-30",
+      "identifier": "287.101",
+      "name": "\u00a7 287.101   Schedule A\u2014Information required in reports pursuant to \u00a7 287.3.",
+      "part": "287",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2024-06-03",
+      "identifier": "287.101",
+      "name": "\u00a7 287.101   Schedule A\u2014Information required in reports pursuant to \u00a7 287.3.",
+      "part": "287",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "17",
+    "part": "287",
+    "result_count": "7",
+    "latest_amendment_date": "2016-12-31",
+    "latest_issue_date": "2024-06-03"
+  }
+}

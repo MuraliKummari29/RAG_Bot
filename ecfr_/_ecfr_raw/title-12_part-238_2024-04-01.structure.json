@@ -1,0 +1,1566 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39604334,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 11911478,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 11847906,
+          "children": [
+            {
+              "identifier": "238",
+              "label": "Part 238\u2014Savings and Loan Holding Companies (Regulation LL)",
+              "label_level": "Part 238",
+              "label_description": "Savings and Loan Holding Companies (Regulation LL)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "4"
+              ],
+              "size": 402826,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014General Provisions",
+                  "label_level": "Subpart A",
+                  "label_description": "General Provisions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 46756,
+                  "children": [
+                    {
+                      "identifier": "238.1",
+                      "label": "\u00a7 238.1 Authority, purpose and scope.",
+                      "label_level": "\u00a7 238.1",
+                      "label_description": "Authority, purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1426
+                    },
+                    {
+                      "identifier": "238.2",
+                      "label": "\u00a7 238.2 Definitions.",
+                      "label_level": "\u00a7 238.2",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 20376
+                    },
+                    {
+                      "identifier": "238.3",
+                      "label": "\u00a7 238.3 Administration.",
+                      "label_level": "\u00a7 238.3",
+                      "label_description": "Administration.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1487
+                    },
+                    {
+                      "identifier": "238.4",
+                      "label": "\u00a7 238.4 Records, reports, and inspections.",
+                      "label_level": "\u00a7 238.4",
+                      "label_description": "Records, reports, and inspections.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3056
+                    },
+                    {
+                      "identifier": "238.5",
+                      "label": "\u00a7 238.5 Audit of savings association holding companies.",
+                      "label_level": "\u00a7 238.5",
+                      "label_description": "Audit of savings association holding companies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-12-03T21:20:07-0500",
+                      "size": 4537
+                    },
+                    {
+                      "identifier": "238.6",
+                      "label": "\u00a7 238.6 Penalties for violations.",
+                      "label_level": "\u00a7 238.6",
+                      "label_description": "Penalties for violations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1257
+                    },
+                    {
+                      "identifier": "238.7",
+                      "label": "\u00a7 238.7 Tying restriction exception.",
+                      "label_level": "\u00a7 238.7",
+                      "label_description": "Tying restriction exception.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1350
+                    },
+                    {
+                      "identifier": "238.8",
+                      "label": "\u00a7 238.8 Safe and sound operations, and Small Bank Holding Company Policy Statement.",
+                      "label_level": "\u00a7 238.8",
+                      "label_description": "Safe and sound operations, and Small Bank Holding Company Policy Statement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-10-01T22:00:09-0400",
+                      "size": 2221
+                    },
+                    {
+                      "identifier": "238.9",
+                      "label": "\u00a7 238.9 Control over securities.",
+                      "label_level": "\u00a7 238.9",
+                      "label_description": "Control over securities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-10-01T22:00:09-0400",
+                      "size": 7303
+                    },
+                    {
+                      "identifier": "238.10",
+                      "label": "\u00a7 238.10 Categorization of banking organizations.",
+                      "label_level": "\u00a7 238.10",
+                      "label_description": "Categorization of banking organizations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 3743
+                    }
+                  ],
+                  "descendant_range": "238.1 \u2013 238.10"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Acquisitions of Saving Association Securities or Assets",
+                  "label_level": "Subpart B",
+                  "label_description": "Acquisitions of Saving Association Securities or Assets",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 33867,
+                  "children": [
+                    {
+                      "identifier": "238.11",
+                      "label": "\u00a7 238.11 Transactions requiring Board approval.",
+                      "label_level": "\u00a7 238.11",
+                      "label_description": "Transactions requiring Board approval.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3049
+                    },
+                    {
+                      "identifier": "238.12",
+                      "label": "\u00a7 238.12 Transactions not requiring Board approval.",
+                      "label_level": "\u00a7 238.12",
+                      "label_description": "Transactions not requiring Board approval.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 9729
+                    },
+                    {
+                      "identifier": "238.13",
+                      "label": "\u00a7 238.13 Prohibited acquisitions.",
+                      "label_level": "\u00a7 238.13",
+                      "label_description": "Prohibited acquisitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1062
+                    },
+                    {
+                      "identifier": "238.14",
+                      "label": "\u00a7 238.14 Procedural requirements.",
+                      "label_level": "\u00a7 238.14",
+                      "label_description": "Procedural requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 8548
+                    },
+                    {
+                      "identifier": "238.15",
+                      "label": "\u00a7 238.15 Factors considered in acting on applications.",
+                      "label_level": "\u00a7 238.15",
+                      "label_description": "Factors considered in acting on applications.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 11479
+                    }
+                  ],
+                  "descendant_range": "238.11 \u2013 238.15"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Control Proceedings",
+                  "label_level": "Subpart C",
+                  "label_description": "Control Proceedings",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 20542,
+                  "children": [
+                    {
+                      "identifier": "238.21",
+                      "label": "\u00a7 238.21 Control proceedings.",
+                      "label_level": "\u00a7 238.21",
+                      "label_description": "Control proceedings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-10-01T22:00:09-0400",
+                      "size": 11487
+                    },
+                    {
+                      "identifier": "238.22",
+                      "label": "\u00a7 238.22 Rebuttable presumptions of control of a company.",
+                      "label_level": "\u00a7 238.22",
+                      "label_description": "Rebuttable presumptions of control of a company.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-10-01T22:00:09-0400",
+                      "size": 7724
+                    },
+                    {
+                      "identifier": "238.23",
+                      "label": "\u00a7 238.23 Rebuttable presumption of noncontrol of a company.",
+                      "label_level": "\u00a7 238.23",
+                      "label_description": "Rebuttable presumption of noncontrol of a company.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-10-01T22:00:09-0400",
+                      "size": 1331
+                    }
+                  ],
+                  "descendant_range": "238.21 \u2013 238.23"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014Change in Bank Control",
+                  "label_level": "Subpart D",
+                  "label_description": "Change in Bank Control",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 19970,
+                  "children": [
+                    {
+                      "identifier": "238.31",
+                      "label": "\u00a7 238.31 Transactions requiring prior notice.",
+                      "label_level": "\u00a7 238.31",
+                      "label_description": "Transactions requiring prior notice.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5224
+                    },
+                    {
+                      "identifier": "238.32",
+                      "label": "\u00a7 238.32 Transactions not requiring prior notice.",
+                      "label_level": "\u00a7 238.32",
+                      "label_description": "Transactions not requiring prior notice.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4804
+                    },
+                    {
+                      "identifier": "238.33",
+                      "label": "\u00a7 238.33 Procedures for filing, processing, publishing, and acting on notices.",
+                      "label_level": "\u00a7 238.33",
+                      "label_description": "Procedures for filing, processing, publishing, and acting on notices.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 9942
+                    }
+                  ],
+                  "descendant_range": "238.31 \u2013 238.33"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E\u2014Qualified Stock Issuances",
+                  "label_level": "Subpart E",
+                  "label_description": "Qualified Stock Issuances",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 6282,
+                  "children": [
+                    {
+                      "identifier": "238.41",
+                      "label": "\u00a7 238.41 Qualified stock issuances by undercapitalized savings associations or holding companies.",
+                      "label_level": "\u00a7 238.41",
+                      "label_description": "Qualified stock issuances by undercapitalized savings associations or holding companies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 6282
+                    }
+                  ],
+                  "descendant_range": "238.41"
+                },
+                {
+                  "identifier": "F",
+                  "label": "Subpart F\u2014Savings and Loan Holding Company Activities and Acquisitions",
+                  "label_level": "Subpart F",
+                  "label_description": "Savings and Loan Holding Company Activities and Acquisitions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 28010,
+                  "children": [
+                    {
+                      "identifier": "238.51",
+                      "label": "\u00a7 238.51 Prohibited activities.",
+                      "label_level": "\u00a7 238.51",
+                      "label_description": "Prohibited activities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3185
+                    },
+                    {
+                      "identifier": "238.52",
+                      "label": "\u00a7 238.52 Exempt savings and loan holding companies and grandfathered activities.",
+                      "label_level": "\u00a7 238.52",
+                      "label_description": "Exempt savings and loan holding companies and grandfathered activities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5723
+                    },
+                    {
+                      "identifier": "238.53",
+                      "label": "\u00a7 238.53 Prescribed services and activities of savings and loan holding companies.",
+                      "label_level": "\u00a7 238.53",
+                      "label_description": "Prescribed services and activities of savings and loan holding companies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 16292
+                    },
+                    {
+                      "identifier": "238.54",
+                      "label": "\u00a7 238.54 Permissible bank holding company activities of savings and loan holding companies.",
+                      "label_level": "\u00a7 238.54",
+                      "label_description": "Permissible bank holding company activities of savings and loan holding companies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2810
+                    }
+                  ],
+                  "descendant_range": "238.51 \u2013 238.54"
+                },
+                {
+                  "identifier": "G",
+                  "label": "Subpart G\u2014Financial Holding Company Activities",
+                  "label_level": "Subpart G",
+                  "label_description": "Financial Holding Company Activities",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 13920,
+                  "children": [
+                    {
+                      "identifier": "238.61",
+                      "label": "\u00a7 238.61 Scope.",
+                      "label_level": "\u00a7 238.61",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1040
+                    },
+                    {
+                      "identifier": "238.62",
+                      "label": "\u00a7 238.62 Definitions.",
+                      "label_level": "\u00a7 238.62",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 483
+                    },
+                    {
+                      "identifier": "238.63",
+                      "label": "\u00a7 238.63 Requirements to engage in financial holding company activities.",
+                      "label_level": "\u00a7 238.63",
+                      "label_description": "Requirements to engage in financial holding company activities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 861
+                    },
+                    {
+                      "identifier": "238.64",
+                      "label": "\u00a7 238.64 Election required.",
+                      "label_level": "\u00a7 238.64",
+                      "label_description": "Election required.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1477
+                    },
+                    {
+                      "identifier": "238.65",
+                      "label": "\u00a7 238.65 Election procedures.",
+                      "label_level": "\u00a7 238.65",
+                      "label_description": "Election procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 8017
+                    },
+                    {
+                      "identifier": "238.66",
+                      "label": "\u00a7 238.66 Ongoing requirements.",
+                      "label_level": "\u00a7 238.66",
+                      "label_description": "Ongoing requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2042
+                    }
+                  ],
+                  "descendant_range": "238.61 \u2013 238.66"
+                },
+                {
+                  "identifier": "H",
+                  "label": "Subpart H\u2014Notice of Change of Director or Senior Executive Officer",
+                  "label_level": "Subpart H",
+                  "label_description": "Notice of Change of Director or Senior Executive Officer",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 11219,
+                  "children": [
+                    {
+                      "identifier": "238.71",
+                      "label": "\u00a7 238.71 Purpose.",
+                      "label_level": "\u00a7 238.71",
+                      "label_description": "Purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 416
+                    },
+                    {
+                      "identifier": "238.72",
+                      "label": "\u00a7 238.72 Definitions.",
+                      "label_level": "\u00a7 238.72",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2460
+                    },
+                    {
+                      "identifier": "238.73",
+                      "label": "\u00a7 238.73 Prior notice requirements.",
+                      "label_level": "\u00a7 238.73",
+                      "label_description": "Prior notice requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1094
+                    },
+                    {
+                      "identifier": "238.74",
+                      "label": "\u00a7 238.74 Filing and processing procedures.",
+                      "label_level": "\u00a7 238.74",
+                      "label_description": "Filing and processing procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 1939
+                    },
+                    {
+                      "identifier": "238.75",
+                      "label": "\u00a7 238.75 Standards for review.",
+                      "label_level": "\u00a7 238.75",
+                      "label_description": "Standards for review.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2790
+                    },
+                    {
+                      "identifier": "238.76",
+                      "label": "\u00a7 238.76 Waiting period.",
+                      "label_level": "\u00a7 238.76",
+                      "label_description": "Waiting period.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 941
+                    },
+                    {
+                      "identifier": "238.77",
+                      "label": "\u00a7 238.77 Waiver of prior notice requirement.",
+                      "label_level": "\u00a7 238.77",
+                      "label_description": "Waiver of prior notice requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1579
+                    }
+                  ],
+                  "descendant_range": "238.71 \u2013 238.77"
+                },
+                {
+                  "identifier": "I",
+                  "label": "Subpart I\u2014Prohibited Service at Savings and Loan Holding Companies",
+                  "label_level": "Subpart I",
+                  "label_description": "Prohibited Service at Savings and Loan Holding Companies",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 18161,
+                  "children": [
+                    {
+                      "identifier": "238.81",
+                      "label": "\u00a7 238.81 Purpose.",
+                      "label_level": "\u00a7 238.81",
+                      "label_description": "Purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1220
+                    },
+                    {
+                      "identifier": "238.82",
+                      "label": "\u00a7 238.82 Definitions.",
+                      "label_level": "\u00a7 238.82",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 986
+                    },
+                    {
+                      "identifier": "238.83",
+                      "label": "\u00a7 238.83 Prohibited actions.",
+                      "label_level": "\u00a7 238.83",
+                      "label_description": "Prohibited actions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1194
+                    },
+                    {
+                      "identifier": "238.84",
+                      "label": "\u00a7 238.84 Covered convictions or agreements to enter into pre-trial diversions or similar programs.",
+                      "label_level": "\u00a7 238.84",
+                      "label_description": "Covered convictions or agreements to enter into pre-trial diversions or similar programs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2077
+                    },
+                    {
+                      "identifier": "238.85",
+                      "label": "\u00a7 238.85 Adjudications and offenses not covered.",
+                      "label_level": "\u00a7 238.85",
+                      "label_description": "Adjudications and offenses not covered.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1707
+                    },
+                    {
+                      "identifier": "238.86",
+                      "label": "\u00a7 238.86 Exemptions.",
+                      "label_level": "\u00a7 238.86",
+                      "label_description": "Exemptions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2783
+                    },
+                    {
+                      "identifier": "238.87",
+                      "label": "\u00a7 238.87 Filing procedures.",
+                      "label_level": "\u00a7 238.87",
+                      "label_description": "Filing procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1234
+                    },
+                    {
+                      "identifier": "238.88",
+                      "label": "\u00a7 238.88 Factors for review.",
+                      "label_level": "\u00a7 238.88",
+                      "label_description": "Factors for review.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2105
+                    },
+                    {
+                      "identifier": "238.89",
+                      "label": "\u00a7 238.89 Board action.",
+                      "label_level": "\u00a7 238.89",
+                      "label_description": "Board action.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 535
+                    },
+                    {
+                      "identifier": "238.90",
+                      "label": "\u00a7 238.90 Hearings.",
+                      "label_level": "\u00a7 238.90",
+                      "label_description": "Hearings.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4320
+                    }
+                  ],
+                  "descendant_range": "238.81 \u2013 238.90"
+                },
+                {
+                  "identifier": "J",
+                  "label": "Subpart J\u2014Management Official Interlocks",
+                  "label_level": "Subpart J",
+                  "label_description": "Management Official Interlocks",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 21507,
+                  "children": [
+                    {
+                      "identifier": "238.91",
+                      "label": "\u00a7 238.91 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 238.91",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 858
+                    },
+                    {
+                      "identifier": "238.92",
+                      "label": "\u00a7 238.92 Definitions.",
+                      "label_level": "\u00a7 238.92",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-12-03T21:20:07-0500",
+                      "size": 9514
+                    },
+                    {
+                      "identifier": "238.93",
+                      "label": "\u00a7 238.93 Prohibitions.",
+                      "label_level": "\u00a7 238.93",
+                      "label_description": "Prohibitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2019-10-11T20:00:07-0400",
+                      "size": 1804
+                    },
+                    {
+                      "identifier": "238.94",
+                      "label": "\u00a7 238.94 Interlocking relationships permitted by statute.",
+                      "label_level": "\u00a7 238.94",
+                      "label_description": "Interlocking relationships permitted by statute.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3859
+                    },
+                    {
+                      "identifier": "238.95",
+                      "label": "\u00a7 238.95 Small market share exemption.",
+                      "label_level": "\u00a7 238.95",
+                      "label_description": "Small market share exemption.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1095
+                    },
+                    {
+                      "identifier": "238.96",
+                      "label": "\u00a7 238.96 General exemption.",
+                      "label_level": "\u00a7 238.96",
+                      "label_description": "General exemption.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1679
+                    },
+                    {
+                      "identifier": "238.97",
+                      "label": "\u00a7 238.97 Change in circumstances.",
+                      "label_level": "\u00a7 238.97",
+                      "label_description": "Change in circumstances.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1153
+                    },
+                    {
+                      "identifier": "238.98",
+                      "label": "\u00a7 238.98 Enforcement.",
+                      "label_level": "\u00a7 238.98",
+                      "label_description": "Enforcement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 838
+                    },
+                    {
+                      "identifier": "238.99",
+                      "label": "\u00a7 238.99 Interlocking relationships permitted pursuant to Federal Deposit Insurance Act.",
+                      "label_level": "\u00a7 238.99",
+                      "label_description": "Interlocking relationships permitted pursuant to Federal Deposit Insurance Act.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 707
+                    }
+                  ],
+                  "descendant_range": "238.91 \u2013 238.99"
+                },
+                {
+                  "identifier": "K",
+                  "label": "Subpart K\u2014Dividends by Subsidiary Savings Associations",
+                  "label_level": "Subpart K",
+                  "label_description": "Dividends by Subsidiary Savings Associations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 4643,
+                  "children": [
+                    {
+                      "identifier": "238.101",
+                      "label": "\u00a7 238.101 Authority and purpose.",
+                      "label_level": "\u00a7 238.101",
+                      "label_description": "Authority and purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 569
+                    },
+                    {
+                      "identifier": "238.102",
+                      "label": "\u00a7 238.102 Definitions.",
+                      "label_level": "\u00a7 238.102",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1299
+                    },
+                    {
+                      "identifier": "238.103",
+                      "label": "\u00a7 238.103 Filing requirement.",
+                      "label_level": "\u00a7 238.103",
+                      "label_description": "Filing requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 627
+                    },
+                    {
+                      "identifier": "238.104",
+                      "label": "\u00a7 238.104 Board action and criteria for review.",
+                      "label_level": "\u00a7 238.104",
+                      "label_description": "Board action and criteria for review.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2148
+                    }
+                  ],
+                  "descendant_range": "238.101 \u2013 238.104"
+                },
+                {
+                  "identifier": "L",
+                  "label": "Subpart L [Reserved]",
+                  "label_level": "Subpart L",
+                  "label_description": "Subpart L [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "M",
+                  "label": "Subpart M\u2014Risk Committee Requirement for Covered Savings and Loan Holding Companies With Total Consolidated Assets of $50 Billion or More and Less Than $100 Billion",
+                  "label_level": "Subpart M",
+                  "label_description": "Risk Committee Requirement for Covered Savings and Loan Holding Companies With Total Consolidated Assets of $50 Billion or More and Less Than $100 Billion",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 6829,
+                  "children": [
+                    {
+                      "identifier": "238.118",
+                      "label": "\u00a7 238.118 Applicability.",
+                      "label_level": "\u00a7 238.118",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 911
+                    },
+                    {
+                      "identifier": "238.119",
+                      "label": "\u00a7 238.119 Risk committee requirement for covered savings and loan holding companies with total consolidated assets of $50 billion or more.",
+                      "label_level": "\u00a7 238.119",
+                      "label_description": "Risk committee requirement for covered savings and loan holding companies with total consolidated assets of $50 billion or more.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5918
+                    }
+                  ],
+                  "descendant_range": "238.118 \u2013 238.119"
+                },
+                {
+                  "identifier": "N",
+                  "label": "Subpart N\u2014Risk Committee, Liquidity Risk Management, and Liquidity Buffer Requirements for Covered Savings and Loan Holding Companies With Total Consolidated Assets of $100 Billion or More",
+                  "label_level": "Subpart N",
+                  "label_description": "Risk Committee, Liquidity Risk Management, and Liquidity Buffer Requirements for Covered Savings and Loan Holding Companies With Total Consolidated Assets of $100 Billion or More",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 35349,
+                  "children": [
+                    {
+                      "identifier": "238.120",
+                      "label": "\u00a7 238.120 Scope.",
+                      "label_level": "\u00a7 238.120",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 358
+                    },
+                    {
+                      "identifier": "238.121",
+                      "label": "\u00a7 238.121 Applicability.",
+                      "label_level": "\u00a7 238.121",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 1610
+                    },
+                    {
+                      "identifier": "238.122",
+                      "label": "\u00a7 238.122 Risk-management and risk committee requirements.",
+                      "label_level": "\u00a7 238.122",
+                      "label_description": "Risk-management and risk committee requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 6030
+                    },
+                    {
+                      "identifier": "238.123",
+                      "label": "\u00a7 238.123 Liquidity risk-management requirements.",
+                      "label_level": "\u00a7 238.123",
+                      "label_description": "Liquidity risk-management requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 16645
+                    },
+                    {
+                      "identifier": "238.124",
+                      "label": "\u00a7 238.124 Liquidity stress testing and buffer requirements.",
+                      "label_level": "\u00a7 238.124",
+                      "label_description": "Liquidity stress testing and buffer requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 10706
+                    }
+                  ],
+                  "descendant_range": "238.120 \u2013 238.124"
+                },
+                {
+                  "identifier": "O",
+                  "label": "Subpart O\u2014Supervisory Stress Test Requirements for Covered Savings and Loan Holding Companies",
+                  "label_level": "Subpart O",
+                  "label_description": "Supervisory Stress Test Requirements for Covered Savings and Loan Holding Companies",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 13734,
+                  "children": [
+                    {
+                      "identifier": "238.130",
+                      "label": "\u00a7 238.130 Definitions.",
+                      "label_level": "\u00a7 238.130",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 2922
+                    },
+                    {
+                      "identifier": "238.131",
+                      "label": "\u00a7 238.131 Applicability.",
+                      "label_level": "\u00a7 238.131",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 1609
+                    },
+                    {
+                      "identifier": "238.132",
+                      "label": "\u00a7 238.132 Analysis conducted by the Board.",
+                      "label_level": "\u00a7 238.132",
+                      "label_description": "Analysis conducted by the Board.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5649
+                    },
+                    {
+                      "identifier": "238.133",
+                      "label": "\u00a7 238.133 Data and information required to be submitted in support of the Board's analyses.",
+                      "label_level": "\u00a7 238.133",
+                      "label_description": "Data and information required to be submitted in support of the Board's analyses.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 1530
+                    },
+                    {
+                      "identifier": "238.134",
+                      "label": "\u00a7 238.134 Review of the Board's analysis; publication of summary results.",
+                      "label_level": "\u00a7 238.134",
+                      "label_description": "Review of the Board's analysis; publication of summary results.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 1287
+                    },
+                    {
+                      "identifier": "238.135",
+                      "label": "\u00a7 238.135 Corporate use of stress test results.",
+                      "label_level": "\u00a7 238.135",
+                      "label_description": "Corporate use of stress test results.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 737
+                    }
+                  ],
+                  "descendant_range": "238.130 \u2013 238.135"
+                },
+                {
+                  "identifier": "P",
+                  "label": "Subpart P\u2014Company-Run Stress Test Requirements for Savings and Loan Holding Companies",
+                  "label_level": "Subpart P",
+                  "label_description": "Company-Run Stress Test Requirements for Savings and Loan Holding Companies",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 21913,
+                  "children": [
+                    {
+                      "identifier": "238.140",
+                      "label": "\u00a7 238.140 Authority and purpose.",
+                      "label_level": "\u00a7 238.140",
+                      "label_description": "Authority and purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 583
+                    },
+                    {
+                      "identifier": "238.141",
+                      "label": "\u00a7 238.141 Definitions.",
+                      "label_level": "\u00a7 238.141",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 3490
+                    },
+                    {
+                      "identifier": "238.142",
+                      "label": "\u00a7 238.142 Applicability.",
+                      "label_level": "\u00a7 238.142",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2024-01-03T18:50:10-0500",
+                      "size": 2316
+                    },
+                    {
+                      "identifier": "238.143",
+                      "label": "\u00a7 238.143 Stress test.",
+                      "label_level": "\u00a7 238.143",
+                      "label_description": "Stress test.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 6878
+                    },
+                    {
+                      "identifier": "238.144",
+                      "label": "\u00a7 238.144 Methodologies and practices.",
+                      "label_level": "\u00a7 238.144",
+                      "label_description": "Methodologies and practices.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3736
+                    },
+                    {
+                      "identifier": "238.145",
+                      "label": "\u00a7 238.145 Reports of stress test results.",
+                      "label_level": "\u00a7 238.145",
+                      "label_description": "Reports of stress test results.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 996
+                    },
+                    {
+                      "identifier": "238.146",
+                      "label": "\u00a7 238.146 Disclosure of stress test results.",
+                      "label_level": "\u00a7 238.146",
+                      "label_description": "Disclosure of stress test results.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3914
+                    }
+                  ],
+                  "descendant_range": "238.140 \u2013 238.146"
+                },
+                {
+                  "identifier": "Q",
+                  "label": "Subpart Q\u2014Single Counterparty Credit Limits for Covered Savings and Loan Holding Companies",
+                  "label_level": "Subpart Q",
+                  "label_description": "Single Counterparty Credit Limits for Covered Savings and Loan Holding Companies",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 57926,
+                  "children": [
+                    {
+                      "identifier": "238.150",
+                      "label": "\u00a7 238.150 Applicability and general provisions.",
+                      "label_level": "\u00a7 238.150",
+                      "label_description": "Applicability and general provisions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 1668
+                    },
+                    {
+                      "identifier": "238.151",
+                      "label": "\u00a7 238.151 Definitions.",
+                      "label_level": "\u00a7 238.151",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-03-05T17:00:05-0500",
+                      "size": 18758
+                    },
+                    {
+                      "identifier": "238.152",
+                      "label": "\u00a7 238.152 Credit exposure limits.",
+                      "label_level": "\u00a7 238.152",
+                      "label_description": "Credit exposure limits.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 450
+                    },
+                    {
+                      "identifier": "238.153",
+                      "label": "\u00a7 238.153 Gross credit exposure.",
+                      "label_level": "\u00a7 238.153",
+                      "label_description": "Gross credit exposure.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 5969
+                    },
+                    {
+                      "identifier": "238.154",
+                      "label": "\u00a7 238.154 Net credit exposure.",
+                      "label_level": "\u00a7 238.154",
+                      "label_description": "Net credit exposure.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 10105
+                    },
+                    {
+                      "identifier": "238.155",
+                      "label": "\u00a7 238.155 Investments in and exposures to securitization vehicles, investment funds, and other special purpose vehicles that are not subsidiaries of the covered company.",
+                      "label_level": "\u00a7 238.155",
+                      "label_description": "Investments in and exposures to securitization vehicles, investment funds, and other special purpose vehicles that are not subsidiaries of the covered company.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 7097
+                    },
+                    {
+                      "identifier": "238.156",
+                      "label": "\u00a7 238.156 Aggregation of exposures to more than one counterparty due to economic interdependence or control relationships.",
+                      "label_level": "\u00a7 238.156",
+                      "label_description": "Aggregation of exposures to more than one counterparty due to economic interdependence or control relationships.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 7990
+                    },
+                    {
+                      "identifier": "238.157",
+                      "label": "\u00a7 238.157 Exemptions.",
+                      "label_level": "\u00a7 238.157",
+                      "label_description": "Exemptions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 2173
+                    },
+                    {
+                      "identifier": "238.158",
+                      "label": "\u00a7 238.158 Compliance.",
+                      "label_level": "\u00a7 238.158",
+                      "label_description": "Compliance.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 3716
+                    }
+                  ],
+                  "descendant_range": "238.150 \u2013 238.158"
+                },
+                {
+                  "identifier": "R",
+                  "label": "Subpart R\u2014Company-Run Stress Test Requirements for Foreign Savings and Loan Holding Companies With Total Consolidated Assets Over $250 Billion",
+                  "label_level": "Subpart R",
+                  "label_description": "Company-Run Stress Test Requirements for Foreign Savings and Loan Holding Companies With Total Consolidated Assets Over $250 Billion",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 4684,
+                  "children": [
+                    {
+                      "identifier": "238.160",
+                      "label": "\u00a7 238.160 Definitions.",
+                      "label_level": "\u00a7 238.160",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 1121
+                    },
+                    {
+                      "identifier": "238.161",
+                      "label": "\u00a7 238.161 Applicability.",
+                      "label_level": "\u00a7 238.161",
+                      "label_description": "Applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 966
+                    },
+                    {
+                      "identifier": "238.162",
+                      "label": "\u00a7 238.162 Capital stress testing requirements.",
+                      "label_level": "\u00a7 238.162",
+                      "label_description": "Capital stress testing requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 2597
+                    }
+                  ],
+                  "descendant_range": "238.160 \u2013 238.162"
+                },
+                {
+                  "identifier": "S",
+                  "label": "Subpart S\u2014Capital Planning and Stress Capital Buffer Requirement",
+                  "label_level": "Subpart S",
+                  "label_description": "Capital Planning and Stress Capital Buffer Requirement",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "4"
+                  ],
+                  "size": 37514,
+                  "children": [
+                    {
+                      "identifier": "238.170",
+                      "label": "\u00a7 238.170 Capital planning and stress capital buffer requirement.",
+                      "label_level": "\u00a7 238.170",
+                      "label_description": "Capital planning and stress capital buffer requirement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "4"
+                      ],
+                      "received_on": "2024-01-03T18:50:10-0500",
+                      "size": 37514
+                    }
+                  ],
+                  "descendant_range": "238.170"
+                }
+              ],
+              "descendant_range": "238.1 \u2013 238.170"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

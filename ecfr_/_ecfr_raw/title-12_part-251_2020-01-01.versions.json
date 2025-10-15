@@ -1,0 +1,141 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2017-01-01",
+      "identifier": "251.1",
+      "name": "\u00a7 251.1   Authority, purpose, and other authorities.",
+      "part": "251",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2017-01-01",
+      "identifier": "251.2",
+      "name": "\u00a7 251.2   Definitions.",
+      "part": "251",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2017-01-01",
+      "identifier": "251.3",
+      "name": "\u00a7 251.3   Concentration limit.",
+      "part": "251",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2017-01-01",
+      "identifier": "251.4",
+      "name": "\u00a7 251.4   Exceptions to the concentration limit.",
+      "part": "251",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2017-01-01",
+      "identifier": "251.5",
+      "name": "\u00a7 251.5   No evasion.",
+      "part": "251",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2017-01-01",
+      "identifier": "251.6",
+      "name": "\u00a7 251.6   Reporting requirements.",
+      "part": "251",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2019-11-13",
+      "amendment_date": "2019-11-13",
+      "issue_date": "2019-11-13",
+      "identifier": "251.3",
+      "name": "\u00a7 251.3   Concentration limit.",
+      "part": "251",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2020-01-01",
+      "amendment_date": "2020-01-01",
+      "issue_date": "2020-01-01",
+      "identifier": "251.3",
+      "name": "\u00a7 251.3   Concentration limit.",
+      "part": "251",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2020-01-01",
+      "amendment_date": "2020-01-01",
+      "issue_date": "2023-03-29",
+      "identifier": "251.3",
+      "name": "\u00a7 251.3   Concentration limit.",
+      "part": "251",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-27",
+      "amendment_date": "2016-12-27",
+      "issue_date": "2023-03-29",
+      "identifier": "251.4",
+      "name": "\u00a7 251.4   Exceptions to the concentration limit.",
+      "part": "251",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "251",
+    "result_count": "10",
+    "latest_amendment_date": "2020-01-01",
+    "latest_issue_date": "2023-03-29"
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39604334,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III\u2014Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5655208,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4720425,
+          "children": [
+            {
+              "identifier": "328",
+              "label": "Part 328\u2014FDIC Official Signs, Advertisement of Membership, False Advertising, Misrepresentation of Insured Status, and Misuse of the FDIC's Name or Logo",
+              "label_level": "Part 328",
+              "label_description": "FDIC Official Signs, Advertisement of Membership, False Advertising, Misrepresentation of Insured Status, and Misuse of the FDIC's Name or Logo",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 50258,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014FDIC Official Signs and Advertisement of Membership",
+                  "label_level": "Subpart A",
+                  "label_description": "FDIC Official Signs and Advertisement of Membership",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 24350,
+                  "children": [
+                    {
+                      "identifier": "328.0",
+                      "label": "\u00a7 328.0 Purpose.",
+                      "label_level": "\u00a7 328.0",
+                      "label_description": "Purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 715
+                    },
+                    {
+                      "identifier": "328.1",
+                      "label": "\u00a7 328.1 Definitions.",
+                      "label_level": "\u00a7 328.1",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1437
+                    },
+                    {
+                      "identifier": "328.2",
+                      "label": "\u00a7 328.2 Official sign.",
+                      "label_level": "\u00a7 328.2",
+                      "label_description": "Official sign.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1738
+                    },
+                    {
+                      "identifier": "328.3",
+                      "label": "\u00a7 328.3 Signs within institution premises and offering of non-deposit products within institution premises.",
+                      "label_level": "\u00a7 328.3",
+                      "label_description": "Signs within institution premises and offering of non-deposit products within institution premises.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 4595
+                    },
+                    {
+                      "identifier": "328.4",
+                      "label": "\u00a7 328.4 Signs for automated teller machines and like devices.",
+                      "label_level": "\u00a7 328.4",
+                      "label_description": "Signs for automated teller machines and like devices.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 2875
+                    },
+                    {
+                      "identifier": "328.5",
+                      "label": "\u00a7 328.5 Signs for digital deposit-taking channels.",
+                      "label_level": "\u00a7 328.5",
+                      "label_description": "Signs for digital deposit-taking channels.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 4729
+                    },
+                    {
+                      "identifier": "328.6",
+                      "label": "\u00a7 328.6 Official advertising statement requirements.",
+                      "label_level": "\u00a7 328.6",
+                      "label_description": "Official advertising statement requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 6326
+                    },
+                    {
+                      "identifier": "328.7",
+                      "label": "\u00a7 328.7 Prohibition against receiving deposits at same teller station or window as noninsured institution.",
+                      "label_level": "\u00a7 328.7",
+                      "label_description": "Prohibition against receiving deposits at same teller station or window as noninsured institution.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 777
+                    },
+                    {
+                      "identifier": "328.8",
+                      "label": "\u00a7 328.8 Policies and procedures.",
+                      "label_level": "\u00a7 328.8",
+                      "label_description": "Policies and procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 1158
+                    }
+                  ],
+                  "descendant_range": "328.0 \u2013 328.8"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014False Advertising, Misrepresentation of Insured Status, and Misuse of the FDIC's Name or Logo",
+                  "label_level": "Subpart B",
+                  "label_description": "False Advertising, Misrepresentation of Insured Status, and Misuse of the FDIC's Name or Logo",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 25908,
+                  "children": [
+                    {
+                      "identifier": "328.100",
+                      "label": "\u00a7 328.100 Scope.",
+                      "label_level": "\u00a7 328.100",
+                      "label_description": "Scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-07-06T22:00:13-0400",
+                      "size": 995
+                    },
+                    {
+                      "identifier": "328.101",
+                      "label": "\u00a7 328.101 Definitions.",
+                      "label_level": "\u00a7 328.101",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 4492
+                    },
+                    {
+                      "identifier": "328.102",
+                      "label": "\u00a7 328.102 Prohibition.",
+                      "label_level": "\u00a7 328.102",
+                      "label_description": "Prohibition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2024-04-02T20:00:14-0400",
+                      "size": 9760
+                    },
+                    {
+                      "identifier": "328.103",
+                      "label": "\u00a7 328.103 Inquiries and complaints.",
+                      "label_level": "\u00a7 328.103",
+                      "label_description": "Inquiries and complaints.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-07-06T22:00:13-0400",
+                      "size": 675
+                    },
+                    {
+                      "identifier": "328.104",
+                      "label": "\u00a7 328.104 Investigations of potential violations.",
+                      "label_level": "\u00a7 328.104",
+                      "label_description": "Investigations of potential violations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-07-06T22:00:13-0400",
+                      "size": 1002
+                    },
+                    {
+                      "identifier": "328.105",
+                      "label": "\u00a7 328.105 Referral to appropriate authority.",
+                      "label_level": "\u00a7 328.105",
+                      "label_description": "Referral to appropriate authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-07-06T22:00:13-0400",
+                      "size": 2019
+                    },
+                    {
+                      "identifier": "328.106",
+                      "label": "\u00a7 328.106 Informal resolution.",
+                      "label_level": "\u00a7 328.106",
+                      "label_description": "Informal resolution.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-07-06T22:00:13-0400",
+                      "size": 3118
+                    },
+                    {
+                      "identifier": "328.107",
+                      "label": "\u00a7 328.107 Formal enforcement actions.",
+                      "label_level": "\u00a7 328.107",
+                      "label_description": "Formal enforcement actions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-07-06T22:00:13-0400",
+                      "size": 2695
+                    },
+                    {
+                      "identifier": "328.108",
+                      "label": "\u00a7 328.108 Appeals process.",
+                      "label_level": "\u00a7 328.108",
+                      "label_description": "Appeals process.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-07-06T22:00:13-0400",
+                      "size": 709
+                    },
+                    {
+                      "identifier": "328.109",
+                      "label": "\u00a7 328.109 Other actions preserved.",
+                      "label_level": "\u00a7 328.109",
+                      "label_description": "Other actions preserved.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-07-06T22:00:13-0400",
+                      "size": 443
+                    }
+                  ],
+                  "descendant_range": "328.100 \u2013 328.109"
+                }
+              ],
+              "descendant_range": "328.0 \u2013 328.109"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

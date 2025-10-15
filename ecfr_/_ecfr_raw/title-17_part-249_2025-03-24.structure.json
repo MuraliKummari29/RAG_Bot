@@ -1,0 +1,1502 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17293405,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10990136,
+      "children": [
+        {
+          "identifier": "249",
+          "label": "Part 249\u2014Forms, Securities Exchange Act of 1934",
+          "label_level": "Part 249",
+          "label_description": "Forms, Securities Exchange Act of 1934",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "4"
+          ],
+          "size": 95679,
+          "children": [
+            {
+              "identifier": "249.0-1",
+              "label": "\u00a7 249.0-1 Availability of forms.",
+              "label_level": "\u00a7 249.0-1",
+              "label_description": "Availability of forms.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 858
+            },
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014Forms for Registration or Exemption of, and Notification of Action Taken by, National Securities Exchanges",
+              "label_level": "Subpart A",
+              "label_description": "Forms for Registration or Exemption of, and Notification of Action Taken by, National Securities Exchanges",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4"
+              ],
+              "size": 5505,
+              "children": [
+                {
+                  "identifier": "249.1",
+                  "label": "\u00a7 249.1 Form 1, for application for, and amendments to applications for, registration as a national securities exchange or exemption from registration pursuant to Section 5 of the Exchange Act.",
+                  "label_level": "\u00a7 249.1",
+                  "label_description": "Form 1, for application for, and amendments to applications for, registration as a national securities exchange or exemption from registration pursuant to Section 5 of the Exchange Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 917
+                },
+                {
+                  "identifier": "249.10",
+                  "label": "\u00a7 249.10 Form 1-N for notice registration as a national securities exchange.",
+                  "label_level": "\u00a7 249.10",
+                  "label_description": "Form 1-N for notice registration as a national securities exchange.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 848
+                },
+                {
+                  "identifier": "249.11",
+                  "label": "\u00a7 249.11 Form R31 for reporting covered sales and covered round turn transactions under section 31 of the Act.",
+                  "label_level": "\u00a7 249.11",
+                  "label_description": "Form R31 for reporting covered sales and covered round turn transactions under section 31 of the Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 2017
+                },
+                {
+                  "identifier": "249.25",
+                  "label": "\u00a7 249.25 Form 25, for notification of removal from listing and/or registration.",
+                  "label_level": "\u00a7 249.25",
+                  "label_description": "Form 25, for notification of removal from listing and/or registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 863
+                },
+                {
+                  "identifier": "249.26",
+                  "label": "\u00a7 249.26 Form 26, for notification of the admission to trading of a substituted or additional class of security under Rule 12a-5 (\u00a7 240.12a-5 of this chapter).",
+                  "label_level": "\u00a7 249.26",
+                  "label_description": "Form 26, for notification of the admission to trading of a substituted or additional class of security under Rule 12a-5 (\u00a7 240.12a-5 of this chapter).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 860
+                }
+              ],
+              "descendant_range": "249.1 \u2013 249.26"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Forms for Reports To Be Filed by Officers, Directors, and Security Holders",
+              "label_level": "Subpart B",
+              "label_description": "Forms for Reports To Be Filed by Officers, Directors, and Security Holders",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4"
+              ],
+              "size": 5566,
+              "children": [
+                {
+                  "identifier": "249.103",
+                  "label": "\u00a7 249.103 Form 3, initial statement of beneficial ownership of securities.",
+                  "label_level": "\u00a7 249.103",
+                  "label_description": "Form 3, initial statement of beneficial ownership of securities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1854
+                },
+                {
+                  "identifier": "249.104",
+                  "label": "\u00a7 249.104 Form 4, statement of changes in beneficial ownership of securities.",
+                  "label_level": "\u00a7 249.104",
+                  "label_description": "Form 4, statement of changes in beneficial ownership of securities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1860
+                },
+                {
+                  "identifier": "249.105",
+                  "label": "\u00a7 249.105 Form 5, annual statement of beneficial ownership of securities.",
+                  "label_level": "\u00a7 249.105",
+                  "label_description": "Form 5, annual statement of beneficial ownership of securities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1852
+                }
+              ],
+              "descendant_range": "249.103 \u2013 249.105"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Forms for Applications for Registration of Securities on National Securities Exchanges and Similar Matters",
+              "label_level": "Subpart C",
+              "label_description": "Forms for Applications for Registration of Securities on National Securities Exchanges and Similar Matters",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4"
+              ],
+              "size": 16625,
+              "children": [
+                {
+                  "identifier": "249.208",
+                  "label": "\u00a7 249.208 [Reserved]",
+                  "label_level": "\u00a7 249.208",
+                  "label_description": "\u00a7 249.208 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 224
+                },
+                {
+                  "identifier": "249.208a",
+                  "label": "\u00a7 249.208a Form 8-A, for registration of certain classes of securities pursuant to section 12 (b) or (g) of the Securities Exchange Act of 1934.",
+                  "label_level": "\u00a7 249.208a",
+                  "label_description": "Form 8-A, for registration of certain classes of securities pursuant to section 12 (b) or (g) of the Securities Exchange Act of 1934.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 3797
+                },
+                {
+                  "identifier": "249.208b-249.208c",
+                  "label": "\u00a7\u00a7 249.208b-249.208c [Reserved]",
+                  "label_level": "\u00a7\u00a7 249.208b-249.208c",
+                  "label_description": "\u00a7\u00a7 249.208b-249.208c [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2022-11-28T21:10:34-0500",
+                  "size": 266
+                },
+                {
+                  "identifier": "249.210",
+                  "label": "\u00a7 249.210 Form 10, general form for registration of securities pursuant to section 12(b) or (g) of the Securities Exchange Act of 1934.",
+                  "label_level": "\u00a7 249.210",
+                  "label_description": "Form 10, general form for registration of securities pursuant to section 12(b) or (g) of the Securities Exchange Act of 1934.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-11-06T03:00:07-0500",
+                  "size": 1412
+                },
+                {
+                  "identifier": "249.210b",
+                  "label": "\u00a7 249.210b [Reserved]",
+                  "label_level": "\u00a7 249.210b",
+                  "label_description": "\u00a7 249.210b [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 228
+                },
+                {
+                  "identifier": "249.218",
+                  "label": "\u00a7 249.218 Form 18, for foreign governments and political subdivisions thereof.",
+                  "label_level": "\u00a7 249.218",
+                  "label_description": "Form 18, for foreign governments and political subdivisions thereof.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 718
+                },
+                {
+                  "identifier": "249.220f",
+                  "label": "\u00a7 249.220f Form 20-F, registration of securities of foreign private issuers pursuant to section 12(b) or (g), annual and transition reports pursuant to sections 13 and 15(d), and shell company reports required under Rule 13a-19 or 15d-19 (\u00a7 240.13a-19 or \u00a7 240.15d-19 of this chapter).",
+                  "label_level": "\u00a7 249.220f",
+                  "label_description": "Form 20-F, registration of securities of foreign private issuers pursuant to section 12(b) or (g), annual and transition reports pursuant to sections 13 and 15(d), and shell company reports required under Rule 13a-19 or 15d-19 (\u00a7 240.13a-19 or \u00a7 240.15d-19 of this chapter).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1753
+                },
+                {
+                  "identifier": "249.240f",
+                  "label": "\u00a7 249.240f Form 40-F, for registration of securities of certain Canadian issuers pursuant to section 12(b) or (g) and for reports pursuant to section 15(d) and Rule 15d-4 (\u00a7 240.15d-4 of this chapter).",
+                  "label_level": "\u00a7 249.240f",
+                  "label_description": "Form 40-F, for registration of securities of certain Canadian issuers pursuant to section 12(b) or (g) and for reports pursuant to section 15(d) and Rule 15d-4 (\u00a7 240.15d-4 of this chapter).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 6369
+                },
+                {
+                  "identifier": "249.250",
+                  "label": "\u00a7 249.250 Form F-X, for appointment of agent for service of process by issuers registering securities on Form F-8, F-9, F-10 or F-80 (\u00a7 239.38, 239.39, 239.40 or 239.41 of this chapter), or registering securities or filing periodic reports on Form 40-F (\u00a7 249.240f of this chapter), or by any issuer or other non-U.S. person filing tender offer documents on Schedule 13E-4F, 14D-1F or 14D-9F (\u00a7 240.13e-102, 240.14d-102 or 240.14d-103 of this chapter), or by any non-U.S. person acting as trustee with respect to securities registered on Form F-7 (\u00a7 249.37 of this chapter), F-8, F-9, F-10 or F-80.",
+                  "label_level": "\u00a7 249.250",
+                  "label_description": "Form F-X, for appointment of agent for service of process by issuers registering securities on Form F-8, F-9, F-10 or F-80 (\u00a7 239.38, 239.39, 239.40 or 239.41 of this chapter), or registering securities or filing periodic reports on Form 40-F (\u00a7 249.240f of this chapter), or by any issuer or other non-U.S. person filing tender offer documents on Schedule 13E-4F, 14D-1F or 14D-9F (\u00a7 240.13e-102, 240.14d-102 or 240.14d-103 of this chapter), or by any non-U.S. person acting as trustee with respect to securities registered on Form F-7 (\u00a7 249.37 of this chapter), F-8, F-9, F-10 or F-80.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1858
+                }
+              ],
+              "descendant_range": "249.208 \u2013 249.250"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Forms for Annual and Other Reports of Issuers and Other Persons Required Under Sections 13, 14A, and 15(d) of the Securities Exchange Act of 1934",
+              "label_level": "Subpart D",
+              "label_description": "Forms for Annual and Other Reports of Issuers and Other Persons Required Under Sections 13, 14A, and 15(d) of the Securities Exchange Act of 1934",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4",
+                "5"
+              ],
+              "size": 24250,
+              "children": [
+                {
+                  "identifier": "249.306",
+                  "label": "\u00a7 249.306 Form 6-K, report of foreign issuer pursuant to Rules 13a-16 (\u00a7 240.13a-16 of this chapter) and 15d-16 (\u00a7 240.15d-16 of this chapter) under the Securities Exchange Act of 1934.",
+                  "label_level": "\u00a7 249.306",
+                  "label_description": "Form 6-K, report of foreign issuer pursuant to Rules 13a-16 (\u00a7 240.13a-16 of this chapter) and 15d-16 (\u00a7 240.15d-16 of this chapter) under the Securities Exchange Act of 1934.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 932
+                },
+                {
+                  "identifier": "249.308",
+                  "label": "\u00a7 249.308 Form 8-K, for current reports.",
+                  "label_level": "\u00a7 249.308",
+                  "label_description": "Form 8-K, for current reports.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 826
+                },
+                {
+                  "identifier": "249.308a",
+                  "label": "\u00a7 249.308a Form 10-Q, for quarterly and transition reports under sections 13 or 15(d) of the Securities Exchange Act of 1934.",
+                  "label_level": "\u00a7 249.308a",
+                  "label_description": "Form 10-Q, for quarterly and transition reports under sections 13 or 15(d) of the Securities Exchange Act of 1934.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1821
+                },
+                {
+                  "identifier": "249.310",
+                  "label": "\u00a7 249.310 Form 10-K, for annual and transition reports pursuant to sections 13 or 15(d) of the Securities Exchange Act of 1934.",
+                  "label_level": "\u00a7 249.310",
+                  "label_description": "Form 10-K, for annual and transition reports pursuant to sections 13 or 15(d) of the Securities Exchange Act of 1934.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 2028
+                },
+                {
+                  "identifier": "249.310b-249.310c",
+                  "label": "\u00a7\u00a7 249.310b-249.310c [Reserved]",
+                  "label_level": "\u00a7\u00a7 249.310b-249.310c",
+                  "label_description": "\u00a7\u00a7 249.310b-249.310c [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 266
+                },
+                {
+                  "identifier": "249.311",
+                  "label": "\u00a7 249.311 Form 11-K, for annual reports of employee stock purchase, savings and similar plans pursuant to section 15(d) of the Securities Exchange Act of 1934.",
+                  "label_level": "\u00a7 249.311",
+                  "label_description": "Form 11-K, for annual reports of employee stock purchase, savings and similar plans pursuant to section 15(d) of the Securities Exchange Act of 1934.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1658
+                },
+                {
+                  "identifier": "249.312",
+                  "label": "\u00a7 249.312 Form 10-D, periodic distribution reports by asset-backed issuers.",
+                  "label_level": "\u00a7 249.312",
+                  "label_description": "Form 10-D, periodic distribution reports by asset-backed issuers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 998
+                },
+                {
+                  "identifier": "249.318",
+                  "label": "\u00a7 249.318 Form 18-K, annual report for foreign governments and political subdivisions thereof.",
+                  "label_level": "\u00a7 249.318",
+                  "label_description": "Form 18-K, annual report for foreign governments and political subdivisions thereof.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 722
+                },
+                {
+                  "identifier": "249.322",
+                  "label": "\u00a7 249.322 Form 12b-25\u2014Notification of late filing.",
+                  "label_level": "\u00a7 249.322",
+                  "label_description": "Form 12b-25\u2014Notification of late filing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 2684
+                },
+                {
+                  "identifier": "249.323",
+                  "label": "\u00a7 249.323 Form 15, certification of termination of registration of a class of security under section 12(g) or notice of suspension of duty to file reports pursuant to sections 13 and 15(d) of the Act.",
+                  "label_level": "\u00a7 249.323",
+                  "label_description": "Form 15, certification of termination of registration of a class of security under section 12(g) or notice of suspension of duty to file reports pursuant to sections 13 and 15(d) of the Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 2186
+                },
+                {
+                  "identifier": "249.324",
+                  "label": "\u00a7 249.324 Form 15F, certification by a foreign private issuer regarding the termination of registration of a class of securities under section 12(g) or the duty to file reports under section 13(a) or section 15(d).",
+                  "label_level": "\u00a7 249.324",
+                  "label_description": "Form 15F, certification by a foreign private issuer regarding the termination of registration of a class of securities under section 12(g) or the duty to file reports under section 13(a) or section 15(d).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1323
+                },
+                {
+                  "identifier": "249.325",
+                  "label": "\u00a7 249.325 Form 13F, report of institutional investment manager pursuant to section 13(f) of the Securities Exchange Act of 1934.",
+                  "label_level": "\u00a7 249.325",
+                  "label_description": "Form 13F, report of institutional investment manager pursuant to section 13(f) of the Securities Exchange Act of 1934.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 893
+                },
+                {
+                  "identifier": "249.326",
+                  "label": "\u00a7 249.326 Form N-PX, annual report of proxy voting record.",
+                  "label_level": "\u00a7 249.326",
+                  "label_description": "Form N-PX, annual report of proxy voting record.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-07-02T19:30:30-0400",
+                  "size": 495
+                },
+                {
+                  "identifier": "249.327",
+                  "label": "\u00a7 249.327 Form 13H, Information required on large traders pursuant to Section 13(h) of the Securities Exchange Act of 1934 and rules thereunder.",
+                  "label_level": "\u00a7 249.327",
+                  "label_description": "Form 13H, Information required on large traders pursuant to Section 13(h) of the Securities Exchange Act of 1934 and rules thereunder.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 913
+                },
+                {
+                  "identifier": "249.328T",
+                  "label": "\u00a7 249.328T Form 17-H, Risk assessment report for brokers and dealers pursuant to section 17(h) of the Securities Exchange Act of 1934 and rules thereunder.",
+                  "label_level": "\u00a7 249.328T",
+                  "label_description": "Form 17-H, Risk assessment report for brokers and dealers pursuant to section 17(h) of the Securities Exchange Act of 1934 and rules thereunder.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 992
+                },
+                {
+                  "identifier": "249.330",
+                  "label": "\u00a7 249.330 Form N-CEN, annual report of registered investment companies.",
+                  "label_level": "\u00a7 249.330",
+                  "label_description": "Form N-CEN, annual report of registered investment companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1365
+                },
+                {
+                  "identifier": "249.331",
+                  "label": "\u00a7 249.331 Form N-CSR, certified shareholder report.",
+                  "label_level": "\u00a7 249.331",
+                  "label_description": "Form N-CSR, certified shareholder report.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 868
+                },
+                {
+                  "identifier": "249.332",
+                  "label": "\u00a7 249.332 Form SHO, report of institutional investment managers pursuant to section 13(f)(2) of the Securities Exchange Act of 1934.",
+                  "label_level": "\u00a7 249.332",
+                  "label_description": "Form SHO, report of institutional investment managers pursuant to section 13(f)(2) of the Securities Exchange Act of 1934.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-01-04T18:50:14-0500",
+                  "size": 617
+                },
+                {
+                  "identifier": "249.333",
+                  "label": "\u00a7 249.333 [Reserved]",
+                  "label_level": "\u00a7 249.333",
+                  "label_description": "\u00a7 249.333 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-04-09T20:00:08-0400",
+                  "size": 224
+                },
+                {
+                  "identifier": "249.444",
+                  "label": "\u00a7 249.444 Form SE, form for submission of paper format exhibits by electronic filers.",
+                  "label_level": "\u00a7 249.444",
+                  "label_description": "Form SE, form for submission of paper format exhibits by electronic filers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 818
+                },
+                {
+                  "identifier": "249.445",
+                  "label": "\u00a7 249.445 [Reserved]",
+                  "label_level": "\u00a7 249.445",
+                  "label_description": "\u00a7 249.445 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 224
+                },
+                {
+                  "identifier": "249.446",
+                  "label": "\u00a7 249.446 Form ID, application for EDGAR access.",
+                  "label_level": "\u00a7 249.446",
+                  "label_description": "Form ID, application for EDGAR access.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 504
+                },
+                {
+                  "identifier": "249.447",
+                  "label": "\u00a7 249.447 Form TH\u2014Notification of reliance on temporary hardship exemption.",
+                  "label_level": "\u00a7 249.447",
+                  "label_description": "Form TH\u2014Notification of reliance on temporary hardship exemption.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 893
+                }
+              ],
+              "descendant_range": "249.306 \u2013 249.447"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E\u2014Forms for Statements Made in Connection With Exempt Tender Offers",
+              "label_level": "Subpart E",
+              "label_description": "Forms for Statements Made in Connection With Exempt Tender Offers",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4"
+              ],
+              "size": 926,
+              "children": [
+                {
+                  "identifier": "249.480",
+                  "label": "\u00a7 249.480 Form CB, tender offer statement in connection with a tender offer for a foreign private issuer.",
+                  "label_level": "\u00a7 249.480",
+                  "label_description": "Form CB, tender offer statement in connection with a tender offer for a foreign private issuer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 926
+                }
+              ],
+              "descendant_range": "249.480"
+            },
+            {
+              "identifier": "F",
+              "label": "Subpart F\u2014Forms for Registration of Brokers and Dealers Transacting Business on Over-the-Counter Markets",
+              "label_level": "Subpart F",
+              "label_description": "Forms for Registration of Brokers and Dealers Transacting Business on Over-the-Counter Markets",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4"
+              ],
+              "size": 8149,
+              "children": [
+                {
+                  "identifier": "249.501",
+                  "label": "\u00a7 249.501 Form BD, for application for registration as a broker and dealer or to amend or supplement such an application.",
+                  "label_level": "\u00a7 249.501",
+                  "label_description": "Form BD, for application for registration as a broker and dealer or to amend or supplement such an application.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1184
+                },
+                {
+                  "identifier": "249.501a",
+                  "label": "\u00a7 249.501a Form BDW, notice of withdrawal from registration as broker-dealer pursuant to \u00a7 240.15b6-1, \u00a7 240.15Bc3-1, or \u00a7 240.15Cc1-1 of this chapter.",
+                  "label_level": "\u00a7 249.501a",
+                  "label_description": "Form BDW, notice of withdrawal from registration as broker-dealer pursuant to \u00a7 240.15b6-1, \u00a7 240.15Bc3-1, or \u00a7 240.15Cc1-1 of this chapter.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 2837
+                },
+                {
+                  "identifier": "249.501b",
+                  "label": "\u00a7 249.501b Form BD-N for notice registration as a broker-dealer.",
+                  "label_level": "\u00a7 249.501b",
+                  "label_description": "Form BD-N for notice registration as a broker-dealer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 818
+                },
+                {
+                  "identifier": "249.507",
+                  "label": "\u00a7 249.507 Form 7-M, consent to service of process by an individual nonresident broker-dealer.",
+                  "label_level": "\u00a7 249.507",
+                  "label_description": "Form 7-M, consent to service of process by an individual nonresident broker-dealer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 817
+                },
+                {
+                  "identifier": "249.508",
+                  "label": "\u00a7 249.508 Form 8-M, consent to service of process by a corporation which is a nonresident broker-dealer.",
+                  "label_level": "\u00a7 249.508",
+                  "label_description": "Form 8-M, consent to service of process by a corporation which is a nonresident broker-dealer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 827
+                },
+                {
+                  "identifier": "249.509",
+                  "label": "\u00a7 249.509 Form 9-M, consent to service of process by a partnership nonresident broker-dealer.",
+                  "label_level": "\u00a7 249.509",
+                  "label_description": "Form 9-M, consent to service of process by a partnership nonresident broker-dealer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 818
+                },
+                {
+                  "identifier": "249.510",
+                  "label": "\u00a7 249.510 Form 10-M, consent to service of process by a nonresident general partner of a broker-dealer firm.",
+                  "label_level": "\u00a7 249.510",
+                  "label_description": "Form 10-M, consent to service of process by a nonresident general partner of a broker-dealer firm.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 848
+                }
+              ],
+              "descendant_range": "249.501 \u2013 249.510"
+            },
+            {
+              "identifier": "G",
+              "label": "Subpart G\u2014Forms for Reports To Be Made by Certain Exchange Members, Brokers, Dealers, Security-Based Swap Dealers, and Major Security-Based Swap Participants",
+              "label_level": "Subpart G",
+              "label_description": "Forms for Reports To Be Made by Certain Exchange Members, Brokers, Dealers, Security-Based Swap Dealers, and Major Security-Based Swap Participants",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4"
+              ],
+              "size": 8090,
+              "children": [
+                {
+                  "identifier": "249.617",
+                  "label": "\u00a7 249.617 Form X-17A-5, information required of certain brokers, dealers, security-based swap dealers, and major security-based swap participants pursuant to sections 15F and 17 of the Securities Exchange Act of 1934 and \u00a7\u00a7 240.17a-5, 240.17a-10, 240.17a-11, 240.17a-12, and 240.18a-79 of this chapter, as applicable.",
+                  "label_level": "\u00a7 249.617",
+                  "label_description": "Form X-17A-5, information required of certain brokers, dealers, security-based swap dealers, and major security-based swap participants pursuant to sections 15F and 17 of the Securities Exchange Act of 1934 and \u00a7\u00a7 240.17a-5, 240.17a-10, 240.17a-11, 240.17a-12, and 240.18a-79 of this chapter, as applicable.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2020-03-04T21:00:43-0500",
+                  "size": 1132
+                },
+                {
+                  "identifier": "249.618",
+                  "label": "\u00a7 249.618 Form BD-Y2K, information required of broker-dealers pursuant to section 17 of the Securities Exchange Act of 1934 and \u00a7 240.17a-5 of this chapter.",
+                  "label_level": "\u00a7 249.618",
+                  "label_description": "Form BD-Y2K, information required of broker-dealers pursuant to section 17 of the Securities Exchange Act of 1934 and \u00a7 240.17a-5 of this chapter.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 794
+                },
+                {
+                  "identifier": "249.619",
+                  "label": "\u00a7 249.619 Form TA-Y2K, information required of transfer agents pursuant to section 17 of the Securities Exchange Act of 1934 and \u00a7 240.17Ad-18 of this chapter.",
+                  "label_level": "\u00a7 249.619",
+                  "label_description": "Form TA-Y2K, information required of transfer agents pursuant to section 17 of the Securities Exchange Act of 1934 and \u00a7 240.17Ad-18 of this chapter.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 808
+                },
+                {
+                  "identifier": "249.620-249.634",
+                  "label": "\u00a7\u00a7 249.620-249.634 [Reserved]",
+                  "label_level": "\u00a7\u00a7 249.620-249.634",
+                  "label_description": "\u00a7\u00a7 249.620-249.634 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 258
+                },
+                {
+                  "identifier": "249.635",
+                  "label": "\u00a7 249.635 Form X-17A-19, report by national securities exchanges and registered national securities associations of changes in the membership status of any of their members.",
+                  "label_level": "\u00a7 249.635",
+                  "label_description": "Form X-17A-19, report by national securities exchanges and registered national securities associations of changes in the membership status of any of their members.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2020-04-02T20:30:06-0400",
+                  "size": 1033
+                },
+                {
+                  "identifier": "249.636",
+                  "label": "\u00a7 249.636 [Reserved]",
+                  "label_level": "\u00a7 249.636",
+                  "label_description": "\u00a7 249.636 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 224
+                },
+                {
+                  "identifier": "249.637",
+                  "label": "\u00a7 249.637 Form ATS, information required of alternative trading systems pursuant to \u00a7 242.301(b)(2) of this chapter.",
+                  "label_level": "\u00a7 249.637",
+                  "label_description": "Form ATS, information required of alternative trading systems pursuant to \u00a7 242.301(b)(2) of this chapter.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 789
+                },
+                {
+                  "identifier": "249.638",
+                  "label": "\u00a7 249.638 Form ATS-R, information required of alternative trading systems pursuant to \u00a7 242.301(b)(8) of this chapter.",
+                  "label_level": "\u00a7 249.638",
+                  "label_description": "Form ATS-R, information required of alternative trading systems pursuant to \u00a7 242.301(b)(8) of this chapter.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 769
+                },
+                {
+                  "identifier": "249.639",
+                  "label": "\u00a7 249.639 Form custody.",
+                  "label_level": "\u00a7 249.639",
+                  "label_description": "Form custody.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 643
+                },
+                {
+                  "identifier": "249.640",
+                  "label": "\u00a7 249.640 Form ATS-N, information required of NMS Stock ATSs pursuant to \u00a7 242.304(a) of this chapter.",
+                  "label_level": "\u00a7 249.640",
+                  "label_description": "Form ATS-N, information required of NMS Stock ATSs pursuant to \u00a7 242.304(a) of this chapter.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2020-04-02T20:30:06-0400",
+                  "size": 736
+                },
+                {
+                  "identifier": "249.641",
+                  "label": "\u00a7 249.641 Form CRS, Relationship Summary for Brokers and Dealers Providing Services to Retail Investors, pursuant to \u00a7 240.17a-14 of this chapter.",
+                  "label_level": "\u00a7 249.641",
+                  "label_description": "Form CRS, Relationship Summary for Brokers and Dealers Providing Services to Retail Investors, pursuant to \u00a7 240.17a-14 of this chapter.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-09-11T20:00:08-0400",
+                  "size": 904
+                }
+              ],
+              "descendant_range": "249.617 \u2013 249.641"
+            },
+            {
+              "identifier": "H",
+              "label": "Subpart H\u2014Forms For Reports as to Stabilization",
+              "label_level": "Subpart H",
+              "label_description": "Forms For Reports as to Stabilization",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4"
+              ],
+              "size": 224,
+              "children": [
+                {
+                  "identifier": "249.709",
+                  "label": "\u00a7 249.709 [Reserved]",
+                  "label_level": "\u00a7 249.709",
+                  "label_description": "\u00a7 249.709 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 224
+                }
+              ],
+              "descendant_range": "249.709"
+            },
+            {
+              "identifier": "I",
+              "label": "Subpart I\u2014Forms for Self-Regulatory Organization Rule Changes and Forms for Registration of and Reporting by National Securities Associations and Affiliated Securities Associations",
+              "label_level": "Subpart I",
+              "label_description": "Forms for Self-Regulatory Organization Rule Changes and Forms for Registration of and Reporting by National Securities Associations and Affiliated Securities Associations",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [],
+              "size": 5171,
+              "children": [
+                {
+                  "identifier": "249.801",
+                  "label": "\u00a7 249.801 Form 15A, for application for registration as a national securities association or affiliated securities association.",
+                  "label_level": "\u00a7 249.801",
+                  "label_description": "Form 15A, for application for registration as a national securities association or affiliated securities association.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 852
+                },
+                {
+                  "identifier": "249.802-249.803",
+                  "label": "\u00a7\u00a7 249.802-249.803 [Reserved]",
+                  "label_level": "\u00a7\u00a7 249.802-249.803",
+                  "label_description": "\u00a7\u00a7 249.802-249.803 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2025-03-25T17:40:10-0400",
+                  "size": 258
+                },
+                {
+                  "identifier": "249.819",
+                  "label": "\u00a7 249.819 Form 19b-4, for electronic filings with respect to proposed rule changes, advance notices and security-based swap submissions by all self-regulatory organizations.",
+                  "label_level": "\u00a7 249.819",
+                  "label_description": "Form 19b-4, for electronic filings with respect to proposed rule changes, advance notices and security-based swap submissions by all self-regulatory organizations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1316
+                },
+                {
+                  "identifier": "249.820",
+                  "label": "\u00a7 249.820 Form 19b-4(e) for the listing and trading of new derivative securities products by self-regulatory organizations that are not deemed proposed rule changes pursuant to Rule 19b-4(e)(\u00a7 240.19b-4(e)).",
+                  "label_level": "\u00a7 249.820",
+                  "label_description": "Form 19b-4(e) for the listing and trading of new derivative securities products by self-regulatory organizations that are not deemed proposed rule changes pursuant to Rule 19b-4(e)(\u00a7 240.19b-4(e)).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1067
+                },
+                {
+                  "identifier": "249.821",
+                  "label": "\u00a7 249.821 Form PILOT, information required of self-regulatory organizations operating pilot trading systems pursuant to \u00a7 240.19b-5 of this chapter.",
+                  "label_level": "\u00a7 249.821",
+                  "label_description": "Form PILOT, information required of self-regulatory organizations operating pilot trading systems pursuant to \u00a7 240.19b-5 of this chapter.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 922
+                },
+                {
+                  "identifier": "249.822",
+                  "label": "\u00a7 249.822 Form 19b-7, for electronic filing with respect to proposed rule changes by self-regulatory organizations under Section 19(b)(7)(A) of the Securities Exchange Act of 1934.",
+                  "label_level": "\u00a7 249.822",
+                  "label_description": "Form 19b-7, for electronic filing with respect to proposed rule changes by self-regulatory organizations under Section 19(b)(7)(A) of the Securities Exchange Act of 1934.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 756
+                }
+              ],
+              "descendant_range": "249.801 \u2013 249.822"
+            },
+            {
+              "identifier": "J",
+              "label": "Subpart J [Reserved]",
+              "label_level": "Subpart J",
+              "label_description": "Subpart J [Reserved]",
+              "reserved": true,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "K",
+              "label": "Subpart K\u2014Form for Registration of, and Reporting by Securities Information Processors",
+              "label_level": "Subpart K",
+              "label_description": "Form for Registration of, and Reporting by Securities Information Processors",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4",
+                "5"
+              ],
+              "size": 1572,
+              "children": [
+                {
+                  "identifier": "249.1001",
+                  "label": "\u00a7 249.1001 Form SIP, for application for registration as a securities information processor or to amend such an application or registration.",
+                  "label_level": "\u00a7 249.1001",
+                  "label_description": "Form SIP, for application for registration as a securities information processor or to amend such an application or registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 930
+                },
+                {
+                  "identifier": "249.1002",
+                  "label": "\u00a7 249.1002 Form CC, for application for registration as a competing consolidator or to amend such an application or registration.",
+                  "label_level": "\u00a7 249.1002",
+                  "label_description": "Form CC, for application for registration as a competing consolidator or to amend such an application or registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2021-06-09T21:50:04-0400",
+                  "size": 642
+                }
+              ],
+              "descendant_range": "249.1001 \u2013 249.1002"
+            },
+            {
+              "identifier": "L",
+              "label": "Subpart L\u2014Forms for Registration of Municipal Securities Dealers",
+              "label_level": "Subpart L",
+              "label_description": "Forms for Registration of Municipal Securities Dealers",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4"
+              ],
+              "size": 2807,
+              "children": [
+                {
+                  "identifier": "249.1100",
+                  "label": "\u00a7 249.1100 Form MSD, application for registration as a municipal securities dealer pursuant to rule 15Ba2-1 under the Securities Exchange Act of 1934 or amendment to such application.",
+                  "label_level": "\u00a7 249.1100",
+                  "label_description": "Form MSD, application for registration as a municipal securities dealer pursuant to rule 15Ba2-1 under the Securities Exchange Act of 1934 or amendment to such application.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1521
+                },
+                {
+                  "identifier": "249.1110",
+                  "label": "\u00a7 249.1110 Form MSDW, notice of withdrawal from registration as a municipal securities dealer pursuant to Rule 15Bc3-1 (17 CFR 240.15Bc3-1).",
+                  "label_level": "\u00a7 249.1110",
+                  "label_description": "Form MSDW, notice of withdrawal from registration as a municipal securities dealer pursuant to Rule 15Bc3-1 (17 CFR 240.15Bc3-1).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1286
+                }
+              ],
+              "descendant_range": "249.1100 \u2013 249.1110"
+            },
+            {
+              "identifier": "M",
+              "label": "Subpart M\u2014Forms for Reporting and Inquiry With Respect to Missing, Lost, Stolen, or Counterfeit Securities",
+              "label_level": "Subpart M",
+              "label_description": "Forms for Reporting and Inquiry With Respect to Missing, Lost, Stolen, or Counterfeit Securities",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "5"
+              ],
+              "size": 833,
+              "children": [
+                {
+                  "identifier": "249.1200",
+                  "label": "\u00a7 249.1200 Form X-17F-1A\u2014Report for missing, lost, stolen or counterfeit securities.",
+                  "label_level": "\u00a7 249.1200",
+                  "label_description": "Form X-17F-1A\u2014Report for missing, lost, stolen or counterfeit securities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 833
+                }
+              ],
+              "descendant_range": "249.1200"
+            },
+            {
+              "identifier": "N",
+              "label": "Subpart N\u2014Forms for Registration of Municipal Advisors and for Providing Information Regarding Certain Natural Persons",
+              "label_level": "Subpart N",
+              "label_description": "Forms for Registration of Municipal Advisors and for Providing Information Regarding Certain Natural Persons",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4"
+              ],
+              "size": 4215,
+              "children": [
+                {
+                  "identifier": "249.1300",
+                  "label": "\u00a7 249.1300 Form MA, for registration as a municipal advisor, and for amendments to registration.",
+                  "label_level": "\u00a7 249.1300",
+                  "label_description": "Form MA, for registration as a municipal advisor, and for amendments to registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 759
+                },
+                {
+                  "identifier": "249.1300T",
+                  "label": "\u00a7 249.1300T Form MA-T, for temporary registration as a municipal advisor, and for amendments to, and withdrawals from, temporary registration.",
+                  "label_level": "\u00a7 249.1300T",
+                  "label_description": "Form MA-T, for temporary registration as a municipal advisor, and for amendments to, and withdrawals from, temporary registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 833
+                },
+                {
+                  "identifier": "249.1310",
+                  "label": "\u00a7 249.1310 Form MA-I, for providing information regarding natural person municipal advisors, and for amendments to such information.",
+                  "label_level": "\u00a7 249.1310",
+                  "label_description": "Form MA-I, for providing information regarding natural person municipal advisors, and for amendments to such information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 741
+                },
+                {
+                  "identifier": "249.1320",
+                  "label": "\u00a7 249.1320 Form MA-W, for withdrawal from registration as a municipal advisor.",
+                  "label_level": "\u00a7 249.1320",
+                  "label_description": "Form MA-W, for withdrawal from registration as a municipal advisor.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 740
+                },
+                {
+                  "identifier": "249.1330",
+                  "label": "\u00a7 249.1330 Form MA-NR, for appointment of agent for service of process by non-resident municipal advisor, non-resident general partner or managing agent of a municipal advisor, and non-resident natural person associated with a municipal advisor.",
+                  "label_level": "\u00a7 249.1330",
+                  "label_description": "Form MA-NR, for appointment of agent for service of process by non-resident municipal advisor, non-resident general partner or managing agent of a municipal advisor, and non-resident natural person associated with a municipal advisor.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1142
+                }
+              ],
+              "descendant_range": "249.1300 \u2013 249.1330"
+            },
+            {
+              "identifier": "O",
+              "label": "Subpart O\u2014Forms for Asset-Backed Securities",
+              "label_level": "Subpart O",
+              "label_description": "Forms for Asset-Backed Securities",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4"
+              ],
+              "size": 1520,
+              "children": [
+                {
+                  "identifier": "249.1400",
+                  "label": "\u00a7 249.1400 Form ABS-15G, Asset-backed securitizer report pursuant to Section 15G of the Securities Exchange Act of 1934.",
+                  "label_level": "\u00a7 249.1400",
+                  "label_description": "Form ABS-15G, Asset-backed securitizer report pursuant to Section 15G of the Securities Exchange Act of 1934.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 757
+                },
+                {
+                  "identifier": "249.1401",
+                  "label": "\u00a7 249.1401 Form ABS-EE, for submission of the asset-data file exhibits and related documents.",
+                  "label_level": "\u00a7 249.1401",
+                  "label_description": "Form ABS-EE, for submission of the asset-data file exhibits and related documents.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 763
+                }
+              ],
+              "descendant_range": "249.1400 \u2013 249.1401"
+            },
+            {
+              "identifier": "P",
+              "label": "Subpart P\u2014Forms for Registration of Security-Based Swap Data Repositories",
+              "label_level": "Subpart P",
+              "label_description": "Forms for Registration of Security-Based Swap Data Repositories",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4"
+              ],
+              "size": 886,
+              "children": [
+                {
+                  "identifier": "249.1500",
+                  "label": "\u00a7 249.1500 Form SDR, for application for registration as a security-based swap data repository, amendments thereto, or withdrawal from registration.",
+                  "label_level": "\u00a7 249.1500",
+                  "label_description": "Form SDR, for application for registration as a security-based swap data repository, amendments thereto, or withdrawal from registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 886
+                }
+              ],
+              "descendant_range": "249.1500"
+            },
+            {
+              "identifier": "Q",
+              "label": "Subpart Q\u2014Registration of Security-Based Swap Dealers and Major Security-Based Swap Participants",
+              "label_level": "Subpart Q",
+              "label_description": "Registration of Security-Based Swap Dealers and Major Security-Based Swap Participants",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4"
+              ],
+              "size": 5992,
+              "children": [
+                {
+                  "identifier": "249.1600",
+                  "label": "\u00a7 249.1600 Form SBSE, for application for registration as a security-based swap dealer or major security-based swap participant or to amend such an application for registration.",
+                  "label_level": "\u00a7 249.1600",
+                  "label_description": "Form SBSE, for application for registration as a security-based swap dealer or major security-based swap participant or to amend such an application for registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1129
+                },
+                {
+                  "identifier": "249.1600a",
+                  "label": "\u00a7 249.1600a Form SBSE-A, for application for registration as a security-based swap dealer or major security-based swap participant or to amend such an application for registration by firms registered or registering with the Commodity Futures Trading Commission as a swap dealer or major swap participant that are not also registered or registering with the Commission as a broker or dealer.",
+                  "label_level": "\u00a7 249.1600a",
+                  "label_description": "Form SBSE-A, for application for registration as a security-based swap dealer or major security-based swap participant or to amend such an application for registration by firms registered or registering with the Commodity Futures Trading Commission as a swap dealer or major swap participant that are not also registered or registering with the Commission as a broker or dealer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1761
+                },
+                {
+                  "identifier": "249.1600b",
+                  "label": "\u00a7 249.1600b Form SBSE-BD, for application for registration as a security-based swap dealer or major security-based swap participant or to amend such an application for registration by firms registered or registering with the Commission as a broker or dealer.",
+                  "label_level": "\u00a7 249.1600b",
+                  "label_description": "Form SBSE-BD, for application for registration as a security-based swap dealer or major security-based swap participant or to amend such an application for registration by firms registered or registering with the Commission as a broker or dealer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 1514
+                },
+                {
+                  "identifier": "249.1600c",
+                  "label": "\u00a7 249.1600c Form SBSE-C, for certification by security-based swap dealers and major security-based swap participants.",
+                  "label_level": "\u00a7 249.1600c",
+                  "label_description": "Form SBSE-C, for certification by security-based swap dealers and major security-based swap participants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 715
+                },
+                {
+                  "identifier": "249.1601",
+                  "label": "\u00a7 249.1601 Form SBSE-W, for withdrawal from registration as a security-based swap dealer or major security-based swap participant or to amend such an application for registration.",
+                  "label_level": "\u00a7 249.1601",
+                  "label_description": "Form SBSE-W, for withdrawal from registration as a security-based swap dealer or major security-based swap participant or to amend such an application for registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 873
+                }
+              ],
+              "descendant_range": "249.1600 \u2013 249.1601"
+            },
+            {
+              "identifier": "R",
+              "label": "Subpart R\u2014Forms for Registration of, and Filings by, Security-Based Swap Execution Facilities",
+              "label_level": "Subpart R",
+              "label_description": "Forms for Registration of, and Filings by, Security-Based Swap Execution Facilities",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "5"
+              ],
+              "size": 1086,
+              "children": [
+                {
+                  "identifier": "249.1701",
+                  "label": "\u00a7 249.1701 Form SBSEF, for application for registration as a security-based swap execution facility or to amend such application or registration.",
+                  "label_level": "\u00a7 249.1701",
+                  "label_description": "Form SBSEF, for application for registration as a security-based swap execution facility or to amend such application or registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 619
+                },
+                {
+                  "identifier": "249.1702",
+                  "label": "\u00a7 249.1702 Submission cover sheet, for rule and product submissions.",
+                  "label_level": "\u00a7 249.1702",
+                  "label_description": "Submission cover sheet, for rule and product submissions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 467
+                }
+              ],
+              "descendant_range": "249.1701 \u2013 249.1702"
+            },
+            {
+              "identifier": "S",
+              "label": "Subpart S [Reserved]",
+              "label_level": "Subpart S",
+              "label_description": "Subpart S [Reserved]",
+              "reserved": true,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "T",
+              "label": "Subpart T\u2014Form SCI, for filing notices and reports as required by Regulation SCI.",
+              "label_level": "Subpart T",
+              "label_description": "Form SCI, for filing notices and reports as required by Regulation SCI.",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4"
+              ],
+              "size": 723,
+              "children": [
+                {
+                  "identifier": "249.1900",
+                  "label": "\u00a7 249.1900. Form SCI, for filing notices and reports as required by Regulation SCI.",
+                  "label_level": "\u00a7 249.1900.",
+                  "label_description": "Form SCI, for filing notices and reports as required by Regulation SCI.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 723
+                }
+              ],
+              "descendant_range": "249.1900"
+            },
+            {
+              "identifier": "U",
+              "label": "Subpart U\u2014Forms for Registration of Funding Portals",
+              "label_level": "Subpart U",
+              "label_description": "Forms for Registration of Funding Portals",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "4"
+              ],
+              "size": 681,
+              "children": [
+                {
+                  "identifier": "249.2000",
+                  "label": "\u00a7 249.2000 Form Funding Portal.",
+                  "label_level": "\u00a7 249.2000",
+                  "label_description": "Form Funding Portal.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-02-14T11:00:18-0500",
+                  "size": 681
+                }
+              ],
+              "descendant_range": "249.2000"
+            }
+          ],
+          "descendant_range": "249.0-1 \u2013 249.2000"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

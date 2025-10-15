@@ -1,0 +1,194 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17246626,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5974024,
+      "children": [
+        {
+          "identifier": "46",
+          "label": "Part 46\u2014Swap Data Recordkeeping and Reporting Requirements: Pre-Enactment and Transition Swaps",
+          "label_level": "Part 46",
+          "label_description": "Swap Data Recordkeeping and Reporting Requirements: Pre-Enactment and Transition Swaps",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "2"
+          ],
+          "size": 36717,
+          "children": [
+            {
+              "identifier": "46.1",
+              "label": "\u00a7 46.1 Definitions.",
+              "label_level": "\u00a7 46.1",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 4843
+            },
+            {
+              "identifier": "46.2",
+              "label": "\u00a7 46.2 Recordkeeping for pre-enactment swaps and transition swaps.",
+              "label_level": "\u00a7 46.2",
+              "label_description": "Recordkeeping for pre-enactment swaps and transition swaps.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 7796
+            },
+            {
+              "identifier": "46.3",
+              "label": "\u00a7 46.3 Data reporting for pre-enactment swaps and transition swaps.",
+              "label_level": "\u00a7 46.3",
+              "label_description": "Data reporting for pre-enactment swaps and transition swaps.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 6508
+            },
+            {
+              "identifier": "46.4",
+              "label": "\u00a7 46.4 Unique identifiers.",
+              "label_level": "\u00a7 46.4",
+              "label_description": "Unique identifiers.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 2808
+            },
+            {
+              "identifier": "46.5",
+              "label": "\u00a7 46.5 Determination of which counterparty must report.",
+              "label_level": "\u00a7 46.5",
+              "label_description": "Determination of which counterparty must report.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 4243
+            },
+            {
+              "identifier": "46.6",
+              "label": "\u00a7 46.6 Third-party facilitation of data reporting.",
+              "label_level": "\u00a7 46.6",
+              "label_description": "Third-party facilitation of data reporting.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 593
+            },
+            {
+              "identifier": "46.7",
+              "label": "\u00a7 46.7 Reporting to a single swap data repository.",
+              "label_level": "\u00a7 46.7",
+              "label_description": "Reporting to a single swap data repository.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 638
+            },
+            {
+              "identifier": "46.8",
+              "label": "\u00a7 46.8 Data reporting for swaps in a swap asset class not accepted by any swap data repository.",
+              "label_level": "\u00a7 46.8",
+              "label_description": "Data reporting for swaps in a swap asset class not accepted by any swap data repository.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 3240
+            },
+            {
+              "identifier": "46.9",
+              "label": "\u00a7 46.9 Voluntary supplemental reporting.",
+              "label_level": "\u00a7 46.9",
+              "label_description": "Voluntary supplemental reporting.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 2956
+            },
+            {
+              "identifier": "46.10",
+              "label": "\u00a7 46.10 Required data standards.",
+              "label_level": "\u00a7 46.10",
+              "label_description": "Required data standards.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 856
+            },
+            {
+              "identifier": "46.11",
+              "label": "\u00a7 46.11 Reporting of errors and omissions in previously reported data.",
+              "label_level": "\u00a7 46.11",
+              "label_description": "Reporting of errors and omissions in previously reported data.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2021-01-26T21:00:07-0500",
+              "size": 1464
+            },
+            {
+              "identifier": "Appendix 1 to Part 46",
+              "label": "Appendix 1 to Part 46\u2014Tables of Minimum Primary Economic Terms Data For Pre-Enactment and Transition Swaps\n",
+              "label_level": "Appendix 1 to Part 46",
+              "label_description": "Tables of Minimum Primary Economic Terms Data For Pre-Enactment and Transition Swaps\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 772
+            }
+          ],
+          "descendant_range": "46.1 \u2013 46.11"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

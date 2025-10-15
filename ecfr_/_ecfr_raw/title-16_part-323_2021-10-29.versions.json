@@ -1,0 +1,102 @@
+{
+  "content_versions": [
+    {
+      "date": "2021-08-13",
+      "amendment_date": "2021-08-13",
+      "issue_date": "2021-08-13",
+      "identifier": "323.1",
+      "name": "\u00a7 323.1   Definitions.",
+      "part": "323",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2021-08-13",
+      "amendment_date": "2021-08-13",
+      "issue_date": "2021-08-13",
+      "identifier": "323.2",
+      "name": "\u00a7 323.2   Prohibited acts.",
+      "part": "323",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2021-08-13",
+      "amendment_date": "2021-08-13",
+      "issue_date": "2021-08-13",
+      "identifier": "323.3",
+      "name": "\u00a7 323.3   Applicability to mail order advertising.",
+      "part": "323",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2021-08-13",
+      "amendment_date": "2021-08-13",
+      "issue_date": "2021-08-13",
+      "identifier": "323.4",
+      "name": "\u00a7 323.4   Enforcement.",
+      "part": "323",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2021-08-13",
+      "amendment_date": "2021-08-13",
+      "issue_date": "2021-08-13",
+      "identifier": "323.5",
+      "name": "\u00a7 323.5   Relation to Federal and State laws.",
+      "part": "323",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2021-08-13",
+      "amendment_date": "2021-08-13",
+      "issue_date": "2021-08-13",
+      "identifier": "323.6",
+      "name": "\u00a7 323.6   Exemptions.",
+      "part": "323",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    },
+    {
+      "date": "2021-10-29",
+      "amendment_date": "2021-10-29",
+      "issue_date": "2021-10-29",
+      "identifier": "323.6",
+      "name": "\u00a7 323.6   Exemptions.",
+      "part": "323",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "16",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "16",
+    "part": "323",
+    "result_count": "7",
+    "latest_amendment_date": "2021-10-29",
+    "latest_issue_date": "2021-10-29"
+  }
+}

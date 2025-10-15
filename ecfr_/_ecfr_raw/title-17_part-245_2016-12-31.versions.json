@@ -1,0 +1,76 @@
+{
+  "content_versions": [
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "245.100",
+      "name": "\u00a7 245.100   Definitions.",
+      "part": "245",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "245.101",
+      "name": "\u00a7 245.101   Prohibition of insider trading during pension fund blackout periods.",
+      "part": "245",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "245.102",
+      "name": "\u00a7 245.102   Exceptions to definition of blackout period.",
+      "part": "245",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "245.103",
+      "name": "\u00a7 245.103   Issuer right of recovery; right of action by equity security owner.",
+      "part": "245",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    },
+    {
+      "date": "2016-12-31",
+      "amendment_date": "2016-12-31",
+      "issue_date": "2016-12-31",
+      "identifier": "245.104",
+      "name": "\u00a7 245.104   Notice.",
+      "part": "245",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "17",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "17",
+    "part": "245",
+    "result_count": "5",
+    "latest_amendment_date": "2016-12-31",
+    "latest_issue_date": "2016-12-31"
+  }
+}

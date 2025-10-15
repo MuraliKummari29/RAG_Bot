@@ -1,0 +1,547 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36890178,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5125081,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4291252,
+          "children": [
+            {
+              "identifier": "329",
+              "label": "Part 329 - Liquidity Risk Measurement Standards",
+              "label_level": "Part 329",
+              "label_description": "Liquidity Risk Measurement Standards",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "5"
+              ],
+              "size": 182553,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - General Provisions",
+                  "label_level": "Subpart A",
+                  "label_description": "General Provisions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 52626,
+                  "children": [
+                    {
+                      "identifier": "329.1",
+                      "label": "\u00a7 329.1 Purpose and applicability.",
+                      "label_level": "\u00a7 329.1",
+                      "label_description": "Purpose and applicability.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-07-02T22:10:04-0400",
+                      "size": 1753
+                    },
+                    {
+                      "identifier": "329.2",
+                      "label": "\u00a7 329.2 Reservation of authority.",
+                      "label_level": "\u00a7 329.2",
+                      "label_description": "Reservation of authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-07-02T22:10:04-0400",
+                      "size": 1789
+                    },
+                    {
+                      "identifier": "329.3",
+                      "label": "\u00a7 329.3 Definitions.",
+                      "label_level": "\u00a7 329.3",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-03-29T22:00:08-0400",
+                      "size": 45153
+                    },
+                    {
+                      "identifier": "329.4",
+                      "label": "\u00a7 329.4 Certain operational requirements.",
+                      "label_level": "\u00a7 329.4",
+                      "label_description": "Certain operational requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-03-29T22:00:08-0400",
+                      "size": 3931
+                    }
+                  ],
+                  "descendant_range": "329.1 \u2013 329.4"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Liquidity Coverage Ratio",
+                  "label_level": "Subpart B",
+                  "label_description": "Liquidity Coverage Ratio",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 1443,
+                  "children": [
+                    {
+                      "identifier": "329.10",
+                      "label": "\u00a7 329.10 Liquidity coverage ratio.",
+                      "label_level": "\u00a7 329.10",
+                      "label_description": "Liquidity coverage ratio.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 1443
+                    }
+                  ],
+                  "descendant_range": "329.10"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - High-Quality Liquid Assets",
+                  "label_level": "Subpart C",
+                  "label_description": "High-Quality Liquid Assets",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 19688,
+                  "children": [
+                    {
+                      "identifier": "329.20",
+                      "label": "\u00a7 329.20 High-quality liquid asset criteria.",
+                      "label_level": "\u00a7 329.20",
+                      "label_description": "High-quality liquid asset criteria.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-03-29T22:00:08-0400",
+                      "size": 7326
+                    },
+                    {
+                      "identifier": "329.21",
+                      "label": "\u00a7 329.21 High-quality liquid asset amount.",
+                      "label_level": "\u00a7 329.21",
+                      "label_description": "High-quality liquid asset amount.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-02-22T21:00:13-0500",
+                      "size": 5501
+                    },
+                    {
+                      "identifier": "329.22",
+                      "label": "\u00a7 329.22 Requirements for eligible high-quality liquid assets.",
+                      "label_level": "\u00a7 329.22",
+                      "label_description": "Requirements for eligible high-quality liquid assets.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-05-10T22:00:11-0400",
+                      "size": 6861
+                    }
+                  ],
+                  "descendant_range": "329.20 \u2013 329.22"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D - Total Net Cash Outflow",
+                  "label_level": "Subpart D",
+                  "label_description": "Total Net Cash Outflow",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 56749,
+                  "children": [
+                    {
+                      "identifier": "329.30",
+                      "label": "\u00a7 329.30 Total net cash outflow amount.",
+                      "label_level": "\u00a7 329.30",
+                      "label_description": "Total net cash outflow amount.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-07-02T22:10:04-0400",
+                      "size": 7415
+                    },
+                    {
+                      "identifier": "329.31",
+                      "label": "\u00a7 329.31 Determining maturity.",
+                      "label_level": "\u00a7 329.31",
+                      "label_description": "Determining maturity.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-07-02T22:10:04-0400",
+                      "size": 6060
+                    },
+                    {
+                      "identifier": "329.32",
+                      "label": "\u00a7 329.32 Outflow amounts.",
+                      "label_level": "\u00a7 329.32",
+                      "label_description": "Outflow amounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-03-29T22:00:08-0400",
+                      "size": 29344
+                    },
+                    {
+                      "identifier": "329.33",
+                      "label": "\u00a7 329.33 Inflow amounts.",
+                      "label_level": "\u00a7 329.33",
+                      "label_description": "Inflow amounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 12686
+                    },
+                    {
+                      "identifier": "329.34",
+                      "label": "\u00a7 329.34 Cash flows related to Covered Federal Reserve Facility Funding.",
+                      "label_level": "\u00a7 329.34",
+                      "label_description": "Cash flows related to Covered Federal Reserve Facility Funding.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2020-05-07T20:30:05-0400",
+                      "size": 1244
+                    }
+                  ],
+                  "descendant_range": "329.30 \u2013 329.34"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E - Liquidity Coverage Shortfall",
+                  "label_level": "Subpart E",
+                  "label_description": "Liquidity Coverage Shortfall",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 3013,
+                  "children": [
+                    {
+                      "identifier": "329.40",
+                      "label": "\u00a7 329.40 Liquidity coverage shortfall: Supervisory framework.",
+                      "label_level": "\u00a7 329.40",
+                      "label_description": "Liquidity coverage shortfall: Supervisory framework.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-05-10T22:00:11-0400",
+                      "size": 3013
+                    }
+                  ],
+                  "descendant_range": "329.40"
+                },
+                {
+                  "identifier": "F",
+                  "label": "Subpart F - Transitions",
+                  "label_level": "Subpart F",
+                  "label_description": "Transitions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 3349,
+                  "children": [
+                    {
+                      "identifier": "329.50",
+                      "label": "\u00a7 329.50 Transitions.",
+                      "label_level": "\u00a7 329.50",
+                      "label_description": "Transitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2020-01-03T03:30:19-0500",
+                      "size": 3349
+                    }
+                  ],
+                  "descendant_range": "329.50"
+                },
+                {
+                  "identifier": "G-J",
+                  "label": "Subparts G-J [Reserved]",
+                  "label_level": "Subparts G-J",
+                  "label_description": "Subparts G-J [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "K",
+                  "label": "Subpart K - Net Stable Funding Ratio",
+                  "label_level": "Subpart K",
+                  "label_description": "Net Stable Funding Ratio",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 40601,
+                  "children": [
+                    {
+                      "identifier": "329.100",
+                      "label": "\u00a7 329.100 Net stable funding ratio.",
+                      "label_level": "\u00a7 329.100",
+                      "label_description": "Net stable funding ratio.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-03-29T22:00:08-0400",
+                      "size": 925
+                    },
+                    {
+                      "identifier": "329.101",
+                      "label": "\u00a7 329.101 Determining maturity.",
+                      "label_level": "\u00a7 329.101",
+                      "label_description": "Determining maturity.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-07-02T22:10:04-0400",
+                      "size": 1550
+                    },
+                    {
+                      "identifier": "329.102",
+                      "label": "\u00a7 329.102 Rules of construction.",
+                      "label_level": "\u00a7 329.102",
+                      "label_description": "Rules of construction.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-07-02T22:10:04-0400",
+                      "size": 1952
+                    },
+                    {
+                      "identifier": "329.103",
+                      "label": "\u00a7 329.103 Calculation of available stable funding amount.",
+                      "label_level": "\u00a7 329.103",
+                      "label_description": "Calculation of available stable funding amount.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-07-02T22:10:04-0400",
+                      "size": 574
+                    },
+                    {
+                      "identifier": "329.104",
+                      "label": "\u00a7 329.104 ASF factors.",
+                      "label_level": "\u00a7 329.104",
+                      "label_description": "ASF factors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-07-02T22:10:04-0400",
+                      "size": 7107
+                    },
+                    {
+                      "identifier": "329.105",
+                      "label": "\u00a7 329.105 Calculation of required stable funding amount.",
+                      "label_level": "\u00a7 329.105",
+                      "label_description": "Calculation of required stable funding amount.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-03-29T22:00:08-0400",
+                      "size": 5433
+                    },
+                    {
+                      "identifier": "329.106",
+                      "label": "\u00a7 329.106 RSF factors.",
+                      "label_level": "\u00a7 329.106",
+                      "label_description": "RSF factors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-07-02T22:10:04-0400",
+                      "size": 11272
+                    },
+                    {
+                      "identifier": "329.107",
+                      "label": "\u00a7 329.107 Calculation of NSFR derivatives amounts.",
+                      "label_level": "\u00a7 329.107",
+                      "label_description": "Calculation of NSFR derivatives amounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-07-02T22:10:04-0400",
+                      "size": 8323
+                    },
+                    {
+                      "identifier": "329.108",
+                      "label": "\u00a7 329.108 Funding related to Covered Federal Reserve Facility Funding.",
+                      "label_level": "\u00a7 329.108",
+                      "label_description": "Funding related to Covered Federal Reserve Facility Funding.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-07-02T22:10:04-0400",
+                      "size": 1345
+                    },
+                    {
+                      "identifier": "329.109",
+                      "label": "\u00a7 329.109 Rules for consolidation.",
+                      "label_level": "\u00a7 329.109",
+                      "label_description": "Rules for consolidation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-07-02T22:10:04-0400",
+                      "size": 2120
+                    }
+                  ],
+                  "descendant_range": "329.100 \u2013 329.109"
+                },
+                {
+                  "identifier": "L",
+                  "label": "Subpart L - Net Stable Funding Shortfall",
+                  "label_level": "Subpart L",
+                  "label_description": "Net Stable Funding Shortfall",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 2634,
+                  "children": [
+                    {
+                      "identifier": "329.110",
+                      "label": "\u00a7 329.110 NSFR shortfall: supervisory framework.",
+                      "label_level": "\u00a7 329.110",
+                      "label_description": "NSFR shortfall: supervisory framework.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2022-03-29T22:00:08-0400",
+                      "size": 2634
+                    }
+                  ],
+                  "descendant_range": "329.110"
+                },
+                {
+                  "identifier": "M",
+                  "label": "Subpart M - Transitions",
+                  "label_level": "Subpart M",
+                  "label_description": "Transitions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "5"
+                  ],
+                  "size": 2450,
+                  "children": [
+                    {
+                      "identifier": "329.120",
+                      "label": "\u00a7 329.120 Transitions.",
+                      "label_level": "\u00a7 329.120",
+                      "label_description": "Transitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "5"
+                      ],
+                      "received_on": "2021-07-02T22:10:04-0400",
+                      "size": 2450
+                    }
+                  ],
+                  "descendant_range": "329.120"
+                }
+              ],
+              "descendant_range": "329.1 \u2013 329.120"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

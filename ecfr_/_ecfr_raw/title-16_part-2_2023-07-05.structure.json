@@ -1,0 +1,437 @@
+{
+  "identifier": "16",
+  "label": "Title 16\u2014Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6655119,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Federal Trade Commission",
+      "label_level": " Chapter I",
+      "label_description": "Federal Trade Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2974190,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Organization, Procedures and Rules of Practice",
+          "label_level": "Subchapter A",
+          "label_description": "Organization, Procedures and Rules of Practice",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 709995,
+          "children": [
+            {
+              "identifier": "2",
+              "label": "Part 2\u2014Nonadjudicative Procedures",
+              "label_level": "Part 2",
+              "label_description": "Nonadjudicative Procedures",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "1"
+              ],
+              "size": 72573,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014Inquiries; Investigations; Compulsory Processes",
+                  "label_level": "Subpart A",
+                  "label_description": "Inquiries; Investigations; Compulsory Processes",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "1"
+                  ],
+                  "size": 44771,
+                  "children": [
+                    {
+                      "identifier": "2.1",
+                      "label": "\u00a7 2.1 How initiated.",
+                      "label_level": "\u00a7 2.1",
+                      "label_description": "How initiated.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1687
+                    },
+                    {
+                      "identifier": "2.2",
+                      "label": "\u00a7 2.2 Complaint or request for Commission action.",
+                      "label_level": "\u00a7 2.2",
+                      "label_description": "Complaint or request for Commission action.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1911
+                    },
+                    {
+                      "identifier": "2.3",
+                      "label": "\u00a7 2.3 Policy as to private controversies.",
+                      "label_level": "\u00a7 2.3",
+                      "label_description": "Policy as to private controversies.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 525
+                    },
+                    {
+                      "identifier": "2.4",
+                      "label": "\u00a7 2.4 Investigational policy.",
+                      "label_level": "\u00a7 2.4",
+                      "label_description": "Investigational policy.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 980
+                    },
+                    {
+                      "identifier": "2.5",
+                      "label": "\u00a7 2.5 By whom conducted.",
+                      "label_level": "\u00a7 2.5",
+                      "label_description": "By whom conducted.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 869
+                    },
+                    {
+                      "identifier": "2.6",
+                      "label": "\u00a7 2.6 Notification of purpose.",
+                      "label_level": "\u00a7 2.6",
+                      "label_description": "Notification of purpose.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 958
+                    },
+                    {
+                      "identifier": "2.7",
+                      "label": "\u00a7 2.7 Compulsory process in investigations.",
+                      "label_level": "\u00a7 2.7",
+                      "label_description": "Compulsory process in investigations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2023-07-06T19:40:08-0400",
+                      "size": 12985
+                    },
+                    {
+                      "identifier": "2.8",
+                      "label": "\u00a7 2.8 [Reserved]",
+                      "label_level": "\u00a7 2.8",
+                      "label_description": "\u00a7 2.8 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 208
+                    },
+                    {
+                      "identifier": "2.9",
+                      "label": "\u00a7 2.9 Rights of witnesses in investigations.",
+                      "label_level": "\u00a7 2.9",
+                      "label_description": "Rights of witnesses in investigations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 4501
+                    },
+                    {
+                      "identifier": "2.10",
+                      "label": "\u00a7 2.10 Petitions to limit or quash Commission compulsory process.",
+                      "label_level": "\u00a7 2.10",
+                      "label_description": "Petitions to limit or quash Commission compulsory process.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2023-07-06T19:40:08-0400",
+                      "size": 5152
+                    },
+                    {
+                      "identifier": "2.11",
+                      "label": "\u00a7 2.11 Withholding requested material.",
+                      "label_level": "\u00a7 2.11",
+                      "label_description": "Withholding requested material.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 6008
+                    },
+                    {
+                      "identifier": "2.12",
+                      "label": "\u00a7 2.12 [Reserved]",
+                      "label_level": "\u00a7 2.12",
+                      "label_description": "\u00a7 2.12 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 212
+                    },
+                    {
+                      "identifier": "2.13",
+                      "label": "\u00a7 2.13 Noncompliance with compulsory processes.",
+                      "label_level": "\u00a7 2.13",
+                      "label_description": "Noncompliance with compulsory processes.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2355
+                    },
+                    {
+                      "identifier": "2.14",
+                      "label": "\u00a7 2.14 Disposition.",
+                      "label_level": "\u00a7 2.14",
+                      "label_description": "Disposition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1694
+                    },
+                    {
+                      "identifier": "2.15",
+                      "label": "\u00a7 2.15 Orders requiring witnesses to testify or provide other information and granting immunity.",
+                      "label_level": "\u00a7 2.15",
+                      "label_description": "Orders requiring witnesses to testify or provide other information and granting immunity.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1772
+                    },
+                    {
+                      "identifier": "2.16",
+                      "label": "\u00a7 2.16 Custodians.",
+                      "label_level": "\u00a7 2.16",
+                      "label_description": "Custodians.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2215
+                    },
+                    {
+                      "identifier": "2.17",
+                      "label": "\u00a7 2.17 Statutory delays of notifications and prohibitions of disclosure.",
+                      "label_level": "\u00a7 2.17",
+                      "label_description": "Statutory delays of notifications and prohibitions of disclosure.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 739
+                    }
+                  ],
+                  "descendant_range": "2.1 \u2013 2.17"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Petitions Filed Under Section 7A of the Clayton Act, as Amended, for Review of Requests for Additional Information or Documentary Material",
+                  "label_level": "Subpart B",
+                  "label_description": "Petitions Filed Under Section 7A of the Clayton Act, as Amended, for Review of Requests for Additional Information or Documentary Material",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "1"
+                  ],
+                  "size": 4897,
+                  "children": [
+                    {
+                      "identifier": "2.20",
+                      "label": "\u00a7 2.20 Petitions for review of requests for additional information or documentary material.",
+                      "label_level": "\u00a7 2.20",
+                      "label_description": "Petitions for review of requests for additional information or documentary material.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2023-04-12T10:30:13-0400",
+                      "size": 4897
+                    }
+                  ],
+                  "descendant_range": "2.20"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Consent Order Procedure",
+                  "label_level": "Subpart C",
+                  "label_description": "Consent Order Procedure",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "1"
+                  ],
+                  "size": 7595,
+                  "children": [
+                    {
+                      "identifier": "2.31",
+                      "label": "\u00a7 2.31 Opportunity to submit a proposed consent order.",
+                      "label_level": "\u00a7 2.31",
+                      "label_description": "Opportunity to submit a proposed consent order.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1013
+                    },
+                    {
+                      "identifier": "2.32",
+                      "label": "\u00a7 2.32 Agreement.",
+                      "label_level": "\u00a7 2.32",
+                      "label_description": "Agreement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 2128
+                    },
+                    {
+                      "identifier": "2.33",
+                      "label": "\u00a7 2.33 Compliance procedure.",
+                      "label_level": "\u00a7 2.33",
+                      "label_description": "Compliance procedure.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 1009
+                    },
+                    {
+                      "identifier": "2.34",
+                      "label": "\u00a7 2.34 Disposition.",
+                      "label_level": "\u00a7 2.34",
+                      "label_description": "Disposition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 3445
+                    }
+                  ],
+                  "descendant_range": "2.31 \u2013 2.34"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014Reports of Compliance",
+                  "label_level": "Subpart D",
+                  "label_description": "Reports of Compliance",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "1"
+                  ],
+                  "size": 11938,
+                  "children": [
+                    {
+                      "identifier": "2.41",
+                      "label": "\u00a7 2.41 General compliance obligations and specific obligations regarding acquisitions and divestitures.",
+                      "label_level": "\u00a7 2.41",
+                      "label_description": "General compliance obligations and specific obligations regarding acquisitions and divestitures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2019-02-14T16:40:04-0500",
+                      "size": 11938
+                    }
+                  ],
+                  "descendant_range": "2.41"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E\u2014Requests To Reopen",
+                  "label_level": "Subpart E",
+                  "label_description": "Requests To Reopen",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "1"
+                  ],
+                  "size": 3372,
+                  "children": [
+                    {
+                      "identifier": "2.51",
+                      "label": "\u00a7 2.51 Requests to reopen.",
+                      "label_level": "\u00a7 2.51",
+                      "label_description": "Requests to reopen.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "1"
+                      ],
+                      "received_on": "2017-01-03T00:00:00-0500",
+                      "size": 3372
+                    }
+                  ],
+                  "descendant_range": "2.51"
+                }
+              ],
+              "descendant_range": "2.1 \u2013 2.51"
+            }
+          ],
+          "descendant_range": "0 \u2013 16"
+        }
+      ],
+      "descendant_range": "0 \u2013 999"
+    }
+  ]
+}

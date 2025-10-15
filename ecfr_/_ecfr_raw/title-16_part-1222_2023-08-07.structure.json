@@ -1,0 +1,76 @@
+{
+  "identifier": "16",
+  "label": "Title 16\u2014Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6685503,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3680364,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Consumer Product Safety Act Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Consumer Product Safety Act Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1467726,
+          "children": [
+            {
+              "identifier": "1222",
+              "label": "Part 1222\u2014Safety Standard for Bedside Sleepers",
+              "label_level": "Part 1222",
+              "label_description": "Safety Standard for Bedside Sleepers",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 2161,
+              "children": [
+                {
+                  "identifier": "1222.1",
+                  "label": "\u00a7 1222.1 Scope.",
+                  "label_level": "\u00a7 1222.1",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-03T00:00:00-0500",
+                  "size": 302
+                },
+                {
+                  "identifier": "1222.2",
+                  "label": "\u00a7 1222.2 Requirements for bedside sleepers.",
+                  "label_level": "\u00a7 1222.2",
+                  "label_description": "Requirements for bedside sleepers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-08-08T19:50:18-0400",
+                  "size": 1859
+                }
+              ],
+              "descendant_range": "1222.1 \u2013 1222.2"
+            }
+          ],
+          "descendant_range": "1101 \u2013 1460"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}

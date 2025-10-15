@@ -1,0 +1,220 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39748432,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8198278,
+      "children": [
+        {
+          "identifier": "1080",
+          "label": "Part 1080\u2014Rules Relating to Investigations",
+          "label_level": "Part 1080",
+          "label_description": "Rules Relating to Investigations",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "9"
+          ],
+          "size": 29681,
+          "children": [
+            {
+              "identifier": "1080.1",
+              "label": "\u00a7 1080.1 Scope.",
+              "label_level": "\u00a7 1080.1",
+              "label_description": "Scope.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 351
+            },
+            {
+              "identifier": "1080.2",
+              "label": "\u00a7 1080.2 Definitions.",
+              "label_level": "\u00a7 1080.2",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2024-12-02T18:40:36-0500",
+              "size": 2266
+            },
+            {
+              "identifier": "1080.3",
+              "label": "\u00a7 1080.3 Policy as to private controversies.",
+              "label_level": "\u00a7 1080.3",
+              "label_description": "Policy as to private controversies.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 501
+            },
+            {
+              "identifier": "1080.4",
+              "label": "\u00a7 1080.4 Initiating and conducting investigations.",
+              "label_level": "\u00a7 1080.4",
+              "label_description": "Initiating and conducting investigations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2024-12-02T18:40:36-0500",
+              "size": 809
+            },
+            {
+              "identifier": "1080.5",
+              "label": "\u00a7 1080.5 Notification of purpose.",
+              "label_level": "\u00a7 1080.5",
+              "label_description": "Notification of purpose.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 607
+            },
+            {
+              "identifier": "1080.6",
+              "label": "\u00a7 1080.6 Civil investigative demands.",
+              "label_level": "\u00a7 1080.6",
+              "label_description": "Civil investigative demands.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2024-12-02T18:40:36-0500",
+              "size": 10464
+            },
+            {
+              "identifier": "1080.7",
+              "label": "\u00a7 1080.7 Investigational hearings.",
+              "label_level": "\u00a7 1080.7",
+              "label_description": "Investigational hearings.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2187
+            },
+            {
+              "identifier": "1080.8",
+              "label": "\u00a7 1080.8 Withholding requested material.",
+              "label_level": "\u00a7 1080.8",
+              "label_description": "Withholding requested material.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2888
+            },
+            {
+              "identifier": "1080.9",
+              "label": "\u00a7 1080.9 Rights of witnesses in investigations.",
+              "label_level": "\u00a7 1080.9",
+              "label_description": "Rights of witnesses in investigations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 4912
+            },
+            {
+              "identifier": "1080.10",
+              "label": "\u00a7 1080.10 Noncompliance with civil investigative demands.",
+              "label_level": "\u00a7 1080.10",
+              "label_description": "Noncompliance with civil investigative demands.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2024-12-02T18:40:36-0500",
+              "size": 1193
+            },
+            {
+              "identifier": "1080.11",
+              "label": "\u00a7 1080.11 Disposition.",
+              "label_level": "\u00a7 1080.11",
+              "label_description": "Disposition.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2024-12-02T18:40:36-0500",
+              "size": 1072
+            },
+            {
+              "identifier": "1080.12",
+              "label": "\u00a7 1080.12 Orders requiring witnesses to testify or provide other information and granting immunity.",
+              "label_level": "\u00a7 1080.12",
+              "label_description": "Orders requiring witnesses to testify or provide other information and granting immunity.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 554
+            },
+            {
+              "identifier": "1080.13",
+              "label": "\u00a7 1080.13 Custodians.",
+              "label_level": "\u00a7 1080.13",
+              "label_description": "Custodians.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1016
+            },
+            {
+              "identifier": "1080.14",
+              "label": "\u00a7 1080.14 Confidential treatment of demand material and non-public nature of investigations.",
+              "label_level": "\u00a7 1080.14",
+              "label_description": "Confidential treatment of demand material and non-public nature of investigations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 861
+            }
+          ],
+          "descendant_range": "1080.1 \u2013 1080.14"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

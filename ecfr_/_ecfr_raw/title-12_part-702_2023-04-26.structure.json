@@ -1,0 +1,812 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37383973,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII\u2014National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2857074,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2598186,
+          "children": [
+            {
+              "identifier": "702",
+              "label": "Part 702\u2014Capital Adequacy",
+              "label_level": "Part 702",
+              "label_description": "Capital Adequacy",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 269709,
+              "children": [
+                {
+                  "identifier": "702.1",
+                  "label": "\u00a7 702.1 Authority, purpose, scope, and other supervisory authority.",
+                  "label_level": "\u00a7 702.1",
+                  "label_description": "Authority, purpose, scope, and other supervisory authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2022-01-05T01:10:06-0500",
+                  "size": 2870
+                },
+                {
+                  "identifier": "702.2",
+                  "label": "\u00a7 702.2 Definitions.",
+                  "label_level": "\u00a7 702.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2022-01-05T01:10:06-0500",
+                  "size": 32647
+                },
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014Prompt Corrective Action",
+                  "label_level": "Subpart A",
+                  "label_description": "Prompt Corrective Action",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 84346,
+                  "children": [
+                    {
+                      "identifier": "702.101",
+                      "label": "\u00a7 702.101 Capital measures, capital adequacy, effective date of classification, and notice to NCUA.",
+                      "label_level": "\u00a7 702.101",
+                      "label_description": "Capital measures, capital adequacy, effective date of classification, and notice to NCUA.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 2702
+                    },
+                    {
+                      "identifier": "702.102",
+                      "label": "\u00a7 702.102 Capital classification.",
+                      "label_level": "\u00a7 702.102",
+                      "label_description": "Capital classification.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 7203
+                    },
+                    {
+                      "identifier": "702.103",
+                      "label": "\u00a7 702.103 Applicability of risk-based capital measures.",
+                      "label_level": "\u00a7 702.103",
+                      "label_description": "Applicability of risk-based capital measures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 856
+                    },
+                    {
+                      "identifier": "702.104",
+                      "label": "\u00a7 702.104 Risk-based capital ratio.",
+                      "label_level": "\u00a7 702.104",
+                      "label_description": "Risk-based capital ratio.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 21656
+                    },
+                    {
+                      "identifier": "702.105",
+                      "label": "\u00a7 702.105 Derivative contracts.",
+                      "label_level": "\u00a7 702.105",
+                      "label_description": "Derivative contracts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 14058
+                    },
+                    {
+                      "identifier": "702.106",
+                      "label": "\u00a7 702.106 Prompt corrective action for adequately capitalized credit unions.",
+                      "label_level": "\u00a7 702.106",
+                      "label_description": "Prompt corrective action for adequately capitalized credit unions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2800
+                    },
+                    {
+                      "identifier": "702.107",
+                      "label": "\u00a7 702.107 Prompt corrective action for undercapitalized credit unions.",
+                      "label_level": "\u00a7 702.107",
+                      "label_description": "Prompt corrective action for undercapitalized credit unions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 6264
+                    },
+                    {
+                      "identifier": "702.108",
+                      "label": "\u00a7 702.108 Prompt corrective action for significantly undercapitalized credit unions.",
+                      "label_level": "\u00a7 702.108",
+                      "label_description": "Prompt corrective action for significantly undercapitalized credit unions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4928
+                    },
+                    {
+                      "identifier": "702.109",
+                      "label": "\u00a7 702.109 Prompt corrective action for critically undercapitalized credit unions.",
+                      "label_level": "\u00a7 702.109",
+                      "label_description": "Prompt corrective action for critically undercapitalized credit unions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 10239
+                    },
+                    {
+                      "identifier": "702.110",
+                      "label": "\u00a7 702.110 Consultation with state officials on proposed prompt corrective action.",
+                      "label_level": "\u00a7 702.110",
+                      "label_description": "Consultation with state officials on proposed prompt corrective action.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2396
+                    },
+                    {
+                      "identifier": "702.111",
+                      "label": "\u00a7 702.111 Net worth restoration plans (NWRP).",
+                      "label_level": "\u00a7 702.111",
+                      "label_description": "Net worth restoration plans (NWRP).",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 7868
+                    },
+                    {
+                      "identifier": "702.112",
+                      "label": "\u00a7 702.112 Reserves.",
+                      "label_level": "\u00a7 702.112",
+                      "label_description": "Reserves.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 421
+                    },
+                    {
+                      "identifier": "702.113",
+                      "label": "\u00a7 702.113 Full and fair disclosure of financial condition.",
+                      "label_level": "\u00a7 702.113",
+                      "label_description": "Full and fair disclosure of financial condition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 2049
+                    },
+                    {
+                      "identifier": "702.114",
+                      "label": "\u00a7 702.114 Payment of dividends.",
+                      "label_level": "\u00a7 702.114",
+                      "label_description": "Payment of dividends.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 906
+                    }
+                  ],
+                  "descendant_range": "702.101 \u2013 702.114"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014Alternative Prompt Corrective Action for New Credit Unions",
+                  "label_level": "Subpart B",
+                  "label_description": "Alternative Prompt Corrective Action for New Credit Unions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 26514,
+                  "children": [
+                    {
+                      "identifier": "702.201",
+                      "label": "\u00a7 702.201 Scope and definition.",
+                      "label_level": "\u00a7 702.201",
+                      "label_description": "Scope and definition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 1645
+                    },
+                    {
+                      "identifier": "702.202",
+                      "label": "\u00a7 702.202 Net worth categories for new credit unions.",
+                      "label_level": "\u00a7 702.202",
+                      "label_description": "Net worth categories for new credit unions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3747
+                    },
+                    {
+                      "identifier": "702.203",
+                      "label": "\u00a7 702.203 Prompt corrective action for adequately capitalized new credit unions.",
+                      "label_level": "\u00a7 702.203",
+                      "label_description": "Prompt corrective action for adequately capitalized new credit unions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 638
+                    },
+                    {
+                      "identifier": "702.204",
+                      "label": "\u00a7 702.204 Prompt corrective action for moderately capitalized, marginally capitalized, or minimally capitalized new credit unions.",
+                      "label_level": "\u00a7 702.204",
+                      "label_description": "Prompt corrective action for moderately capitalized, marginally capitalized, or minimally capitalized new credit unions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 2467
+                    },
+                    {
+                      "identifier": "702.205",
+                      "label": "\u00a7 702.205 Prompt corrective action for uncapitalized new credit unions.",
+                      "label_level": "\u00a7 702.205",
+                      "label_description": "Prompt corrective action for uncapitalized new credit unions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3571
+                    },
+                    {
+                      "identifier": "702.206",
+                      "label": "\u00a7 702.206 Revised business plans (RBP) for new credit unions.",
+                      "label_level": "\u00a7 702.206",
+                      "label_description": "Revised business plans (RBP) for new credit unions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 5841
+                    },
+                    {
+                      "identifier": "702.207",
+                      "label": "\u00a7 702.207 Consideration of Subordinated Debt and Grandfathered Secondary Capital for new credit unions.",
+                      "label_level": "\u00a7 702.207",
+                      "label_description": "Consideration of Subordinated Debt and Grandfathered Secondary Capital for new credit unions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3890
+                    },
+                    {
+                      "identifier": "702.208",
+                      "label": "\u00a7 702.208 Incentives for new credit unions.",
+                      "label_level": "\u00a7 702.208",
+                      "label_description": "Incentives for new credit unions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 988
+                    },
+                    {
+                      "identifier": "702.209",
+                      "label": "\u00a7 702.209 Reserves.",
+                      "label_level": "\u00a7 702.209",
+                      "label_description": "Reserves.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 521
+                    },
+                    {
+                      "identifier": "702.210",
+                      "label": "\u00a7 702.210 Full and fair disclosure of financial condition.",
+                      "label_level": "\u00a7 702.210",
+                      "label_description": "Full and fair disclosure of financial condition.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 2196
+                    },
+                    {
+                      "identifier": "702.211",
+                      "label": "\u00a7 702.211 Payment of dividends.",
+                      "label_level": "\u00a7 702.211",
+                      "label_description": "Payment of dividends.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 1010
+                    }
+                  ],
+                  "descendant_range": "702.201 \u2013 702.211"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C\u2014Capital Planning and Stress Testing",
+                  "label_level": "Subpart C",
+                  "label_description": "Capital Planning and Stress Testing",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 19533,
+                  "children": [
+                    {
+                      "identifier": "702.301",
+                      "label": "\u00a7 702.301 Authority, purpose, and reservation of authority.",
+                      "label_level": "\u00a7 702.301",
+                      "label_description": "Authority, purpose, and reservation of authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 1244
+                    },
+                    {
+                      "identifier": "702.302",
+                      "label": "\u00a7 702.302 Definitions.",
+                      "label_level": "\u00a7 702.302",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4042
+                    },
+                    {
+                      "identifier": "702.303",
+                      "label": "\u00a7 702.303 Capital policy.",
+                      "label_level": "\u00a7 702.303",
+                      "label_description": "Capital policy.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 2529
+                    },
+                    {
+                      "identifier": "702.304",
+                      "label": "\u00a7 702.304 Capital planning.",
+                      "label_level": "\u00a7 702.304",
+                      "label_description": "Capital planning.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 4042
+                    },
+                    {
+                      "identifier": "702.305",
+                      "label": "\u00a7 702.305 NCUA action on capital plans.",
+                      "label_level": "\u00a7 702.305",
+                      "label_description": "NCUA action on capital plans.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 3201
+                    },
+                    {
+                      "identifier": "702.306",
+                      "label": "\u00a7 702.306 Annual supervisory stress testing.",
+                      "label_level": "\u00a7 702.306",
+                      "label_description": "Annual supervisory stress testing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4475
+                    }
+                  ],
+                  "descendant_range": "702.301 \u2013 702.306"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D\u2014Subordinated Debt, Grandfathered Secondary Capital, and Regulatory Capital",
+                  "label_level": "Subpart D",
+                  "label_description": "Subordinated Debt, Grandfathered Secondary Capital, and Regulatory Capital",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 92120,
+                  "children": [
+                    {
+                      "identifier": "702.401",
+                      "label": "\u00a7 702.401 Purpose and scope.",
+                      "label_level": "\u00a7 702.401",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-04-27T21:50:17-0400",
+                      "size": 1954
+                    },
+                    {
+                      "identifier": "702.402",
+                      "label": "\u00a7 702.402 Definitions.",
+                      "label_level": "\u00a7 702.402",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-04-27T21:50:17-0400",
+                      "size": 6385
+                    },
+                    {
+                      "identifier": "702.403",
+                      "label": "\u00a7 702.403 Eligibility.",
+                      "label_level": "\u00a7 702.403",
+                      "label_description": "Eligibility.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 1868
+                    },
+                    {
+                      "identifier": "702.404",
+                      "label": "\u00a7 702.404 Requirements of the Subordinated Debt Note.",
+                      "label_level": "\u00a7 702.404",
+                      "label_description": "Requirements of the Subordinated Debt Note.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-04-27T21:50:17-0400",
+                      "size": 7548
+                    },
+                    {
+                      "identifier": "702.405",
+                      "label": "\u00a7 702.405 Disclosures.",
+                      "label_level": "\u00a7 702.405",
+                      "label_description": "Disclosures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 5066
+                    },
+                    {
+                      "identifier": "702.406",
+                      "label": "\u00a7 702.406 Requirements related to the offer, sale, and issuance of Subordinated Debt Notes.",
+                      "label_level": "\u00a7 702.406",
+                      "label_description": "Requirements related to the offer, sale, and issuance of Subordinated Debt Notes.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-05-24T22:10:07-0400",
+                      "size": 14910
+                    },
+                    {
+                      "identifier": "702.407",
+                      "label": "\u00a7 702.407 Discounting of amount treated as Regulatory Capital.",
+                      "label_level": "\u00a7 702.407",
+                      "label_description": "Discounting of amount treated as Regulatory Capital.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 1691
+                    },
+                    {
+                      "identifier": "702.408",
+                      "label": "\u00a7 702.408 Preapproval to issue Subordinated Debt.",
+                      "label_level": "\u00a7 702.408",
+                      "label_description": "Preapproval to issue Subordinated Debt.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-04-27T21:50:17-0400",
+                      "size": 22508
+                    },
+                    {
+                      "identifier": "702.409",
+                      "label": "\u00a7 702.409 Preapproval for federally insured, state-chartered credit unions to issue Subordinated Debt.",
+                      "label_level": "\u00a7 702.409",
+                      "label_description": "Preapproval for federally insured, state-chartered credit unions to issue Subordinated Debt.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-04-27T21:50:17-0400",
+                      "size": 2717
+                    },
+                    {
+                      "identifier": "702.410",
+                      "label": "\u00a7 702.410 Interest payments on Subordinated Debt.",
+                      "label_level": "\u00a7 702.410",
+                      "label_description": "Interest payments on Subordinated Debt.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-03-14T22:00:49-0400",
+                      "size": 2149
+                    },
+                    {
+                      "identifier": "702.411",
+                      "label": "\u00a7 702.411 Prior written approval to prepay Subordinated Debt.",
+                      "label_level": "\u00a7 702.411",
+                      "label_description": "Prior written approval to prepay Subordinated Debt.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 4200
+                    },
+                    {
+                      "identifier": "702.412",
+                      "label": "\u00a7 702.412 Effect of a merger or dissolution on the treatment of Subordinated Debt as Regulatory Capital.",
+                      "label_level": "\u00a7 702.412",
+                      "label_description": "Effect of a merger or dissolution on the treatment of Subordinated Debt as Regulatory Capital.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 1443
+                    },
+                    {
+                      "identifier": "702.413",
+                      "label": "\u00a7 702.413 Repudiation safe harbor.",
+                      "label_level": "\u00a7 702.413",
+                      "label_description": "Repudiation safe harbor.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2022-01-05T01:10:06-0500",
+                      "size": 1764
+                    },
+                    {
+                      "identifier": "702.414",
+                      "label": "\u00a7 702.414 Regulations governing Grandfathered Secondary Capital.",
+                      "label_level": "\u00a7 702.414",
+                      "label_description": "Regulations governing Grandfathered Secondary Capital.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-04-27T21:50:17-0400",
+                      "size": 13619
+                    },
+                    {
+                      "identifier": "Appendix A to Subpart D of Part 702",
+                      "label": "Appendix A to Subpart D of Part 702\u2014Disclosure and Acknowledgement Form\n",
+                      "label_level": "Appendix A to Subpart D of Part 702",
+                      "label_description": "Disclosure and Acknowledgement Form\n",
+                      "reserved": false,
+                      "type": "appendix",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-03-30T22:00:13-0400",
+                      "size": 4298
+                    }
+                  ],
+                  "descendant_range": "702.401 \u2013 702.414"
+                },
+                {
+                  "identifier": "E-F",
+                  "label": "Subparts E-F [Reserved]",
+                  "label_level": "Subparts E-F",
+                  "label_description": "Subparts E-F [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "G",
+                  "label": "Subpart G\u2014CECL Transition Provisions",
+                  "label_level": "Subpart G",
+                  "label_description": "CECL Transition Provisions",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 5096,
+                  "children": [
+                    {
+                      "identifier": "702.701",
+                      "label": "\u00a7 702.701 Authority, purpose, and scope.",
+                      "label_level": "\u00a7 702.701",
+                      "label_description": "Authority, purpose, and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-08-04T02:10:05-0400",
+                      "size": 1643
+                    },
+                    {
+                      "identifier": "702.702",
+                      "label": "\u00a7 702.702 Definitions.",
+                      "label_level": "\u00a7 702.702",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-08-04T02:10:05-0400",
+                      "size": 779
+                    },
+                    {
+                      "identifier": "702.703",
+                      "label": "\u00a7 702.703 CECL transition provisions.",
+                      "label_level": "\u00a7 702.703",
+                      "label_description": "CECL transition provisions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2021-08-04T02:10:05-0400",
+                      "size": 2674
+                    }
+                  ],
+                  "descendant_range": "702.701 \u2013 702.703"
+                },
+                {
+                  "identifier": "Appendix A to Part 702",
+                  "label": "Appendix A to Part 702\u2014Gross-Up Approach, and Look-Through Approaches\n",
+                  "label_level": "Appendix A to Part 702",
+                  "label_description": "Gross-Up Approach, and Look-Through Approaches\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 6583
+                }
+              ],
+              "descendant_range": "702.1 \u2013 702.703"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

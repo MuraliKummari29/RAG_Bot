@@ -1,0 +1,105 @@
+
+<div class="part" id="part-44"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-06-17/title-17/part-44&quot;,&quot;citation&quot;:&quot;17 CFR Part 44&quot;}">PART 44—INTERIM FINAL RULE FOR PRE-ENACTMENT SWAP TRANSACTIONS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/7/2" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 2(h)(5)</a>, <a href="https://www.govinfo.gov/link/uscode/7/4r" class="usc external" target="_blank" rel="noopener noreferrer">4r</a>, and <a href="https://www.govinfo.gov/link/uscode/7/12a" class="usc external" target="_blank" rel="noopener noreferrer">12a(5)</a>, as amended by Title VII of the Wall Street Reform and Consumer Protection Act (Dodd-Frank Act of 2010), <a href="https://www.govinfo.gov/link/plaw/111/public/203" class="publ external" target="_blank" rel="noopener noreferrer">Pub. L. 111-203</a>, 124 Stat. 1376 (2010).
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/75-FR-63084" class="fr-reference" data-reference="75 FR 63084">75 FR 63084</a>, Oct. 14, 2010, unless otherwise noted.
+</p></div>
+<div class="section" id="44.00">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-06-17/title-17/section-44.00","citation":"17 CFR 44.00"}'>§ 44.00 Definition of terms used in <a href="/on/2024-06-17/title-17/part-44" class="cfr external">part 44 of this chapter</a>.</h4>
+<div id="p-44.00(a)">
+<p class="indent-1" data-title="44.00(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Major swap participant</em>  shall have the meaning provided in Section 1a(33) of the Commodity Exchange Act, as amended, and any rules or regulations thereunder.</p>
+</div>
+<div id="p-44.00(b)">
+<p class="indent-1" data-title="44.00(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Pre-enactment unexpired swap</em>  means any swap entered into prior to the enactment of the Dodd-Frank Act of 2010 (July 21, 2010) the terms of which had not expired as of the date of enactment of that Act;</p>
+</div>
+<div id="p-44.00(c)">
+<p class="indent-1" data-title="44.00(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> Transition swap means any swap entered into after the enactment of the Dodd-Frank Act of 2010 (July 21, 2010) and prior to the effective date of the swap data reporting and recordkeeping rule implemented under Section 2(h)(5)(B) of the CEA.</p>
+</div>
+<div id="p-44.00(d)">
+<p class="indent-1" data-title="44.00(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Reporting entity,</em>  when used in this part, means any counterparty referenced or identified in Section 4r(a)(3)(A)-(C) of the Commodity Exchange Act, as amended;</p>
+</div>
+<div id="p-44.00(e)">
+<p class="indent-1" data-title="44.00(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <em class="paragraph-heading">Swap Data Repository</em>  shall have the meaning provided in Section 1a(48) of the Commodity Exchange Act, as amended, and any rules or regulations thereunder;</p>
+</div>
+<div id="p-44.00(f)"><p class="indent-1" data-title="44.00(f)"><span class="paragraph-hierarchy"><span class="paren">(</span>f<span class="paren">)</span></span> <em class="paragraph-heading">Swap Dealer</em>  shall have the meaning provided in Section 1(a)(49) of the Commodity Exchange Act, as amended, and any rules or regulations thereunder;</p></div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/75-FR-63084" class="fr-reference" data-reference="75 FR 63084">75 FR 63084</a>, Oct. 14, 2010, as amended at <a href="https://www.federalregister.gov/citation/75-FR-78896" class="fr-reference" data-reference="75 FR 78896">75 FR 78896</a>, Dec. 17, 2010]
+</p>
+</div>
+
+<div class="section" id="44.01">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-06-17/title-17/section-44.01","citation":"17 CFR 44.01"}'>§ 44.01 Effective date.</h4>
+<p>The provisions of this part are effective immediately on publication in the <span class="minor-caps">Federal Register.</span> </p>
+</div>
+
+<div class="section" id="44.02">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-06-17/title-17/section-44.02","citation":"17 CFR 44.02"}'>§ 44.02 Reporting pre-enactment swaps to a swap data repository or the Commission.</h4>
+<div id="p-44.02(a)">
+<p class="indent-1" data-title="44.02(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> A counterparty to a pre-enactment unexpired swap transaction shall:</p>
+<div id="p-44.02(a)(1)">
+<p class="indent-2" data-title="44.02(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Report to a registered swap data repository or the Commission by the compliance date established in the reporting rules required under Section 2(h)(5) of the Commodity Exchange Act, or within 60 days after a swap data repository becomes registered with the Commission and commences operations to receive and maintain data related to such swap, whichever occurs first, the following information with respect to the swap transaction:</p>
+<div id="p-44.02(a)(1)(i)">
+<p class="indent-3" data-title="44.02(a)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> A copy of the transaction confirmation, in electronic form if available, or in written form if there is no electronic copy; and</p>
+</div>
+<div id="p-44.02(a)(1)(ii)">
+<p class="indent-3" data-title="44.02(a)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> The time, if available, that the transaction was executed; and</p>
+</div>
+</div>
+<div id="p-44.02(a)(2)">
+<p class="indent-2" data-title="44.02(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Report to the Commission on request, in a form and manner prescribed by the Commission, any information relating to the swap transaction.</p>
+<div class="note">
+<div class="header">Note to paragraphs (<span class="standard">a</span>)(1) and (<span class="standard">a</span>)(2):</div>
+<p>In order to comply with the reporting requirements contained in <a href="/on/2024-06-17/title-17/section-44.02#p-44.02(a)(1)" class="cfr external">paragraph (a)(1)</a> and <a href="/on/2024-06-17/title-17/section-44.02#p-44.02(a)(2)" class="cfr external">(a)(2)</a> of this section, each counterparty to a pre-enactment unexpired swap transaction that may be required to report such transaction should retain, in its existing format, all information and documents, to the extent and in such form as they presently exist, relating to the terms of a swap transaction, including but not limited to any information necessary to identify and value the transaction; the date and time of execution of the transaction; information relevant to the price of the transaction; whether the transaction was accepted for clearing and, if so, the identity of such clearing organization; any modification(s) to the terms of the transaction; and the final confirmation of the transaction.</p>
+</div>
+</div>
+</div>
+<div id="p-44.02(b)">
+<p class="indent-1" data-title="44.02(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Reporting party.</em>  The counterparties to a swap transaction shall report the information required under <a href="/on/2024-06-17/title-17/section-44.02#p-44.02(a)" class="cfr external">paragraph (a)</a> of this section as follows:</p>
+<div id="p-44.02(b)(1)">
+<p class="indent-2" data-title="44.02(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Where only one counterparty to a swap transaction is a swap dealer or a major swap participant, the swap dealer or major swap participant shall report the transaction;</p>
+</div>
+<div id="p-44.02(b)(2)">
+<p class="indent-2" data-title="44.02(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Where one counterparty to a swap transaction is a swap dealer and the other counterparty is a major swap participant, the swap dealer shall report the transaction; and</p>
+</div>
+<div id="p-44.02(b)(3)"><p class="indent-2" data-title="44.02(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Where neither counterparty to a swap transaction is a swap dealer or a major swap participant, the counterparties to the transaction shall select the counterparty who will report the transaction.</p></div>
+</div>
+</div>
+
+<div class="section" id="44.03">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-06-17/title-17/section-44.03","citation":"17 CFR 44.03"}'>§ 44.03 Reporting transition swaps to a swap data repository or to the Commission.</h4>
+<div id="p-44.03(a)">
+<p class="indent-1" data-title="44.03(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> A counterparty to a post-enactment pre-effective swap transaction shall:</p>
+<div id="p-44.03(a)(1)">
+<p class="indent-2" data-title="44.03(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> As required by the reporting rules required to be adopted pursuant to Section 2(h)(5)(B) of the Commodity Exchange Act, report data related to a transition swap to a registered swap data repository or the Commission by the compliance date established in such reporting rules or within 60 days after an appropriate swap data repository becomes registered with the Commission and commences operations to receive and maintain data related to such swap, whichever occurs first, the following information with respect to the swap transaction:</p>
+<div id="p-44.03(a)(1)(i)">
+<p class="indent-3" data-title="44.03(a)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> A copy of the transaction confirmation, in electronic form if available, or in written form if there is no electronic copy;</p>
+</div>
+<div id="p-44.03(a)(1)(ii)">
+<p class="indent-3" data-title="44.03(a)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> The time, if available, that the transaction was executed; and</p>
+</div>
+</div>
+<div id="p-44.03(a)(2)">
+<p class="indent-2" data-title="44.03(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Report to the Commission on request, in the form and manner prescribed by the Commission, any information relating to the swap transaction.</p>
+<div class="note">
+<div class="header">Note to paragraph (<span class="standard">a</span>).</div>
+<p>In order to comply with the reporting requirements contained in <a href="/on/2024-06-17/title-17/section-44.03#p-44.03(a)(1)" class="cfr external">paragraphs (a)(1)</a> and <a href="/on/2024-06-17/title-17/section-44.03#p-44.03(a)(2)" class="cfr external">(a)(2)</a> of this section, each counterparty to a post-enactment pre-effective swap transaction that may be required to report such transaction should retain, in its existing format, all information and documents, to the extent and in such form as they exist on the effective date of this section, relating to: the terms of a swap transaction, including but not limited to any information necessary to identify and value the transaction (e.g., underlying asset and tenor); the date and time of execution of the transaction; volume (e.g., notional or principal amount); information relevant to the price and payment for the transaction until the swap is terminated, reaches maturity or is novated; whether the transaction was accepted for clearing and, if so, the identity of such clearing organization; any modification(s) to the terms of the transaction; and the final confirmation of the transaction.</p>
+</div>
+</div>
+</div>
+<div id="p-44.03(b)">
+<p class="indent-1" data-title="44.03(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Reporting party.</em>  The counterparties to a swap transaction shall report the information required under <a href="/on/2024-06-17/title-17/section-44.03#p-44.03(a)" class="cfr external">paragraph (a)</a> of this section as follows:</p>
+<div id="p-44.03(b)(1)">
+<p class="indent-2" data-title="44.03(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Where only one counterparty to a swap transaction is a swap dealer or a major swap participant, the swap dealer or major swap participant shall report the transaction;</p>
+</div>
+<div id="p-44.03(b)(2)">
+<p class="indent-2" data-title="44.03(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Where one counterparty to a swap transaction is a swap dealer and the other counterparty is a major swap participant, the swap dealer shall report the transaction; and</p>
+</div>
+<div id="p-44.03(b)(3)"><p class="indent-2" data-title="44.03(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Where neither counterparty to a swap transaction is a swap dealer or a major swap participant, the counterparties to the transaction shall select the counterparty who will report the transaction.</p></div>
+</div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/75-FR-78896" class="fr-reference" data-reference="75 FR 78896">75 FR 78896</a>, Dec. 17, 2010]
+</p>
+</div>
+
+</div><script type="application/json" id="source-and-authority-data">{"origins":[{"level":"part","identifier":"44","label_level":"Part 44","hierarchy":{"title":"17","chapter":"I","part":"44"},"current":true,"authority":["\u003ca href=\"https://www.govinfo.gov/link/uscode/7/2\" class=\"usc external\" target=\"_blank\" rel=\"noopener noreferrer\"\u003e7 U.S.C. 2(h)(5)\u003c/a\u003e, \u003ca href=\"https://www.govinfo.gov/link/uscode/7/4r\" class=\"usc external\" target=\"_blank\" rel=\"noopener noreferrer\"\u003e4r\u003c/a\u003e, and \u003ca href=\"https://www.govinfo.gov/link/uscode/7/12a\" class=\"usc external\" target=\"_blank\" rel=\"noopener noreferrer\"\u003e12a(5)\u003c/a\u003e, as amended by Title VII of the Wall Street Reform and Consumer Protection Act (Dodd-Frank Act of 2010), \u003ca href=\"https://www.govinfo.gov/link/plaw/111/public/203\" class=\"publ external\" target=\"_blank\" rel=\"noopener noreferrer\"\u003ePub. L. 111-203\u003c/a\u003e, 124 Stat. 1376 (2010).\n"],"source":["\u003ca href=\"https://www.federalregister.gov/citation/75-FR-63084\" class=\"fr-reference\" data-reference=\"75 FR 63084\"\u003e75 FR 63084\u003c/a\u003e, Oct. 14, 2010, unless otherwise noted.\n"],"link":"/current/title-17/part-44","title":"Part 44"}]}</script>

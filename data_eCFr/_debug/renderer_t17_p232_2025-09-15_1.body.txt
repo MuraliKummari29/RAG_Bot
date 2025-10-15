@@ -1,0 +1,104 @@
+
+<div class="part" id="part-232"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2025-09-15/title-17/part-232&quot;,&quot;citation&quot;:&quot;17 CFR Part 232&quot;}">PART 232—REGULATION S-T—GENERAL RULES AND REGULATIONS FOR ELECTRONIC FILINGS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/15/77c" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 77c</a>, <a href="https://www.govinfo.gov/link/uscode/15/77f" class="usc external" target="_blank" rel="noopener noreferrer">77f</a>, <a href="https://www.govinfo.gov/link/uscode/15/77g" class="usc external" target="_blank" rel="noopener noreferrer">77g</a>, <a href="https://www.govinfo.gov/link/uscode/15/77h" class="usc external" target="_blank" rel="noopener noreferrer">77h</a>, <a href="https://www.govinfo.gov/link/uscode/15/77j" class="usc external" target="_blank" rel="noopener noreferrer">77j</a>, <a href="https://www.govinfo.gov/link/uscode/15/77s" class="usc external" target="_blank" rel="noopener noreferrer">77s(a)</a>, <a href="https://www.govinfo.gov/link/uscode/15/77z-3" class="usc external" target="_blank" rel="noopener noreferrer">77z-3</a>, <a href="https://www.govinfo.gov/link/uscode/15/77sss" class="usc external" target="_blank" rel="noopener noreferrer">77sss(a)</a>, <a href="https://www.govinfo.gov/link/uscode/15/78c" class="usc external" target="_blank" rel="noopener noreferrer">78c(b)</a>, <a href="https://www.govinfo.gov/link/uscode/15/78l" class="usc external" target="_blank" rel="noopener noreferrer">78<em>l,</em></a> <a href="https://www.govinfo.gov/link/uscode/15/78m" class="usc external" target="_blank" rel="noopener noreferrer">78m</a>, <a href="https://www.govinfo.gov/link/uscode/15/78n" class="usc external" target="_blank" rel="noopener noreferrer">78n</a>, <a href="https://www.govinfo.gov/link/uscode/15/78n-1" class="usc external" target="_blank" rel="noopener noreferrer">78n-1</a>, <a href="https://www.govinfo.gov/link/uscode/15/78o" class="usc external" target="_blank" rel="noopener noreferrer">78o(d)</a>, <a href="https://www.govinfo.gov/link/uscode/15/78w" class="usc external" target="_blank" rel="noopener noreferrer">78w(a)</a>, <a href="https://www.govinfo.gov/link/uscode/15/78ll" class="usc external" target="_blank" rel="noopener noreferrer">78<em>ll,</em></a> <a href="https://www.govinfo.gov/link/uscode/15/80a-6" class="usc external" target="_blank" rel="noopener noreferrer">80a-6(c)</a>, <a href="https://www.govinfo.gov/link/uscode/15/80a-8" class="usc external" target="_blank" rel="noopener noreferrer">80a-8</a>, <a href="https://www.govinfo.gov/link/uscode/15/80a-29" class="usc external" target="_blank" rel="noopener noreferrer">80a-29</a>, <a href="https://www.govinfo.gov/link/uscode/15/80a-30" class="usc external" target="_blank" rel="noopener noreferrer">80a-30</a>, <a href="https://www.govinfo.gov/link/uscode/15/80a-37" class="usc external" target="_blank" rel="noopener noreferrer">80a-37</a>, <a href="https://www.govinfo.gov/link/uscode/15/7201" class="usc external" target="_blank" rel="noopener noreferrer">7201</a> <em>et seq.;</em> and <a href="https://www.govinfo.gov/link/uscode/18/1350" class="usc external" target="_blank" rel="noopener noreferrer">18 U.S.C. 1350</a>, unless otherwise noted.
+</p><p><a href="/on/2025-09-15/title-17/section-232.302" class="cfr external">Section 232.302</a> is also issued under secs. 3(a) and 302, Pub.L. No. 107-204, 116 Stat. 745.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/58-FR-14670" class="fr-reference" data-reference="58 FR 14670">58 FR 14670</a>, Mar. 18, 1993, unless otherwise noted.
+</p></div>
+
+<div class="subject-group" id="subject-group-ECFRb47776402eba41a"><h3 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2025-09-15/title-17/part-232/subject-group-ECFRb47776402eba41a&quot;,&quot;citation&quot;:&quot;17 CFR Part 232 - General&quot;}">General</h3>
+<div class="section" id="232.10">
+<h4 data-hierarchy-metadata='{"path":"/on/2025-09-15/title-17/section-232.10","citation":"17 CFR 232.10"}'>§ 232.10 Application of part 232.</h4>
+<div id="p-232.10(a)">
+<p class="indent-1" data-title="232.10(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> This part, in conjunction with the EDGAR Filer Manual and the electronic filing provisions of applicable rules, regulations and forms, shall govern the electronic submission of documents filed or otherwise submitted to the Commission and shall be controlling for an electronic format document in the manner and respects provided in this part.</p>
+</div>
+<div id="p-232.10(b)">
+<p class="indent-1" data-title="232.10(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> Each electronic filer must, before filing on EDGAR:</p>
+<div id="p-232.10(b)(1)">
+<p class="indent-2" data-title="232.10(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> File electronically the information required by Form ID (<a href="/on/2025-09-15/title-17/section-239.63" class="cfr external">§§ 239.63</a>, <a href="/on/2025-09-15/title-17/section-249.446" class="cfr external">249.446</a>, <a href="/on/2025-09-15/title-17/section-269.7" class="cfr external">269.7</a>, and <a href="/on/2025-09-15/title-17/section-274.402" class="cfr external">274.402 of this chapter</a>), the application for EDGAR access and</p>
+</div>
+<div id="p-232.10(b)(2)">
+<p class="indent-2" data-title="232.10(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> File, by uploading as a Portable Document Format (PDF) attachment to the Form ID filing, a notarized document, signed by the electronic filer or its authorized individual, that includes the information required to be included in the Form ID filing and confirms the authenticity of the Form ID filing.</p>
+</div>
+</div>
+<div id="p-232.10(c)">
+<p class="indent-1" data-title="232.10(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> The requirements of <a href="/on/2025-09-15/title-17/section-232.302" class="cfr external">§ 232.302</a> (Rule 302) do not apply to the notarized document required by <a href="/on/2025-09-15/title-17/section-232.10#p-232.10(b)(2)" class="cfr external">paragraph (b)(2)</a> of this section.</p>
+</div>
+<div id="p-232.10(d)">
+<p class="indent-1" data-title="232.10(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> To file on EDGAR, each electronic filer must comply with the EDGAR account access and account management requirements set forth in this section and in the EDGAR Filer Manual.</p>
+<div id="p-232.10(d)(1)">
+<p class="indent-2" data-title="232.10(d)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The electronic filer may only authorize individuals to act on its behalf on the dashboard if those individuals have obtained individual account credentials for EDGAR in the manner specified in the EDGAR Filer Manual;</p>
+</div>
+<div id="p-232.10(d)(2)">
+<p class="indent-2" data-title="232.10(d)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Each electronic filer must authorize and maintain at least two individuals as account administrators to act on the electronic filer's behalf to manage its EDGAR account, except each individual or single-member company electronic filer must authorize and maintain at least one individual as an account administrator to manage its EDGAR account;</p>
+</div>
+<div id="p-232.10(d)(3)">
+<p class="indent-2" data-title="232.10(d)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> If the electronic filer chooses to connect to an EDGAR Application Programming Interface, the electronic filer, through its authorized account administrator(s), must authorize at least two technical administrators to manage technical matters related to the electronic filer's connection to any EDGAR Application Programming Interface, unless the electronic filer delegates to a delegated entity that is in compliance with the technical administrator requirements of this paragraph and connects to the EDGAR Application Programming Interface using its delegated entity's filer API tokens and API connections;</p>
+</div>
+<div id="p-232.10(d)(4)">
+<p class="indent-2" data-title="232.10(d)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> The electronic filer, through its authorized account administrator(s), must confirm annually on EDGAR that all account administrators, users, technical administrators, and/or delegated entities reflected on the dashboard for its EDGAR account are authorized by the electronic filer to act on its behalf, and that all information about the filer on the dashboard is accurate;</p>
+</div>
+<div id="p-232.10(d)(5)">
+<p class="indent-2" data-title="232.10(d)(5)"><span class="paragraph-hierarchy"><span class="paren">(</span>5<span class="paren">)</span></span> The electronic filer, through its authorized account administrator(s), must maintain accurate and current information on EDGAR concerning the electronic filer's account, including but not limited to accurate corporate information and contact information; and</p>
+</div>
+<div id="p-232.10(d)(6)"><p class="indent-2" data-title="232.10(d)(6)"><span class="paragraph-hierarchy"><span class="paren">(</span>6<span class="paren">)</span></span> The electronic filer, through its authorized account administrator(s), must securely maintain information relevant to the ability to access the electronic filer's EDGAR account, including but not limited to access through any EDGAR Application Programming Interfaces.</p></div>
+</div>
+<div class="note">
+<div class="header">Note 1 to <a href="/on/2025-09-15/title-17/section-232.10" class="cfr external">§ 232.10</a>:
+</div>
+<p>The Commission staff carefully review each Form ID, and electronic filers should expect that the Commission staff will require sufficient time to review the Form ID upon its submission. Therefore, any applicant seeking EDGAR access is encouraged to submit the Form ID for review well in advance of the first required filing to allow sufficient time for staff to review the application.</p>
+</div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/58-FR-14670" class="fr-reference" data-reference="58 FR 14670">58 FR 14670</a>, Mar. 18, 1993, as amended at <a href="https://www.federalregister.gov/citation/62-FR-36456" class="fr-reference" data-reference="62 FR 36456">62 FR 36456</a>, July 8, 1997; <a href="https://www.federalregister.gov/citation/64-FR-27894" class="fr-reference" data-reference="64 FR 27894">64 FR 27894</a>, May 21, 1999; <a href="https://www.federalregister.gov/citation/69-FR-22709" class="fr-reference" data-reference="69 FR 22709">69 FR 22709</a>, Apr. 26, 2004; <a href="https://www.federalregister.gov/citation/74-FR-10838" class="fr-reference" data-reference="74 FR 10838">74 FR 10838</a>, Mar. 13, 2009; <a href="https://www.federalregister.gov/citation/77-FR-54807" class="fr-reference" data-reference="77 FR 54807">77 FR 54807</a>, Sept. 6, 2012; <a href="https://www.federalregister.gov/citation/85-FR-17751" class="fr-reference" data-reference="85 FR 17751">85 FR 17751</a>, Mar. 31, 2020; <a href="https://www.federalregister.gov/citation/86-FR-7972" class="fr-reference" data-reference="86 FR 7972">86 FR 7972</a>, Feb. 3, 2021; <a href="https://www.federalregister.gov/citation/86-FR-25805" class="fr-reference" data-reference="86 FR 25805">86 FR 25805</a>, May 11, 2021; <a href="https://www.federalregister.gov/citation/89-FR-106222" class="fr-reference" data-reference="89 FR 106222">89 Fr 106222</a>, Dec. 27, 2024]
+</p>
+</div>
+
+<div class="section" id="232.11">
+<h4 data-hierarchy-metadata='{"path":"/on/2025-09-15/title-17/section-232.11","citation":"17 CFR 232.11"}'>§ 232.11 Definition of terms used in this part.</h4>
+<p>Unless otherwise specifically provided, the terms used in Regulation S-T (<a href="/on/2025-09-15/title-17/part-232" class="cfr external">part 232 of this chapter</a>) have the same meanings as in the federal securities laws and the rules, regulations and forms promulgated thereunder. In addition, the following definitions of terms apply specifically to electronic format documents and shall apply wherever they appear in laws, rules, regulations and forms governing such documents, unless the context otherwise specifies:</p>
+<div id="p-232.11(Account%20administrator)">
+<p class="indent-1" data-title="232.11 “Account administrator”" data-term="true"><em class="paragraph-hierarchy">Account administrator.</em>   The term <em>account administrator</em> means an individual that the electronic filer authorizes to manage its EDGAR account and to make filings on EDGAR on the electronic filer's behalf.</p>
+</div>
+<div id="p-232.11(Animated%20graphics)">
+<p class="indent-1" data-title="232.11 “Animated graphics”" data-term="true"><em class="paragraph-hierarchy">Animated graphics.</em>   The term <em>animated graphics</em> means text or images that do not remain static but that may move when viewed in a browser.</p>
+</div>
+<div id="p-232.11(Application%20Programming%20Interface)">
+<p class="indent-1" data-title="232.11 “Application Programming Interface”" data-term="true"><em class="paragraph-hierarchy">Application Programming Interface.</em>   The term <em>Application Programming Interface,</em> or <em>API,</em> means a software interface that allows computers or applications to communicate with each other.</p>
+</div>
+<div id="p-232.11(ASCII%20document)">
+<p class="indent-1" data-title="232.11 “ASCII document”" data-term="true"><em class="paragraph-hierarchy">ASCII document.</em>   The term <em>ASCII document</em> means an electronic text document with contents limited to American Standard Code for Information Interchange (ASCII) characters and that is tagged with Standard Generalized Mark Up Language (SGML) tags in the format required for ASCII/SGML documents by the EDGAR Filer Manual.</p>
+</div>
+<div id="p-232.11(Asset%20Data%20File)">
+<p class="indent-1" data-title="232.11 “Asset Data File”" data-term="true"><em class="paragraph-hierarchy">Asset Data File.</em>   The term Asset Data File means the machine-readable computer code that presents information in eXtensible Markup Language (XML) electronic format pursuant to <a href="/on/2025-09-15/title-17/section-229.1111#p-229.1111(h)" class="cfr external">§ 229.1111(h) of this chapter</a>.</p>
+</div>
+<div id="p-232.11(Authorized%20individual)">
+<p class="indent-1" data-title="232.11 “Authorized individual”" data-term="true"><em class="paragraph-hierarchy">Authorized individual.</em>   The term <em>authorized individual</em> means an individual with the authority to legally bind an entity or individual for purposes of Form ID, or an individual with a power of attorney from an individual with the authority to legally bind an entity or individual for purposes of Form ID. The power of attorney document must clearly state that the individual receiving the power of attorney has either general legal authority to bind the entity or individual or specific legal authority to bind the entity or individual for purposes of Form ID.</p>
+</div>
+<div id="p-232.11(Business%20development%20company)">
+<p class="indent-1" data-title="232.11 “Business development company”" data-term="true"><em class="paragraph-hierarchy">Business development company.</em>   The term <em>business development company</em> has the meaning set forth in section 2(a)(48) of the Investment Company Act.</p>
+</div>
+<div id="p-232.11(Cover%20Page%20Interactive%20Data%20File)">
+<p class="indent-1" data-title="232.11 “Cover Page Interactive Data File”" data-term="true"><em class="paragraph-hierarchy">Cover Page Interactive Data File.</em>   The term <em>Cover Page Interactive Data File</em> means the machine-readable computer code that presents in Inline XBRL electronic format the cover page information for specified forms as required by Rule 406 (<a href="/on/2025-09-15/title-17/section-232.406" class="cfr external">§ 232.406 of this chapter</a>). NOTE to definition of Cover Page Interactive Data File: When a filing is submitted using Inline XBRL, if permitted or required and as provided by the EDGAR Filer Manual, a portion of the Cover Page Interactive Data File must be embedded into a form with the remainder submitted as an exhibit to the form.</p>
+</div>
+<div id="p-232.11(Dashboard)">
+<p class="indent-1" data-title="232.11 “Dashboard”" data-term="true"><em class="paragraph-hierarchy">Dashboard.</em>   The term <em>dashboard</em> means an interactive function on EDGAR where electronic filers manage their EDGAR accounts and individuals that electronic filers authorize may take relevant actions for electronic filers' accounts.</p>
+</div>
+<div id="p-232.11(Delegated%20entity)">
+<p class="indent-1" data-title="232.11 “Delegated entity”" data-term="true"><em class="paragraph-hierarchy">Delegated entity.</em>   The term <em>delegated entity</em> means an electronic filer that another electronic filer authorizes, on the dashboard, to file on EDGAR on its behalf. Delegated entities must themselves be electronic filers and must follow all rules applicable to electronic filers. Delegated entities are not permitted to further delegate authority to file for a delegating electronic filer, nor are they permitted to take action on the delegating electronic filer's dashboard.</p>
+</div>
+<div id="p-232.11(Direct%20transmission)">
+<p class="indent-1" data-title="232.11 “Direct transmission”" data-term="true"><em class="paragraph-hierarchy">Direct transmission.</em>   The term <em>direct transmission</em> means the transmission to EDGAR of one or more electronic submissions.</p>
+</div>
+<div id="p-232.11(Disruptive%20code)">
+<p class="indent-1" data-title="232.11 “Disruptive code”" data-term="true"><em class="paragraph-hierarchy">Disruptive code.</em>   The term <em>disruptive code</em> means any active content or other executable code, or any program or set of electronic computer instructions inserted into a computer, operating system, or program that replicates itself or that actually or potentially modifies or in any way alters, damages, destroys or disrupts the file content or the operation of any computer, computer file, computer database, computer system, computer network or software, and as otherwise set forth in the EDGAR Filer Manual.</p>
+</div>
+<div id="p-232.11(EDGAR)">
+<p class="indent-1" data-title="232.11 “EDGAR”" data-term="true"><em class="paragraph-hierarchy">EDGAR.</em>   The term <em>EDGAR</em> (Electronic Data Gathering, Analysis, and Retrieval) means the computer system for the receipt, acceptance, review and dissemination of documents submitted in electronic format.</p>
+</div>
+<div id="p-232.11(EDGAR%20Filer%20Manual)">
+<p class="indent-1" data-title="232.11 “EDGAR Filer Manual”" data-term="true"><em class="paragraph-hierarchy">EDGAR Filer Manual.</em>   The term <em>EDGAR Filer Manual</em> means the manual that sets forth the requirements for access to EDGAR and the procedural requirements to make electronic submissions on EDGAR. <em>See</em> Rule 301 of Regulation S-T (<a href="/on/2025-09-15/title-17/section-232.301" class="cfr external">§ 232.301</a>).</p>
+</div>
+<div id="p-232.11(Electronic%20document)">
+<p class="indent-1" data-title="232.11 “Electronic document”" data-term="true"><em class="paragraph-hierarchy">Electronic document.</em>   The term <em>electronic document</em> means the portion of an electronic sub

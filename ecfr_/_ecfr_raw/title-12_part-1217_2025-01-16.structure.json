@@ -1,0 +1,180 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39785295,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII\u2014Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2548189,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Organization and Operations",
+          "label_level": "Subchapter A",
+          "label_description": "Organization and Operations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 516141,
+          "children": [
+            {
+              "identifier": "1217",
+              "label": "Part 1217\u2014Program Fraud Civil Remedies Act",
+              "label_level": "Part 1217",
+              "label_description": "Program Fraud Civil Remedies Act",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 22717,
+              "children": [
+                {
+                  "identifier": "1217.1",
+                  "label": "\u00a7 1217.1 Purpose and scope.",
+                  "label_level": "\u00a7 1217.1",
+                  "label_description": "Purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1513
+                },
+                {
+                  "identifier": "1217.2",
+                  "label": "\u00a7 1217.2 Definitions.",
+                  "label_level": "\u00a7 1217.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5331
+                },
+                {
+                  "identifier": "1217.3",
+                  "label": "\u00a7 1217.3 Basis for civil penalties and assessments.",
+                  "label_level": "\u00a7 1217.3",
+                  "label_description": "Basis for civil penalties and assessments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2025-01-17T20:51:20-0500",
+                  "size": 3812
+                },
+                {
+                  "identifier": "1217.4",
+                  "label": "\u00a7 1217.4 Investigation.",
+                  "label_level": "\u00a7 1217.4",
+                  "label_description": "Investigation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2039
+                },
+                {
+                  "identifier": "1217.5",
+                  "label": "\u00a7 1217.5 Request for approval by the Department of Justice.",
+                  "label_level": "\u00a7 1217.5",
+                  "label_description": "Request for approval by the Department of Justice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1352
+                },
+                {
+                  "identifier": "1217.6",
+                  "label": "\u00a7 1217.6 Notice.",
+                  "label_level": "\u00a7 1217.6",
+                  "label_description": "Notice.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2370
+                },
+                {
+                  "identifier": "1217.7",
+                  "label": "\u00a7 1217.7 Response.",
+                  "label_level": "\u00a7 1217.7",
+                  "label_description": "Response.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1261
+                },
+                {
+                  "identifier": "1217.8",
+                  "label": "\u00a7 1217.8 Statute of limitations.",
+                  "label_level": "\u00a7 1217.8",
+                  "label_description": "Statute of limitations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 530
+                },
+                {
+                  "identifier": "1217.9",
+                  "label": "\u00a7 1217.9 Hearings.",
+                  "label_level": "\u00a7 1217.9",
+                  "label_description": "Hearings.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3807
+                },
+                {
+                  "identifier": "1217.10",
+                  "label": "\u00a7 1217.10 Settlements.",
+                  "label_level": "\u00a7 1217.10",
+                  "label_description": "Settlements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 702
+                }
+              ],
+              "descendant_range": "1217.1 \u2013 1217.10"
+            }
+          ],
+          "descendant_range": "1200 \u2013 1217"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

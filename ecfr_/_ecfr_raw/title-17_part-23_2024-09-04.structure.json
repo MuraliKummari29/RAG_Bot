@@ -1,0 +1,1179 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17246626,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5974024,
+      "children": [
+        {
+          "identifier": "23",
+          "label": "Part 23\u2014Swap Dealers and Major Swap Participants",
+          "label_level": "Part 23",
+          "label_description": "Swap Dealers and Major Swap Participants",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 456644,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A [Reserved]",
+              "label_level": "Subpart A",
+              "label_description": "Subpart A [Reserved]",
+              "reserved": true,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "23.1-23.20",
+              "label": "\u00a7\u00a7 23.1-23.20 [Reserved]",
+              "label_level": "\u00a7\u00a7 23.1-23.20",
+              "label_description": "\u00a7\u00a7 23.1-23.20 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 238
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Registration",
+              "label_level": "Subpart B",
+              "label_description": "Registration",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 30927,
+              "children": [
+                {
+                  "identifier": "23.21",
+                  "label": "\u00a7 23.21 Registration of swap dealers and major swap participants.",
+                  "label_level": "\u00a7 23.21",
+                  "label_description": "Registration of swap dealers and major swap participants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1157
+                },
+                {
+                  "identifier": "23.22",
+                  "label": "\u00a7 23.22 Prohibition against statutory disqualification in the case of an associated person of a swap dealer or major swap participant.",
+                  "label_level": "\u00a7 23.22",
+                  "label_description": "Prohibition against statutory disqualification in the case of an associated person of a swap dealer or major swap participant.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2018-02-28T00:00:00-0500",
+                  "size": 3000
+                },
+                {
+                  "identifier": "23.23",
+                  "label": "\u00a7 23.23 Cross-border application.",
+                  "label_level": "\u00a7 23.23",
+                  "label_description": "Cross-border application.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 26528
+                },
+                {
+                  "identifier": "23.24-23.40",
+                  "label": "\u00a7\u00a7 23.24-23.40 [Reserved]",
+                  "label_level": "\u00a7\u00a7 23.24-23.40",
+                  "label_description": "\u00a7\u00a7 23.24-23.40 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-09-15T19:20:11-0400",
+                  "size": 242
+                }
+              ],
+              "descendant_range": "23.21 \u2013 23.40"
+            },
+            {
+              "identifier": "E",
+              "label": "Subpart E\u2014Capital and Margin Requirements for Swap Dealers and Major Swap Participants",
+              "label_level": "Subpart E",
+              "label_description": "Capital and Margin Requirements for Swap Dealers and Major Swap Participants",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 218964,
+              "children": [
+                {
+                  "identifier": "23.100",
+                  "label": "\u00a7 23.100 Definitions applicable to capital requirements.",
+                  "label_level": "\u00a7 23.100",
+                  "label_description": "Definitions applicable to capital requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-06-25T19:50:47-0400",
+                  "size": 10774
+                },
+                {
+                  "identifier": "23.101",
+                  "label": "\u00a7 23.101 Minimum financial requirements for swap dealers and major swap participants.",
+                  "label_level": "\u00a7 23.101",
+                  "label_description": "Minimum financial requirements for swap dealers and major swap participants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-06-25T19:50:47-0400",
+                  "size": 11323
+                },
+                {
+                  "identifier": "23.102",
+                  "label": "\u00a7 23.102 Calculation of market risk exposure requirement and credit risk exposure requirement using internal models.",
+                  "label_level": "\u00a7 23.102",
+                  "label_description": "Calculation of market risk exposure requirement and credit risk exposure requirement using internal models.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 6997
+                },
+                {
+                  "identifier": "23.103",
+                  "label": "\u00a7 23.103 Calculation of market risk exposure requirement and credit risk requirement when models are not approved.",
+                  "label_level": "\u00a7 23.103",
+                  "label_description": "Calculation of market risk exposure requirement and credit risk requirement when models are not approved.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-06-25T19:50:47-0400",
+                  "size": 2815
+                },
+                {
+                  "identifier": "23.104",
+                  "label": "\u00a7 23.104 Equity Withdrawal Restrictions.",
+                  "label_level": "\u00a7 23.104",
+                  "label_description": "Equity Withdrawal Restrictions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-11-18T01:20:04-0500",
+                  "size": 2634
+                },
+                {
+                  "identifier": "23.105",
+                  "label": "\u00a7 23.105 Financial recordkeeping, reporting and notification requirements for swap dealers and major swap participants.",
+                  "label_level": "\u00a7 23.105",
+                  "label_description": "Financial recordkeeping, reporting and notification requirements for swap dealers and major swap participants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-06-25T19:50:47-0400",
+                  "size": 35442
+                },
+                {
+                  "identifier": "23.106",
+                  "label": "\u00a7 23.106 Substituted compliance for swap dealer's and major swap participant's capital and financial reporting.",
+                  "label_level": "\u00a7 23.106",
+                  "label_description": "Substituted compliance for swap dealer's and major swap participant's capital and financial reporting.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-11-18T01:20:04-0500",
+                  "size": 6813
+                },
+                {
+                  "identifier": "23.107-23.149",
+                  "label": "\u00a7\u00a7 23.107-23.149 [Reserved]",
+                  "label_level": "\u00a7\u00a7 23.107-23.149",
+                  "label_description": "\u00a7\u00a7 23.107-23.149 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-09-16T19:00:12-0400",
+                  "size": 250
+                },
+                {
+                  "identifier": "23.150",
+                  "label": "\u00a7 23.150 Scope.",
+                  "label_level": "\u00a7 23.150",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1030
+                },
+                {
+                  "identifier": "23.151",
+                  "label": "\u00a7 23.151 Definitions applicable to margin requirements.",
+                  "label_level": "\u00a7 23.151",
+                  "label_description": "Definitions applicable to margin requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 21318
+                },
+                {
+                  "identifier": "23.152",
+                  "label": "\u00a7 23.152 Collection and posting of initial margin.",
+                  "label_level": "\u00a7 23.152",
+                  "label_description": "Collection and posting of initial margin.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 5294
+                },
+                {
+                  "identifier": "23.153",
+                  "label": "\u00a7 23.153 Collection and posting of variation margin.",
+                  "label_level": "\u00a7 23.153",
+                  "label_description": "Collection and posting of variation margin.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-02-26T08:00:10-0500",
+                  "size": 4396
+                },
+                {
+                  "identifier": "23.154",
+                  "label": "\u00a7 23.154 Calculation of initial margin.",
+                  "label_level": "\u00a7 23.154",
+                  "label_description": "Calculation of initial margin.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 17223
+                },
+                {
+                  "identifier": "23.155",
+                  "label": "\u00a7 23.155 Calculation of variation margin.",
+                  "label_level": "\u00a7 23.155",
+                  "label_description": "Calculation of variation margin.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1937
+                },
+                {
+                  "identifier": "23.156",
+                  "label": "\u00a7 23.156 Forms of margin.",
+                  "label_level": "\u00a7 23.156",
+                  "label_description": "Forms of margin.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 11142
+                },
+                {
+                  "identifier": "23.157",
+                  "label": "\u00a7 23.157 Custodial arrangements.",
+                  "label_level": "\u00a7 23.157",
+                  "label_description": "Custodial arrangements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-06-11T21:00:21-0400",
+                  "size": 3066
+                },
+                {
+                  "identifier": "23.158",
+                  "label": "\u00a7 23.158 Margin documentation.",
+                  "label_level": "\u00a7 23.158",
+                  "label_description": "Margin documentation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-02-26T08:00:10-0500",
+                  "size": 2010
+                },
+                {
+                  "identifier": "23.159",
+                  "label": "\u00a7 23.159 Special rules for affiliates.",
+                  "label_level": "\u00a7 23.159",
+                  "label_description": "Special rules for affiliates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2919
+                },
+                {
+                  "identifier": "23.160",
+                  "label": "\u00a7 23.160 Cross-border application.",
+                  "label_level": "\u00a7 23.160",
+                  "label_description": "Cross-border application.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 20342
+                },
+                {
+                  "identifier": "23.161",
+                  "label": "\u00a7 23.161 Compliance dates.",
+                  "label_level": "\u00a7 23.161",
+                  "label_description": "Compliance dates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 10150
+                },
+                {
+                  "identifier": "23.162-23.199",
+                  "label": "\u00a7\u00a7 23.162-23.199 [Reserved]",
+                  "label_level": "\u00a7\u00a7 23.162-23.199",
+                  "label_description": "\u00a7\u00a7 23.162-23.199 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 250
+                },
+                {
+                  "identifier": "Appendix A to Subpart E of Part 23",
+                  "label": "Appendix A to Subpart E of Part 23\u2014Application for Internal Models To Compute Market Risk Exposure Requirement and Credit Risk Exposure Requirement\n",
+                  "label_level": "Appendix A to Subpart E of Part 23",
+                  "label_description": "Application for Internal Models To Compute Market Risk Exposure Requirement and Credit Risk Exposure Requirement\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 39646
+                },
+                {
+                  "identifier": "Appendix B to Subpart E of Part 23",
+                  "label": "Appendix B to Subpart E of Part 23\u2014Swap Dealer and Major Swap Participant Position Information\n",
+                  "label_level": "Appendix B to Subpart E of Part 23",
+                  "label_description": "Swap Dealer and Major Swap Participant Position Information\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-06-25T19:50:47-0400",
+                  "size": 625
+                },
+                {
+                  "identifier": "Appendix C to Subpart E of Part 23",
+                  "label": "Appendix C to Subpart E of Part 23\u2014Specific Position Information for Swap Dealers and Major Swap Participants Subjects to the Capital Requirements of a Prudential Regulator\n",
+                  "label_level": "Appendix C to Subpart E of Part 23",
+                  "label_description": "Specific Position Information for Swap Dealers and Major Swap Participants Subjects to the Capital Requirements of a Prudential Regulator\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-06-25T19:50:47-0400",
+                  "size": 568
+                }
+              ],
+              "descendant_range": "23.100 \u2013 23.199"
+            },
+            {
+              "identifier": "F",
+              "label": "Subpart F\u2014Reporting, Recordkeeping, and Daily Trading Records Requirements for Swap Dealers and Major Swap Participants",
+              "label_level": "Subpart F",
+              "label_description": "Reporting, Recordkeeping, and Daily Trading Records Requirements for Swap Dealers and Major Swap Participants",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 23864,
+              "children": [
+                {
+                  "identifier": "23.200",
+                  "label": "\u00a7 23.200 Definitions.",
+                  "label_level": "\u00a7 23.200",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4136
+                },
+                {
+                  "identifier": "23.201",
+                  "label": "\u00a7 23.201 Required records.",
+                  "label_level": "\u00a7 23.201",
+                  "label_description": "Required records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 5403
+                },
+                {
+                  "identifier": "23.202",
+                  "label": "\u00a7 23.202 Daily trading records.",
+                  "label_level": "\u00a7 23.202",
+                  "label_description": "Daily trading records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-14T21:50:26-0400",
+                  "size": 8486
+                },
+                {
+                  "identifier": "23.203",
+                  "label": "\u00a7 23.203 Records; retention and inspection.",
+                  "label_level": "\u00a7 23.203",
+                  "label_description": "Records; retention and inspection.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 2276
+                },
+                {
+                  "identifier": "23.204",
+                  "label": "\u00a7 23.204 Reports to swap data repositories.",
+                  "label_level": "\u00a7 23.204",
+                  "label_description": "Reports to swap data repositories.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 738
+                },
+                {
+                  "identifier": "23.205",
+                  "label": "\u00a7 23.205 Real-time public reporting.",
+                  "label_level": "\u00a7 23.205",
+                  "label_description": "Real-time public reporting.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-14T21:50:26-0400",
+                  "size": 926
+                },
+                {
+                  "identifier": "23.206",
+                  "label": "\u00a7 23.206 Delegation of authority to the Director of the Market Participants Division to establish an alternative compliance schedule to comply with daily trading records.",
+                  "label_level": "\u00a7 23.206",
+                  "label_description": "Delegation of authority to the Director of the Market Participants Division to establish an alternative compliance schedule to comply with daily trading records.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-09-05T18:40:28-0400",
+                  "size": 1899
+                }
+              ],
+              "descendant_range": "23.200 \u2013 23.206"
+            },
+            {
+              "identifier": "H",
+              "label": "Subpart H\u2014Business Conduct Standards for Swap Dealers and Major Swap Participants Dealing With Counterparties, Including Special Entities",
+              "label_level": "Subpart H",
+              "label_description": "Business Conduct Standards for Swap Dealers and Major Swap Participants Dealing With Counterparties, Including Special Entities",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 57031,
+              "children": [
+                {
+                  "identifier": "23.400",
+                  "label": "\u00a7 23.400 Scope.",
+                  "label_level": "\u00a7 23.400",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 683
+                },
+                {
+                  "identifier": "23.401",
+                  "label": "\u00a7 23.401 Definitions.",
+                  "label_level": "\u00a7 23.401",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2122
+                },
+                {
+                  "identifier": "23.402",
+                  "label": "\u00a7 23.402 General provisions.",
+                  "label_level": "\u00a7 23.402",
+                  "label_description": "General provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3986
+                },
+                {
+                  "identifier": "23.403-23.409",
+                  "label": "\u00a7\u00a7 23.403-23.409 [Reserved]",
+                  "label_level": "\u00a7\u00a7 23.403-23.409",
+                  "label_description": "\u00a7\u00a7 23.403-23.409 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 250
+                },
+                {
+                  "identifier": "23.410",
+                  "label": "\u00a7 23.410 Prohibition on fraud, manipulation, and other abusive practices.",
+                  "label_level": "\u00a7 23.410",
+                  "label_description": "Prohibition on fraud, manipulation, and other abusive practices.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 2965
+                },
+                {
+                  "identifier": "23.411-23.429",
+                  "label": "\u00a7\u00a7 23.411-23.429 [Reserved]",
+                  "label_level": "\u00a7\u00a7 23.411-23.429",
+                  "label_description": "\u00a7\u00a7 23.411-23.429 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 250
+                },
+                {
+                  "identifier": "23.430",
+                  "label": "\u00a7 23.430 Verification of counterparty eligibility.",
+                  "label_level": "\u00a7 23.430",
+                  "label_description": "Verification of counterparty eligibility.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2215
+                },
+                {
+                  "identifier": "23.431",
+                  "label": "\u00a7 23.431 Disclosures of material information.",
+                  "label_level": "\u00a7 23.431",
+                  "label_description": "Disclosures of material information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 5274
+                },
+                {
+                  "identifier": "23.432",
+                  "label": "\u00a7 23.432 Clearing disclosures.",
+                  "label_level": "\u00a7 23.432",
+                  "label_description": "Clearing disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 1352
+                },
+                {
+                  "identifier": "23.433",
+                  "label": "\u00a7 23.433 Communications\u2014fair dealing.",
+                  "label_level": "\u00a7 23.433",
+                  "label_description": "Communications\u2014fair dealing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 493
+                },
+                {
+                  "identifier": "23.434",
+                  "label": "\u00a7 23.434 Recommendations to counterparties\u2014institutional suitability.",
+                  "label_level": "\u00a7 23.434",
+                  "label_description": "Recommendations to counterparties\u2014institutional suitability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 2874
+                },
+                {
+                  "identifier": "23.435-23.439",
+                  "label": "\u00a7\u00a7 23.435-23.439 [Reserved]",
+                  "label_level": "\u00a7\u00a7 23.435-23.439",
+                  "label_description": "\u00a7\u00a7 23.435-23.439 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 250
+                },
+                {
+                  "identifier": "23.440",
+                  "label": "\u00a7 23.440 Requirements for swap dealers acting as advisors to Special Entities.",
+                  "label_level": "\u00a7 23.440",
+                  "label_description": "Requirements for swap dealers acting as advisors to Special Entities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4351
+                },
+                {
+                  "identifier": "23.441-23.449",
+                  "label": "\u00a7\u00a7 23.441-23.449 [Reserved]",
+                  "label_level": "\u00a7\u00a7 23.441-23.449",
+                  "label_description": "\u00a7\u00a7 23.441-23.449 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 250
+                },
+                {
+                  "identifier": "23.450",
+                  "label": "\u00a7 23.450 Requirements for swap dealers and major swap participants acting as counterparties to Special Entities.",
+                  "label_level": "\u00a7 23.450",
+                  "label_description": "Requirements for swap dealers and major swap participants acting as counterparties to Special Entities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 7624
+                },
+                {
+                  "identifier": "23.451",
+                  "label": "\u00a7 23.451 Political contributions by certain swap dealers.",
+                  "label_level": "\u00a7 23.451",
+                  "label_description": "Political contributions by certain swap dealers.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-06-02T01:00:00-0400",
+                  "size": 8158
+                },
+                {
+                  "identifier": "Appendix A to Subpart H of Part 23",
+                  "label": "Appendix A to Subpart H of Part 23\u2014 Guidance on the Application of \u00a7\u00a7 23.434 and 23.440 for Swap Dealers That Make Recommendations to Counterparties or Special Entities\n",
+                  "label_level": "Appendix A to Subpart H of Part 23",
+                  "label_description": " Guidance on the Application of \u00a7\u00a7 23.434 and 23.440 for Swap Dealers That Make Recommendations to Counterparties or Special Entities\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 13934
+                }
+              ],
+              "descendant_range": "23.400 \u2013 23.451"
+            },
+            {
+              "identifier": "I",
+              "label": "Subpart I\u2014Swap Documentation",
+              "label_level": "Subpart I",
+              "label_description": "Swap Documentation",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 63062,
+              "children": [
+                {
+                  "identifier": "23.500",
+                  "label": "\u00a7 23.500 Definitions.",
+                  "label_level": "\u00a7 23.500",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-02-05T21:00:05-0500",
+                  "size": 4957
+                },
+                {
+                  "identifier": "23.501",
+                  "label": "\u00a7 23.501 Swap confirmation.",
+                  "label_level": "\u00a7 23.501",
+                  "label_description": "Swap confirmation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-06-03T18:40:40-0400",
+                  "size": 13532
+                },
+                {
+                  "identifier": "23.502",
+                  "label": "\u00a7 23.502 Portfolio reconciliation.",
+                  "label_level": "\u00a7 23.502",
+                  "label_description": "Portfolio reconciliation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 5064
+                },
+                {
+                  "identifier": "23.503",
+                  "label": "\u00a7 23.503 Portfolio compression.",
+                  "label_level": "\u00a7 23.503",
+                  "label_description": "Portfolio compression.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 3025
+                },
+                {
+                  "identifier": "23.504",
+                  "label": "\u00a7 23.504 Swap trading relationship documentation.",
+                  "label_level": "\u00a7 23.504",
+                  "label_description": "Swap trading relationship documentation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 8088
+                },
+                {
+                  "identifier": "23.505",
+                  "label": "\u00a7 23.505 End user exception documentation.",
+                  "label_level": "\u00a7 23.505",
+                  "label_description": "End user exception documentation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2048
+                },
+                {
+                  "identifier": "23.506",
+                  "label": "\u00a7 23.506 Swap processing and clearing.",
+                  "label_level": "\u00a7 23.506",
+                  "label_description": "Swap processing and clearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1970
+                },
+                {
+                  "identifier": "Part 23, Subpart I, Appendix 1",
+                  "label": "Part 23, Subpart I, Appendix 1\u2014Exhibits A-D\n",
+                  "label_level": "Part 23, Subpart I, Appendix 1",
+                  "label_description": "Exhibits A-D\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-06-04T18:40:25-0400",
+                  "size": 24378
+                }
+              ],
+              "descendant_range": "23.500 \u2013 23.506"
+            },
+            {
+              "identifier": "J",
+              "label": "Subpart J\u2014Duties of Swap Dealers and Major Swap Participants",
+              "label_level": "Subpart J",
+              "label_description": "Duties of Swap Dealers and Major Swap Participants",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 57710,
+              "children": [
+                {
+                  "identifier": "23.600",
+                  "label": "\u00a7 23.600 Risk Management Program for swap dealers and major swap participants.",
+                  "label_level": "\u00a7 23.600",
+                  "label_description": "Risk Management Program for swap dealers and major swap participants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 18674
+                },
+                {
+                  "identifier": "23.601",
+                  "label": "\u00a7 23.601 Monitoring of position limits.",
+                  "label_level": "\u00a7 23.601",
+                  "label_description": "Monitoring of position limits.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4854
+                },
+                {
+                  "identifier": "23.602",
+                  "label": "\u00a7 23.602 Diligent supervision.",
+                  "label_level": "\u00a7 23.602",
+                  "label_description": "Diligent supervision.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1327
+                },
+                {
+                  "identifier": "23.603",
+                  "label": "\u00a7 23.603 Business continuity and disaster recovery.",
+                  "label_level": "\u00a7 23.603",
+                  "label_description": "Business continuity and disaster recovery.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 6889
+                },
+                {
+                  "identifier": "23.604",
+                  "label": "\u00a7 23.604 [Reserved]",
+                  "label_level": "\u00a7 23.604",
+                  "label_description": "\u00a7 23.604 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 220
+                },
+                {
+                  "identifier": "23.605",
+                  "label": "\u00a7 23.605 Conflicts of interest policies and procedures.",
+                  "label_level": "\u00a7 23.605",
+                  "label_description": "Conflicts of interest policies and procedures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 15110
+                },
+                {
+                  "identifier": "23.606",
+                  "label": "\u00a7 23.606 General information: availability for disclosure and inspection.",
+                  "label_level": "\u00a7 23.606",
+                  "label_description": "General information: availability for disclosure and inspection.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2415
+                },
+                {
+                  "identifier": "23.607",
+                  "label": "\u00a7 23.607 Antitrust considerations.",
+                  "label_level": "\u00a7 23.607",
+                  "label_description": "Antitrust considerations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 837
+                },
+                {
+                  "identifier": "23.608",
+                  "label": "\u00a7 23.608 Restrictions on counterparty clearing relationships.",
+                  "label_level": "\u00a7 23.608",
+                  "label_description": "Restrictions on counterparty clearing relationships.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1256
+                },
+                {
+                  "identifier": "23.609",
+                  "label": "\u00a7 23.609 Clearing member risk management.",
+                  "label_level": "\u00a7 23.609",
+                  "label_description": "Clearing member risk management.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2507
+                },
+                {
+                  "identifier": "23.610",
+                  "label": "\u00a7 23.610 Clearing member acceptance for clearing.",
+                  "label_level": "\u00a7 23.610",
+                  "label_description": "Clearing member acceptance for clearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1709
+                },
+                {
+                  "identifier": "23.611",
+                  "label": "\u00a7 23.611 Delegation of authority to the Director of the Division of Clearing and Risk to establish an alternative compliance schedule to comply with clearing member acceptance for clearing.",
+                  "label_level": "\u00a7 23.611",
+                  "label_description": "Delegation of authority to the Director of the Division of Clearing and Risk to establish an alternative compliance schedule to comply with clearing member acceptance for clearing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1912
+                }
+              ],
+              "descendant_range": "23.600 \u2013 23.611"
+            },
+            {
+              "identifier": "K",
+              "label": "Subpart K [Reserved]",
+              "label_level": "Subpart K",
+              "label_description": "Subpart K [Reserved]",
+              "reserved": true,
+              "type": "subpart",
+              "volumes": [],
+              "size": 0,
+              "children": []
+            },
+            {
+              "identifier": "L",
+              "label": "Subpart L\u2014Segregation of Assets Held as Collateral in Uncleared Swap Transactions",
+              "label_level": "Subpart L",
+              "label_description": "Segregation of Assets Held as Collateral in Uncleared Swap Transactions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 4848,
+              "children": [
+                {
+                  "identifier": "23.700",
+                  "label": "\u00a7 23.700 Definitions.",
+                  "label_level": "\u00a7 23.700",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2019-05-06T20:00:06-0400",
+                  "size": 880
+                },
+                {
+                  "identifier": "23.701",
+                  "label": "\u00a7 23.701 Notification of right to segregation.",
+                  "label_level": "\u00a7 23.701",
+                  "label_description": "Notification of right to segregation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2019-05-06T20:00:06-0400",
+                  "size": 1394
+                },
+                {
+                  "identifier": "23.702",
+                  "label": "\u00a7 23.702 Requirements for segregated initial margin.",
+                  "label_level": "\u00a7 23.702",
+                  "label_description": "Requirements for segregated initial margin.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2019-05-06T20:00:06-0400",
+                  "size": 1098
+                },
+                {
+                  "identifier": "23.703",
+                  "label": "\u00a7 23.703 Investment of segregated initial margin.",
+                  "label_level": "\u00a7 23.703",
+                  "label_description": "Investment of segregated initial margin.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2019-05-06T20:00:06-0400",
+                  "size": 530
+                },
+                {
+                  "identifier": "23.704",
+                  "label": "\u00a7 23.704 Requirements for non-segregated margin.",
+                  "label_level": "\u00a7 23.704",
+                  "label_description": "Requirements for non-segregated margin.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2019-05-06T20:00:06-0400",
+                  "size": 946
+                }
+              ],
+              "descendant_range": "23.700 \u2013 23.704"
+            }
+          ],
+          "descendant_range": "23.1 \u2013 23.704"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

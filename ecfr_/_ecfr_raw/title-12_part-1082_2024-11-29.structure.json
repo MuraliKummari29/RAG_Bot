@@ -1,0 +1,51 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39748432,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X\u2014Consumer Financial Protection Bureau",
+      "label_level": " Chapter X",
+      "label_description": "Consumer Financial Protection Bureau",
+      "reserved": false,
+      "type": "chapter",
+      "size": 8198278,
+      "children": [
+        {
+          "identifier": "1082",
+          "label": "Part 1082\u2014State Official Notification Rules",
+          "label_level": "Part 1082",
+          "label_description": "State Official Notification Rules",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "9"
+          ],
+          "size": 8502,
+          "children": [
+            {
+              "identifier": "1082.1",
+              "label": "\u00a7 1082.1 Procedures for notifying the Bureau of Consumer Financial Protection when a State Official takes an action to enforce title X of the Dodd-Frank Wall Street Reform and Consumer Financial Protection Act of 2010.",
+              "label_level": "\u00a7 1082.1",
+              "label_description": "Procedures for notifying the Bureau of Consumer Financial Protection when a State Official takes an action to enforce title X of the Dodd-Frank Wall Street Reform and Consumer Financial Protection Act of 2010.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2024-12-02T18:40:36-0500",
+              "size": 8502
+            }
+          ],
+          "descendant_range": "1082.1"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

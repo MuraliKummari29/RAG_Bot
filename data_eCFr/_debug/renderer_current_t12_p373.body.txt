@@ -1,0 +1,152 @@
+
+<div class="part" id="part-373"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/current/title-12/part-373&quot;,&quot;citation&quot;:&quot;12 CFR Part 373&quot;}">PART 373—CREDIT RISK RETENTION
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/12/1811" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1811</a> <em>et seq.</em> and 3103 <em>et seq.,</em> and <a href="https://www.govinfo.gov/link/uscode/15/78o-11" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78o-11</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/79-FR-77740" class="fr-reference" data-reference="79 FR 77740">79 FR 77740</a>, Dec. 24, 2014, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/current/title-12/part-373/subpart-A&quot;,&quot;citation&quot;:&quot;12 CFR Part 373 Subpart A&quot;}">Subpart A—Authority, Purpose, Scope and Definitions</h2>
+<div class="section" id="373.1">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-373.1","citation":"12 CFR 373.1"}'>§ 373.1 Purpose and scope.</h4>
+<div id="p-373.1(a)">
+<p class="indent-1" data-title="373.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Authority</em> —</p>
+<div id="p-373.1(a)(1)">
+<p class="indent-2" data-title="373.1(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">In general.</em>  This part is issued by the Federal Deposit Insurance Corporation (FDIC) under section 15G of the Securities Exchange Act of 1934, as amended (Exchange Act) (<a href="https://www.govinfo.gov/link/uscode/15/78o-11" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78o-11</a>), as well as the Federal Deposit Insurance Act (<a href="https://www.govinfo.gov/link/uscode/12/1811" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1811</a> <em>et seq.</em>) and the International Banking Act of 1978, as amended (<a href="https://www.govinfo.gov/link/uscode/12/3101" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 3101</a> <em>et seq.</em>).</p>
+</div>
+<div id="p-373.1(a)(2)">
+<p class="indent-2" data-title="373.1(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Nothing in this part shall be read to limit the authority of the FDIC to take action under provisions of law other than <a href="https://www.govinfo.gov/link/uscode/15/78o-11" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78o-11</a>, including to address unsafe or unsound practices or conditions, or violations of law or regulation under section 8 of the Federal Deposit Insurance Act (<a href="https://www.govinfo.gov/link/uscode/12/1818" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1818</a>).</p>
+</div>
+</div>
+<div id="p-373.1(b)">
+<p class="indent-1" data-title="373.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Purpose.</em>  This part requires securitizers to retain an economic interest in a portion of the credit risk for any asset that the securitizer, through the issuance of an asset-backed security, transfers, sells, or conveys to a third party in a transaction within the scope of section 15G of the Exchange Act. This part specifies the permissible types, forms, and amounts of credit risk retention, and it establishes certain exemptions for securitizations collateralized by assets that meet specified underwriting standards or that otherwise qualify for an exemption.</p>
+</div>
+<div id="p-373.1(c)">
+<p class="indent-1" data-title="373.1(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Scope.</em>  This part applies to any securitizer that is:</p>
+<div id="p-373.1(c)(1)">
+<p class="indent-2" data-title="373.1(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> A state nonmember bank (as defined in <a href="https://www.govinfo.gov/link/uscode/12/1813" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1813(e)(2)</a>);</p>
+</div>
+<div id="p-373.1(c)(2)">
+<p class="indent-2" data-title="373.1(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> An insured state branch of a foreign bank (as defined in <a href="/current/title-12/section-347.202" class="cfr external">12 CFR 347.202</a>);</p>
+</div>
+<div id="p-373.1(c)(3)">
+<p class="indent-2" data-title="373.1(c)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> A state savings association (as defined in <a href="https://www.govinfo.gov/link/uscode/12/1813" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1813(b)(3)</a>); or</p>
+</div>
+<div id="p-373.1(c)(4)"><p class="indent-2" data-title="373.1(c)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> Any subsidiary of an entity described in <a href="/current/title-12/section-373.1#p-373.1(c)(1)" class="cfr external">paragraph (c)(1)</a>, <a href="/current/title-12/section-373.1#p-373.1(c)(2)" class="cfr external">(2)</a>, or <a href="/current/title-12/section-373.1#p-373.1(c)(3)" class="cfr external">(3)</a> of this section.</p></div>
+</div>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/79-FR-77740" class="fr-reference" data-reference="79 FR 77740">79 FR 77740</a>, Dec. 24, 2014]
+</p>
+</div>
+
+<div class="section" id="373.2">
+<h4 data-hierarchy-metadata='{"path":"/current/title-12/section-373.2","citation":"12 CFR 373.2"}'>§ 373.2 Definitions.</h4>
+<p>For purposes of this part, the following definitions apply:</p>
+<div id="p-373.2(ABS%20interest)">
+<p class="indent-1" data-title="373.2 “ABS interest”" data-term="true"><em class="paragraph-hierarchy">ABS interest</em>   means:</p>
+<div id="p-373.2(ABS%20interest)(1)">
+<p class="indent-2" data-title="373.2 “ABS interest” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Any type of interest or obligation issued by an issuing entity, whether or not in certificated form, including a security, obligation, beneficial interest or residual interest (other than an uncertificated regular interest in a REMIC that is held by another REMIC, where both REMICs are part of the same structure and a single REMIC in that structure issues ABS interests to investors, or a non-economic residual interest issued by a REMIC), payments on which are primarily dependent on the cash flows of the collateral owned or held by the issuing entity; and</p>
+</div>
+<div id="p-373.2(ABS%20interest)(2)">
+<p class="indent-2" data-title="373.2 “ABS interest” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Does not include common or preferred stock, limited liability interests, partnership interests, trust certificates, or similar interests that:</p>
+<div id="p-373.2(ABS%20interest)(2)(i)">
+<p class="indent-3" data-title="373.2 “ABS interest” (2)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Are issued primarily to evidence ownership of the issuing entity; and</p>
+</div>
+<div id="p-373.2(ABS%20interest)(2)(ii)">
+<p class="indent-3" data-title="373.2 “ABS interest” (2)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> The payments, if any, on which are not primarily dependent on the cash flows of the collateral held by the issuing entity; and</p>
+</div>
+</div>
+<div id="p-373.2(ABS%20interest)(3)">
+<p class="indent-2" data-title="373.2 “ABS interest” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Does not include the right to receive payments for services provided by the holder of such right, including servicing, trustee services and custodial services.</p>
+</div>
+</div>
+<div id="p-373.2(Affiliate)">
+<p class="indent-1" data-title="373.2 “Affiliate”" data-term="true"><em class="paragraph-hierarchy">Affiliate</em>   of, or a person <em>affiliated</em> with, a specified person means a person that directly, or indirectly through one or more intermediaries, controls, or is controlled by, or is under common control with, the person specified.</p>
+</div>
+<div id="p-373.2(Appropriate%20Federal%20banking%20agency)">
+<p class="indent-1" data-title="373.2 “Appropriate Federal banking agency”" data-term="true"><em class="paragraph-hierarchy">Appropriate Federal banking agency</em>   has the same meaning as in section 3 of the Federal Deposit Insurance Act (<a href="https://www.govinfo.gov/link/uscode/12/1813" class="usc external" target="_blank" rel="noopener noreferrer">12 U.S.C. 1813</a>).</p>
+</div>
+<div id="p-373.2(Asset)">
+<p class="indent-1" data-title="373.2 “Asset”" data-term="true"><em class="paragraph-hierarchy">Asset</em>   means a self-liquidating financial asset (including but not limited to a loan, lease, mortgage, or receivable).</p>
+</div>
+<div id="p-373.2(Asset-backed%20security)">
+<p class="indent-1" data-title="373.2 “Asset-backed security”" data-term="true"><em class="paragraph-hierarchy">Asset-backed security</em>   has the same meaning as in section 3(a)(79) of the Securities Exchange Act of 1934 (<a href="https://www.govinfo.gov/link/uscode/15/78c" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 78c(a)(79)</a>).</p>
+</div>
+<div id="p-373.2(Collateral)">
+<p class="indent-1" data-title="373.2 “Collateral”" data-term="true"><em class="paragraph-hierarchy">Collateral</em>   means, with respect to any issuance of ABS interests, the assets that provide the cash flow and the servicing assets that support such cash flow for the ABS interests irrespective of the legal structure of issuance, including security interests in assets or other property of the issuing entity, fractional undivided property interests in the assets or other property of the issuing entity, or any other property interest in or rights to cash flow from such assets and related servicing assets. Assets or other property <em>collateralize</em> an issuance of ABS interests if the assets or property serve as collateral for such issuance.</p>
+</div>
+<div id="p-373.2(Commercial%20real%20estate%20loan)">
+<p class="indent-1" data-title="373.2 “Commercial real estate loan”" data-term="true"><em class="paragraph-hierarchy">Commercial real estate loan</em>   has the same meaning as in <a href="/current/title-12/section-373.14" class="cfr external">§ 373.14</a>.</p>
+</div>
+<div id="p-373.2(Commission)">
+<p class="indent-1" data-title="373.2 “Commission”" data-term="true"><em class="paragraph-hierarchy">Commission</em>   means the Securities and Exchange Commission.</p>
+</div>
+<div id="p-373.2(Control)">
+<p class="indent-1" data-title="373.2 “Control”" data-term="true"><em class="paragraph-hierarchy">Control</em>   including the terms “controlling,” “controlled by” and “under common control with”:</p>
+<div id="p-373.2(Control)(1)">
+<p class="indent-2" data-title="373.2 “Control” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Means the possession, direct or indirect, of the power to direct or cause the direction of the management and policies of a person, whether through the ownership of voting securities, by contract, or otherwise.</p>
+</div>
+<div id="p-373.2(Control)(2)">
+<p class="indent-2" data-title="373.2 “Control” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Without limiting the foregoing, a person shall be considered to control another person if the first person:</p>
+<div id="p-373.2(Control)(2)(i)">
+<p class="indent-3" data-title="373.2 “Control” (2)(i)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Owns, controls or holds with power to vote 25 percent or more of any class of voting securities of the other person; or</p>
+</div>
+<div id="p-373.2(Control)(2)(ii)">
+<p class="indent-3" data-title="373.2 “Control” (2)(ii)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Controls in any manner the election of a majority of the directors, trustees or persons performing similar functions of the other person.</p>
+</div>
+</div>
+</div>
+<div id="p-373.2(Credit%20risk)">
+<p class="indent-1" data-title="373.2 “Credit risk”" data-term="true"><em class="paragraph-hierarchy">Credit risk</em>   means:</p>
+<div id="p-373.2(Credit%20risk)(1)">
+<p class="indent-2" data-title="373.2 “Credit risk” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The risk of loss that could result from the failure of the borrower in the case of a securitized asset, or the issuing entity in the case of an ABS interest in the issuing entity, to make required payments of principal or interest on the asset or ABS interest on a timely basis;</p>
+</div>
+<div id="p-373.2(Credit%20risk)(2)">
+<p class="indent-2" data-title="373.2 “Credit risk” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The risk of loss that could result from bankruptcy, insolvency, or a similar proceeding with respect to the borrower or issuing entity, as appropriate; or</p>
+</div>
+<div id="p-373.2(Credit%20risk)(3)">
+<p class="indent-2" data-title="373.2 “Credit risk” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> The effect that significant changes in the underlying credit quality of the asset or ABS interest may have on the market value of the asset or ABS interest.</p>
+</div>
+</div>
+<div id="p-373.2(Creditor)">
+<p class="indent-1" data-title="373.2 “Creditor”" data-term="true"><em class="paragraph-hierarchy">Creditor</em>   has the same meaning as in <a href="https://www.govinfo.gov/link/uscode/15/1602" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 1602(g)</a>.</p>
+</div>
+<div id="p-373.2(Depositor)">
+<p class="indent-1" data-title="373.2 “Depositor”" data-term="true"><em class="paragraph-hierarchy">Depositor</em>   means:</p>
+<div id="p-373.2(Depositor)(1)">
+<p class="indent-2" data-title="373.2 “Depositor” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The person that receives or purchases and transfers or sells the securitized assets to the issuing entity;</p>
+</div>
+<div id="p-373.2(Depositor)(2)">
+<p class="indent-2" data-title="373.2 “Depositor” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The sponsor, in the case of a securitization transaction where there is not an intermediate transfer of the assets from the sponsor to the issuing entity; or</p>
+</div>
+<div id="p-373.2(Depositor)(3)">
+<p class="indent-2" data-title="373.2 “Depositor” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> The person that receives or purchases and transfers or sells the securitized assets to the issuing entity in the case of a securitization transaction where the person transferring or selling the securitized assets directly to the issuing entity is itself a trust.</p>
+</div>
+</div>
+<div id="p-373.2(Eligible%20horizontal%20residual%20interest)">
+<p class="indent-1" data-title="373.2 “Eligible horizontal residual interest”" data-term="true"><em class="paragraph-hierarchy">Eligible horizontal residual interest</em>   means, with respect to any securitization transaction, an ABS interest in the issuing entity:</p>
+<div id="p-373.2(Eligible%20horizontal%20residual%20interest)(1)">
+<p class="indent-2" data-title="373.2 “Eligible horizontal residual interest” (1)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> That is an interest in a single class or multiple classes in the issuing entity, provided that each interest meets, individually or in the aggregate, all of the requirements of this definition;</p>
+</div>
+<div id="p-373.2(Eligible%20horizontal%20residual%20interest)(2)">
+<p class="indent-2" data-title="373.2 “Eligible horizontal residual interest” (2)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> With respect to which, on any payment date or allocation date on which the issuing entity has insufficient funds to satisfy its obligation to pay all contractual interest or principal due, any resulting shortfall will reduce amounts payable to the eligible horizontal residual interest prior to any reduction in the amounts payable to any other ABS interest, whether through loss allocation, operation of the priority of payments, or any other governing contractual provision (until the amount of such ABS interest is reduced to zero); and</p>
+</div>
+<div id="p-373.2(Eligible%20horizontal%20residual%20interest)(3)">
+<p class="indent-2" data-title="373.2 “Eligible horizontal residual interest” (3)" data-disable="true"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> That, with the exception of any non-economic REMIC residual interest, has the most subordinated claim to payments of both principal and interest by the issuing entity.</p>
+</div>
+</div>
+<div id="p-373.2(Eligible%20horizontal%20cash%20reserve%20account)">
+<p class="indent-1" data-title="373.2 “Eligible horizontal cash reserve account”" data-term="true"><em class="paragraph-hierarchy">Eligible horizontal cash reserve account</em>   means an account meeting the requirements of <a href="/current/title-12/section-373.4#p-373.4(b)" class="cfr external">§ 373.4(b)</a>.</p>
+</div>
+<div id="p-373.2(Eligible%20vertical%20interest)">
+<p class="indent-1" data-title="373.2 “Eligible vertical interest”" data-term="true"><em class="paragraph-hierarchy">Eligible vertical interest</em>   means, with respect to any securitization transaction, a single vertical security or an interest in each class of ABS interests in the issuing entity issued as part of the securitization transaction that constitutes the same proportion of each such class.</p>
+</div>
+<div id="p-373.2(Federal%20banking%20agencies)">
+<p class="indent-1" data-title="373.2 “Federal banking agencies”" data-term="true"><em class="paragraph-hierarchy">Federal banking agencies</em>   means the Office of the Comptroller of the Currency, the Board of Governors of the Federal Reserve System, and the Federal Deposit Insurance Corporation.</p>
+</div>
+<div id="p-373.2(GAAP)">
+<p class="indent-1" data-title="373.2 “GAAP”" data-term="true"><em class="paragraph-hierarchy">GAAP</em>   means generally accepted accounting principles as used in the United States.</p>
+</div>
+<div id="p-373.2(Issuing%20entity)">
+<p class="indent-1" data-title="373.2 “Issuing entity”" data-term="true"><em class="paragraph-hierarchy">Issuing entity</em>   means, with respect to a securitization transaction, the trust or other entit

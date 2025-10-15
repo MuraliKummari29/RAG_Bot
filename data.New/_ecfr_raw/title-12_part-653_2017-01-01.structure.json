@@ -1,0 +1,102 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941318,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1747557,
+          "children": [
+            {
+              "identifier": "653",
+              "label": "Part 653 - Federal Agricultural Mortgage Corporation Risk Management",
+              "label_level": "Part 653",
+              "label_description": "Federal Agricultural Mortgage Corporation Risk Management",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 5874,
+              "children": [
+                {
+                  "identifier": "653.1",
+                  "label": "\u00a7 653.1 Definitions.",
+                  "label_level": "\u00a7 653.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 724
+                },
+                {
+                  "identifier": "653.2",
+                  "label": "\u00a7 653.2 General.",
+                  "label_level": "\u00a7 653.2",
+                  "label_description": "General.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 458
+                },
+                {
+                  "identifier": "653.3",
+                  "label": "\u00a7 653.3 Risk management.",
+                  "label_level": "\u00a7 653.3",
+                  "label_description": "Risk management.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3097
+                },
+                {
+                  "identifier": "653.4",
+                  "label": "\u00a7 653.4 Internal controls.",
+                  "label_level": "\u00a7 653.4",
+                  "label_description": "Internal controls.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1595
+                }
+              ],
+              "descendant_range": "653.1 \u2013 653.4"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

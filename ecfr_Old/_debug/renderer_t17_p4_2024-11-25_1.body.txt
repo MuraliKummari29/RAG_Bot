@@ -1,0 +1,127 @@
+
+<div class="part" id="part-4"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-11-25/title-17/part-4&quot;,&quot;citation&quot;:&quot;17 CFR Part 4&quot;}">PART 4—COMMODITY POOL OPERATORS AND COMMODITY TRADING ADVISORS
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/7/1a" class="usc external" target="_blank" rel="noopener noreferrer">7 U.S.C. 1a</a>, <a href="https://www.govinfo.gov/link/uscode/7/2" class="usc external" target="_blank" rel="noopener noreferrer">2</a>, <a href="https://www.govinfo.gov/link/uscode/7/6" class="usc external" target="_blank" rel="noopener noreferrer">6(c)</a>, <a href="https://www.govinfo.gov/link/uscode/7/6b" class="usc external" target="_blank" rel="noopener noreferrer">6b</a>, <a href="https://www.govinfo.gov/link/uscode/7/6c" class="usc external" target="_blank" rel="noopener noreferrer">6c</a>, <a href="https://www.govinfo.gov/link/uscode/7/6l" class="usc external" target="_blank" rel="noopener noreferrer">6l</a>, <a href="https://www.govinfo.gov/link/uscode/7/6m" class="usc external" target="_blank" rel="noopener noreferrer">6m</a>, <a href="https://www.govinfo.gov/link/uscode/7/6n" class="usc external" target="_blank" rel="noopener noreferrer">6n</a>, <a href="https://www.govinfo.gov/link/uscode/7/6o" class="usc external" target="_blank" rel="noopener noreferrer">6o</a>, <a href="https://www.govinfo.gov/link/uscode/7/12a" class="usc external" target="_blank" rel="noopener noreferrer">12a</a>, and <a href="https://www.govinfo.gov/link/uscode/7/23" class="usc external" target="_blank" rel="noopener noreferrer">23</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph"><a href="https://www.federalregister.gov/citation/46-FR-26013" class="fr-reference" data-reference="46 FR 26013">46 FR 26013</a>, May 8, 1981, unless otherwise noted.
+</p></div>
+
+<div class="subpart" id="subpart-A"><h2 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2024-11-25/title-17/part-4/subpart-A&quot;,&quot;citation&quot;:&quot;17 CFR Part 4 Subpart A&quot;}">Subpart A—General Provisions, Definitions and Exemptions</h2>
+<div class="section" id="4.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-11-25/title-17/section-4.1","citation":"17 CFR 4.1"}'>§ 4.1 Requirements as to form.</h4>
+<div id="p-4.1(a)">
+<p class="indent-1" data-title="4.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> Each document distributed pursuant to this part 4 must be:</p>
+<div id="p-4.1(a)(1)">
+<p class="indent-2" data-title="4.1(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> Clear and legible;</p>
+</div>
+<div id="p-4.1(a)(2)">
+<p class="indent-2" data-title="4.1(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> Paginated; and</p>
+</div>
+<div id="p-4.1(a)(3)">
+<p class="indent-2" data-title="4.1(a)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> Fastened in a secure manner.</p>
+</div>
+</div>
+<div id="p-4.1(b)">
+<p class="indent-1" data-title="4.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> Information that is required to be “prominently” disclosed under this part 4 must be displayed in capital letters and in boldface type.</p>
+</div>
+<div id="p-4.1(c)">
+<p class="indent-1" data-title="4.1(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> Where a document is distributed through an electronic medium:</p>
+<div id="p-4.1(c)(1)">
+<p class="indent-2" data-title="4.1(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The requirements of <a href="/on/2024-11-25/title-17/section-4.1#p-4.1s(a)" class="cfr external">paragraphs (a)</a> of this section shall mean that required information must be presented in a format that is readily communicated to the recipient. For purposes of this <a href="/on/2024-11-25/title-17/section-4.1#p-4.1(c)" class="cfr external">paragraph (c)</a>, information is readily communicated to the recipient if it is accessible to the ordinary user by means of commonly available hardware and software and if the electronically delivered document is organized in substantially the same manner as would be required for a paper document with respect to the order of presentation and the relative prominence of information. Where a table of contents is required, the electronic document must either include page numbers in the text or employ a substantially equivalent cross-reference or indexing method or tool;</p>
+</div>
+<div id="p-4.1(c)(2)">
+<p class="indent-2" data-title="4.1(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The requirements of <a href="/on/2024-11-25/title-17/section-4.1#p-4.1(b)" class="cfr external">paragraph (b)</a> of this section shall mean that such information must be presented in capital letters and boldface type or, as warranted in the context, another manner reasonably calculated to draw the recipient's attention to the information and accord it greater prominence than the surrounding text; and</p>
+</div>
+<div id="p-4.1(c)(3)">
+<p class="indent-2" data-title="4.1(c)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> A complete paper version of the document that complies with the applicable provisions of this part 4 must be provided to the recipient upon request.</p>
+</div>
+</div>
+<div id="p-4.1(d)"><p class="indent-1" data-title="4.1(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> If graphic, image or audio material is included in a document delivered to a prospective or existing client or pool participant, and such material cannot be reproduced in an electronic filing, a fair and accurate narrative description, tabular representation or transcript of the omitted material must be included in the filed version of the document. Inclusion of such material in a Disclosure Document shall be subject to the requirements of <a href="/on/2024-11-25/title-17/section-4.24#p-4.24(v)" class="cfr external">§ 4.24(v)</a> in the case of pool Disclosure Documents, and <a href="/on/2024-11-25/title-17/section-4.34#p-4.34(n)" class="cfr external">§ 4.34(n)</a> in the case of commodity trading advisor Disclosure Documents.</p></div>
+<p class="approved">(Approved by the Office of Management and Budget under control number 3038-0005)
+</p>
+<p class="citation">[<a href="https://www.federalregister.gov/citation/46-FR-26013" class="fr-reference" data-reference="46 FR 26013">46 FR 26013</a>, May 8, 1981, as amended at <a href="https://www.federalregister.gov/citation/46-FR-63035" class="fr-reference" data-reference="46 FR 63035">46 FR 63035</a>, Dec. 30, 1981; <a href="https://www.federalregister.gov/citation/62-FR-39115" class="fr-reference" data-reference="62 FR 39115">62 FR 39115</a>, July 22, 1997]
+</p>
+</div>
+
+<div class="section" id="4.2-4.4">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-11-25/title-17/section-4.2-4.4","citation":"17 CFR 4.2-4.4"}'>§§ 4.2-4.4 [Reserved]</h4>
+</div>
+
+<div class="section" id="4.5">
+<h4 data-hierarchy-metadata='{"path":"/on/2024-11-25/title-17/section-4.5","citation":"17 CFR 4.5"}'>§ 4.5 Exclusion for certain otherwise regulated persons from the definition of the term “commodity pool operator.”</h4>
+<div id="p-4.5(a)">
+<p class="indent-1" data-title="4.5(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> Subject to compliance with the provisions of this section, the following persons, and any principal or employee thereof, shall be excluded from the definition of the term “commodity pool operator” with respect to the operation of a qualifying entity specified in <a href="/on/2024-11-25/title-17/section-4.5#p-4.5(b)" class="cfr external">paragraph (b)</a> of this section:</p>
+<div id="p-4.5(a)(1)">
+<p class="indent-2" data-title="4.5(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> An investment adviser registered under the Investment Advisers Act of 1940, as amended;</p>
+</div>
+<div id="p-4.5(a)(2)">
+<p class="indent-2" data-title="4.5(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> An insurance company subject to regulation by any State;</p>
+</div>
+<div id="p-4.5(a)(3)">
+<p class="indent-2" data-title="4.5(a)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> A bank, trust company or any other such financial depository institution subject to regulation by any State or the United States; and</p>
+</div>
+<div id="p-4.5(a)(4)">
+<p class="indent-2" data-title="4.5(a)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> A trustee of, a named fiduciary of (or a person designated or acting as a fiduciary pursuant to a written delegation from or other written agreement with the named fiduciary) or an employer maintaining a pension plan that is subject to title I of the Employee Retirement Income Security Act of 1974; <em>Provided, however,</em> That for purposes of this <a href="/on/2024-11-25/title-17/section-4.5" class="cfr external">§ 4.5</a> the following employee benefit plans shall not be construed to be pools:</p>
+<div id="p-4.5(a)(4)(i)">
+<p class="indent-3" data-title="4.5(a)(4)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> A noncontributory plan, whether defined benefit or defined contribution, covered under title I of the Employee Retirement Income Security Act of 1974;</p>
+</div>
+<div id="p-4.5(a)(4)(ii)">
+<p class="indent-3" data-title="4.5(a)(4)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> A contributory defined benefit plan covered under title IV of the Employee Retirement Income Security Act of 1974; <em>Provided, however,</em> That with respect to any such plan to which an employee may voluntarily contribute, no portion of an employee's contribution is committed as margin or premiums for futures or options contracts;</p>
+</div>
+<div id="p-4.5(a)(4)(iii)">
+<p class="indent-3" data-title="4.5(a)(4)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> A plan defined as a governmental plan in section 3(32) of title I of the Employee Retirement Income Security Act of 1974;</p>
+</div>
+<div id="p-4.5(a)(4)(iv)">
+<p class="indent-3" data-title="4.5(a)(4)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> Any employee welfare benefit plan that is subject to the fiduciary responsibility provisions of the Employee Retirement Income Security Act of 1974; and</p>
+</div>
+<div id="p-4.5(a)(4)(v)">
+<p class="indent-3" data-title="4.5(a)(4)(v)"><span class="paragraph-hierarchy"><span class="paren">(</span>v<span class="paren">)</span></span> A plan defined as a church plan in Section 3(33) of title I of the Employee Retirement Income Security Act of 1974 with respect to which no election has been made under <a href="https://www.govinfo.gov/link/uscode/26/410" class="usc external" target="_blank" rel="noopener noreferrer">26 U.S.C. 410(d)</a>.</p>
+</div>
+</div>
+</div>
+<div id="p-4.5(b)">
+<p class="indent-1" data-title="4.5(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> For the purposes of this section, the term “qualifying entity” means:</p>
+<div id="p-4.5(b)(1)">
+<p class="indent-2" data-title="4.5(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> With respect to any person specified in <a href="/on/2024-11-25/title-17/section-4.5#p-4.5(a)(1)" class="cfr external">paragraph (a)(1)</a> of this section, an investment company registered under the Investment Company Act of 1940, as amended, or a business development company that elected an exemption from registration as an investment company under the Investment Company Act of 1940;</p>
+</div>
+<div id="p-4.5(b)(2)">
+<p class="indent-2" data-title="4.5(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> With respect to any person specified in <a href="/on/2024-11-25/title-17/section-4.5#p-4.5(a)(2)" class="cfr external">paragraph (a)(2)</a> of this section, a separate account established and maintained or offered by an insurance company pursuant to the laws of any State or territory of the United States, under which income gains and losses, whether or not realized, from assets allocated to such account, are, in accordance with the applicable contract, credited to or charged against such account, without regard to other income, gains, or losses of the insurance company;</p>
+</div>
+<div id="p-4.5(b)(3)">
+<p class="indent-2" data-title="4.5(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> With respect to any person specified in <a href="/on/2024-11-25/title-17/section-4.5#p-4.5(a)(3)" class="cfr external">paragraph (a)(3)</a> of this section, the assets of any trust, custodial account or other separate unit of investment for which it is acting as a fiduciary and for which it is vested with investment authority; and</p>
+</div>
+<div id="p-4.5(b)(4)">
+<p class="indent-2" data-title="4.5(b)(4)"><span class="paragraph-hierarchy"><span class="paren">(</span>4<span class="paren">)</span></span> With respect to any person specified in <a href="/on/2024-11-25/title-17/section-4.5#p-4.5(a)(4)" class="cfr external">paragraph (a)(4)</a> of this section, and subject to the proviso thereof, a pension plan that is subject to title I of the Employee Retirement Income Security Act of 1974; <em>Provided, however,</em> That such entity will be operated in the manner specified in <a href="/on/2024-11-25/title-17/section-4.5#p-4.5(c)(2)" class="cfr external">paragraph (c)(2)</a> of this section.</p>
+</div>
+</div>
+<div id="p-4.5(c)">
+<p class="indent-1" data-title="4.5(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> Any person who desires to claim the exclusion provided by this section shall file electronically a notice of eligibility with the National Futures Association through its electronic exemption filing system; <em>Provided, however</em>, That a plan fiduciary who is not a named fiduciary as described in <a href="/on/2024-11-25/title-17/section-4.5#p-4.5(a)(4)" class="cfr external">paragraph (a)(4)</a> of this section may claim the exclusion through the notice filed by the named fiduciary.</p>
+<div id="p-4.5(c)(1)">
+<p class="indent-2" data-title="4.5(c)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> The notice of eligibility must contain the following information:</p>
+<div id="p-4.5(c)(1)(i)">
+<p class="indent-3" data-title="4.5(c)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> The name of such person;</p>
+</div>
+<div id="p-4.5(c)(1)(ii)">
+<p class="indent-3" data-title="4.5(c)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> The applicable subparagraph of <a href="/on/2024-11-25/title-17/section-4.5#p-4.5(a)" class="cfr external">paragraph (a)</a> of this section pursuant to which such person is claiming exclusion;</p>
+</div>
+<div id="p-4.5(c)(1)(iii)">
+<p class="indent-3" data-title="4.5(c)(1)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> The name of the qualifying entity which such person intends to operate pursuant to the exclusion; and</p>
+</div>
+<div id="p-4.5(c)(1)(iv)">
+<p class="indent-3" data-title="4.5(c)(1)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> The applicable subparagraph of <a href="/on/2024-11-25/title-17/section-4.5#p-4.5(b)" class="cfr external">paragraph (b)</a> of this section pursuant to which such entity is a qualifying entity.</p>
+</div>
+</div>
+<div id="p-4.5(c)(2)">
+<p class="indent-2" data-title="4.5(c)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The notice of eligibility must contain representations that such person will operate the qualifying entity specified therein in the following ways, as applicable:</p>
+<div id="p-4.5(c)(2)(i)">
+<p class="indent-3" data-title="4.5(c)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> The person will disclose in writing to each participant, whether existing or prospective, that the qualifying entity is operated by a person who has claimed an exclusion from the definition of the term “commodity pool operator” under the Act and, therefore, is not subject to registration or regulation as a pool operator under the Act; Provided, that such disclosure is made in accordance with the requirements of any other federal or state regulatory authority to which the qualifying entity is subject. The qualifying entity may make such disclosure by including the information in any document that its other Federal or State regulator requires to be furnished routinely to participants or, if no such document is furnished routinely, the information may be disclosed in any instrument establishing the entity's investment policies and objectives that the other regulator requires to be made available to the entity's participants; and</p>
+</div>
+<div id="p-4.5(c)(2)(ii)">
+<p class="indent-3" data-title="4.5(c)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> The person will submit to such special calls as the Commission may make to require the qualifying entity to demonstrate compliance with the provisions of this <a href="/on/2024-11-25/title-17/section-4.5#p-4.5(c)" class="cfr external">paragraph (c)</a>; Provided, however, that the making of such representations shall not be deemed a substitute for compliance with any criteria applicable to commodity futures or commodity options trading established by any regulator to which such person or qualifying entity is subject; and</p>
+</div>
+<div id="p-4.5(c)(2)(iii)">
+<p class="indent-3" data-title="4.5(c)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> If the person is an investment adviser claiming an exclusion with respect to the operation of a qualifying entity under <a href="/on/2024-11-25/title-17/section-4.5#p-4.5(b)(1)" class="cfr external">paragraph (b)(1)</a> of this section, then the notice of eligibility must also contain representations that such person will operate that qualifying entity in a manner such that the qualifying entity:</p>
+<div id="p-4.5(c)(2)(iii)(A)">
+<p class="indent-4" data-title="4.5(c)(2)(iii)(A)"><span class="paragraph-hierarchy"><span class="paren">(</span>A<span class="paren">)</span></span> Will use commodity futures or commodity options contracts, or swaps solely for bona fide hedging purposes within the meaning and intent of the definition of bona fide hedging transactions and positions for excluded commodities in <a href="/on/2024-11-25/title-17/section-1.3" class="cfr external">§§ 1.3</a> and <a href="/on/2024-11-25/title-17/section-151.5" class="cfr external">151.5 of this chapter</a>; Provided however, That, in addition, with respect to positions in commodity fut

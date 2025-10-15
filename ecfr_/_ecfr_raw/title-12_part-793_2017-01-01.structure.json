@@ -1,0 +1,210 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2644846,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations Affecting the Operations of the National Credit Union Administration",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations Affecting the Operations of the National Credit Union Administration",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 252077,
+          "children": [
+            {
+              "identifier": "793",
+              "label": "Part 793 - Tort Claims Against the Government",
+              "label_level": "Part 793",
+              "label_description": "Tort Claims Against the Government",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 15757,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - General",
+                  "label_level": "Subpart A",
+                  "label_description": "General",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 682,
+                  "children": [
+                    {
+                      "identifier": "793.1",
+                      "label": "\u00a7 793.1 Scope of regulations.",
+                      "label_level": "\u00a7 793.1",
+                      "label_description": "Scope of regulations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 682
+                    }
+                  ],
+                  "descendant_range": "793.1"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Procedures",
+                  "label_level": "Subpart B",
+                  "label_description": "Procedures",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 15075,
+                  "children": [
+                    {
+                      "identifier": "793.2",
+                      "label": "\u00a7 793.2 Administrative claim; when presented; place of filing.",
+                      "label_level": "\u00a7 793.2",
+                      "label_description": "Administrative claim; when presented; place of filing.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2435
+                    },
+                    {
+                      "identifier": "793.3",
+                      "label": "\u00a7 793.3 Administrative claim; who may file.",
+                      "label_level": "\u00a7 793.3",
+                      "label_description": "Administrative claim; who may file.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1652
+                    },
+                    {
+                      "identifier": "793.4",
+                      "label": "\u00a7 793.4 Administrative claims; evidence and information to be submitted.",
+                      "label_level": "\u00a7 793.4",
+                      "label_description": "Administrative claims; evidence and information to be submitted.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4882
+                    },
+                    {
+                      "identifier": "793.5",
+                      "label": "\u00a7 793.5 Investigation, examination, and determination of claims.",
+                      "label_level": "\u00a7 793.5",
+                      "label_description": "Investigation, examination, and determination of claims.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 837
+                    },
+                    {
+                      "identifier": "793.6",
+                      "label": "\u00a7 793.6 Final denial of claim.",
+                      "label_level": "\u00a7 793.6",
+                      "label_description": "Final denial of claim.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1692
+                    },
+                    {
+                      "identifier": "793.7",
+                      "label": "\u00a7 793.7 Payment of approved claims.",
+                      "label_level": "\u00a7 793.7",
+                      "label_description": "Payment of approved claims.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 643
+                    },
+                    {
+                      "identifier": "793.8",
+                      "label": "\u00a7 793.8 Release.",
+                      "label_level": "\u00a7 793.8",
+                      "label_description": "Release.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 706
+                    },
+                    {
+                      "identifier": "793.9",
+                      "label": "\u00a7 793.9 Penalties.",
+                      "label_level": "\u00a7 793.9",
+                      "label_description": "Penalties.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 593
+                    },
+                    {
+                      "identifier": "793.10",
+                      "label": "\u00a7 793.10 Limitation on National Credit Union Administration's authority.",
+                      "label_level": "\u00a7 793.10",
+                      "label_description": "Limitation on National Credit Union Administration's authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1635
+                    }
+                  ],
+                  "descendant_range": "793.2 \u2013 793.10"
+                }
+              ],
+              "descendant_range": "793.1 \u2013 793.10"
+            }
+          ],
+          "descendant_range": "790 \u2013 799"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

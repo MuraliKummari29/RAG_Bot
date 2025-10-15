@@ -1,0 +1,161 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36888299,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4583915,
+      "children": [
+        {
+          "identifier": "21",
+          "label": "Part 21 - Minimum Security Devices and Procedures, Reports of Suspicious Activities, and Bank Secrecy Act Compliance Program",
+          "label_level": "Part 21",
+          "label_description": "Minimum Security Devices and Procedures, Reports of Suspicious Activities, and Bank Secrecy Act Compliance Program",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 22640,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A - Minimum Security Devices and Procedures",
+              "label_level": "Subpart A",
+              "label_description": "Minimum Security Devices and Procedures",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 5119,
+              "children": [
+                {
+                  "identifier": "21.1",
+                  "label": "\u00a7 21.1 Purpose and scope of subpart A of this part.",
+                  "label_level": "\u00a7 21.1",
+                  "label_description": "Purpose and scope of subpart A of this part.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1045
+                },
+                {
+                  "identifier": "21.2",
+                  "label": "\u00a7 21.2 Designation of security officer.",
+                  "label_level": "\u00a7 21.2",
+                  "label_description": "Designation of security officer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 762
+                },
+                {
+                  "identifier": "21.3",
+                  "label": "\u00a7 21.3 Security program.",
+                  "label_level": "\u00a7 21.3",
+                  "label_description": "Security program.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2733
+                },
+                {
+                  "identifier": "21.4",
+                  "label": "\u00a7 21.4 Report.",
+                  "label_level": "\u00a7 21.4",
+                  "label_description": "Report.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 579
+                }
+              ],
+              "descendant_range": "21.1 \u2013 21.4"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B - Reports of Suspicious Activities",
+              "label_level": "Subpart B",
+              "label_description": "Reports of Suspicious Activities",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 14061,
+              "children": [
+                {
+                  "identifier": "21.11",
+                  "label": "\u00a7 21.11 Suspicious Activity Report.",
+                  "label_level": "\u00a7 21.11",
+                  "label_description": "Suspicious Activity Report.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2022-05-03T22:00:09-0400",
+                  "size": 14061
+                }
+              ],
+              "descendant_range": "21.11"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C - Procedures for Monitoring Bank Secrecy Act Compliance",
+              "label_level": "Subpart C",
+              "label_description": "Procedures for Monitoring Bank Secrecy Act Compliance",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 3460,
+              "children": [
+                {
+                  "identifier": "21.21",
+                  "label": "\u00a7 21.21 Procedures for monitoring Bank Secrecy Act (BSA) compliance.",
+                  "label_level": "\u00a7 21.21",
+                  "label_description": "Procedures for monitoring Bank Secrecy Act (BSA) compliance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3460
+                }
+              ],
+              "descendant_range": "21.21"
+            }
+          ],
+          "descendant_range": "21.1 \u2013 21.21"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

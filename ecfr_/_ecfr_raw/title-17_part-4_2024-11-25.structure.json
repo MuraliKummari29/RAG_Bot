@@ -1,0 +1,553 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17238063,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5973780,
+      "children": [
+        {
+          "identifier": "4",
+          "label": "Part 4\u2014Commodity Pool Operators and Commodity Trading Advisors",
+          "label_level": "Part 4",
+          "label_description": "Commodity Pool Operators and Commodity Trading Advisors",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 270420,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014General Provisions, Definitions and Exemptions",
+              "label_level": "Subpart A",
+              "label_description": "General Provisions, Definitions and Exemptions",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 117122,
+              "children": [
+                {
+                  "identifier": "4.1",
+                  "label": "\u00a7 4.1 Requirements as to form.",
+                  "label_level": "\u00a7 4.1",
+                  "label_description": "Requirements as to form.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2687
+                },
+                {
+                  "identifier": "4.2-4.4",
+                  "label": "\u00a7\u00a7 4.2-4.4 [Reserved]",
+                  "label_level": "\u00a7\u00a7 4.2-4.4",
+                  "label_description": "\u00a7\u00a7 4.2-4.4 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 226
+                },
+                {
+                  "identifier": "4.5",
+                  "label": "\u00a7 4.5 Exclusion for certain otherwise regulated persons from the definition of the term \u201ccommodity pool operator.\u201d",
+                  "label_level": "\u00a7 4.5",
+                  "label_description": "Exclusion for certain otherwise regulated persons from the definition of the term \u201ccommodity pool operator.\u201d",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-05-14T21:50:05-0400",
+                  "size": 12452
+                },
+                {
+                  "identifier": "4.6",
+                  "label": "\u00a7 4.6 Exclusion for certain otherwise regulated persons from the definition of the term \u201ccommodity trading advisor.\u201d",
+                  "label_level": "\u00a7 4.6",
+                  "label_description": "Exclusion for certain otherwise regulated persons from the definition of the term \u201ccommodity trading advisor.\u201d",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2211
+                },
+                {
+                  "identifier": "4.7",
+                  "label": "\u00a7 4.7 Exemption from certain part 4 requirements for commodity pool operators with respect to offerings to qualified eligible persons and for commodity trading advisors with respect to advising qualified eligible persons.",
+                  "label_level": "\u00a7 4.7",
+                  "label_description": "Exemption from certain part 4 requirements for commodity pool operators with respect to offerings to qualified eligible persons and for commodity trading advisors with respect to advising qualified eligible persons.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-11-26T18:40:44-0500",
+                  "size": 43306
+                },
+                {
+                  "identifier": "4.8",
+                  "label": "\u00a7 4.8 Exemption from certain requirements of rule 4.26 with respect to pools offered or sold in certain offerings exempt from registration under the Securities Act.",
+                  "label_level": "\u00a7 4.8",
+                  "label_description": "Exemption from certain requirements of rule 4.26 with respect to pools offered or sold in certain offerings exempt from registration under the Securities Act.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2136
+                },
+                {
+                  "identifier": "4.9",
+                  "label": "\u00a7 4.9 [Reserved]",
+                  "label_level": "\u00a7 4.9",
+                  "label_description": "\u00a7 4.9 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 208
+                },
+                {
+                  "identifier": "4.10",
+                  "label": "\u00a7 4.10 Definitions.",
+                  "label_level": "\u00a7 4.10",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 5954
+                },
+                {
+                  "identifier": "4.11",
+                  "label": "\u00a7 4.11 Exemption from section 4n(3)(B).",
+                  "label_level": "\u00a7 4.11",
+                  "label_description": "Exemption from section 4n(3)(B).",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 446
+                },
+                {
+                  "identifier": "4.12",
+                  "label": "\u00a7 4.12 Exemption from provisions of this part.",
+                  "label_level": "\u00a7 4.12",
+                  "label_description": "Exemption from provisions of this part.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 13383
+                },
+                {
+                  "identifier": "4.13",
+                  "label": "\u00a7 4.13 Exemption from registration as a commodity pool operator.",
+                  "label_level": "\u00a7 4.13",
+                  "label_description": "Exemption from registration as a commodity pool operator.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2021-05-14T21:50:05-0400",
+                  "size": 17518
+                },
+                {
+                  "identifier": "4.14",
+                  "label": "\u00a7 4.14 Exemption from registration as a commodity trading advisor.",
+                  "label_level": "\u00a7 4.14",
+                  "label_description": "Exemption from registration as a commodity trading advisor.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-11-26T18:40:44-0500",
+                  "size": 14812
+                },
+                {
+                  "identifier": "4.15",
+                  "label": "\u00a7 4.15 Continued applicability of antifraud section.",
+                  "label_level": "\u00a7 4.15",
+                  "label_description": "Continued applicability of antifraud section.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 548
+                },
+                {
+                  "identifier": "4.16",
+                  "label": "\u00a7 4.16 Prohibited representations.",
+                  "label_level": "\u00a7 4.16",
+                  "label_description": "Prohibited representations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 665
+                },
+                {
+                  "identifier": "4.17",
+                  "label": "\u00a7 4.17 Severability.",
+                  "label_level": "\u00a7 4.17",
+                  "label_description": "Severability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 570
+                }
+              ],
+              "descendant_range": "4.1 \u2013 4.17"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Commodity Pool Operators",
+              "label_level": "Subpart B",
+              "label_description": "Commodity Pool Operators",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 103967,
+              "children": [
+                {
+                  "identifier": "4.20",
+                  "label": "\u00a7 4.20 Prohibited activities.",
+                  "label_level": "\u00a7 4.20",
+                  "label_description": "Prohibited activities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1923
+                },
+                {
+                  "identifier": "4.21",
+                  "label": "\u00a7 4.21 Required delivery of pool Disclosure Document.",
+                  "label_level": "\u00a7 4.21",
+                  "label_description": "Required delivery of pool Disclosure Document.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-11-26T18:40:44-0500",
+                  "size": 2063
+                },
+                {
+                  "identifier": "4.22",
+                  "label": "\u00a7 4.22 Reporting to pool participants.",
+                  "label_level": "\u00a7 4.22",
+                  "label_description": "Reporting to pool participants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2024-11-26T18:40:44-0500",
+                  "size": 35773
+                },
+                {
+                  "identifier": "4.23",
+                  "label": "\u00a7 4.23 Recordkeeping.",
+                  "label_level": "\u00a7 4.23",
+                  "label_description": "Recordkeeping.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 10471
+                },
+                {
+                  "identifier": "4.24",
+                  "label": "\u00a7 4.24 General disclosures required.",
+                  "label_level": "\u00a7 4.24",
+                  "label_description": "General disclosures required.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-06-02T01:00:00-0400",
+                  "size": 28050
+                },
+                {
+                  "identifier": "4.25",
+                  "label": "\u00a7 4.25 Performance disclosures.",
+                  "label_level": "\u00a7 4.25",
+                  "label_description": "Performance disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 15930
+                },
+                {
+                  "identifier": "4.26",
+                  "label": "\u00a7 4.26 Use, amendment and filing of Disclosure Document.",
+                  "label_level": "\u00a7 4.26",
+                  "label_description": "Use, amendment and filing of Disclosure Document.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3529
+                },
+                {
+                  "identifier": "4.27",
+                  "label": "\u00a7 4.27 Additional reporting by commodity pool operators and commodity trading advisors.",
+                  "label_level": "\u00a7 4.27",
+                  "label_description": "Additional reporting by commodity pool operators and commodity trading advisors.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2020-12-14T21:00:08-0500",
+                  "size": 6228
+                }
+              ],
+              "descendant_range": "4.20 \u2013 4.27"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Commodity Trading Advisors",
+              "label_level": "Subpart C",
+              "label_description": "Commodity Trading Advisors",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 39836,
+              "children": [
+                {
+                  "identifier": "4.30",
+                  "label": "\u00a7 4.30 Prohibited activities.",
+                  "label_level": "\u00a7 4.30",
+                  "label_description": "Prohibited activities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1222
+                },
+                {
+                  "identifier": "4.31",
+                  "label": "\u00a7 4.31 Required delivery of Disclosure Document to prospective clients.",
+                  "label_level": "\u00a7 4.31",
+                  "label_description": "Required delivery of Disclosure Document to prospective clients.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2825
+                },
+                {
+                  "identifier": "4.32",
+                  "label": "\u00a7 4.32 [Reserved]",
+                  "label_level": "\u00a7 4.32",
+                  "label_description": "\u00a7 4.32 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 212
+                },
+                {
+                  "identifier": "4.33",
+                  "label": "\u00a7 4.33 Recordkeeping.",
+                  "label_level": "\u00a7 4.33",
+                  "label_description": "Recordkeeping.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4718
+                },
+                {
+                  "identifier": "4.34",
+                  "label": "\u00a7 4.34 General disclosures required.",
+                  "label_level": "\u00a7 4.34",
+                  "label_description": "General disclosures required.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 18221
+                },
+                {
+                  "identifier": "4.35",
+                  "label": "\u00a7 4.35 Performance disclosures.",
+                  "label_level": "\u00a7 4.35",
+                  "label_description": "Performance disclosures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 10015
+                },
+                {
+                  "identifier": "4.36",
+                  "label": "\u00a7 4.36 Use, amendment and filing of Disclosure Document.",
+                  "label_level": "\u00a7 4.36",
+                  "label_description": "Use, amendment and filing of Disclosure Document.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2623
+                }
+              ],
+              "descendant_range": "4.30 \u2013 4.36"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Advertising",
+              "label_level": "Subpart D",
+              "label_description": "Advertising",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "1"
+              ],
+              "size": 3611,
+              "children": [
+                {
+                  "identifier": "4.40",
+                  "label": "\u00a7 4.40 [Reserved]",
+                  "label_level": "\u00a7 4.40",
+                  "label_description": "\u00a7 4.40 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 212
+                },
+                {
+                  "identifier": "4.41",
+                  "label": "\u00a7 4.41 Advertising by commodity pool operators, commodity trading advisors, and the principals thereof.",
+                  "label_level": "\u00a7 4.41",
+                  "label_description": "Advertising by commodity pool operators, commodity trading advisors, and the principals thereof.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "1"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3399
+                }
+              ],
+              "descendant_range": "4.40 \u2013 4.41"
+            },
+            {
+              "identifier": "Appendix A to Part 4",
+              "label": "Appendix A to Part 4\u2014Form CPO-PQR\n",
+              "label_level": "Appendix A to Part 4",
+              "label_description": "Form CPO-PQR\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 1287
+            },
+            {
+              "identifier": "Appendix B to Part 4",
+              "label": "Appendix B to Part 4\u2014Adjustments for Additions and Withdrawals in the Computation of Rate of Return\n",
+              "label_level": "Appendix B to Part 4",
+              "label_description": "Adjustments for Additions and Withdrawals in the Computation of Rate of Return\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2024-06-04T18:40:25-0400",
+              "size": 4031
+            },
+            {
+              "identifier": "Appendix C to Part 4",
+              "label": "Appendix C to Part 4\u2014Form CTA-PR\n",
+              "label_level": "Appendix C to Part 4",
+              "label_description": "Form CTA-PR\n",
+              "reserved": false,
+              "type": "appendix",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2023-03-31T21:40:11-0400",
+              "size": 566
+            }
+          ],
+          "descendant_range": "4.1 \u2013 4.41"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

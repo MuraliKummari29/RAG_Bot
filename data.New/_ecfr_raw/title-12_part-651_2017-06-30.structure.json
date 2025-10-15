@@ -1,0 +1,225 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38428272,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1941227,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1747466,
+          "children": [
+            {
+              "identifier": "651",
+              "label": "Part 651 - Federal Agricultural Mortgage Corporation Governance",
+              "label_level": "Part 651",
+              "label_description": "Federal Agricultural Mortgage Corporation Governance",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 12338,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - General",
+                  "label_level": "Subpart A",
+                  "label_description": "General",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 4617,
+                  "children": [
+                    {
+                      "identifier": "651.1",
+                      "label": "\u00a7 651.1 Definitions.",
+                      "label_level": "\u00a7 651.1",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-07-05T01:00:00-0400",
+                      "size": 4401
+                    },
+                    {
+                      "identifier": "651.2",
+                      "label": "\u00a7 651.2 [Reserved]",
+                      "label_level": "\u00a7 651.2",
+                      "label_description": "\u00a7 651.2 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 216
+                    }
+                  ],
+                  "descendant_range": "651.1 \u2013 651.2"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Standards of Conduct",
+                  "label_level": "Subpart B",
+                  "label_description": "Standards of Conduct",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 4921,
+                  "children": [
+                    {
+                      "identifier": "651.21",
+                      "label": "\u00a7 651.21 [Reserved]",
+                      "label_level": "\u00a7 651.21",
+                      "label_description": "\u00a7 651.21 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 220
+                    },
+                    {
+                      "identifier": "651.22",
+                      "label": "\u00a7 651.22 Conflict-of-interest policy.",
+                      "label_level": "\u00a7 651.22",
+                      "label_description": "Conflict-of-interest policy.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2604
+                    },
+                    {
+                      "identifier": "651.23",
+                      "label": "\u00a7 651.23 Implementation of policy.",
+                      "label_level": "\u00a7 651.23",
+                      "label_description": "Implementation of policy.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1000
+                    },
+                    {
+                      "identifier": "651.24",
+                      "label": "\u00a7 651.24 Director, officer, employee, and agent responsibilities.",
+                      "label_level": "\u00a7 651.24",
+                      "label_description": "Director, officer, employee, and agent responsibilities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1097
+                    }
+                  ],
+                  "descendant_range": "651.21 \u2013 651.24"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Board Governance",
+                  "label_level": "Subpart C",
+                  "label_description": "Board Governance",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 2800,
+                  "children": [
+                    {
+                      "identifier": "651.30",
+                      "label": "\u00a7 651.30 [Reserved]",
+                      "label_level": "\u00a7 651.30",
+                      "label_description": "\u00a7 651.30 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 220
+                    },
+                    {
+                      "identifier": "651.35",
+                      "label": "\u00a7 651.35 [Reserved]",
+                      "label_level": "\u00a7 651.35",
+                      "label_description": "\u00a7 651.35 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 220
+                    },
+                    {
+                      "identifier": "651.40",
+                      "label": "\u00a7 651.40 [Reserved]",
+                      "label_level": "\u00a7 651.40",
+                      "label_description": "\u00a7 651.40 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 220
+                    },
+                    {
+                      "identifier": "651.50",
+                      "label": "\u00a7 651.50 Committees of the Corporation's board of directors.",
+                      "label_level": "\u00a7 651.50",
+                      "label_description": "Committees of the Corporation's board of directors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2140
+                    }
+                  ],
+                  "descendant_range": "651.30 \u2013 651.50"
+                }
+              ],
+              "descendant_range": "651.1 \u2013 651.50"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

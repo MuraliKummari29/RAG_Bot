@@ -1,0 +1,219 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36488640,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10832882,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 10769313,
+          "children": [
+            {
+              "identifier": "215",
+              "label": "Part 215 - Loans to Executive Officers, Directors, and Principal Shareholders of Member Banks (Regulation O)",
+              "label_level": "Part 215",
+              "label_description": "Loans to Executive Officers, Directors, and Principal Shareholders of Member Banks (Regulation O)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 49502,
+              "children": [
+                {
+                  "identifier": "215.1",
+                  "label": "\u00a7 215.1 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 215.1",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-02-19T21:00:08-0500",
+                  "size": 1776
+                },
+                {
+                  "identifier": "215.2",
+                  "label": "\u00a7 215.2 Definitions.",
+                  "label_level": "\u00a7 215.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2020-01-07T03:30:06-0500",
+                  "size": 11590
+                },
+                {
+                  "identifier": "215.3",
+                  "label": "\u00a7 215.3 Extension of credit.",
+                  "label_level": "\u00a7 215.3",
+                  "label_description": "Extension of credit.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-05-24T22:10:04-0400",
+                  "size": 6273
+                },
+                {
+                  "identifier": "215.4",
+                  "label": "\u00a7 215.4 General prohibitions.",
+                  "label_level": "\u00a7 215.4",
+                  "label_description": "General prohibitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 9234
+                },
+                {
+                  "identifier": "215.5",
+                  "label": "\u00a7 215.5 Additional restrictions on loans to executive officers of member banks.",
+                  "label_level": "\u00a7 215.5",
+                  "label_description": "Additional restrictions on loans to executive officers of member banks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3637
+                },
+                {
+                  "identifier": "215.6",
+                  "label": "\u00a7 215.6 Prohibition on knowingly receiving unauthorized extension of credit.",
+                  "label_level": "\u00a7 215.6",
+                  "label_description": "Prohibition on knowingly receiving unauthorized extension of credit.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 576
+                },
+                {
+                  "identifier": "215.7",
+                  "label": "\u00a7 215.7 Extensions of credit outstanding on March 10, 1979.",
+                  "label_level": "\u00a7 215.7",
+                  "label_description": "Extensions of credit outstanding on March 10, 1979.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1688
+                },
+                {
+                  "identifier": "215.8",
+                  "label": "\u00a7 215.8 Records of member banks.",
+                  "label_level": "\u00a7 215.8",
+                  "label_description": "Records of member banks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2367
+                },
+                {
+                  "identifier": "215.9",
+                  "label": "\u00a7 215.9 Disclosure of credit from member banks to executive officers and principal shareholders.",
+                  "label_level": "\u00a7 215.9",
+                  "label_description": "Disclosure of credit from member banks to executive officers and principal shareholders.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2979
+                },
+                {
+                  "identifier": "215.10",
+                  "label": "\u00a7 215.10 Reporting requirement for credit secured by certain bank stock.",
+                  "label_level": "\u00a7 215.10",
+                  "label_description": "Reporting requirement for credit secured by certain bank stock.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 688
+                },
+                {
+                  "identifier": "215.11",
+                  "label": "\u00a7 215.11 Civil penalties.",
+                  "label_level": "\u00a7 215.11",
+                  "label_description": "Civil penalties.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 590
+                },
+                {
+                  "identifier": "215.12",
+                  "label": "\u00a7 215.12 Application to savings associations.",
+                  "label_level": "\u00a7 215.12",
+                  "label_description": "Application to savings associations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 720
+                },
+                {
+                  "identifier": "Appendix to Part 215",
+                  "label": "Appendix to Part 215 - Section 5200 of the Revised Statutes Total Loans and Extensions of Credit\n",
+                  "label_level": "Appendix to Part 215",
+                  "label_description": "Section 5200 of the Revised Statutes Total Loans and Extensions of Credit\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 7384
+                }
+              ],
+              "descendant_range": "215.1 \u2013 215.12"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

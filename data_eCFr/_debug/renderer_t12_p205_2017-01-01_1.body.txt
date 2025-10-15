@@ -1,0 +1,138 @@
+
+<div class="part" id="part-205"><h1 data-hierarchy-metadata="{&quot;path&quot;:&quot;/on/2017-01-01/title-12/part-205&quot;,&quot;citation&quot;:&quot;12 CFR Part 205&quot;}">PART 205 - ELECTRONIC FUND TRANSFERS (REGULATION E)
+</h1>
+
+<div class="authority"><h4 class="inline-header">Authority:</h4><p class="inline-paragraph"><a href="https://www.govinfo.gov/link/uscode/15/1693b" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 1693b</a>.
+</p></div>
+
+<div class="source"><h4 class="inline-header">Source:</h4><p class="inline-paragraph">Reg. E, <a href="https://www.federalregister.gov/citation/61-FR-19669" class="fr-reference" data-reference="61 FR 19669">61 FR 19669</a>, May 2, 1996, unless otherwise noted.
+</p></div>
+<div class="section" id="205.1">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-01-01/title-12/section-205.1","citation":"12 CFR 205.1"}'>§ 205.1 Authority and purpose.</h4>
+<div id="p-205.1(a)">
+<p class="indent-1" data-title="205.1(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">Authority.</em>  The regulation in this part, known as Regulation E, is issued by the Board of Governors of the Federal Reserve System pursuant to the Electronic Fund Transfer Act (<a href="https://www.govinfo.gov/link/uscode/15/1693" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 1693</a> <em>et seq.</em>). The information-collection requirements have been approved by the Office of Management and Budget under <a href="https://www.govinfo.gov/link/uscode/44/3501" class="usc external" target="_blank" rel="noopener noreferrer">44 U.S.C. 3501</a> <em>et seq.</em> and have been assigned OMB No. 7100-0200.</p>
+</div>
+<div id="p-205.1(b)"><p class="indent-1" data-title="205.1(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Purpose.</em>  This part carries out the purposes of the Electronic Fund Transfer Act, which establishes the basic rights, liabilities, and responsibilities of consumers who use electronic fund transfer services and of financial institutions that offer these services. The primary objective of the act and this part is the protection of individual consumers engaging in electronic fund transfers.</p></div>
+</div>
+
+<div class="section" id="205.2">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-01-01/title-12/section-205.2","citation":"12 CFR 205.2"}'>§ 205.2 Definitions.</h4>
+<p>For purposes of this part, the following definitions apply:</p>
+<div id="p-205.2(a)">
+<p class="indent-1" data-title="205.2(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> </p>
+<div id="p-205.2(a)(1)">
+<p class="indent-2" data-title="205.2(a)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Access device</em>  means a card, code, or other means of access to a consumer's account, or any combination thereof, that may be used by the consumer to initiate electronic fund transfers.</p>
+</div>
+<div id="p-205.2(a)(2)">
+<p class="indent-2" data-title="205.2(a)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> An access device becomes an <em>accepted access device</em> when the consumer:</p>
+<div id="p-205.2(a)(2)(i)">
+<p class="indent-3" data-title="205.2(a)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Requests and receives, or signs, or uses (or authorizes another to use) the access device to transfer money between accounts or to obtain money, property, or services;</p>
+</div>
+<div id="p-205.2(a)(2)(ii)">
+<p class="indent-3" data-title="205.2(a)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Requests validation of an access device issued on an unsolicited basis; or</p>
+</div>
+<div id="p-205.2(a)(2)(iii)">
+<p class="indent-3" data-title="205.2(a)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Receives an access device in renewal of, or in substitution for, an accepted access device from either the financial institution that initially issued the device or a successor.</p>
+</div>
+</div>
+</div>
+<div id="p-205.2(b)">
+<p class="indent-1" data-title="205.2(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> </p>
+<div id="p-205.2(b)(1)">
+<p class="indent-2" data-title="205.2(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Account</em>  means a demand deposit (checking), savings, or other consumer asset account (other than an occasional or incidental credit balance in a credit plan) held directly or indirectly by a financial institution and established primarily for personal, family, or household purposes.</p>
+</div>
+<div id="p-205.2(b)(2)">
+<p class="indent-2" data-title="205.2(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> The term includes a “payroll card account” which is an account that is directly or indirectly established through an employer and to which electronic fund transfers of the consumer's wages, salary, or other employee compensation (such as commissions), are made on a recurring basis, whether the account is operated or managed by the employer, a third-party payroll processor, a depository institution or any other person. For rules governing payroll card accounts, see <a href="/on/2017-01-01/title-12/section-205.18" class="cfr external">§ 205.18</a>.</p>
+</div>
+<div id="p-205.2(b)(3)">
+<p class="indent-2" data-title="205.2(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> The term does not include an account held by a financial institution under a bona fide trust agreement.</p>
+</div>
+</div>
+<div id="p-205.2(c)">
+<p class="indent-1" data-title="205.2(c)"><span class="paragraph-hierarchy"><span class="paren">(</span>c<span class="paren">)</span></span> <em class="paragraph-heading">Act</em>  means the Electronic Fund Transfer Act (title IX of the Consumer Credit Protection Act, <a href="https://www.govinfo.gov/link/uscode/15/1693" class="usc external" target="_blank" rel="noopener noreferrer">15 U.S.C. 1693</a> <em>et seq.</em>).</p>
+</div>
+<div id="p-205.2(d)">
+<p class="indent-1" data-title="205.2(d)"><span class="paragraph-hierarchy"><span class="paren">(</span>d<span class="paren">)</span></span> <em class="paragraph-heading">Business day</em>  means any day on which the offices of the consumer's financial institution are open to the public for carrying on substantially all business functions.</p>
+</div>
+<div id="p-205.2(e)">
+<p class="indent-1" data-title="205.2(e)"><span class="paragraph-hierarchy"><span class="paren">(</span>e<span class="paren">)</span></span> <em class="paragraph-heading">Consumer</em>  means a natural person.</p>
+</div>
+<div id="p-205.2(f)">
+<p class="indent-1" data-title="205.2(f)"><span class="paragraph-hierarchy"><span class="paren">(</span>f<span class="paren">)</span></span> <em class="paragraph-heading">Credit</em>  means the right granted by a financial institution to a consumer to defer payment of debt, incur debt and defer its payment, or purchase property or services and defer payment therefor.</p>
+</div>
+<div id="p-205.2(g)">
+<p class="indent-1" data-title="205.2(g)"><span class="paragraph-hierarchy"><span class="paren">(</span>g<span class="paren">)</span></span> <em class="paragraph-heading">Electronic fund transfer</em>  is defined in <a href="/on/2017-01-01/title-12/section-205.3" class="cfr external">§ 205.3</a>.</p>
+</div>
+<div id="p-205.2(h)">
+<p class="indent-1" data-title="205.2(h)"><span class="paragraph-hierarchy"><span class="paren">(</span>h<span class="paren">)</span></span> <em class="paragraph-heading">Electronic terminal</em>  means an electronic device, other than a telephone operated by a consumer, through which a consumer may initiate an electronic fund transfer. The term includes, but is not limited to, point-of-sale terminals, automated teller machines, and cash dispensing machines.</p>
+</div>
+<div id="p-205.2(i)">
+<p class="indent-1" data-title="205.2(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> <em class="paragraph-heading">Financial institution</em>  means a bank, savings association, credit union, or any other person that directly or indirectly holds an account belonging to a consumer, or that issues an access device and agrees with a consumer to provide electronic fund transfer services.</p>
+</div>
+<div id="p-205.2(j)">
+<p class="indent-1" data-title="205.2(j)"><span class="paragraph-hierarchy"><span class="paren">(</span>j<span class="paren">)</span></span> <em class="paragraph-heading">Person</em>  means a natural person or an organization, including a corporation, government agency, estate, trust, partnership, proprietorship, cooperative, or association.</p>
+</div>
+<div id="p-205.2(k)">
+<p class="indent-1" data-title="205.2(k)"><span class="paragraph-hierarchy"><span class="paren">(</span>k<span class="paren">)</span></span> <em class="paragraph-heading">Preauthorized electronic fund transfer</em>  means an electronic fund transfer authorized in advance to recur at substantially regular intervals.</p>
+</div>
+<div id="p-205.2(l)">
+<p class="indent-1" data-title="205.2(l)"><span class="paragraph-hierarchy"><span class="paren">(</span>l<span class="paren">)</span></span> <em class="paragraph-heading">State</em>  means any state, territory, or possession of the United States; the District of Columbia; the Commonwealth of Puerto Rico; or any political subdivision of the above in this <a href="/on/2017-01-01/title-12/section-205.2#p-205.2(l)" class="cfr external">paragraph (l)</a>.</p>
+</div>
+<div id="p-205.2(m)">
+<p class="indent-1" data-title="205.2(m)"><span class="paragraph-hierarchy"><span class="paren">(</span>m<span class="paren">)</span></span> <em class="paragraph-heading">Unauthorized electronic fund transfer</em>  means an electronic fund transfer from a consumer's account initiated by a person other than the consumer without actual authority to initiate the transfer and from which the consumer receives no benefit. The term does not include an electronic fund transfer initiated:</p>
+<div id="p-205.2(m)(1)">
+<p class="indent-2" data-title="205.2(m)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> By a person who was furnished the access device to the consumer's account by the consumer, unless the consumer has notified the financial institution that transfers by that person are no longer authorized;</p>
+</div>
+<div id="p-205.2(m)(2)">
+<p class="indent-2" data-title="205.2(m)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> With fraudulent intent by the consumer or any person acting in concert with the consumer; or</p>
+</div>
+<div id="p-205.2(m)(3)"><p class="indent-2" data-title="205.2(m)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> By the financial institution or its employee.</p></div>
+</div>
+<p class="citation">[Reg. E, <a href="https://www.federalregister.gov/citation/61-FR-19669" class="fr-reference" data-reference="61 FR 19669">61 FR 19669</a>, May 2, 1996, as amended at <a href="https://www.federalregister.gov/citation/71-FR-1481" class="fr-reference" data-reference="71 FR 1481">71 FR 1481</a>, Jan. 10, 2006; <a href="https://www.federalregister.gov/citation/71-FR-51449" class="fr-reference" data-reference="71 FR 51449">71 FR 51449</a>, Aug. 30, 2006]
+</p>
+</div>
+
+<div class="section" id="205.3">
+<h4 data-hierarchy-metadata='{"path":"/on/2017-01-01/title-12/section-205.3","citation":"12 CFR 205.3"}'>§ 205.3 Coverage.</h4>
+<div id="p-205.3(a)">
+<p class="indent-1" data-title="205.3(a)"><span class="paragraph-hierarchy"><span class="paren">(</span>a<span class="paren">)</span></span> <em class="paragraph-heading">General.</em>  This part applies to any electronic fund transfer that authorizes a financial institution to debit or credit a consumer's account. Generally, this part applies to financial institutions. For purposes of <a href="/on/2017-01-01/title-12/section-205.3#p-205.3(b)(2)" class="cfr external">§§ 205.3(b)(2)</a> and <a href="/on/2017-01-01/title-12/section-205.3#p-205.3(b)(3)" class="cfr external">(b)(3)</a>, <a href="/on/2017-01-01/title-12/section-205.10#p-205.10(b)" class="cfr external">205.10(b)</a>, <a href="/on/2017-01-01/title-12/section-205.10#p-205.10(d)" class="cfr external">(d)</a>, and <a href="/on/2017-01-01/title-12/section-205.10#p-205.10(e)" class="cfr external">(e)</a>, <a href="/on/2017-01-01/title-12/section-205.13" class="cfr external">205.13</a>, and <a href="/on/2017-01-01/title-12/section-205.20" class="cfr external">205.20</a>, this part applies to any person.</p>
+</div>
+<div id="p-205.3(b)">
+<p class="indent-1" data-title="205.3(b)"><span class="paragraph-hierarchy"><span class="paren">(</span>b<span class="paren">)</span></span> <em class="paragraph-heading">Electronic fund transfer</em> —</p>
+<div id="p-205.3(b)(1)">
+<p class="indent-2" data-title="205.3(b)(1)"><span class="paragraph-hierarchy"><span class="paren">(</span>1<span class="paren">)</span></span> <em class="paragraph-heading">Definition.</em>  The term electronic fund transfer means any transfer of funds that is initiated through an electronic terminal, telephone, computer, or magnetic tape for the purpose of ordering, instructing, or authorizing a financial institution to debit or credit a consumer's account. The term includes, but is not limited to—</p>
+<div id="p-205.3(b)(1)(i)">
+<p class="indent-3" data-title="205.3(b)(1)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> Point-of-sale transfers;</p>
+</div>
+<div id="p-205.3(b)(1)(ii)">
+<p class="indent-3" data-title="205.3(b)(1)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> Automated teller machine transfers;</p>
+</div>
+<div id="p-205.3(b)(1)(iii)">
+<p class="indent-3" data-title="205.3(b)(1)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> Direct deposits or withdrawals of funds;</p>
+</div>
+<div id="p-205.3(b)(1)(iv)">
+<p class="indent-3" data-title="205.3(b)(1)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> Transfers initiated by telephone; and</p>
+</div>
+<div id="p-205.3(b)(1)(v)">
+<p class="indent-3" data-title="205.3(b)(1)(v)"><span class="paragraph-hierarchy"><span class="paren">(</span>v<span class="paren">)</span></span> Transfers resulting from debit card transactions, whether or not initiated through an electronic terminal.</p>
+</div>
+</div>
+<div id="p-205.3(b)(2)">
+<p class="indent-2" data-title="205.3(b)(2)"><span class="paragraph-hierarchy"><span class="paren">(</span>2<span class="paren">)</span></span> <em class="paragraph-heading">Electronic fund transfer using information from a check.</em> </p>
+<div id="p-205.3(b)(2)(i)">
+<p class="indent-3" data-title="205.3(b)(2)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> This part applies where a check, draft, or similar paper instrument is used as a source of information to initiate a one-time electronic fund transfer from a consumer's account. The consumer must authorize the transfer.</p>
+</div>
+<div id="p-205.3(b)(2)(ii)">
+<p class="indent-3" data-title="205.3(b)(2)(ii)"><span class="paragraph-hierarchy"><span class="paren">(</span>ii<span class="paren">)</span></span> The person initiating an electronic fund transfer using the consumer's check as a source of information for the transfer must provide a notice that the transaction will or may be processed as an EFT, and obtain a consumer's authorization for each transfer. A consumer authorizes a one-time electronic fund transfer (in providing a check to a merchant or other payee for the MICR encoding, that is, the routing number of the financial institution, the consumer's account number and the serial number) when the consumer receives notice and goes forward with the underlying transaction. For point-of-sale transfers, the notice must be posted in a prominent and conspicuous location, and a copy thereof, or a substantially similar notice, must be provided to the consumer at the time of the transaction.</p>
+</div>
+<div id="p-205.3(b)(2)(iii)">
+<p class="indent-3" data-title="205.3(b)(2)(iii)"><span class="paragraph-hierarchy"><span class="paren">(</span>iii<span class="paren">)</span></span> The person that initiates an electronic fund transfer using the consumer's check as a source of information for the transfer shall also provide a notice to the consumer at the same time it provides the notice required under paragraph (b)(2)(ii) that when a check is used to initiate an electronic fund transfer, funds may be debited from the consumer's account as soon as the same day payment is received, and, as applicable, that the consumer's check will not be returned by the financial institution holding the consumer's account. For point-of-sale transfers, the person initiating the transfer may post the notice required in this <a href="/on/2017-01-01/title-12/section-205.3#p-205.3(b)(2)(iii)" class="cfr external">paragraph (b)(2)(iii)</a> in a prominent and conspicuous location and need not include this notice on the copy of the notice given to the consumer under paragraph (b)(2)(ii). The requirements in this <a href="/on/2017-01-01/title-12/section-205.3#p-205.3(b)(2)(iii)" class="cfr external">paragraph (b)(2)(iii)</a> shall remain in effect until December 31, 2009.</p>
+</div>
+<div id="p-205.3(b)(2)(iv)">
+<p class="indent-3" data-title="205.3(b)(2)(iv)"><span class="paragraph-hierarchy"><span class="paren">(</span>iv<span class="paren">)</span></span> A person may provide notices that are substantially similar to those set forth in appendix A-6 to comply with the requirements of this <a href="/on/2017-01-01/title-12/section-205.3#p-205.3(b)(2)" class="cfr external">paragraph (b)(2)</a>.</p>
+</div>
+</div>
+<div id="p-205.3(b)(3)">
+<p class="indent-2" data-title="205.3(b)(3)"><span class="paragraph-hierarchy"><span class="paren">(</span>3<span class="paren">)</span></span> <em class="paragraph-heading">Collection of returned item fees via electronic fund transfer</em> —</p>
+<div id="p-205.3(b)(3)(i)">
+<p class="indent-3" data-title="205.3(b)(3)(i)"><span class="paragraph-hierarchy"><span class="paren">(</span>i<span class="paren">)</span></span> <em class="paragraph-heading">General.</em>  The person initiating an electronic fund transfer to collect a fee for the return of an electronic fund transfer or a check that is unpaid, including due to insufficient or uncollected funds in the consumer's account, must obtain the consumer's authorization for each transfer. A consumer authorizes a one-time electronic fund transfer from his or her account to pay the fee for the returned item or transfer if the person collecting the fee provides notice to the consumer stating that the person may electronically collect the fee, and the consumer goes forward with the underlying transaction. The notice must state that the fee will be collected by means of an electronic fund transfer from the consumer's account if the payment is returned unpaid and must disclose the dollar amount of the fee. If the fee may vary due to the amount of the transaction or due to other factors, then, except as otherwise p

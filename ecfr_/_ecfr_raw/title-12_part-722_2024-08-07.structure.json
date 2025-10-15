@@ -1,0 +1,180 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39623171,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII\u2014National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2872596,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2613590,
+          "children": [
+            {
+              "identifier": "722",
+              "label": "Part 722\u2014Appraisals",
+              "label_level": "Part 722",
+              "label_description": "Appraisals",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 19351,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A\u2014XXX",
+                  "label_level": "Subpart A",
+                  "label_description": "XXX",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 251,
+                  "children": [
+                    {
+                      "identifier": "722.101-722.107",
+                      "label": "\u00a7\u00a7 722.101-722.107 xxx",
+                      "label_level": "\u00a7\u00a7 722.101-722.107",
+                      "label_description": "xxx",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2024-08-08T18:40:15-0400",
+                      "size": 251
+                    }
+                  ],
+                  "descendant_range": "722.101"
+                },
+                {
+                  "identifier": "722.1",
+                  "label": "\u00a7 722.1 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 722.1",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2024-08-08T18:40:15-0400",
+                  "size": 1790
+                },
+                {
+                  "identifier": "722.2",
+                  "label": "\u00a7 722.2 Definitions.",
+                  "label_level": "\u00a7 722.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2024-08-08T18:40:15-0400",
+                  "size": 6302
+                },
+                {
+                  "identifier": "722.3",
+                  "label": "\u00a7 722.3 Appraisals and written estimates of market value requirements for real estate-related financial transactions.",
+                  "label_level": "\u00a7 722.3",
+                  "label_description": "Appraisals and written estimates of market value requirements for real estate-related financial transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2024-08-08T18:40:15-0400",
+                  "size": 5841
+                },
+                {
+                  "identifier": "722.4",
+                  "label": "\u00a7 722.4 Minimum appraisal standards.",
+                  "label_level": "\u00a7 722.4",
+                  "label_description": "Minimum appraisal standards.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2024-08-08T18:40:15-0400",
+                  "size": 1452
+                },
+                {
+                  "identifier": "722.5",
+                  "label": "\u00a7 722.5 Appraiser independence.",
+                  "label_level": "\u00a7 722.5",
+                  "label_description": "Appraiser independence.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2024-08-08T18:40:15-0400",
+                  "size": 1889
+                },
+                {
+                  "identifier": "722.6",
+                  "label": "\u00a7 722.6 Professional association membership; competency.",
+                  "label_level": "\u00a7 722.6",
+                  "label_description": "Professional association membership; competency.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2024-08-08T18:40:15-0400",
+                  "size": 1184
+                },
+                {
+                  "identifier": "722.7",
+                  "label": "\u00a7 722.7 Enforcement.",
+                  "label_level": "\u00a7 722.7",
+                  "label_description": "Enforcement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2024-08-08T18:40:15-0400",
+                  "size": 642
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B\u2014XXX",
+                  "label_level": "Subpart B",
+                  "label_description": "XXX",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                }
+              ],
+              "descendant_range": "722.101 \u2013 722.7"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

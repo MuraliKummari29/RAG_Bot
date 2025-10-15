@@ -1,0 +1,1175 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37158406,
+  "children": [
+    {
+      "identifier": "VI",
+      "label": " Chapter VI - Farm Credit Administration",
+      "label_level": " Chapter VI",
+      "label_description": "Farm Credit Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1942407,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Farm Credit System",
+          "label_level": "Subchapter B",
+          "label_description": "Farm Credit System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1748191,
+          "children": [
+            {
+              "identifier": "611",
+              "label": "Part 611 - Organization",
+              "label_level": "Part 611",
+              "label_description": "Organization",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 202632,
+              "children": [
+                {
+                  "identifier": "A",
+                  "label": "Subpart A - General",
+                  "label_level": "Subpart A",
+                  "label_description": "General",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 4411,
+                  "children": [
+                    {
+                      "identifier": "611.100",
+                      "label": "\u00a7 611.100 Definitions.",
+                      "label_level": "\u00a7 611.100",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2703
+                    },
+                    {
+                      "identifier": "611.110",
+                      "label": "\u00a7 611.110 Meetings of stockholders.",
+                      "label_level": "\u00a7 611.110",
+                      "label_description": "Meetings of stockholders.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1708
+                    }
+                  ],
+                  "descendant_range": "611.100 \u2013 611.110"
+                },
+                {
+                  "identifier": "B",
+                  "label": "Subpart B - Bank and Association Board of Directors",
+                  "label_level": "Subpart B",
+                  "label_description": "Bank and Association Board of Directors",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 4109,
+                  "children": [
+                    {
+                      "identifier": "611.210",
+                      "label": "\u00a7 611.210 Director qualifications and training.",
+                      "label_level": "\u00a7 611.210",
+                      "label_description": "Director qualifications and training.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2013
+                    },
+                    {
+                      "identifier": "611.220",
+                      "label": "\u00a7 611.220 Outside directors.",
+                      "label_level": "\u00a7 611.220",
+                      "label_description": "Outside directors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2096
+                    }
+                  ],
+                  "descendant_range": "611.210 \u2013 611.220"
+                },
+                {
+                  "identifier": "C",
+                  "label": "Subpart C - Election of Directors and Other Voting Procedures",
+                  "label_level": "Subpart C",
+                  "label_description": "Election of Directors and Other Voting Procedures",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 22432,
+                  "children": [
+                    {
+                      "identifier": "611.310",
+                      "label": "\u00a7 611.310 Eligibility for membership on bank and association boards and subsequent employment.",
+                      "label_level": "\u00a7 611.310",
+                      "label_description": "Eligibility for membership on bank and association boards and subsequent employment.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2147
+                    },
+                    {
+                      "identifier": "611.320",
+                      "label": "\u00a7 611.320 Impartiality in the election of directors.",
+                      "label_level": "\u00a7 611.320",
+                      "label_description": "Impartiality in the election of directors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3548
+                    },
+                    {
+                      "identifier": "611.325",
+                      "label": "\u00a7 611.325 Bank and association nominating committees.",
+                      "label_level": "\u00a7 611.325",
+                      "label_description": "Bank and association nominating committees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4958
+                    },
+                    {
+                      "identifier": "611.326",
+                      "label": "\u00a7 611.326 Floor nominations for open Farm Credit bank and association director positions.",
+                      "label_level": "\u00a7 611.326",
+                      "label_description": "Floor nominations for open Farm Credit bank and association director positions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2124
+                    },
+                    {
+                      "identifier": "611.330",
+                      "label": "\u00a7 611.330 Disclosures of Farm Credit bank and association director-nominees.",
+                      "label_level": "\u00a7 611.330",
+                      "label_description": "Disclosures of Farm Credit bank and association director-nominees.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3121
+                    },
+                    {
+                      "identifier": "611.340",
+                      "label": "\u00a7 611.340 Confidentiality and security in voting.",
+                      "label_level": "\u00a7 611.340",
+                      "label_description": "Confidentiality and security in voting.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4906
+                    },
+                    {
+                      "identifier": "611.350",
+                      "label": "\u00a7 611.350 Application of cooperative principles to the election of directors.",
+                      "label_level": "\u00a7 611.350",
+                      "label_description": "Application of cooperative principles to the election of directors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1404
+                    },
+                    {
+                      "identifier": "611.360",
+                      "label": "\u00a7 611.360 [Reserved]",
+                      "label_level": "\u00a7 611.360",
+                      "label_description": "\u00a7 611.360 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 224
+                    }
+                  ],
+                  "descendant_range": "611.310 \u2013 611.360"
+                },
+                {
+                  "identifier": "D",
+                  "label": "Subpart D - Compensation Practices of Farm Credit Banks and Associations",
+                  "label_level": "Subpart D",
+                  "label_description": "Compensation Practices of Farm Credit Banks and Associations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 3318,
+                  "children": [
+                    {
+                      "identifier": "611.400",
+                      "label": "\u00a7 611.400 Compensation of bank board members.",
+                      "label_level": "\u00a7 611.400",
+                      "label_description": "Compensation of bank board members.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3094
+                    },
+                    {
+                      "identifier": "611.410",
+                      "label": "\u00a7 611.410 [Reserved]",
+                      "label_level": "\u00a7 611.410",
+                      "label_description": "\u00a7 611.410 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 224
+                    }
+                  ],
+                  "descendant_range": "611.400 \u2013 611.410"
+                },
+                {
+                  "identifier": "E",
+                  "label": "Subpart E - Transfer of Authorities",
+                  "label_level": "Subpart E",
+                  "label_description": "Transfer of Authorities",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 14400,
+                  "children": [
+                    {
+                      "identifier": "611.500",
+                      "label": "\u00a7 611.500 General.",
+                      "label_level": "\u00a7 611.500",
+                      "label_description": "General.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 528
+                    },
+                    {
+                      "identifier": "611.501",
+                      "label": "\u00a7 611.501 Procedures.",
+                      "label_level": "\u00a7 611.501",
+                      "label_description": "Procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1101
+                    },
+                    {
+                      "identifier": "611.505",
+                      "label": "\u00a7 611.505 Farm Credit Administration review.",
+                      "label_level": "\u00a7 611.505",
+                      "label_description": "Farm Credit Administration review.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2376
+                    },
+                    {
+                      "identifier": "611.510",
+                      "label": "\u00a7 611.510 Approval procedures.",
+                      "label_level": "\u00a7 611.510",
+                      "label_description": "Approval procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1277
+                    },
+                    {
+                      "identifier": "611.515",
+                      "label": "\u00a7 611.515 Information statement.",
+                      "label_level": "\u00a7 611.515",
+                      "label_description": "Information statement.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 5869
+                    },
+                    {
+                      "identifier": "611.520",
+                      "label": "\u00a7 611.520 Plan of transfer.",
+                      "label_level": "\u00a7 611.520",
+                      "label_description": "Plan of transfer.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2221
+                    },
+                    {
+                      "identifier": "611.525",
+                      "label": "\u00a7 611.525 Stockholder reconsideration.",
+                      "label_level": "\u00a7 611.525",
+                      "label_description": "Stockholder reconsideration.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1028
+                    }
+                  ],
+                  "descendant_range": "611.500 \u2013 611.525"
+                },
+                {
+                  "identifier": "F",
+                  "label": "Subpart F - Bank Mergers, Consolidations and Charter Amendments",
+                  "label_level": "Subpart F",
+                  "label_description": "Bank Mergers, Consolidations and Charter Amendments",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 4943,
+                  "children": [
+                    {
+                      "identifier": "611.1000",
+                      "label": "\u00a7 611.1000 General authority.",
+                      "label_level": "\u00a7 611.1000",
+                      "label_description": "General authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 926
+                    },
+                    {
+                      "identifier": "611.1010",
+                      "label": "\u00a7 611.1010 Farm Credit bank charter amendment procedures.",
+                      "label_level": "\u00a7 611.1010",
+                      "label_description": "Farm Credit bank charter amendment procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2199
+                    },
+                    {
+                      "identifier": "611.1020",
+                      "label": "\u00a7 611.1020 Requirements for mergers or consolidations of Farm Credit banks.",
+                      "label_level": "\u00a7 611.1020",
+                      "label_description": "Requirements for mergers or consolidations of Farm Credit banks.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 907
+                    },
+                    {
+                      "identifier": "611.1030",
+                      "label": "\u00a7 611.1030 [Reserved]",
+                      "label_level": "\u00a7 611.1030",
+                      "label_description": "\u00a7 611.1030 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 228
+                    },
+                    {
+                      "identifier": "611.1040",
+                      "label": "\u00a7 611.1040 Creation of new associations.",
+                      "label_level": "\u00a7 611.1040",
+                      "label_description": "Creation of new associations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 683
+                    }
+                  ],
+                  "descendant_range": "611.1000 \u2013 611.1040"
+                },
+                {
+                  "identifier": "G",
+                  "label": "Subpart G - Mergers, Consolidations, and Charter Amendments of Associations",
+                  "label_level": "Subpart G",
+                  "label_description": "Mergers, Consolidations, and Charter Amendments of Associations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 40410,
+                  "children": [
+                    {
+                      "identifier": "611.1120",
+                      "label": "\u00a7 611.1120 General authority.",
+                      "label_level": "\u00a7 611.1120",
+                      "label_description": "General authority.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1084
+                    },
+                    {
+                      "identifier": "611.1121",
+                      "label": "\u00a7 611.1121 Association charter amendment procedures.",
+                      "label_level": "\u00a7 611.1121",
+                      "label_description": "Association charter amendment procedures.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2079
+                    },
+                    {
+                      "identifier": "611.1122",
+                      "label": "\u00a7 611.1122 Requirements for association mergers or consolidations.",
+                      "label_level": "\u00a7 611.1122",
+                      "label_description": "Requirements for association mergers or consolidations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 16984
+                    },
+                    {
+                      "identifier": "611.1123",
+                      "label": "\u00a7 611.1123 Association merger or consolidation agreements.",
+                      "label_level": "\u00a7 611.1123",
+                      "label_description": "Association merger or consolidation agreements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4152
+                    },
+                    {
+                      "identifier": "611.1124",
+                      "label": "\u00a7 611.1124 Territorial adjustments.",
+                      "label_level": "\u00a7 611.1124",
+                      "label_description": "Territorial adjustments.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 10564
+                    },
+                    {
+                      "identifier": "611.1125",
+                      "label": "\u00a7 611.1125 Treatment of associations not approving districtwide mergers.",
+                      "label_level": "\u00a7 611.1125",
+                      "label_description": "Treatment of associations not approving districtwide mergers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2070
+                    },
+                    {
+                      "identifier": "611.1126",
+                      "label": "\u00a7 611.1126 Reconsiderations of mergers and consolidations.",
+                      "label_level": "\u00a7 611.1126",
+                      "label_description": "Reconsiderations of mergers and consolidations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3477
+                    }
+                  ],
+                  "descendant_range": "611.1120 \u2013 611.1126"
+                },
+                {
+                  "identifier": "H",
+                  "label": "Subpart H - Rules for Inter-System Fund Transfers",
+                  "label_level": "Subpart H",
+                  "label_description": "Rules for Inter-System Fund Transfers",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 4529,
+                  "children": [
+                    {
+                      "identifier": "611.1130",
+                      "label": "\u00a7 611.1130 Inter-System transfer of funds and equities.",
+                      "label_level": "\u00a7 611.1130",
+                      "label_description": "Inter-System transfer of funds and equities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 4529
+                    }
+                  ],
+                  "descendant_range": "611.1130"
+                },
+                {
+                  "identifier": "I",
+                  "label": "Subpart I - Service Corporations",
+                  "label_level": "Subpart I",
+                  "label_description": "Service Corporations",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 7326,
+                  "children": [
+                    {
+                      "identifier": "611.1135",
+                      "label": "\u00a7 611.1135 Incorporation of service corporations.",
+                      "label_level": "\u00a7 611.1135",
+                      "label_description": "Incorporation of service corporations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5586
+                    },
+                    {
+                      "identifier": "611.1136",
+                      "label": "\u00a7 611.1136 Regulation and examination of service corporations.",
+                      "label_level": "\u00a7 611.1136",
+                      "label_description": "Regulation and examination of service corporations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 881
+                    },
+                    {
+                      "identifier": "611.1137",
+                      "label": "\u00a7 611.1137 Title VIII service corporations.",
+                      "label_level": "\u00a7 611.1137",
+                      "label_description": "Title VIII service corporations.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 859
+                    }
+                  ],
+                  "descendant_range": "611.1135 \u2013 611.1137"
+                },
+                {
+                  "identifier": "J",
+                  "label": "Subpart J - Unincorporated Business Entities",
+                  "label_level": "Subpart J",
+                  "label_description": "Unincorporated Business Entities",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 22507,
+                  "children": [
+                    {
+                      "identifier": "611.1150",
+                      "label": "\u00a7 611.1150 Purpose and scope.",
+                      "label_level": "\u00a7 611.1150",
+                      "label_description": "Purpose and scope.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1213
+                    },
+                    {
+                      "identifier": "611.1151",
+                      "label": "\u00a7 611.1151 Definitions.",
+                      "label_level": "\u00a7 611.1151",
+                      "label_description": "Definitions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2767
+                    },
+                    {
+                      "identifier": "611.1152",
+                      "label": "\u00a7 611.1152 Authority over equity investments in UBEs for business activity.",
+                      "label_level": "\u00a7 611.1152",
+                      "label_description": "Authority over equity investments in UBEs for business activity.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1125
+                    },
+                    {
+                      "identifier": "611.1153",
+                      "label": "\u00a7 611.1153 General restrictions and prohibitions on the use of UBEs.",
+                      "label_level": "\u00a7 611.1153",
+                      "label_description": "General restrictions and prohibitions on the use of UBEs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 5925
+                    },
+                    {
+                      "identifier": "611.1154",
+                      "label": "\u00a7 611.1154 Notice of equity investments in UBEs.",
+                      "label_level": "\u00a7 611.1154",
+                      "label_description": "Notice of equity investments in UBEs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3835
+                    },
+                    {
+                      "identifier": "611.1155",
+                      "label": "\u00a7 611.1155 Approval of equity investments in UBEs.",
+                      "label_level": "\u00a7 611.1155",
+                      "label_description": "Approval of equity investments in UBEs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2019-02-08T00:00:00-0500",
+                      "size": 3216
+                    },
+                    {
+                      "identifier": "611.1156",
+                      "label": "\u00a7 611.1156 Ongoing requirements.",
+                      "label_level": "\u00a7 611.1156",
+                      "label_description": "Ongoing requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1191
+                    },
+                    {
+                      "identifier": "611.1157",
+                      "label": "\u00a7 611.1157 Disclosure and reporting requirements.",
+                      "label_level": "\u00a7 611.1157",
+                      "label_description": "Disclosure and reporting requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 906
+                    },
+                    {
+                      "identifier": "611.1158",
+                      "label": "\u00a7 611.1158 Grandfather provision.",
+                      "label_level": "\u00a7 611.1158",
+                      "label_description": "Grandfather provision.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2329
+                    }
+                  ],
+                  "descendant_range": "611.1150 \u2013 611.1158"
+                },
+                {
+                  "identifier": "K-O",
+                  "label": "Subparts K-O [Reserved]",
+                  "label_level": "Subparts K-O",
+                  "label_description": "Subparts K-O [Reserved]",
+                  "reserved": true,
+                  "type": "subpart",
+                  "volumes": [],
+                  "size": 0,
+                  "children": []
+                },
+                {
+                  "identifier": "P",
+                  "label": "Subpart P - Termination of System Institution Status",
+                  "label_level": "Subpart P",
+                  "label_description": "Termination of System Institution Status",
+                  "reserved": false,
+                  "type": "subpart",
+                  "volumes": [
+                    "7"
+                  ],
+                  "size": 74247,
+                  "children": [
+                    {
+                      "identifier": "611.1200",
+                      "label": "\u00a7 611.1200 Applicability of this subpart.",
+                      "label_level": "\u00a7 611.1200",
+                      "label_description": "Applicability of this subpart.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 463
+                    },
+                    {
+                      "identifier": "611.1205",
+                      "label": "\u00a7 611.1205 Definitions that apply in this subpart.",
+                      "label_level": "\u00a7 611.1205",
+                      "label_description": "Definitions that apply in this subpart.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2020-11-19T21:00:08-0500",
+                      "size": 1191
+                    },
+                    {
+                      "identifier": "611.1210",
+                      "label": "\u00a7 611.1210 Advance notices - commencement resolution and notice to equity holders.",
+                      "label_level": "\u00a7 611.1210",
+                      "label_description": "Advance notices - commencement resolution and notice to equity holders.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5434
+                    },
+                    {
+                      "identifier": "611.1211",
+                      "label": "\u00a7 611.1211 Special requirements.",
+                      "label_level": "\u00a7 611.1211",
+                      "label_description": "Special requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1322
+                    },
+                    {
+                      "identifier": "611.1215",
+                      "label": "\u00a7 611.1215 Communications with the public and equity holders.",
+                      "label_level": "\u00a7 611.1215",
+                      "label_description": "Communications with the public and equity holders.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2881
+                    },
+                    {
+                      "identifier": "611.1216",
+                      "label": "\u00a7 611.1216 Public availability of documents related to the termination.",
+                      "label_level": "\u00a7 611.1216",
+                      "label_description": "Public availability of documents related to the termination.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1586
+                    },
+                    {
+                      "identifier": "611.1217",
+                      "label": "\u00a7 611.1217 Plain language requirements.",
+                      "label_level": "\u00a7 611.1217",
+                      "label_description": "Plain language requirements.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 994
+                    },
+                    {
+                      "identifier": "611.1218",
+                      "label": "\u00a7 611.1218 Role of directors.",
+                      "label_level": "\u00a7 611.1218",
+                      "label_description": "Role of directors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1485
+                    },
+                    {
+                      "identifier": "611.1219",
+                      "label": "\u00a7 611.1219 Prohibited acts.",
+                      "label_level": "\u00a7 611.1219",
+                      "label_description": "Prohibited acts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 990
+                    },
+                    {
+                      "identifier": "611.1220",
+                      "label": "\u00a7 611.1220 Termination resolution.",
+                      "label_level": "\u00a7 611.1220",
+                      "label_description": "Termination resolution.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 781
+                    },
+                    {
+                      "identifier": "611.1221",
+                      "label": "\u00a7 611.1221 Submission to FCA of plan of termination and disclosure information; other required submissions.",
+                      "label_level": "\u00a7 611.1221",
+                      "label_description": "Submission to FCA of plan of termination and disclosure information; other required submissions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1491
+                    },
+                    {
+                      "identifier": "611.1223",
+                      "label": "\u00a7 611.1223 Plan of termination - contents.",
+                      "label_level": "\u00a7 611.1223",
+                      "label_description": "Plan of termination - contents.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 12152
+                    },
+                    {
+                      "identifier": "611.1230",
+                      "label": "\u00a7 611.1230 FCA review and approval - plan of termination.",
+                      "label_level": "\u00a7 611.1230",
+                      "label_description": "FCA review and approval - plan of termination.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1009
+                    },
+                    {
+                      "identifier": "611.1235",
+                      "label": "\u00a7 611.1235 Plan of termination - distribution.",
+                      "label_level": "\u00a7 611.1235",
+                      "label_description": "Plan of termination - distribution.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 895
+                    },
+                    {
+                      "identifier": "611.1240",
+                      "label": "\u00a7 611.1240 Voting record date and stockholder approval.",
+                      "label_level": "\u00a7 611.1240",
+                      "label_description": "Voting record date and stockholder approval.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2779
+                    },
+                    {
+                      "identifier": "611.1245",
+                      "label": "\u00a7 611.1245 Stockholder reconsideration.",
+                      "label_level": "\u00a7 611.1245",
+                      "label_description": "Stockholder reconsideration.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1629
+                    },
+                    {
+                      "identifier": "611.1246",
+                      "label": "\u00a7 611.1246 Filing of termination application and its contents.",
+                      "label_level": "\u00a7 611.1246",
+                      "label_description": "Filing of termination application and its contents.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1459
+                    },
+                    {
+                      "identifier": "611.1247",
+                      "label": "\u00a7 611.1247 FCA review and approval - termination.",
+                      "label_level": "\u00a7 611.1247",
+                      "label_description": "FCA review and approval - termination.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2183
+                    },
+                    {
+                      "identifier": "611.1250",
+                      "label": "\u00a7 611.1250 Preliminary exit fee estimate.",
+                      "label_level": "\u00a7 611.1250",
+                      "label_description": "Preliminary exit fee estimate.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 10182
+                    },
+                    {
+                      "identifier": "611.1255",
+                      "label": "\u00a7 611.1255 Exit fee calculation.",
+                      "label_level": "\u00a7 611.1255",
+                      "label_description": "Exit fee calculation.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2023-01-04T21:00:09-0500",
+                      "size": 8157
+                    },
+                    {
+                      "identifier": "611.1260",
+                      "label": "\u00a7 611.1260 Payment of debts and assessments - terminating association.",
+                      "label_level": "\u00a7 611.1260",
+                      "label_description": "Payment of debts and assessments - terminating association.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1055
+                    },
+                    {
+                      "identifier": "611.1265",
+                      "label": "\u00a7 611.1265 Retirement of a terminating association's investment in its affiliated bank.",
+                      "label_level": "\u00a7 611.1265",
+                      "label_description": "Retirement of a terminating association's investment in its affiliated bank.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1898
+                    },
+                    {
+                      "identifier": "611.1270",
+                      "label": "\u00a7 611.1270 Repayment of obligations - terminating bank.",
+                      "label_level": "\u00a7 611.1270",
+                      "label_description": "Repayment of obligations - terminating bank.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3203
+                    },
+                    {
+                      "identifier": "611.1275",
+                      "label": "\u00a7 611.1275 Retirement of equities held by other System institutions.",
+                      "label_level": "\u00a7 611.1275",
+                      "label_description": "Retirement of equities held by other System institutions.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3063
+                    },
+                    {
+                      "identifier": "611.1280",
+                      "label": "\u00a7 611.1280 Dissenting stockholders' rights.",
+                      "label_level": "\u00a7 611.1280",
+                      "label_description": "Dissenting stockholders' rights.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4616
+                    },
+                    {
+                      "identifier": "611.1285",
+                      "label": "\u00a7 611.1285 Loan refinancing by borrowers.",
+                      "label_level": "\u00a7 611.1285",
+                      "label_description": "Loan refinancing by borrowers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 771
+                    },
+                    {
+                      "identifier": "611.1290",
+                      "label": "\u00a7 611.1290 Continuation of borrower rights.",
+                      "label_level": "\u00a7 611.1290",
+                      "label_description": "Continuation of borrower rights.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "7"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 578
+                    }
+                  ],
+                  "descendant_range": "611.1200 \u2013 611.1290"
+                }
+              ],
+              "descendant_range": "611.100 \u2013 611.1290"
+            }
+          ],
+          "descendant_range": "609 \u2013 699"
+        }
+      ],
+      "descendant_range": "600 \u2013 699"
+    }
+  ]
+}

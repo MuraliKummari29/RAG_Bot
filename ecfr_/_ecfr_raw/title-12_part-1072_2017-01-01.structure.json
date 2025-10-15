@@ -1,0 +1,194 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "X",
+      "label": " Chapter X - Bureau of Consumer Financial Protection",
+      "label_level": " Chapter X",
+      "label_description": "Bureau of Consumer Financial Protection",
+      "reserved": false,
+      "type": "chapter",
+      "size": 6371290,
+      "children": [
+        {
+          "identifier": "1072",
+          "label": "Part 1072 - Enforcement of Nondiscrimination on the Basis of Disability in Programs and Activities Conducted by the Bureau of Consumer Financial Protection",
+          "label_level": "Part 1072",
+          "label_description": "Enforcement of Nondiscrimination on the Basis of Disability in Programs and Activities Conducted by the Bureau of Consumer Financial Protection",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "9"
+          ],
+          "size": 27982,
+          "children": [
+            {
+              "identifier": "1072.101",
+              "label": "\u00a7 1072.101 Purpose.",
+              "label_level": "\u00a7 1072.101",
+              "label_description": "Purpose.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1414
+            },
+            {
+              "identifier": "1072.102",
+              "label": "\u00a7 1072.102 Application.",
+              "label_level": "\u00a7 1072.102",
+              "label_description": "Application.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 393
+            },
+            {
+              "identifier": "1072.103",
+              "label": "\u00a7 1072.103 Definitions.",
+              "label_level": "\u00a7 1072.103",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 7731
+            },
+            {
+              "identifier": "1072.104",
+              "label": "\u00a7 1072.104 Review of compliance.",
+              "label_level": "\u00a7 1072.104",
+              "label_description": "Review of compliance.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1075
+            },
+            {
+              "identifier": "1072.105",
+              "label": "\u00a7 1072.105 Notice.",
+              "label_level": "\u00a7 1072.105",
+              "label_description": "Notice.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 598
+            },
+            {
+              "identifier": "1072.106",
+              "label": "\u00a7 1072.106 General prohibitions against discrimination.",
+              "label_level": "\u00a7 1072.106",
+              "label_description": "General prohibitions against discrimination.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 5015
+            },
+            {
+              "identifier": "1072.107",
+              "label": "\u00a7 1072.107 Employment.",
+              "label_level": "\u00a7 1072.107",
+              "label_description": "Employment.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 691
+            },
+            {
+              "identifier": "1072.108",
+              "label": "\u00a7 1072.108 Program accessibility: Discrimination prohibited.",
+              "label_level": "\u00a7 1072.108",
+              "label_description": "Program accessibility: Discrimination prohibited.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 627
+            },
+            {
+              "identifier": "1072.109",
+              "label": "\u00a7 1072.109 Program accessibility: Existing facilities.",
+              "label_level": "\u00a7 1072.109",
+              "label_description": "Program accessibility: Existing facilities.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2662
+            },
+            {
+              "identifier": "1072.110",
+              "label": "\u00a7 1072.110 Program accessibility: New construction and alterations.",
+              "label_level": "\u00a7 1072.110",
+              "label_description": "Program accessibility: New construction and alterations.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 719
+            },
+            {
+              "identifier": "1072.111",
+              "label": "\u00a7 1072.111 Communications.",
+              "label_level": "\u00a7 1072.111",
+              "label_description": "Communications.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 2021
+            },
+            {
+              "identifier": "1072.112",
+              "label": "\u00a7 1072.112 Compliance procedures.",
+              "label_level": "\u00a7 1072.112",
+              "label_description": "Compliance procedures.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "9"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 5036
+            }
+          ],
+          "descendant_range": "1072.101 \u2013 1072.112"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1099"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "content_versions": [
+    {
+      "date": "2021-04-01",
+      "amendment_date": "2021-04-01",
+      "issue_date": "2021-04-01",
+      "identifier": "302.1",
+      "name": "\u00a7 302.1   Purpose.",
+      "part": "302",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-04-01",
+      "amendment_date": "2021-04-01",
+      "issue_date": "2021-04-01",
+      "identifier": "302.2",
+      "name": "\u00a7 302.2   Implementation of the Statement Clarifying the Role of Supervisory Guidance.",
+      "part": "302",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-04-01",
+      "amendment_date": "2021-04-01",
+      "issue_date": "2021-04-01",
+      "identifier": "302.3",
+      "name": "\u00a7 302.3   Rule of construction.",
+      "part": "302",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-04-01",
+      "amendment_date": "2021-04-01",
+      "issue_date": "2021-04-01",
+      "identifier": "Appendix A to Part 302",
+      "name": "Appendix A to Part 302 - Statement Clarifying the Role of Supervisory Guidance",
+      "part": "302",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "appendix"
+    },
+    {
+      "date": "2021-04-01",
+      "amendment_date": "2021-04-01",
+      "issue_date": "2023-03-29",
+      "identifier": "Appendix A to Part 302",
+      "name": "Appendix A to Part 302\u2014Statement Clarifying the Role of Supervisory Guidance",
+      "part": "302",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "appendix"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "302",
+    "result_count": "5",
+    "latest_amendment_date": "2021-04-01",
+    "latest_issue_date": "2023-03-29"
+  }
+}

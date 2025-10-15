@@ -1,0 +1,570 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Federal Reserve System",
+      "label_level": " Chapter II",
+      "label_description": "Federal Reserve System",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10152348,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Board of Governors of the Federal Reserve System",
+          "label_level": "Subchapter A",
+          "label_description": "Board of Governors of the Federal Reserve System",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 10096527,
+          "children": [
+            {
+              "identifier": "220",
+              "label": "Part 220 - Credit by Brokers and Dealers (Regulation T)",
+              "label_level": "Part 220",
+              "label_description": "Credit by Brokers and Dealers (Regulation T)",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "3"
+              ],
+              "size": 131192,
+              "children": [
+                {
+                  "identifier": "220.1",
+                  "label": "\u00a7 220.1 Authority, purpose, and scope.",
+                  "label_level": "\u00a7 220.1",
+                  "label_description": "Authority, purpose, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1856
+                },
+                {
+                  "identifier": "220.2",
+                  "label": "\u00a7 220.2 Definitions.",
+                  "label_level": "\u00a7 220.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 11406
+                },
+                {
+                  "identifier": "220.3",
+                  "label": "\u00a7 220.3 General provisions.",
+                  "label_level": "\u00a7 220.3",
+                  "label_description": "General provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 5035
+                },
+                {
+                  "identifier": "220.4",
+                  "label": "\u00a7 220.4 Margin account.",
+                  "label_level": "\u00a7 220.4",
+                  "label_description": "Margin account.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 8123
+                },
+                {
+                  "identifier": "220.5",
+                  "label": "\u00a7 220.5 Special memorandum account.",
+                  "label_level": "\u00a7 220.5",
+                  "label_description": "Special memorandum account.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1414
+                },
+                {
+                  "identifier": "220.6",
+                  "label": "\u00a7 220.6 Good faith account.",
+                  "label_level": "\u00a7 220.6",
+                  "label_description": "Good faith account.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3068
+                },
+                {
+                  "identifier": "220.7",
+                  "label": "\u00a7 220.7 Broker-dealer credit account.",
+                  "label_level": "\u00a7 220.7",
+                  "label_description": "Broker-dealer credit account.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 3363
+                },
+                {
+                  "identifier": "220.8",
+                  "label": "\u00a7 220.8 Cash account.",
+                  "label_level": "\u00a7 220.8",
+                  "label_description": "Cash account.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6063
+                },
+                {
+                  "identifier": "220.9",
+                  "label": "\u00a7 220.9 Clearance of securities, options, and futures.",
+                  "label_level": "\u00a7 220.9",
+                  "label_description": "Clearance of securities, options, and futures.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1706
+                },
+                {
+                  "identifier": "220.10",
+                  "label": "\u00a7 220.10 Borrowing and lending securities.",
+                  "label_level": "\u00a7 220.10",
+                  "label_description": "Borrowing and lending securities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1192
+                },
+                {
+                  "identifier": "220.11",
+                  "label": "\u00a7 220.11 Requirements for the list of marginable OTC stocks and the list of foreign margin stocks.",
+                  "label_level": "\u00a7 220.11",
+                  "label_description": "Requirements for the list of marginable OTC stocks and the list of foreign margin stocks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 6628
+                },
+                {
+                  "identifier": "220.12",
+                  "label": "\u00a7 220.12 Supplement: margin requirements.",
+                  "label_level": "\u00a7 220.12",
+                  "label_description": "Supplement: margin requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "3"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 2848
+                },
+                {
+                  "generated_id": true,
+                  "identifier": "ECFR22220c2990e2287",
+                  "label": "Interpretations",
+                  "label_level": "Interpretations",
+                  "label_description": "Interpretations",
+                  "reserved": false,
+                  "type": "subject_group",
+                  "size": 78490,
+                  "children": [
+                    {
+                      "identifier": "220.101",
+                      "label": "\u00a7 220.101 Transactions of customers who are brokers or dealers.",
+                      "label_level": "\u00a7 220.101",
+                      "label_description": "Transactions of customers who are brokers or dealers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1713
+                    },
+                    {
+                      "identifier": "220.102",
+                      "label": "\u00a7 220.102 [Reserved]",
+                      "label_level": "\u00a7 220.102",
+                      "label_description": "\u00a7 220.102 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 224
+                    },
+                    {
+                      "identifier": "220.103",
+                      "label": "\u00a7 220.103 Borrowing of securities.",
+                      "label_level": "\u00a7 220.103",
+                      "label_description": "Borrowing of securities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3828
+                    },
+                    {
+                      "identifier": "220.104",
+                      "label": "\u00a7 220.104 [Reserved]",
+                      "label_level": "\u00a7 220.104",
+                      "label_description": "\u00a7 220.104 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 224
+                    },
+                    {
+                      "identifier": "220.105",
+                      "label": "\u00a7 220.105 Ninety-day rule in special cash account.",
+                      "label_level": "\u00a7 220.105",
+                      "label_description": "Ninety-day rule in special cash account.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2530
+                    },
+                    {
+                      "identifier": "220.106-220.107",
+                      "label": "\u00a7\u00a7 220.106-220.107 [Reserved]",
+                      "label_level": "\u00a7\u00a7 220.106-220.107",
+                      "label_description": "\u00a7\u00a7 220.106-220.107 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 258
+                    },
+                    {
+                      "identifier": "220.108",
+                      "label": "\u00a7 220.108 International Bank Securities.",
+                      "label_level": "\u00a7 220.108",
+                      "label_description": "International Bank Securities.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 1563
+                    },
+                    {
+                      "identifier": "220.109",
+                      "label": "\u00a7 220.109 [Reserved]",
+                      "label_level": "\u00a7 220.109",
+                      "label_description": "\u00a7 220.109 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 224
+                    },
+                    {
+                      "identifier": "220.110",
+                      "label": "\u00a7 220.110 Assistance by Federal credit union to its members.",
+                      "label_level": "\u00a7 220.110",
+                      "label_description": "Assistance by Federal credit union to its members.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4535
+                    },
+                    {
+                      "identifier": "220.111",
+                      "label": "\u00a7 220.111 Arranging for extensions of credit to be made by a bank.",
+                      "label_level": "\u00a7 220.111",
+                      "label_description": "Arranging for extensions of credit to be made by a bank.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3349
+                    },
+                    {
+                      "identifier": "220.112",
+                      "label": "\u00a7 220.112 [Reserved]",
+                      "label_level": "\u00a7 220.112",
+                      "label_description": "\u00a7 220.112 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 224
+                    },
+                    {
+                      "identifier": "220.113",
+                      "label": "\u00a7 220.113 Necessity for prompt payment and delivery in special cash accounts.",
+                      "label_level": "\u00a7 220.113",
+                      "label_description": "Necessity for prompt payment and delivery in special cash accounts.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6204
+                    },
+                    {
+                      "identifier": "220.114-220.116",
+                      "label": "\u00a7\u00a7 220.114-220.116 [Reserved]",
+                      "label_level": "\u00a7\u00a7 220.114-220.116",
+                      "label_description": "\u00a7\u00a7 220.114-220.116 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 258
+                    },
+                    {
+                      "identifier": "220.117",
+                      "label": "\u00a7 220.117 Exception to 90-day rule in special cash account.",
+                      "label_level": "\u00a7 220.117",
+                      "label_description": "Exception to 90-day rule in special cash account.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5875
+                    },
+                    {
+                      "identifier": "220.118",
+                      "label": "\u00a7 220.118 Time of payment for mutual fund shares purchased in a special cash account.",
+                      "label_level": "\u00a7 220.118",
+                      "label_description": "Time of payment for mutual fund shares purchased in a special cash account.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4241
+                    },
+                    {
+                      "identifier": "220.119",
+                      "label": "\u00a7 220.119 Applicability of margin requirements to credit extended to corporation in connection with retirement of stock.",
+                      "label_level": "\u00a7 220.119",
+                      "label_description": "Applicability of margin requirements to credit extended to corporation in connection with retirement of stock.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 5283
+                    },
+                    {
+                      "identifier": "220.120",
+                      "label": "\u00a7 220.120 [Reserved]",
+                      "label_level": "\u00a7 220.120",
+                      "label_description": "\u00a7 220.120 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 224
+                    },
+                    {
+                      "identifier": "220.121",
+                      "label": "\u00a7 220.121 Applicability of margin requirements to joint account between two creditors.",
+                      "label_level": "\u00a7 220.121",
+                      "label_description": "Applicability of margin requirements to joint account between two creditors.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4086
+                    },
+                    {
+                      "identifier": "220.122",
+                      "label": "\u00a7 220.122 \u201cDeep in the money put and call options\u201d as extensions of credit.",
+                      "label_level": "\u00a7 220.122",
+                      "label_description": "\u201cDeep in the money put and call options\u201d as extensions of credit.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 8661
+                    },
+                    {
+                      "identifier": "220.123",
+                      "label": "\u00a7 220.123 Partial delayed issue contracts covering nonconvertible bonds.",
+                      "label_level": "\u00a7 220.123",
+                      "label_description": "Partial delayed issue contracts covering nonconvertible bonds.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6560
+                    },
+                    {
+                      "identifier": "220.124",
+                      "label": "\u00a7 220.124 Installment sale of tax-shelter programs as \u201carranging\u201d for credit.",
+                      "label_level": "\u00a7 220.124",
+                      "label_description": "Installment sale of tax-shelter programs as \u201carranging\u201d for credit.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 3685
+                    },
+                    {
+                      "identifier": "220.125-220.126",
+                      "label": "\u00a7\u00a7 220.125-220.126 [Reserved]",
+                      "label_level": "\u00a7\u00a7 220.125-220.126",
+                      "label_description": "\u00a7\u00a7 220.125-220.126 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 258
+                    },
+                    {
+                      "identifier": "220.127",
+                      "label": "\u00a7 220.127 Independent broker/dealers arranging credit in connection with the sale of insurance premium funding programs.",
+                      "label_level": "\u00a7 220.127",
+                      "label_description": "Independent broker/dealers arranging credit in connection with the sale of insurance premium funding programs.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 2881
+                    },
+                    {
+                      "identifier": "220.128",
+                      "label": "\u00a7 220.128 Treatment of simultaneous long and short positions in the same margin account when put or call options or combinations thereof on such stock are also outstanding in the account.",
+                      "label_level": "\u00a7 220.128",
+                      "label_description": "Treatment of simultaneous long and short positions in the same margin account when put or call options or combinations thereof on such stock are also outstanding in the account.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 6017
+                    },
+                    {
+                      "identifier": "220.129-220.130",
+                      "label": "\u00a7\u00a7 220.129-220.130 [Reserved]",
+                      "label_level": "\u00a7\u00a7 220.129-220.130",
+                      "label_description": "\u00a7\u00a7 220.129-220.130 [Reserved]",
+                      "reserved": true,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 258
+                    },
+                    {
+                      "identifier": "220.131",
+                      "label": "\u00a7 220.131 Application of the arranging section to broker-dealer activities under SEC Rule 144A.",
+                      "label_level": "\u00a7 220.131",
+                      "label_description": "Application of the arranging section to broker-dealer activities under SEC Rule 144A.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 4906
+                    },
+                    {
+                      "identifier": "220.132",
+                      "label": "\u00a7 220.132 Credit to brokers and dealers.",
+                      "label_level": "\u00a7 220.132",
+                      "label_description": "Credit to brokers and dealers.",
+                      "reserved": false,
+                      "type": "section",
+                      "volumes": [
+                        "3"
+                      ],
+                      "received_on": "2017-01-07T00:00:00-0500",
+                      "size": 421
+                    }
+                  ],
+                  "descendant_range": "220.101 \u2013 220.132"
+                }
+              ],
+              "descendant_range": "220.1 \u2013 220.132"
+            }
+          ],
+          "descendant_range": "200 \u2013 269b"
+        }
+      ],
+      "descendant_range": "200 \u2013 299"
+    }
+  ]
+}

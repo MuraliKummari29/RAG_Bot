@@ -1,0 +1,206 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36659121,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5068506,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4287480,
+          "children": [
+            {
+              "identifier": "381",
+              "label": "Part 381 - Resolution Plans",
+              "label_level": "Part 381",
+              "label_description": "Resolution Plans",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "6"
+              ],
+              "size": 80497,
+              "children": [
+                {
+                  "identifier": "381.1",
+                  "label": "\u00a7 381.1 Authority and scope.",
+                  "label_level": "\u00a7 381.1",
+                  "label_description": "Authority and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2020-01-03T03:30:19-0500",
+                  "size": 1060
+                },
+                {
+                  "identifier": "381.2",
+                  "label": "\u00a7 381.2 Definitions.",
+                  "label_level": "\u00a7 381.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2020-01-03T03:30:19-0500",
+                  "size": 13125
+                },
+                {
+                  "identifier": "381.3",
+                  "label": "\u00a7 381.3 Critical operations.",
+                  "label_level": "\u00a7 381.3",
+                  "label_description": "Critical operations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2020-01-03T03:30:19-0500",
+                  "size": 11305
+                },
+                {
+                  "identifier": "381.4",
+                  "label": "\u00a7 381.4 Resolution plan required.",
+                  "label_level": "\u00a7 381.4",
+                  "label_description": "Resolution plan required.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2020-01-03T03:30:19-0500",
+                  "size": 21699
+                },
+                {
+                  "identifier": "381.5",
+                  "label": "\u00a7 381.5 Informational content of a full resolution plan.",
+                  "label_level": "\u00a7 381.5",
+                  "label_description": "Informational content of a full resolution plan.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2020-01-03T03:30:19-0500",
+                  "size": 16597
+                },
+                {
+                  "identifier": "381.6",
+                  "label": "\u00a7 381.6 Informational content of a targeted resolution plan.",
+                  "label_level": "\u00a7 381.6",
+                  "label_description": "Informational content of a targeted resolution plan.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2020-01-03T03:30:19-0500",
+                  "size": 2121
+                },
+                {
+                  "identifier": "381.7",
+                  "label": "\u00a7 381.7 Informational content of a reduced resolution plan.",
+                  "label_level": "\u00a7 381.7",
+                  "label_description": "Informational content of a reduced resolution plan.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2020-01-03T03:30:19-0500",
+                  "size": 1409
+                },
+                {
+                  "identifier": "381.8",
+                  "label": "\u00a7 381.8 Review of resolution plans; resubmission of deficient resolution plans.",
+                  "label_level": "\u00a7 381.8",
+                  "label_description": "Review of resolution plans; resubmission of deficient resolution plans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2020-01-03T03:30:19-0500",
+                  "size": 4420
+                },
+                {
+                  "identifier": "381.9",
+                  "label": "\u00a7 381.9 Failure to cure deficiencies on resubmission of a resolution plan.",
+                  "label_level": "\u00a7 381.9",
+                  "label_description": "Failure to cure deficiencies on resubmission of a resolution plan.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2020-01-03T03:30:19-0500",
+                  "size": 2498
+                },
+                {
+                  "identifier": "381.10",
+                  "label": "\u00a7 381.10 Consultation.",
+                  "label_level": "\u00a7 381.10",
+                  "label_description": "Consultation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2020-01-03T03:30:19-0500",
+                  "size": 821
+                },
+                {
+                  "identifier": "381.11",
+                  "label": "\u00a7 381.11 No limiting effect or private right of action; confidentiality of resolution plans.",
+                  "label_level": "\u00a7 381.11",
+                  "label_description": "No limiting effect or private right of action; confidentiality of resolution plans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2020-01-03T03:30:19-0500",
+                  "size": 4889
+                },
+                {
+                  "identifier": "381.12",
+                  "label": "\u00a7 381.12 Enforcement.",
+                  "label_level": "\u00a7 381.12",
+                  "label_description": "Enforcement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2020-01-03T03:30:19-0500",
+                  "size": 553
+                }
+              ],
+              "descendant_range": "381.1 \u2013 381.12"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

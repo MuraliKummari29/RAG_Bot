@@ -1,0 +1,371 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 16554373,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5761398,
+      "children": [
+        {
+          "identifier": "50",
+          "label": "Part 50\u2014Clearing Requirement and Related Rules",
+          "label_level": "Part 50",
+          "label_description": "Clearing Requirement and Related Rules",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "2"
+          ],
+          "size": 68559,
+          "children": [
+            {
+              "identifier": "A",
+              "label": "Subpart A\u2014Definitions and Clearing Requirement",
+              "label_level": "Subpart A",
+              "label_description": "Definitions and Clearing Requirement",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "2"
+              ],
+              "size": 23531,
+              "children": [
+                {
+                  "identifier": "50.1",
+                  "label": "\u00a7 50.1 Definitions.",
+                  "label_level": "\u00a7 50.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 837
+                },
+                {
+                  "identifier": "50.2",
+                  "label": "\u00a7 50.2 Treatment of swaps subject to a clearing requirement.",
+                  "label_level": "\u00a7 50.2",
+                  "label_description": "Treatment of swaps subject to a clearing requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1349
+                },
+                {
+                  "identifier": "50.3",
+                  "label": "\u00a7 50.3 Notice to the public.",
+                  "label_level": "\u00a7 50.3",
+                  "label_description": "Notice to the public.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 736
+                },
+                {
+                  "identifier": "50.4",
+                  "label": "\u00a7 50.4 Classes of swaps required to be cleared.",
+                  "label_level": "\u00a7 50.4",
+                  "label_description": "Classes of swaps required to be cleared.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-07-05T20:00:26-0400",
+                  "size": 17045
+                },
+                {
+                  "identifier": "50.5",
+                  "label": "\u00a7 50.5 Swaps exempt from a clearing requirement.",
+                  "label_level": "\u00a7 50.5",
+                  "label_description": "Swaps exempt from a clearing requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 833
+                },
+                {
+                  "identifier": "50.6",
+                  "label": "\u00a7 50.6 Delegation of Authority.",
+                  "label_level": "\u00a7 50.6",
+                  "label_description": "Delegation of Authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1284
+                },
+                {
+                  "identifier": "50.7-50.9",
+                  "label": "\u00a7 50.7-50.9 [Reserved]",
+                  "label_level": "\u00a7 50.7-50.9",
+                  "label_description": "\u00a7 50.7-50.9 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 232
+                },
+                {
+                  "identifier": "50.10",
+                  "label": "\u00a7 50.10 Prevention of evasion of the clearing requirement and abuse of an exception or exemption to the clearing requirement.",
+                  "label_level": "\u00a7 50.10",
+                  "label_description": "Prevention of evasion of the clearing requirement and abuse of an exception or exemption to the clearing requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 975
+                },
+                {
+                  "identifier": "50.11-50.24",
+                  "label": "\u00a7 50.11-50.24 [Reserved]",
+                  "label_level": "\u00a7 50.11-50.24",
+                  "label_description": "\u00a7 50.11-50.24 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 240
+                }
+              ],
+              "descendant_range": "50.1 \u2013 50.11-50.24"
+            },
+            {
+              "identifier": "B",
+              "label": "Subpart B\u2014Clearing Requirement Compliance Schedule and Compliance Dates",
+              "label_level": "Subpart B",
+              "label_description": "Clearing Requirement Compliance Schedule and Compliance Dates",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "2"
+              ],
+              "size": 16672,
+              "children": [
+                {
+                  "identifier": "50.25",
+                  "label": "\u00a7 50.25 Clearing requirement compliance schedule.",
+                  "label_level": "\u00a7 50.25",
+                  "label_description": "Clearing requirement compliance schedule.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3301
+                },
+                {
+                  "identifier": "50.26",
+                  "label": "\u00a7 50.26 Swap clearing requirement compliance dates.",
+                  "label_level": "\u00a7 50.26",
+                  "label_description": "Swap clearing requirement compliance dates.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2023-07-05T20:00:26-0400",
+                  "size": 13129
+                },
+                {
+                  "identifier": "50.27-50.49",
+                  "label": "\u00a7\u00a7 50.27-50.49 [Reserved]",
+                  "label_level": "\u00a7\u00a7 50.27-50.49",
+                  "label_description": "\u00a7\u00a7 50.27-50.49 [Reserved]",
+                  "reserved": true,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2020-12-02T01:00:06-0500",
+                  "size": 242
+                }
+              ],
+              "descendant_range": "50.25 \u2013 50.49"
+            },
+            {
+              "identifier": "C",
+              "label": "Subpart C\u2014Exceptions and Exemptions from the Clearing Requirement",
+              "label_level": "Subpart C",
+              "label_description": "Exceptions and Exemptions from the Clearing Requirement",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "2"
+              ],
+              "size": 21397,
+              "children": [
+                {
+                  "identifier": "50.50",
+                  "label": "\u00a7 50.50 Non-financial end-user exception to the clearing requirement.",
+                  "label_level": "\u00a7 50.50",
+                  "label_description": "Non-financial end-user exception to the clearing requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-01-01T01:00:05-0500",
+                  "size": 7458
+                },
+                {
+                  "identifier": "50.51",
+                  "label": "\u00a7 50.51 Cooperatives exempt from the clearing requirement.",
+                  "label_level": "\u00a7 50.51",
+                  "label_description": "Cooperatives exempt from the clearing requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-01-01T01:00:05-0500",
+                  "size": 2884
+                },
+                {
+                  "identifier": "50.52",
+                  "label": "\u00a7 50.52 Affiliated entities exempt from the clearing requirement.",
+                  "label_level": "\u00a7 50.52",
+                  "label_description": "Affiliated entities exempt from the clearing requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-01-01T01:00:05-0500",
+                  "size": 9367
+                },
+                {
+                  "identifier": "50.53",
+                  "label": "\u00a7 50.53 Banks, savings associations, farm credit system institutions, and credit unions exempt from the clearing requirement.",
+                  "label_level": "\u00a7 50.53",
+                  "label_description": "Banks, savings associations, farm credit system institutions, and credit unions exempt from the clearing requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-01-01T01:00:05-0500",
+                  "size": 1688
+                }
+              ],
+              "descendant_range": "50.50 \u2013 50.53"
+            },
+            {
+              "identifier": "D",
+              "label": "Subpart D\u2014Swaps Not Subject to the Clearing Requirement",
+              "label_level": "Subpart D",
+              "label_description": "Swaps Not Subject to the Clearing Requirement",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [
+                "2"
+              ],
+              "size": 6959,
+              "children": [
+                {
+                  "identifier": "50.75",
+                  "label": "\u00a7 50.75 Swaps entered into by central banks or sovereign entities.",
+                  "label_level": "\u00a7 50.75",
+                  "label_description": "Swaps entered into by central banks or sovereign entities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-01-01T01:00:05-0500",
+                  "size": 894
+                },
+                {
+                  "identifier": "50.76",
+                  "label": "\u00a7 50.76 Swaps entered into by international financial institutions.",
+                  "label_level": "\u00a7 50.76",
+                  "label_description": "Swaps entered into by international financial institutions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-01-01T01:00:05-0500",
+                  "size": 1728
+                },
+                {
+                  "identifier": "50.77",
+                  "label": "\u00a7 50.77 Interest rate swaps entered into by community development financial institutions.",
+                  "label_level": "\u00a7 50.77",
+                  "label_description": "Interest rate swaps entered into by community development financial institutions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-01-01T01:00:05-0500",
+                  "size": 1847
+                },
+                {
+                  "identifier": "50.78",
+                  "label": "\u00a7 50.78 Swaps entered into by bank holding companies.",
+                  "label_level": "\u00a7 50.78",
+                  "label_description": "Swaps entered into by bank holding companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-01-01T01:00:05-0500",
+                  "size": 1216
+                },
+                {
+                  "identifier": "50.79",
+                  "label": "\u00a7 50.79 Swaps entered into by savings and loan holding companies.",
+                  "label_level": "\u00a7 50.79",
+                  "label_description": "Swaps entered into by savings and loan holding companies.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2021-01-01T01:00:05-0500",
+                  "size": 1274
+                }
+              ],
+              "descendant_range": "50.75 \u2013 50.79"
+            }
+          ],
+          "descendant_range": "50.1 \u2013 50.79"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

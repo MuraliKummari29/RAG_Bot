@@ -1,0 +1,1415 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17248210,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10986997,
+      "children": [
+        {
+          "identifier": "242",
+          "label": "Part 242\u2014Regulations M, Sho, ATS, AC, NMS, SE, and SBSR, and Customer Margin Requirements for Security Futures",
+          "label_level": "Part 242",
+          "label_description": "Regulations M, Sho, ATS, AC, NMS, SE, and SBSR, and Customer Margin Requirements for Security Futures",
+          "reserved": false,
+          "type": "part",
+          "volumes": [],
+          "size": 678190,
+          "children": [
+            {
+              "generated_id": true,
+              "identifier": "ECFR3dd95cf4d3f6730",
+              "label": "Regulation M",
+              "label_level": "Regulation M",
+              "label_description": "Regulation M",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 47183,
+              "children": [
+                {
+                  "identifier": "242.100",
+                  "label": "\u00a7 242.100 Preliminary note; definitions.",
+                  "label_level": "\u00a7 242.100",
+                  "label_description": "Preliminary note; definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-08-22T20:00:25-0400",
+                  "size": 13981
+                },
+                {
+                  "identifier": "242.101",
+                  "label": "\u00a7 242.101 Activities by distribution participants.",
+                  "label_level": "\u00a7 242.101",
+                  "label_description": "Activities by distribution participants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-08-22T20:00:25-0400",
+                  "size": 6616
+                },
+                {
+                  "identifier": "242.102",
+                  "label": "\u00a7 242.102 Activities by issuers and selling security holders during a distribution.",
+                  "label_level": "\u00a7 242.102",
+                  "label_description": "Activities by issuers and selling security holders during a distribution.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-08-22T20:00:25-0400",
+                  "size": 6766
+                },
+                {
+                  "identifier": "242.103",
+                  "label": "\u00a7 242.103 Nasdaq passive market making.",
+                  "label_level": "\u00a7 242.103",
+                  "label_description": "Nasdaq passive market making.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 4275
+                },
+                {
+                  "identifier": "242.104",
+                  "label": "\u00a7 242.104 Stabilizing and other activities in connection with an offering.",
+                  "label_level": "\u00a7 242.104",
+                  "label_description": "Stabilizing and other activities in connection with an offering.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 11772
+                },
+                {
+                  "identifier": "242.105",
+                  "label": "\u00a7 242.105 Short selling in connection with a public offering.",
+                  "label_level": "\u00a7 242.105",
+                  "label_description": "Short selling in connection with a public offering.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-06-17T17:30:13-0400",
+                  "size": 3773
+                }
+              ],
+              "descendant_range": "242.100 \u2013 242.105"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR1607681c7b4f78d",
+              "label": "Regulation SHO\u2014Regulation of Short Sales",
+              "label_level": "Regulation SHO\u2014Regulation of Short Sales",
+              "label_description": "Regulation SHO\u2014Regulation of Short Sales",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 34252,
+              "children": [
+                {
+                  "identifier": "242.200",
+                  "label": "\u00a7 242.200 Definition of \u201cshort sale\u201d and marking requirements.",
+                  "label_level": "\u00a7 242.200",
+                  "label_description": "Definition of \u201cshort sale\u201d and marking requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 5083
+                },
+                {
+                  "identifier": "242.201",
+                  "label": "\u00a7 242.201 Circuit breaker.",
+                  "label_level": "\u00a7 242.201",
+                  "label_description": "Circuit breaker.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-06-17T17:30:13-0400",
+                  "size": 10475
+                },
+                {
+                  "identifier": "242.203",
+                  "label": "\u00a7 242.203 Borrowing and delivery requirements.",
+                  "label_level": "\u00a7 242.203",
+                  "label_description": "Borrowing and delivery requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 11053
+                },
+                {
+                  "identifier": "242.204",
+                  "label": "\u00a7 242.204 Close-out requirement.",
+                  "label_level": "\u00a7 242.204",
+                  "label_description": "Close-out requirement.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-06-17T17:30:13-0400",
+                  "size": 7641
+                }
+              ],
+              "descendant_range": "242.200 \u2013 242.204"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRac2946ebe78200b",
+              "label": "Regulation ATS\u2014Alternative Trading Systems",
+              "label_level": "Regulation ATS\u2014Alternative Trading Systems",
+              "label_description": "Regulation ATS\u2014Alternative Trading Systems",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 40679,
+              "children": [
+                {
+                  "identifier": "242.300",
+                  "label": "\u00a7 242.300 Definitions.",
+                  "label_level": "\u00a7 242.300",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2018-10-20T01:00:00-0400",
+                  "size": 4397
+                },
+                {
+                  "identifier": "242.301",
+                  "label": "\u00a7 242.301 Requirements for alternative trading systems.",
+                  "label_level": "\u00a7 242.301",
+                  "label_description": "Requirements for alternative trading systems.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2018-10-20T01:00:00-0400",
+                  "size": 16051
+                },
+                {
+                  "identifier": "242.302",
+                  "label": "\u00a7 242.302 Recordkeeping requirements for alternative trading systems.",
+                  "label_level": "\u00a7 242.302",
+                  "label_description": "Recordkeeping requirements for alternative trading systems.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2745
+                },
+                {
+                  "identifier": "242.303",
+                  "label": "\u00a7 242.303 Record preservation requirements for alternative trading systems.",
+                  "label_level": "\u00a7 242.303",
+                  "label_description": "Record preservation requirements for alternative trading systems.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2018-10-20T01:00:00-0400",
+                  "size": 5569
+                },
+                {
+                  "identifier": "242.304",
+                  "label": "\u00a7 242.304 NMS Stock ATSs.",
+                  "label_level": "\u00a7 242.304",
+                  "label_description": "NMS Stock ATSs.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2018-10-20T01:00:00-0400",
+                  "size": 11917
+                }
+              ],
+              "descendant_range": "242.300 \u2013 242.304"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRcebac0423f72c80",
+              "label": "Customer Margin Requirements for Security Futures",
+              "label_level": "Customer Margin Requirements for Security Futures",
+              "label_description": "Customer Margin Requirements for Security Futures",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 34283,
+              "children": [
+                {
+                  "identifier": "242.400",
+                  "label": "\u00a7 242.400 Customer margin requirements for security futures\u2014authority, purpose, interpretation, and scope.",
+                  "label_level": "\u00a7 242.400",
+                  "label_description": "Customer margin requirements for security futures\u2014authority, purpose, interpretation, and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 5521
+                },
+                {
+                  "identifier": "242.401",
+                  "label": "\u00a7 242.401 Definitions.",
+                  "label_level": "\u00a7 242.401",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 12178
+                },
+                {
+                  "identifier": "242.402",
+                  "label": "\u00a7 242.402 General provisions.",
+                  "label_level": "\u00a7 242.402",
+                  "label_description": "General provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 4393
+                },
+                {
+                  "identifier": "242.403",
+                  "label": "\u00a7 242.403 Required margin.",
+                  "label_level": "\u00a7 242.403",
+                  "label_description": "Required margin.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 1919
+                },
+                {
+                  "identifier": "242.404",
+                  "label": "\u00a7 242.404 Type, form and use of margin.",
+                  "label_level": "\u00a7 242.404",
+                  "label_description": "Type, form and use of margin.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 7257
+                },
+                {
+                  "identifier": "242.405",
+                  "label": "\u00a7 242.405 Withdrawal of margin.",
+                  "label_level": "\u00a7 242.405",
+                  "label_description": "Withdrawal of margin.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1844
+                },
+                {
+                  "identifier": "242.406",
+                  "label": "\u00a7 242.406 Undermargined accounts.",
+                  "label_level": "\u00a7 242.406",
+                  "label_description": "Undermargined accounts.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1171
+                }
+              ],
+              "descendant_range": "242.400 \u2013 242.406"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR2394922a46f0974",
+              "label": "Regulation AC\u2014Analyst Certification",
+              "label_level": "Regulation AC\u2014Analyst Certification",
+              "label_description": "Regulation AC\u2014Analyst Certification",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 11044,
+              "children": [
+                {
+                  "identifier": "242.500",
+                  "label": "\u00a7 242.500 Definitions.",
+                  "label_level": "\u00a7 242.500",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3748
+                },
+                {
+                  "identifier": "242.501",
+                  "label": "\u00a7 242.501 Certifications in connection with research reports.",
+                  "label_level": "\u00a7 242.501",
+                  "label_description": "Certifications in connection with research reports.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2498
+                },
+                {
+                  "identifier": "242.502",
+                  "label": "\u00a7 242.502 Certifications in connection with public appearances.",
+                  "label_level": "\u00a7 242.502",
+                  "label_description": "Certifications in connection with public appearances.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2537
+                },
+                {
+                  "identifier": "242.503",
+                  "label": "\u00a7 242.503 Certain foreign research reports.",
+                  "label_level": "\u00a7 242.503",
+                  "label_description": "Certain foreign research reports.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 606
+                },
+                {
+                  "identifier": "242.504",
+                  "label": "\u00a7 242.504 Notification to associated persons.",
+                  "label_level": "\u00a7 242.504",
+                  "label_description": "Notification to associated persons.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1073
+                },
+                {
+                  "identifier": "242.505",
+                  "label": "\u00a7 242.505 Exclusion for news media.",
+                  "label_level": "\u00a7 242.505",
+                  "label_description": "Exclusion for news media.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 582
+                }
+              ],
+              "descendant_range": "242.500 \u2013 242.505"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRac68bdd026a46db",
+              "label": "Regulation NMS\u2014Regulation of the National Market System",
+              "label_level": "Regulation NMS\u2014Regulation of the National Market System",
+              "label_description": "Regulation NMS\u2014Regulation of the National Market System",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 200205,
+              "children": [
+                {
+                  "identifier": "242.600",
+                  "label": "\u00a7 242.600 NMS security designation and definitions.",
+                  "label_level": "\u00a7 242.600",
+                  "label_description": "NMS security designation and definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-12-10T18:40:56-0500",
+                  "size": 49817
+                },
+                {
+                  "identifier": "242.601",
+                  "label": "\u00a7 242.601 Dissemination of transaction reports and last sale data with respect to transactions in NMS stocks.",
+                  "label_level": "\u00a7 242.601",
+                  "label_description": "Dissemination of transaction reports and last sale data with respect to transactions in NMS stocks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2019-11-06T03:00:07-0500",
+                  "size": 5806
+                },
+                {
+                  "identifier": "242.602",
+                  "label": "\u00a7 242.602 Dissemination of quotations in NMS securities.",
+                  "label_level": "\u00a7 242.602",
+                  "label_description": "Dissemination of quotations in NMS securities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-06-17T17:30:13-0400",
+                  "size": 18273
+                },
+                {
+                  "identifier": "242.603",
+                  "label": "\u00a7 242.603 Distribution, consolidation, dissemination, and display of information with respect to quotations for and transactions in NMS stocks.",
+                  "label_level": "\u00a7 242.603",
+                  "label_description": "Distribution, consolidation, dissemination, and display of information with respect to quotations for and transactions in NMS stocks.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-12-10T18:40:56-0500",
+                  "size": 4720
+                },
+                {
+                  "identifier": "242.604",
+                  "label": "\u00a7 242.604 Display of customer limit orders.",
+                  "label_level": "\u00a7 242.604",
+                  "label_description": "Display of customer limit orders.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 3458
+                },
+                {
+                  "identifier": "242.605",
+                  "label": "\u00a7 242.605 Disclosure of order execution information.",
+                  "label_level": "\u00a7 242.605",
+                  "label_description": "Disclosure of order execution information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-06-17T17:30:13-0400",
+                  "size": 18159
+                },
+                {
+                  "identifier": "242.606",
+                  "label": "\u00a7 242.606 Disclosure of order routing information.",
+                  "label_level": "\u00a7 242.606",
+                  "label_description": "Disclosure of order routing information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 11484
+                },
+                {
+                  "identifier": "242.607",
+                  "label": "\u00a7 242.607 Customer account statements.",
+                  "label_level": "\u00a7 242.607",
+                  "label_description": "Customer account statements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2007
+                },
+                {
+                  "identifier": "242.608",
+                  "label": "\u00a7 242.608 Filing and amendment of national market system plans.",
+                  "label_level": "\u00a7 242.608",
+                  "label_description": "Filing and amendment of national market system plans.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2021-04-06T22:20:05-0400",
+                  "size": 20730
+                },
+                {
+                  "identifier": "242.609",
+                  "label": "\u00a7 242.609 Registration of securities information processors: form of application and amendments.",
+                  "label_level": "\u00a7 242.609",
+                  "label_description": "Registration of securities information processors: form of application and amendments.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1306
+                },
+                {
+                  "identifier": "242.610",
+                  "label": "\u00a7 242.610 Access to quotations.",
+                  "label_level": "\u00a7 242.610",
+                  "label_description": "Access to quotations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-12-10T18:40:56-0500",
+                  "size": 4058
+                },
+                {
+                  "identifier": "242.611",
+                  "label": "\u00a7 242.611 Order protection rule.",
+                  "label_level": "\u00a7 242.611",
+                  "label_description": "Order protection rule.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-06-17T17:30:13-0400",
+                  "size": 4236
+                },
+                {
+                  "identifier": "242.612",
+                  "label": "\u00a7 242.612 Minimum pricing increment.",
+                  "label_level": "\u00a7 242.612",
+                  "label_description": "Minimum pricing increment.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-12-10T18:40:56-0500",
+                  "size": 3444
+                },
+                {
+                  "identifier": "242.613",
+                  "label": "\u00a7 242.613 Consolidated audit trail.",
+                  "label_level": "\u00a7 242.613",
+                  "label_description": "Consolidated audit trail.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 35390
+                },
+                {
+                  "identifier": "242.614",
+                  "label": "\u00a7 242.614 Registration and responsibilities of competing consolidators.",
+                  "label_level": "\u00a7 242.614",
+                  "label_description": "Registration and responsibilities of competing consolidators.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-06-17T17:30:13-0400",
+                  "size": 17317
+                }
+              ],
+              "descendant_range": "242.600 \u2013 242.614"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR42443f161cbf585",
+              "label": "Regulation SE\u2014Registration and Regulation of Security-Based Swap Execution Facilities",
+              "label_level": "Regulation SE\u2014Registration and Regulation of Security-Based Swap Execution Facilities",
+              "label_description": "Regulation SE\u2014Registration and Regulation of Security-Based Swap Execution Facilities",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 230180,
+              "children": [
+                {
+                  "identifier": "242.800",
+                  "label": "\u00a7 242.800 Scope.",
+                  "label_level": "\u00a7 242.800",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 494
+                },
+                {
+                  "identifier": "242.801",
+                  "label": "\u00a7 242.801 Applicable provisions.",
+                  "label_level": "\u00a7 242.801",
+                  "label_description": "Applicable provisions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 460
+                },
+                {
+                  "identifier": "242.802",
+                  "label": "\u00a7 242.802 Definitions.",
+                  "label_level": "\u00a7 242.802",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 13860
+                },
+                {
+                  "identifier": "242.803",
+                  "label": "\u00a7 242.803 Requirements and procedures for registration.",
+                  "label_level": "\u00a7 242.803",
+                  "label_description": "Requirements and procedures for registration.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 10001
+                },
+                {
+                  "identifier": "242.804",
+                  "label": "\u00a7 242.804 Listing products for trading by certification.",
+                  "label_level": "\u00a7 242.804",
+                  "label_description": "Listing products for trading by certification.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 4470
+                },
+                {
+                  "identifier": "242.805",
+                  "label": "\u00a7 242.805 Voluntary submission of new products for Commission review and approval.",
+                  "label_level": "\u00a7 242.805",
+                  "label_description": "Voluntary submission of new products for Commission review and approval.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 5969
+                },
+                {
+                  "identifier": "242.806",
+                  "label": "\u00a7 242.806 Voluntary submission of rules for Commission review and approval.",
+                  "label_level": "\u00a7 242.806",
+                  "label_description": "Voluntary submission of rules for Commission review and approval.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 7313
+                },
+                {
+                  "identifier": "242.807",
+                  "label": "\u00a7 242.807 Self-certification of rules.",
+                  "label_level": "\u00a7 242.807",
+                  "label_description": "Self-certification of rules.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 10932
+                },
+                {
+                  "identifier": "242.808",
+                  "label": "\u00a7 242.808 Availability of public information.",
+                  "label_level": "\u00a7 242.808",
+                  "label_description": "Availability of public information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 1489
+                },
+                {
+                  "identifier": "242.809",
+                  "label": "\u00a7 242.809 Staying of certification and tolling of review period pending jurisdictional determination.",
+                  "label_level": "\u00a7 242.809",
+                  "label_description": "Staying of certification and tolling of review period pending jurisdictional determination.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 1215
+                },
+                {
+                  "identifier": "242.810",
+                  "label": "\u00a7 242.810 Product filings by security-based swap execution facilities that are not yet registered and by dormant security-based swap execution facilities.",
+                  "label_level": "\u00a7 242.810",
+                  "label_description": "Product filings by security-based swap execution facilities that are not yet registered and by dormant security-based swap execution facilities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 1567
+                },
+                {
+                  "identifier": "242.811",
+                  "label": "\u00a7 242.811 Information relating to security-based swap execution facility compliance.",
+                  "label_level": "\u00a7 242.811",
+                  "label_description": "Information relating to security-based swap execution facility compliance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 4984
+                },
+                {
+                  "identifier": "242.812",
+                  "label": "\u00a7 242.812 Enforceability.",
+                  "label_level": "\u00a7 242.812",
+                  "label_description": "Enforceability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 992
+                },
+                {
+                  "identifier": "242.813",
+                  "label": "\u00a7 242.813 Prohibited use of data collected for regulatory purposes.",
+                  "label_level": "\u00a7 242.813",
+                  "label_description": "Prohibited use of data collected for regulatory purposes.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 1347
+                },
+                {
+                  "identifier": "242.814",
+                  "label": "\u00a7 242.814 Entity operating both a national securities exchange and security-based swap execution facility.",
+                  "label_level": "\u00a7 242.814",
+                  "label_description": "Entity operating both a national securities exchange and security-based swap execution facility.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 1009
+                },
+                {
+                  "identifier": "242.815",
+                  "label": "\u00a7 242.815 Methods of execution for Required and Permitted Transactions.",
+                  "label_level": "\u00a7 242.815",
+                  "label_description": "Methods of execution for Required and Permitted Transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 10590
+                },
+                {
+                  "identifier": "242.816",
+                  "label": "\u00a7 242.816 Trade execution requirement and exemptions therefrom.",
+                  "label_level": "\u00a7 242.816",
+                  "label_description": "Trade execution requirement and exemptions therefrom.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 4772
+                },
+                {
+                  "identifier": "242.817",
+                  "label": "\u00a7 242.817 Trade execution compliance schedule.",
+                  "label_level": "\u00a7 242.817",
+                  "label_description": "Trade execution compliance schedule.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 1170
+                },
+                {
+                  "identifier": "242.818",
+                  "label": "\u00a7 242.818 Core Principle 1\u2014Compliance with core principles.",
+                  "label_level": "\u00a7 242.818",
+                  "label_description": "Core Principle 1\u2014Compliance with core principles.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 955
+                },
+                {
+                  "identifier": "242.819",
+                  "label": "\u00a7 242.819 Core Principle 2\u2014Compliance with rules.",
+                  "label_level": "\u00a7 242.819",
+                  "label_description": "Core Principle 2\u2014Compliance with rules.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 52875
+                },
+                {
+                  "identifier": "242.820",
+                  "label": "\u00a7 242.820 Core Principle 3\u2014Security-based swaps not readily susceptible to manipulation.",
+                  "label_level": "\u00a7 242.820",
+                  "label_description": "Core Principle 3\u2014Security-based swaps not readily susceptible to manipulation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 444
+                },
+                {
+                  "identifier": "242.821",
+                  "label": "\u00a7 242.821 Core Principle 4\u2014Monitoring of trading and trade processing.",
+                  "label_level": "\u00a7 242.821",
+                  "label_description": "Core Principle 4\u2014Monitoring of trading and trade processing.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 7776
+                },
+                {
+                  "identifier": "242.822",
+                  "label": "\u00a7 242.822 Core Principle 5\u2014Ability to obtain information.",
+                  "label_level": "\u00a7 242.822",
+                  "label_description": "Core Principle 5\u2014Ability to obtain information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 2287
+                },
+                {
+                  "identifier": "242.823",
+                  "label": "\u00a7 242.823 Core Principle 6\u2014Financial integrity of transactions.",
+                  "label_level": "\u00a7 242.823",
+                  "label_description": "Core Principle 6\u2014Financial integrity of transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 2094
+                },
+                {
+                  "identifier": "242.824",
+                  "label": "\u00a7 242.824 Core Principle 7\u2014Emergency authority.",
+                  "label_level": "\u00a7 242.824",
+                  "label_description": "Core Principle 7\u2014Emergency authority.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 3464
+                },
+                {
+                  "identifier": "242.825",
+                  "label": "\u00a7 242.825 Core Principle 8\u2014Timely publication of trading information.",
+                  "label_level": "\u00a7 242.825",
+                  "label_description": "Core Principle 8\u2014Timely publication of trading information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 4406
+                },
+                {
+                  "identifier": "242.826",
+                  "label": "\u00a7 242.826 Core Principle 9\u2014Recordkeeping and reporting.",
+                  "label_level": "\u00a7 242.826",
+                  "label_description": "Core Principle 9\u2014Recordkeeping and reporting.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 4662
+                },
+                {
+                  "identifier": "242.827",
+                  "label": "\u00a7 242.827 Core Principle 10\u2014Antitrust considerations.",
+                  "label_level": "\u00a7 242.827",
+                  "label_description": "Core Principle 10\u2014Antitrust considerations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 568
+                },
+                {
+                  "identifier": "242.828",
+                  "label": "\u00a7 242.828 Core Principle 11\u2014Conflicts of interest.",
+                  "label_level": "\u00a7 242.828",
+                  "label_description": "Core Principle 11\u2014Conflicts of interest.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 600
+                },
+                {
+                  "identifier": "242.829",
+                  "label": "\u00a7 242.829 Core Principle 12\u2014Financial resources.",
+                  "label_level": "\u00a7 242.829",
+                  "label_description": "Core Principle 12\u2014Financial resources.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 12336
+                },
+                {
+                  "identifier": "242.830",
+                  "label": "\u00a7 242.830 Core Principle 13\u2014System safeguards.",
+                  "label_level": "\u00a7 242.830",
+                  "label_description": "Core Principle 13\u2014System safeguards.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 22412
+                },
+                {
+                  "identifier": "242.831",
+                  "label": "\u00a7 242.831 Core Principle 14\u2014Designation of chief compliance officer.",
+                  "label_level": "\u00a7 242.831",
+                  "label_description": "Core Principle 14\u2014Designation of chief compliance officer.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 11166
+                },
+                {
+                  "identifier": "242.832",
+                  "label": "\u00a7 242.832 Application of the trade execution requirement to cross-border security-based swap transactions.",
+                  "label_level": "\u00a7 242.832",
+                  "label_description": "Application of the trade execution requirement to cross-border security-based swap transactions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 1111
+                },
+                {
+                  "identifier": "242.833",
+                  "label": "\u00a7 242.833 Cross-border exemptions.",
+                  "label_level": "\u00a7 242.833",
+                  "label_description": "Cross-border exemptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 2847
+                },
+                {
+                  "identifier": "242.834",
+                  "label": "\u00a7 242.834 Mitigation of conflicts of interest of security-based swap execution facilities and certain exchanges.",
+                  "label_level": "\u00a7 242.834",
+                  "label_description": "Mitigation of conflicts of interest of security-based swap execution facilities and certain exchanges.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 13922
+                },
+                {
+                  "identifier": "242.835",
+                  "label": "\u00a7 242.835 Notice to Commission by security-based swap execution facility of final disciplinary action or denial or limitation of access.",
+                  "label_level": "\u00a7 242.835",
+                  "label_description": "Notice to Commission by security-based swap execution facility of final disciplinary action or denial or limitation of access.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-02-14T19:40:26-0500",
+                  "size": 3621
+                }
+              ],
+              "descendant_range": "242.800 \u2013 242.835"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFR85dbc2a0e9d1443",
+              "label": "Regulation SBSR\u2014Regulatory Reporting and Public Dissemination of Security-Based Swap Information",
+              "label_level": "Regulation SBSR\u2014Regulatory Reporting and Public Dissemination of Security-Based Swap Information",
+              "label_description": "Regulation SBSR\u2014Regulatory Reporting and Public Dissemination of Security-Based Swap Information",
+              "reserved": false,
+              "type": "subject_group",
+              "size": 51161,
+              "children": [
+                {
+                  "identifier": "242.900",
+                  "label": "\u00a7 242.900 Definitions.",
+                  "label_level": "\u00a7 242.900",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2018-06-05T01:00:00-0400",
+                  "size": 10065
+                },
+                {
+                  "identifier": "242.901",
+                  "label": "\u00a7 242.901 Reporting obligations.",
+                  "label_level": "\u00a7 242.901",
+                  "label_description": "Reporting obligations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2018-06-05T01:00:00-0400",
+                  "size": 16169
+                },
+                {
+                  "identifier": "242.902",
+                  "label": "\u00a7 242.902 Public dissemination of transaction reports.",
+                  "label_level": "\u00a7 242.902",
+                  "label_description": "Public dissemination of transaction reports.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2018-06-05T01:00:00-0400",
+                  "size": 2731
+                },
+                {
+                  "identifier": "242.903",
+                  "label": "\u00a7 242.903 Coded information.",
+                  "label_level": "\u00a7 242.903",
+                  "label_description": "Coded information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2235
+                },
+                {
+                  "identifier": "242.904",
+                  "label": "\u00a7 242.904 Operating hours of registered security-based swap data repositories.",
+                  "label_level": "\u00a7 242.904",
+                  "label_description": "Operating hours of registered security-based swap data repositories.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2706
+                },
+                {
+                  "identifier": "242.905",
+                  "label": "\u00a7 242.905 Correction of errors in security-based swap information.",
+                  "label_level": "\u00a7 242.905",
+                  "label_description": "Correction of errors in security-based swap information.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2018-06-05T01:00:00-0400",
+                  "size": 2554
+                },
+                {
+                  "identifier": "242.906",
+                  "label": "\u00a7 242.906 Other duties of participants.",
+                  "label_level": "\u00a7 242.906",
+                  "label_description": "Other duties of participants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2018-06-05T01:00:00-0400",
+                  "size": 3210
+                },
+                {
+                  "identifier": "242.907",
+                  "label": "\u00a7 242.907 Policies and procedures of registered security-based swap data repositories.",
+                  "label_level": "\u00a7 242.907",
+                  "label_description": "Policies and procedures of registered security-based swap data repositories.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2018-06-05T01:00:00-0400",
+                  "size": 4012
+                },
+                {
+                  "identifier": "242.908",
+                  "label": "\u00a7 242.908 Cross-border matters.",
+                  "label_level": "\u00a7 242.908",
+                  "label_description": "Cross-border matters.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2023-03-31T21:40:11-0400",
+                  "size": 6998
+                },
+                {
+                  "identifier": "242.909",
+                  "label": "\u00a7 242.909 Registration of security-based swap data repository as a securities information processor.",
+                  "label_level": "\u00a7 242.909",
+                  "label_description": "Registration of security-based swap data repository as a securities information processor.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 481
+                }
+              ],
+              "descendant_range": "242.900 \u2013 242.909"
+            },
+            {
+              "generated_id": true,
+              "identifier": "ECFRe106e84e67e2bc9",
+              "label": "Regulation SCI\u2014Systems Compliance and Integrity",
+              "label_level": "Regulation SCI",
+              "label_description": "Systems Compliance and Integrity",
+              "reserved": false,
+              "type": "subpart",
+              "volumes": [],
+              "size": 29203,
+              "children": [
+                {
+                  "identifier": "242.1000",
+                  "label": "\u00a7 242.1000 Definitions.",
+                  "label_level": "\u00a7 242.1000",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "5"
+                  ],
+                  "received_on": "2024-06-17T17:30:13-0400",
+                  "size": 7381
+                },
+                {
+                  "identifier": "242.1001",
+                  "label": "\u00a7 242.1001 Obligations related to policies and procedures of SCI entities.",
+                  "label_level": "\u00a7 242.1001",
+                  "label_description": "Obligations related to policies and procedures of SCI entities.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 5676
+                },
+                {
+                  "identifier": "242.1002",
+                  "label": "\u00a7 242.1002 Obligations related to SCI events.",
+                  "label_level": "\u00a7 242.1002",
+                  "label_description": "Obligations related to SCI events.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 8174
+                },
+                {
+                  "identifier": "242.1003",
+                  "label": "\u00a7 242.1003 Obligations related to systems changes; SCI review.",
+                  "label_level": "\u00a7 242.1003",
+                  "label_description": "Obligations related to systems changes; SCI review.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 2244
+                },
+                {
+                  "identifier": "242.1004",
+                  "label": "\u00a7 242.1004 SCI entity business continuity and disaster recovery plans testing requirements for members or participants.",
+                  "label_level": "\u00a7 242.1004",
+                  "label_description": "SCI entity business continuity and disaster recovery plans testing requirements for members or participants.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1242
+                },
+                {
+                  "identifier": "242.1005",
+                  "label": "\u00a7 242.1005 Recordkeeping requirements related to compliance with Regulation SCI.",
+                  "label_level": "\u00a7 242.1005",
+                  "label_description": "Recordkeeping requirements related to compliance with Regulation SCI.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1707
+                },
+                {
+                  "identifier": "242.1006",
+                  "label": "\u00a7 242.1006 Electronic filing and submission.",
+                  "label_level": "\u00a7 242.1006",
+                  "label_description": "Electronic filing and submission.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1183
+                },
+                {
+                  "identifier": "242.1007",
+                  "label": "\u00a7 242.1007 Requirements for service bureaus.",
+                  "label_level": "\u00a7 242.1007",
+                  "label_description": "Requirements for service bureaus.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "4"
+                  ],
+                  "received_on": "2017-01-05T00:00:00-0500",
+                  "size": 1596
+                }
+              ],
+              "descendant_range": "242.1000 \u2013 242.1007"
+            }
+          ],
+          "descendant_range": "242.100 \u2013 242.1007"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "identifier": "17",
+  "label": "Title 17 - Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 15167929,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 9421247,
+      "children": [
+        {
+          "identifier": "244",
+          "label": "Part 244 - Regulation G",
+          "label_level": "Part 244",
+          "label_description": "Regulation G",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "4"
+          ],
+          "size": 7903,
+          "children": [
+            {
+              "identifier": "244.100",
+              "label": "\u00a7 244.100 General rules regarding disclosure of non-GAAP financial measures.",
+              "label_level": "\u00a7 244.100",
+              "label_description": "General rules regarding disclosure of non-GAAP financial measures.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4348
+            },
+            {
+              "identifier": "244.101",
+              "label": "\u00a7 244.101 Definitions.",
+              "label_level": "\u00a7 244.101",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 2980
+            },
+            {
+              "identifier": "244.102",
+              "label": "\u00a7 244.102 No effect on antifraud liability.",
+              "label_level": "\u00a7 244.102",
+              "label_description": "No effect on antifraud liability.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 575
+            }
+          ],
+          "descendant_range": "244.100 \u2013 244.102"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

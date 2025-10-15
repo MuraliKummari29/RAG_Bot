@@ -1,0 +1,76 @@
+{
+  "identifier": "16",
+  "label": "Title 16 - Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6606912,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3635288,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Consumer Product Safety Act Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Consumer Product Safety Act Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1422682,
+          "children": [
+            {
+              "identifier": "1229",
+              "label": "Part 1229 - Safety Standard for Infant Bouncer Seats",
+              "label_level": "Part 1229",
+              "label_description": "Safety Standard for Infant Bouncer Seats",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 1665,
+              "children": [
+                {
+                  "identifier": "1229.1",
+                  "label": "\u00a7 1229.1 Scope.",
+                  "label_level": "\u00a7 1229.1",
+                  "label_description": "Scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2018-03-21T01:00:00-0400",
+                  "size": 306
+                },
+                {
+                  "identifier": "1229.2",
+                  "label": "\u00a7 1229.2 Requirements for infant bouncer seats.",
+                  "label_level": "\u00a7 1229.2",
+                  "label_description": "Requirements for infant bouncer seats.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2022-12-20T20:50:13-0500",
+                  "size": 1359
+                }
+              ],
+              "descendant_range": "1229.1 \u2013 1229.2"
+            }
+          ],
+          "descendant_range": "1101 \u2013 1460"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}

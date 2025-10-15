@@ -1,0 +1,128 @@
+{
+  "content_versions": [
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "1074.1",
+      "name": "\u00a7 1074.1   Date of issuance of Bureau rules.",
+      "part": "1074",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-02-12",
+      "amendment_date": "2021-02-12",
+      "issue_date": "2021-02-12",
+      "identifier": "1074.1",
+      "name": "\u00a7 1074.1   Date of issuance of Bureau rules.",
+      "part": "1074",
+      "substantive": true,
+      "removed": false,
+      "subpart": "A",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-02-12",
+      "amendment_date": "2021-02-12",
+      "issue_date": "2021-02-12",
+      "identifier": "Appendix A to Part 1074",
+      "name": "Appendix A to Part 1074 - XXX",
+      "part": "1074",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "appendix"
+    },
+    {
+      "date": "2021-03-15",
+      "amendment_date": "2021-03-15",
+      "issue_date": "2021-03-15",
+      "identifier": "1074.1",
+      "name": "\u00a7 1074.1   Date of issuance of Bureau rules.",
+      "part": "1074",
+      "substantive": true,
+      "removed": false,
+      "subpart": "A",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-03-15",
+      "amendment_date": "2021-03-15",
+      "issue_date": "2021-03-15",
+      "identifier": "1074.2",
+      "name": "\u00a7 1074.2   Purpose.",
+      "part": "1074",
+      "substantive": true,
+      "removed": false,
+      "subpart": "B",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-03-15",
+      "amendment_date": "2021-03-15",
+      "issue_date": "2021-03-15",
+      "identifier": "1074.3",
+      "name": "\u00a7 1074.3   Implementation of the Statement Clarifying the Role of Supervisory Guidance.",
+      "part": "1074",
+      "substantive": true,
+      "removed": false,
+      "subpart": "B",
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2021-03-15",
+      "amendment_date": "2021-03-15",
+      "issue_date": "2021-03-15",
+      "identifier": "Appendix A to Part 1074",
+      "name": "Appendix A to Part 1074 - Statement Clarifying the Role of Supervisory Guidance",
+      "part": "1074",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "appendix"
+    },
+    {
+      "date": "2021-03-15",
+      "amendment_date": "2021-03-15",
+      "issue_date": "2023-03-29",
+      "identifier": "Appendix A to Part 1074",
+      "name": "Appendix A to Part 1074\u2014Statement Clarifying the Role of Supervisory Guidance",
+      "part": "1074",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "appendix"
+    },
+    {
+      "date": "2025-06-18",
+      "amendment_date": "2025-06-18",
+      "issue_date": "2025-06-18",
+      "identifier": "1074.1",
+      "name": "\u00a7 1074.1   Date of issuance of Bureau rules.",
+      "part": "1074",
+      "substantive": true,
+      "removed": true,
+      "subpart": "A",
+      "title": "12",
+      "type": "section"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "1074",
+    "result_count": "9",
+    "latest_amendment_date": "2025-06-18",
+    "latest_issue_date": "2025-06-18"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "identifier": "17",
+  "label": "Title 17\u2014Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 17246626,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I\u2014Commodity Futures Trading Commission",
+      "label_level": " Chapter I",
+      "label_description": "Commodity Futures Trading Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5974024,
+      "children": [
+        {
+          "identifier": "155",
+          "label": "Part 155\u2014Trading Standards",
+          "label_level": "Part 155",
+          "label_description": "Trading Standards",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "2"
+          ],
+          "size": 15646,
+          "children": [
+            {
+              "identifier": "155.1",
+              "label": "\u00a7 155.1 Definitions.",
+              "label_level": "\u00a7 155.1",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 897
+            },
+            {
+              "identifier": "155.2",
+              "label": "\u00a7 155.2 Trading standards for floor brokers.",
+              "label_level": "\u00a7 155.2",
+              "label_description": "Trading standards for floor brokers.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 5130
+            },
+            {
+              "identifier": "155.3",
+              "label": "\u00a7 155.3 Trading standards for futures commission merchants.",
+              "label_level": "\u00a7 155.3",
+              "label_description": "Trading standards for futures commission merchants.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 5148
+            },
+            {
+              "identifier": "155.4",
+              "label": "\u00a7 155.4 Trading standards for introducing brokers.",
+              "label_level": "\u00a7 155.4",
+              "label_description": "Trading standards for introducing brokers.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2024-09-05T18:40:28-0400",
+              "size": 3561
+            },
+            {
+              "identifier": "155.5-155.6",
+              "label": "\u00a7\u00a7 155.5-155.6 [Reserved]",
+              "label_level": "\u00a7\u00a7 155.5-155.6",
+              "label_description": "\u00a7\u00a7 155.5-155.6 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 242
+            },
+            {
+              "identifier": "155.10",
+              "label": "\u00a7 155.10 Exemptions.",
+              "label_level": "\u00a7 155.10",
+              "label_description": "Exemptions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "2"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 668
+            }
+          ],
+          "descendant_range": "155.1 \u2013 155.10"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

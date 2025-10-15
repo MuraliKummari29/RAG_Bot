@@ -1,0 +1,90 @@
+{
+  "identifier": "17",
+  "label": "Title 17 - Commodity and Securities Exchanges",
+  "label_level": "Title 17",
+  "label_description": "Commodity and Securities Exchanges",
+  "reserved": false,
+  "type": "title",
+  "size": 16207671,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II - Securities and Exchange Commission",
+      "label_level": " Chapter II",
+      "label_description": "Securities and Exchange Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 10237673,
+      "children": [
+        {
+          "identifier": "243",
+          "label": "Part 243 - Regulation FD",
+          "label_level": "Part 243",
+          "label_description": "Regulation FD",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "4"
+          ],
+          "size": 11263,
+          "children": [
+            {
+              "identifier": "243.100",
+              "label": "\u00a7 243.100 General rule regarding selective disclosure.",
+              "label_level": "\u00a7 243.100",
+              "label_description": "General rule regarding selective disclosure.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4793
+            },
+            {
+              "identifier": "243.101",
+              "label": "\u00a7 243.101 Definitions.",
+              "label_level": "\u00a7 243.101",
+              "label_description": "Definitions.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 4851
+            },
+            {
+              "identifier": "243.102",
+              "label": "\u00a7 243.102 No effect on antifraud liability.",
+              "label_level": "\u00a7 243.102",
+              "label_description": "No effect on antifraud liability.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2017-01-05T00:00:00-0500",
+              "size": 425
+            },
+            {
+              "identifier": "243.103",
+              "label": "\u00a7 243.103 No effect on Exchange Act reporting status.",
+              "label_level": "\u00a7 243.103",
+              "label_description": "No effect on Exchange Act reporting status.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "4"
+              ],
+              "received_on": "2020-08-04T20:00:13-0400",
+              "size": 1194
+            }
+          ],
+          "descendant_range": "243.100 \u2013 243.103"
+        }
+      ],
+      "descendant_range": "200 \u2013 399"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "content_versions": [
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "1004.1",
+      "name": "\u00a7 1004.1   Authority, purpose, and scope.",
+      "part": "1004",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "1004.2",
+      "name": "\u00a7 1004.2   Definitions.",
+      "part": "1004",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "1004.3",
+      "name": "\u00a7 1004.3   Preemption of State law.",
+      "part": "1004",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "1004.4",
+      "name": "\u00a7 1004.4   Requirements for alternative mortgage transactions.",
+      "part": "1004",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "section"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2017-01-01",
+      "identifier": "Appendix A to Part 1004",
+      "name": "Appendix A to Part 1004 - Official Commentary on Regulation D",
+      "part": "1004",
+      "substantive": true,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "appendix"
+    },
+    {
+      "date": "2017-01-01",
+      "amendment_date": "2017-01-01",
+      "issue_date": "2023-03-29",
+      "identifier": "Appendix A to Part 1004",
+      "name": "Appendix A to Part 1004\u2014Official Commentary on Regulation D",
+      "part": "1004",
+      "substantive": false,
+      "removed": false,
+      "subpart": null,
+      "title": "12",
+      "type": "appendix"
+    }
+  ],
+  "meta": {
+    "title": "12",
+    "part": "1004",
+    "result_count": "6",
+    "latest_amendment_date": "2017-01-01",
+    "latest_issue_date": "2023-03-29"
+  }
+}

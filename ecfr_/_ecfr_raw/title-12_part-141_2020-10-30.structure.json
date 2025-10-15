@@ -1,0 +1,233 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 37243363,
+  "children": [
+    {
+      "identifier": "I",
+      "label": " Chapter I - Comptroller of the Currency, Department of the Treasury",
+      "label_level": " Chapter I",
+      "label_description": "Comptroller of the Currency, Department of the Treasury",
+      "reserved": false,
+      "type": "chapter",
+      "size": 4869075,
+      "children": [
+        {
+          "identifier": "141",
+          "label": "Part 141 - Definitions for Regulations Affecting Federal Savings Associations",
+          "label_level": "Part 141",
+          "label_description": "Definitions for Regulations Affecting Federal Savings Associations",
+          "reserved": false,
+          "type": "part",
+          "volumes": [
+            "1"
+          ],
+          "size": 6575,
+          "children": [
+            {
+              "identifier": "141.1",
+              "label": "\u00a7 141.1 When do the definitions in this part apply?",
+              "label_level": "\u00a7 141.1",
+              "label_description": "When do the definitions in this part apply?",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 416
+            },
+            {
+              "identifier": "141.2",
+              "label": "\u00a7 141.2 [Reserved]",
+              "label_level": "\u00a7 141.2",
+              "label_description": "\u00a7 141.2 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-08-14T20:00:11-0400",
+              "size": 216
+            },
+            {
+              "identifier": "141.5",
+              "label": "\u00a7 141.5 Commercial paper.",
+              "label_level": "\u00a7 141.5",
+              "label_description": "Commercial paper.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 600
+            },
+            {
+              "identifier": "141.7",
+              "label": "\u00a7 141.7 Corporate debt security.",
+              "label_level": "\u00a7 141.7",
+              "label_description": "Corporate debt security.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 623
+            },
+            {
+              "identifier": "141.8",
+              "label": "\u00a7 141.8 [Reserved]",
+              "label_level": "\u00a7 141.8",
+              "label_description": "\u00a7 141.8 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-08-14T20:00:11-0400",
+              "size": 216
+            },
+            {
+              "identifier": "141.10",
+              "label": "\u00a7 141.10 Dwelling unit.",
+              "label_level": "\u00a7 141.10",
+              "label_description": "Dwelling unit.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 381
+            },
+            {
+              "identifier": "141.11",
+              "label": "\u00a7 141.11 Federal savings association.",
+              "label_level": "\u00a7 141.11",
+              "label_description": "Federal savings association.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 387
+            },
+            {
+              "identifier": "141.14",
+              "label": "\u00a7 141.14 Home.",
+              "label_level": "\u00a7 141.14",
+              "label_description": "Home.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 367
+            },
+            {
+              "identifier": "141.15-141.19",
+              "label": "\u00a7 141.15-141.19 [Reserved]",
+              "label_level": "\u00a7 141.15-141.19",
+              "label_description": "\u00a7 141.15-141.19 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2020-11-02T21:00:11-0500",
+              "size": 248
+            },
+            {
+              "identifier": "141.20",
+              "label": "\u00a7 141.20 Loans.",
+              "label_level": "\u00a7 141.20",
+              "label_description": "Loans.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 394
+            },
+            {
+              "identifier": "141.21",
+              "label": "\u00a7 141.21 Nonresidential real estate.",
+              "label_level": "\u00a7 141.21",
+              "label_description": "Nonresidential real estate.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 432
+            },
+            {
+              "identifier": "141.22",
+              "label": "\u00a7 141.22 [Reserved]",
+              "label_level": "\u00a7 141.22",
+              "label_description": "\u00a7 141.22 [Reserved]",
+              "reserved": true,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 220
+            },
+            {
+              "identifier": "141.23",
+              "label": "\u00a7 141.23 Residential real estate.",
+              "label_level": "\u00a7 141.23",
+              "label_description": "Residential real estate.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 1124
+            },
+            {
+              "identifier": "141.25",
+              "label": "\u00a7 141.25 Single-family dwelling.",
+              "label_level": "\u00a7 141.25",
+              "label_description": "Single-family dwelling.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 617
+            },
+            {
+              "identifier": "141.26",
+              "label": "\u00a7 141.26 Surplus.",
+              "label_level": "\u00a7 141.26",
+              "label_description": "Surplus.",
+              "reserved": false,
+              "type": "section",
+              "volumes": [
+                "1"
+              ],
+              "received_on": "2017-01-07T00:00:00-0500",
+              "size": 334
+            }
+          ],
+          "descendant_range": "141.1 \u2013 141.26"
+        }
+      ],
+      "descendant_range": "1 \u2013 199"
+    }
+  ]
+}

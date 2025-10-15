@@ -1,0 +1,219 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 36337850,
+  "children": [
+    {
+      "identifier": "III",
+      "label": " Chapter III - Federal Deposit Insurance Corporation",
+      "label_level": " Chapter III",
+      "label_description": "Federal Deposit Insurance Corporation",
+      "reserved": false,
+      "type": "chapter",
+      "size": 5014337,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations and Statements of General Policy",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations and Statements of General Policy",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 4233311,
+          "children": [
+            {
+              "identifier": "370",
+              "label": "Part 370 - Recordkeeping for Timely Deposit Insurance Determination",
+              "label_level": "Part 370",
+              "label_description": "Recordkeeping for Timely Deposit Insurance Determination",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "6"
+              ],
+              "size": 105266,
+              "children": [
+                {
+                  "identifier": "370.1",
+                  "label": "\u00a7 370.1 Purpose and scope.",
+                  "label_level": "\u00a7 370.1",
+                  "label_description": "Purpose and scope.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2019-10-03T16:30:06-0400",
+                  "size": 786
+                },
+                {
+                  "identifier": "370.2",
+                  "label": "\u00a7 370.2 Definitions.",
+                  "label_level": "\u00a7 370.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2019-10-03T16:30:06-0400",
+                  "size": 3419
+                },
+                {
+                  "identifier": "370.3",
+                  "label": "\u00a7 370.3 Information technology system requirements.",
+                  "label_level": "\u00a7 370.3",
+                  "label_description": "Information technology system requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2019-10-03T16:30:06-0400",
+                  "size": 1617
+                },
+                {
+                  "identifier": "370.4",
+                  "label": "\u00a7 370.4 Recordkeeping requirements.",
+                  "label_level": "\u00a7 370.4",
+                  "label_description": "Recordkeeping requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2019-10-03T16:30:06-0400",
+                  "size": 5371
+                },
+                {
+                  "identifier": "370.5",
+                  "label": "\u00a7 370.5 Actions required for certain deposit accounts with transactional features.",
+                  "label_level": "\u00a7 370.5",
+                  "label_description": "Actions required for certain deposit accounts with transactional features.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2019-10-03T16:30:06-0400",
+                  "size": 3322
+                },
+                {
+                  "identifier": "370.6",
+                  "label": "\u00a7 370.6 Implementation.",
+                  "label_level": "\u00a7 370.6",
+                  "label_description": "Implementation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2019-10-03T16:30:06-0400",
+                  "size": 1468
+                },
+                {
+                  "identifier": "370.7",
+                  "label": "\u00a7 370.7 Accelerated implementation.",
+                  "label_level": "\u00a7 370.7",
+                  "label_description": "Accelerated implementation.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2019-10-03T16:30:06-0400",
+                  "size": 1654
+                },
+                {
+                  "identifier": "370.8",
+                  "label": "\u00a7 370.8 Relief.",
+                  "label_level": "\u00a7 370.8",
+                  "label_description": "Relief.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2019-10-03T16:30:06-0400",
+                  "size": 3773
+                },
+                {
+                  "identifier": "370.9",
+                  "label": "\u00a7 370.9 Communication with the FDIC.",
+                  "label_level": "\u00a7 370.9",
+                  "label_description": "Communication with the FDIC.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2019-10-03T16:30:06-0400",
+                  "size": 846
+                },
+                {
+                  "identifier": "370.10",
+                  "label": "\u00a7 370.10 Compliance.",
+                  "label_level": "\u00a7 370.10",
+                  "label_description": "Compliance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2019-10-03T16:30:06-0400",
+                  "size": 3843
+                },
+                {
+                  "identifier": "Appendix A to Part 370O",
+                  "label": "Appendix A to Part 370O - Ownership Right and Capacity Codes\n",
+                  "label_level": "Appendix A to Part 370O",
+                  "label_description": "Ownership Right and Capacity Codes\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2019-10-03T16:30:06-0400",
+                  "size": 9098
+                },
+                {
+                  "identifier": "Appendix B to Part 370",
+                  "label": "Appendix B to Part 370 - Output Files Structure\n",
+                  "label_level": "Appendix B to Part 370",
+                  "label_description": "Output Files Structure\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2019-10-03T16:30:06-0400",
+                  "size": 62166
+                },
+                {
+                  "identifier": "Appendix C to Part 370",
+                  "label": "Appendix C to Part 370 - Credit Balance Processing File Structure\n",
+                  "label_level": "Appendix C to Part 370",
+                  "label_description": "Credit Balance Processing File Structure\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "6"
+                  ],
+                  "received_on": "2019-10-03T16:30:06-0400",
+                  "size": 7903
+                }
+              ],
+              "descendant_range": "370.1 \u2013 370.10"
+            }
+          ],
+          "descendant_range": "323 \u2013 399"
+        }
+      ],
+      "descendant_range": "300 \u2013 399"
+    }
+  ]
+}

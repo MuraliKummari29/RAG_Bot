@@ -1,0 +1,128 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38236614,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII - National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2644846,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B - Regulations Affecting the Operations of the National Credit Union Administration",
+          "label_level": "Subchapter B",
+          "label_description": "Regulations Affecting the Operations of the National Credit Union Administration",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 252077,
+          "children": [
+            {
+              "identifier": "796",
+              "label": "Part 796 - Post-Employment Restrictions for Certain NCUA Examiners",
+              "label_level": "Part 796",
+              "label_description": "Post-Employment Restrictions for Certain NCUA Examiners",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 4823,
+              "children": [
+                {
+                  "identifier": "796.1",
+                  "label": "\u00a7 796.1 What is the purpose and scope of this part?",
+                  "label_level": "\u00a7 796.1",
+                  "label_description": "What is the purpose and scope of this part?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 495
+                },
+                {
+                  "identifier": "796.2",
+                  "label": "\u00a7 796.2 Who is considered a senior examiner of the NCUA?",
+                  "label_level": "\u00a7 796.2",
+                  "label_description": "Who is considered a senior examiner of the NCUA?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 888
+                },
+                {
+                  "identifier": "796.3",
+                  "label": "\u00a7 796.3 What special post-employment restrictions apply to senior examiners?",
+                  "label_level": "\u00a7 796.3",
+                  "label_description": "What special post-employment restrictions apply to senior examiners?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1025
+                },
+                {
+                  "identifier": "796.4",
+                  "label": "\u00a7 796.4 When do these special restrictions become effective and may they be waived?",
+                  "label_level": "\u00a7 796.4",
+                  "label_description": "When do these special restrictions become effective and may they be waived?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 732
+                },
+                {
+                  "identifier": "796.5",
+                  "label": "\u00a7 796.5 What are the penalties for violating these special post-employment restrictions?",
+                  "label_level": "\u00a7 796.5",
+                  "label_description": "What are the penalties for violating these special post-employment restrictions?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1161
+                },
+                {
+                  "identifier": "796.6",
+                  "label": "\u00a7 796.6 What other definitions and rules of construction apply for purposes of this part?",
+                  "label_level": "\u00a7 796.6",
+                  "label_description": "What other definitions and rules of construction apply for purposes of this part?",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 522
+                }
+              ],
+              "descendant_range": "796.1 \u2013 796.6"
+            }
+          ],
+          "descendant_range": "790 \u2013 799"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

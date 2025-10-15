@@ -1,0 +1,115 @@
+{
+  "identifier": "12",
+  "label": "Title 12\u2014Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 39747785,
+  "children": [
+    {
+      "identifier": "VII",
+      "label": " Chapter VII\u2014National Credit Union Administration",
+      "label_level": " Chapter VII",
+      "label_description": "National Credit Union Administration",
+      "reserved": false,
+      "type": "chapter",
+      "size": 2902314,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A\u2014Regulations Affecting Credit Unions",
+          "label_level": "Subchapter A",
+          "label_description": "Regulations Affecting Credit Unions",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 2643308,
+          "children": [
+            {
+              "identifier": "748",
+              "label": "Part 748\u2014Security Program, Suspicious Transactions, Catastrophic Acts, Cyber Incidents, and Bank Secrecy Act Compliance",
+              "label_level": "Part 748",
+              "label_description": "Security Program, Suspicious Transactions, Catastrophic Acts, Cyber Incidents, and Bank Secrecy Act Compliance",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "7"
+              ],
+              "size": 46807,
+              "children": [
+                {
+                  "identifier": "748.0",
+                  "label": "\u00a7 748.0 Security program.",
+                  "label_level": "\u00a7 748.0",
+                  "label_description": "Security program.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2017-01-07T00:00:00-0500",
+                  "size": 1580
+                },
+                {
+                  "identifier": "748.1",
+                  "label": "\u00a7 748.1 Filing of reports.",
+                  "label_level": "\u00a7 748.1",
+                  "label_description": "Filing of reports.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-09-05T20:20:50-0400",
+                  "size": 14809
+                },
+                {
+                  "identifier": "748.2",
+                  "label": "\u00a7 748.2 Procedures for monitoring Bank Secrecy Act (BSA) compliance.",
+                  "label_level": "\u00a7 748.2",
+                  "label_description": "Procedures for monitoring Bank Secrecy Act (BSA) compliance.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 2416
+                },
+                {
+                  "identifier": "Appendix A to Part 748",
+                  "label": "Appendix A to Part 748\u2014Guidelines for Safeguarding Member Information\n",
+                  "label_level": "Appendix A to Part 748",
+                  "label_description": "Guidelines for Safeguarding Member Information\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2023-03-30T22:00:13-0400",
+                  "size": 10689
+                },
+                {
+                  "identifier": "Appendix B to Part 748",
+                  "label": "Appendix B to Part 748\u2014Guidance on Response Programs for Unauthorized Access to Member Information and Member Notice\n",
+                  "label_level": "Appendix B to Part 748",
+                  "label_description": "Guidance on Response Programs for Unauthorized Access to Member Information and Member Notice\n",
+                  "reserved": false,
+                  "type": "appendix",
+                  "volumes": [
+                    "7"
+                  ],
+                  "received_on": "2024-10-31T18:50:34-0400",
+                  "size": 17313
+                }
+              ],
+              "descendant_range": "748.0 \u2013 748.2"
+            }
+          ],
+          "descendant_range": "700 \u2013 761"
+        }
+      ],
+      "descendant_range": "700 \u2013 799"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "identifier": "12",
+  "label": "Title 12 - Banks and Banking",
+  "label_level": "Title 12",
+  "label_description": "Banks and Banking",
+  "reserved": false,
+  "type": "title",
+  "size": 38364515,
+  "children": [
+    {
+      "identifier": "XII",
+      "label": " Chapter XII - Federal Housing Finance Agency",
+      "label_level": " Chapter XII",
+      "label_description": "Federal Housing Finance Agency",
+      "reserved": false,
+      "type": "chapter",
+      "size": 1838866,
+      "children": [
+        {
+          "identifier": "A",
+          "label": "Subchapter A - Organization and Operations",
+          "label_level": "Subchapter A",
+          "label_description": "Organization and Operations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 512583,
+          "children": [
+            {
+              "identifier": "1207",
+              "label": "Part 1207 - Minority and Women Outreach Program",
+              "label_level": "Part 1207",
+              "label_description": "Minority and Women Outreach Program",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "10"
+              ],
+              "size": 4632,
+              "children": [
+                {
+                  "identifier": "1207.1",
+                  "label": "\u00a7 1207.1 Definitions.",
+                  "label_level": "\u00a7 1207.1",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-03-28T01:00:00-0400",
+                  "size": 394
+                },
+                {
+                  "identifier": "1207.2",
+                  "label": "\u00a7 1207.2 FHFA workforce diversity; Equal Employment Opportunity Program.",
+                  "label_level": "\u00a7 1207.2",
+                  "label_description": "FHFA workforce diversity; Equal Employment Opportunity Program.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-03-28T01:00:00-0400",
+                  "size": 1970
+                },
+                {
+                  "identifier": "1207.3",
+                  "label": "\u00a7 1207.3 FHFA contracting and diversity and inclusion.",
+                  "label_level": "\u00a7 1207.3",
+                  "label_description": "FHFA contracting and diversity and inclusion.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-03-28T01:00:00-0400",
+                  "size": 1697
+                },
+                {
+                  "identifier": "1207.4",
+                  "label": "\u00a7 1207.4 Limitations.",
+                  "label_level": "\u00a7 1207.4",
+                  "label_description": "Limitations.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "10"
+                  ],
+                  "received_on": "2017-03-28T01:00:00-0400",
+                  "size": 571
+                }
+              ],
+              "descendant_range": "1207.1 \u2013 1207.4"
+            }
+          ],
+          "descendant_range": "1200 \u2013 1217"
+        }
+      ],
+      "descendant_range": "1200 \u2013 1299"
+    }
+  ]
+}

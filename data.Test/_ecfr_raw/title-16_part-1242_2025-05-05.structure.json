@@ -1,0 +1,167 @@
+{
+  "identifier": "16",
+  "label": "Title 16\u2014Commercial Practices",
+  "label_level": "Title 16",
+  "label_description": "Commercial Practices",
+  "reserved": false,
+  "type": "title",
+  "size": 6890243,
+  "children": [
+    {
+      "identifier": "II",
+      "label": " Chapter II\u2014Consumer Product Safety Commission",
+      "label_level": " Chapter II",
+      "label_description": "Consumer Product Safety Commission",
+      "reserved": false,
+      "type": "chapter",
+      "size": 3792929,
+      "children": [
+        {
+          "identifier": "B",
+          "label": "Subchapter B\u2014Consumer Product Safety Act Regulations",
+          "label_level": "Subchapter B",
+          "label_description": "Consumer Product Safety Act Regulations",
+          "reserved": false,
+          "type": "subchapter",
+          "size": 1577810,
+          "children": [
+            {
+              "identifier": "1242",
+              "label": "Part 1242\u2014Safety Standard for Nursing Pillows",
+              "label_level": "Part 1242",
+              "label_description": "Safety Standard for Nursing Pillows",
+              "reserved": false,
+              "type": "part",
+              "volumes": [
+                "2"
+              ],
+              "size": 27553,
+              "children": [
+                {
+                  "identifier": "1242.1",
+                  "label": "\u00a7 1242.1 Scope, purpose, application, and exemptions.",
+                  "label_level": "\u00a7 1242.1",
+                  "label_description": "Scope, purpose, application, and exemptions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2025-04-24T17:40:05-0400",
+                  "size": 950
+                },
+                {
+                  "identifier": "1242.2",
+                  "label": "\u00a7 1242.2 Definitions.",
+                  "label_level": "\u00a7 1242.2",
+                  "label_description": "Definitions.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2025-04-24T17:40:05-0400",
+                  "size": 2144
+                },
+                {
+                  "identifier": "1242.3",
+                  "label": "\u00a7 1242.3 General requirements.",
+                  "label_level": "\u00a7 1242.3",
+                  "label_description": "General requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2025-04-24T17:40:05-0400",
+                  "size": 1787
+                },
+                {
+                  "identifier": "1242.4",
+                  "label": "\u00a7 1242.4 Performance requirements.",
+                  "label_level": "\u00a7 1242.4",
+                  "label_description": "Performance requirements.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2025-04-24T17:40:05-0400",
+                  "size": 1818
+                },
+                {
+                  "identifier": "1242.5",
+                  "label": "\u00a7 1242.5 Test methods.",
+                  "label_level": "\u00a7 1242.5",
+                  "label_description": "Test methods.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2025-04-24T17:40:05-0400",
+                  "size": 10073
+                },
+                {
+                  "identifier": "1242.6",
+                  "label": "\u00a7 1242.6 Marking and labeling.",
+                  "label_level": "\u00a7 1242.6",
+                  "label_description": "Marking and labeling.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2025-04-24T17:40:05-0400",
+                  "size": 5731
+                },
+                {
+                  "identifier": "1242.7",
+                  "label": "\u00a7 1242.7 Instructional literature.",
+                  "label_level": "\u00a7 1242.7",
+                  "label_description": "Instructional literature.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2025-04-24T17:40:05-0400",
+                  "size": 2465
+                },
+                {
+                  "identifier": "1242.8",
+                  "label": "\u00a7 1242.8 Incorporation by reference.",
+                  "label_level": "\u00a7 1242.8",
+                  "label_description": "Incorporation by reference.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2025-05-06T17:50:05-0400",
+                  "size": 2137
+                },
+                {
+                  "identifier": "1242.9",
+                  "label": "\u00a7 1242.9 Severability.",
+                  "label_level": "\u00a7 1242.9",
+                  "label_description": "Severability.",
+                  "reserved": false,
+                  "type": "section",
+                  "volumes": [
+                    "2"
+                  ],
+                  "received_on": "2025-04-24T17:40:05-0400",
+                  "size": 448
+                }
+              ],
+              "descendant_range": "1242.1 \u2013 1242.9"
+            }
+          ],
+          "descendant_range": "1101 \u2013 1461"
+        }
+      ],
+      "descendant_range": "1000 \u2013 1799"
+    }
+  ]
+}
