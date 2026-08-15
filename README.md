@@ -69,7 +69,8 @@ in hybrid mode — vector plus keyword — with Azure AI Search's semantic ranke
 ## Deploying
 
 This follows the upstream template's `azd` workflow. Prerequisites: an Azure subscription
-with access to Azure OpenAI, the Azure Developer CLI, Python 3.9+, Node 18+, and Git.
+with access to Azure OpenAI, the Azure Developer CLI, Python, Node (CI uses Node 20), and
+Git. See the upstream template's README for exact supported versions.
 
 ```bash
 azd auth login
